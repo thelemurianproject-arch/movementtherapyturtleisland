@@ -1,0 +1,3718 @@
+{
+ "notice": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+ "animals": {
+  "white-tailed-deer": {
+   "n": "Sèf ke blan",
+   "intro": "Gwo bèt ki pi gaye nan rejyon an epi prensipal jibye li. Sèf nòdwès Florid yo fè pitit pi ta pase sèf prèske tout lòt kote nan peyi a.",
+   "range": "Nan tout nò Florid ak Panhandle la. Pi lwen pase rejyon sa a: tout tè kontinantal Etazini, eksepte kèk eta nan lwès.",
+   "hab": "Forè, marekaj, tè agrikòl ak bò ki ant yo.",
+   "ident": [
+    "Mawon wouj nan ete, pi gri nan ivè, ak anba ke li blan, ki parèt tankou yon ekla lè sèf la ap kouri.",
+    "Mal yo pouse kòn epi yo pèdi yo chak ane."
+   ],
+   "role": [
+    "Florid gen dat repwodiksyon sèf ki pi gaye pase tout lòt eta: jiyè nan sid nèt rive fevriye nan nòdwès. Byolojis yo note repwodiksyon nan tout mwa eksepte me.",
+    "Kawolin di Nò te gen anviwon 10,000 sèf an 1900. Yo te mennen anviwon 4,000 sèf soti nan ane 1940 yo rive ane 1970 yo, e eta a estime kounye a li gen anviwon yon milyon."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Ralanti nan douvanjou ak nan solèy kouche, sitou pandan sezon kwazman ivè a, lè mal yo ap deplase san fè atansyon.",
+    "Pa janm bay sèf manje."
+   ],
+   "food": [
+    "Manje vyann jibye sèlman nan yon bèt ki sanble an sante. Pa manje vyann yon sèf ki sanble malad oswa ki teste pozitif pou maladi depafini kwonik.",
+    "Lachas ak koupe vyann anseye nan kou sekirite pou chasè eta a, ki gen lyen anba a."
+   ],
+   "eat": [
+    "Yo te jwenn maladi depafini kwonik (CWD) pou premye fwa nan Florida nan yon sèf Holmes County nan mwa jen 2023, epi yo te konfime yon dezyèm ka nan Holmes County nan mwa oktòb 2025. Tablo tès eta a (jiyè 2022 rive avril 2026) montre kat deteksyon, tout nan Holmes County.",
+    "Yon CWD Management Zone kouvri pati konte Holmes, Jackson ak Washington ki nan nò Interstate 10, nan lès State Road 81 ak nan lwès U.S. Highway 231. Kadav antye ak pati ki gen gwo risk pa dwe soti nan zòn nan.",
+    "Pa gen prèv ki montre CWD enfekte moun, men CDC konseye pou moun pa manje vyann yon bèt ki enfekte. Kwit vyann nan pa detwi ajan ki lakòz CWD.",
+    "Fè teste sèf ki soti nan zòn nan: rele liy CWD eta a nan 866-CWD-WATCH (866-293-9282)."
+   ],
+   "kind": [
+    "Yo fikse sezon ak kantite yo chak ane pou twoupo a rete an sante. Gade paj aktyèl FWC sou sèf anvan ou al lachas.",
+    "Rapòte bay liy CWD a sèf ki malad oswa ki ap aji dwòl."
+   ],
+   "calGap": "Mwa ti sèf fèt pou rejyon sa a poko verifye, kidonk yo rete vid. Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Popilasyon an sante, moun chase li pou manje nan sezon. Fè plis atansyon anndan zòn maladi depafini kwonik la. Nan North Carolina se bèt jibye moun chase plis; kantite li sispann monte epi l ap bese nan pifò zòn.",
+   "calx": [
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Soti mitan janvye rive fevriye nan nòdwès Florida, jis nan kòmansman mas nan bout nòdwès la",
+     "Yo etidye l isit la"
+    ]
+   ]
+  },
+  "florida-black-bear": {
+   "n": "Lous nwa Florid",
+   "intro": "Sèl lous Florid genyen ak pi gwo mamifè sou tè li. Eta a estime gen anviwon 4,050 lous, epi lès Panhandle la gen youn nan prensipal popilasyon yo.",
+   "range": "Lès Panhandle la, ansanm ak zòn Apalachicola, ak nò Florid toupre zòn Osceola.",
+   "hab": "Gwo forè ak marekaj.",
+   "ident": [
+    "Pwal nwa, bouch mawon. Sèl espès lous ki nan Florid."
+   ],
+   "role": [
+    "Femèl yo fè pitit premye fwa lè yo gen anviwon twa zan edmi, e anjeneral yo fè pitit chak de zan.",
+    "Ti lous yo sevre nan otòn, e yo pase premye ete ak premye otòn yo ap aprann chèche manje bò kote manman yo."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou li)",
+   "share": [
+    "Pa janm bay lous manje, ni espre ni lè ou kite manje oswa fatra deyò. Lous moun ba yo manje pèdi laperèz yo genyen pou moun, e lous ki bay pwoblèm bò kay yo souvan touye yo.",
+    "Pa janm pwoche yon lous. Lous yo pi aktif e yo pi vizib nan prentan ak nan sezon kwazman soti jen rive out.",
+    "Anjeneral lous nwa pa agresif, men yo blese moun nan Florid."
+   ],
+   "food": [
+    "Vyann lous dwe kwit nèt. Gade nòt sekirite ki anba a."
+   ],
+   "eat": [
+    "Vyann lous ka pote Trichinella, yon parazit ki lakòz trichineloz. CDC di pou kwit vyann jibye jiska yon tanperati anndan omwen 165°F (74°C), mezire ak yon tèmomèt manje.",
+    "Konjele, fimen, seche ak sale vyann pa touye parazit la nan vyann jibye yon fason ou ka konte sou li."
+   ],
+   "kind": [
+    "Popilasyon lous Florida a te refè ase pou eta a sispann klase li kòm menase an 2012.",
+    "Florida te fè yon lachas lous an 2025, premye a depi 2015. Yo te pran senkannde lous. Lachas 2026 la fèt nan mwa desanm ak 193 chasè yo chwazi nan tiraj osò nan tout eta a, 78 ladan yo nan zòn East Panhandle, plis yon ti pwogram sou tè prive.",
+    "Yo fikse kantite ak dat yo chak ane selon popilasyon an. Gade paj aktyèl FWC sou lous."
+   ],
+   "calGap": "Dat yo antre nan twou pou Panhandle la poko verifye.",
+   "labelNote": "Se sèlman yon ti kantite lous yo pran, nan zòn yo fikse, pandan kèk semèn nan mwa desanm, kidonk popilasyon an kontinye ap grandi.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti jen rive out",
+     "Nan tout Florida"
+    ],
+    [
+     "Ti lous yo fèt nan twou a",
+     "Soti fen janvye rive kòmansman fevriye",
+     "Nan tout Florida"
+    ],
+    [
+     "Manman ak ti lous nan twou yo",
+     "Ti lous yo tete nan twou a jiska avril",
+     "Nan tout Florida"
+    ]
+   ]
+  },
+  "nine-banded-armadillo": {
+   "n": "Tatou nèf bann",
+   "intro": "Yon fouyè ki gen plak di sou kò l, ki rive nan Panhandle la poukont li nan dènye san ane yo.",
+   "range": "Tè wo nan tout rejyon an. Pi lwen pase rejyon sa a: depi Texas ale nan lès rive Florid, epi li komen nan nò jis Missouri.",
+   "hab": "Kote ki gen lonbraj tankou raje, bwa ak forè pen, sou tè sab oswa tè gra ki fasil pou fouye.",
+   "ident": [
+    "Yon karapas zo ak bann ki pliye nan mitan. Granmoun yo peze anviwon 8 a 17 liv.",
+    "Li pa wè byen ni tande byen, men li gen yon bon nen."
+   ],
+   "role": [
+    "Chak pòte se kat pitit ki idantik e ki menm sèks, paske tout kat soti nan yon sèl ze.",
+    "Yon tatou fouye e kenbe anviwon dis twou nan zòn li, jiska 7 pye fondè ak 20 pye longè.",
+    "Fredi limite jis ki kote tatou ka viv nan nò.",
+    "Li rive Tennessee sèlman nan anviwon trant dènye ane yo, e l ap gaye soti lwès al nan lès. Li pi komen nan sid ak lwès eta a, e li poko ranpli lès Tennessee."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa manyen tatou. Yo jwenn tatou sovaj nan Louisiana, Texas, Mississippi ak Meksik ki pote bakteri lèp la nan to 0.5% a 10%. Yon ansyen etid University of Florida sou plis pase 2,500 tatou Florid pa t jwenn okenn ki enfekte.",
+    "Tatou sote tou dwat anlè lè yo sezi, se poutèt sa machin frape anpil ladan yo. Ralanti lannwit."
+   ],
+   "kind": [
+    "Eta popilasyon an nan Florida poko konfime ak sous FWC."
+   ],
+   "gap": "Atlas sa a pa konsidere li kòm bèt pou manje toutotan eta popilasyon li nan Florida ak konsèy sante yo poko konfime.",
+   "expand": "Yon bèt ki fèk rive. Tatou yo te travèse soti Mexico antre Texas nan ane 1850s yo epi yo gaye nan lès rive Florida Panhandle pandan dènye syèk la. Moun te lage yo tou sou kòt Atlantik Florida ant anviwon 1920 ak 1970, epi de gwoup yo te rankontre pita.",
+   "calGap": "Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Li komen epi li pa bese nan sous nou tcheke jiska kounye a. Estati rekòt la poko konfime.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Fen jiyè",
+     "Nan tout Florida"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Fevriye oswa mas, apre yon gwosès ki pran reta",
+     "Nan tout Florida"
+    ],
+    [
+     "Kwazman nan Tennessee",
+     "Ete; kat ti piti menm sèks fèt anviwon sèt mwa apre",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "coyote": {
+   "n": "Koyòt",
+   "intro": "Yon chen sovaj gwosè mwayen ki te antre nan Panhandle la apye sa gen anviwon senkant an, epi ki kounye a viv toupatou nan Florid.",
+   "range": "Nan tout rejyon an, nan zòn riral, katye ak vil. Pi lwen pase rejyon sa a: tout Etazini.",
+   "hab": "Prèske nenpòt forè oswa tè agrikòl.",
+   "ident": [
+    "Pwal ki soti gri rive mawon wouy. Yon koyòt Florid peze an mwayèn anviwon 28 liv.",
+    "Tras pye yo fè anviwon 2.5 pous longè ak 2 pous lajè, pi etwat pase pa yon chen."
+   ],
+   "role": [
+    "Koyòt anjeneral chase poukont yo oswa an de. Yo manje ti mamifè tankou rat ak lapen, fwi ak ti grenn bwa, ak ensèk.",
+    "Pòte yo gen 4 a 6 pitit. Paran yo okipe pitit yo jiskaske yo gen anviwon 9 mwa.",
+    "Retire koyòt raman fè kantite yo desann pou lontan. Yo reponn lè yo fè pitit pi jèn e yo leve plis pitit."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Koyòt anjeneral timid. Si youn pwoche, fè bri epi souke bra ou pou l rete pè moun.",
+    "Pa janm bay koyòt manje. Kenbe manje bèt kay ak fatra byen fèmen, epi kenbe ti bèt kay yo toupre ou."
+   ],
+   "kind": [
+    "Eta popilasyon an nan Florida poko konfime ak sous FWC."
+   ],
+   "gap": "Atlas sa a pa konsidere li kòm bèt pou manje toutotan eta popilasyon li nan Florida ak konsèy sante yo poko konfime.",
+   "expand": "Yon bèt ki fèk rive poukont li. Koyòt yo te kòmanse antre nan nòdwès Florida nan ane 1970s yo, pandan zòn yo t ap grandi soti nan eta lwès yo. Kounye a yo nan tout 67 konte Florida yo.",
+   "calGap": "Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Li komen nan tout North Carolina, kote li te parèt pou premye fwa nan ane 1980s yo, epi li byen tabli nan tout Massachusetts. Nou poko tcheke si moun pran li pou manje, kidonk nou pa bay etikèt rekòt.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Fen ivè",
+     "Nan tout Florida, apeprè"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Prentan, anviwon 63 jou apre kwazman",
+     "Nan tout Florida, apeprè"
+    ],
+    [
+     "Kwazman nan North Carolina",
+     "Anviwon fevriye rive mas",
+     "Nan tout North Carolina"
+    ],
+    [
+     "Ti chyo yo fèt nan North Carolina",
+     "Soti avril rive me",
+     "Nan tout North Carolina"
+    ],
+    [
+     "Pi gwo moman repwodiksyon nan Massachusetts",
+     "Mitan fevriye",
+     "Massachusetts"
+    ],
+    [
+     "Ti chyo yo fèt nan Massachusetts",
+     "Avril oswa me, dabitid 4 a 8",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "wild-turkey": {
+   "n": "Kodenn sovaj (lès)",
+   "intro": "Kodenn Panhandle yo se kodenn sovaj lès. Lòt kodenn Florid la, Osceola, viv sèlman sou penensil la.",
+   "range": "Nò Florid ak Panhandle la. Kodenn lès ak zwazo ki melanje ak Osceola yo nan nò ak lwès penensil la. Pi lwen pase rejyon sa a: pifò lès Etazini.",
+   "hab": "Forè: bwa fèy laj, pen ak marekaj siprè.",
+   "ident": [
+    "Osceola a yon ti jan pi fonse pase kodenn lès la, ak mwens ba blan sou zèl yo."
+   ],
+   "role": [
+    "Kantite kodenn nan Florid te rebati ak travay restorasyon. Konte Holmes te relouvri yon sezon prentan konplè apre anviwon 20 ane restorasyon.",
+    "Kodenn te prèske disparèt nan Kawolin di Nò vè 1900. Depi 1953 eta a te deplase 6,031 zwazo nan 358 kote, e kantite a te monte soti anviwon 2,000 an 1970 rive anviwon 270,000 an 2020."
+   ],
+   "move": "Li rete tout ane a",
+   "food": [
+    "Lachas ak jan pou manyen bèt la anseye nan kou sekirite pou chasè eta a, ki gen lyen anba a."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Yo fikse sezon ak kantite yo chak ane pou bann zwazo a rete an sante. Gade paj aktyèl FWC sou kodenn.",
+    "Kite plim, nich ak ze zwazo sovaj kote ou jwenn yo. Anpil zwazo sèvi ak nich yo ankò, epi yon ze ka toujou vivan."
+   ],
+   "gap": "Valè nitritif kodenn sovaj poko pran nan USDA FoodData Central. Rechèch la ap tann (dènye verifikasyon 2026-11-24).",
+   "calGap": "Mwa nich ak mwa ze kale pou rejyon sa a poko verifye, kidonk yo rete vid. Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Popilasyon an sante, moun chase li pou manje nan sezon. Nan North Carolina li komen nan tout konte.",
+   "calx": [
+    [
+     "Sezon lachas prentan",
+     "Soti fen mas rive fen avril nan nò State Road 70. Yo fikse dat yo chak ane.",
+     "Nan tout Florida"
+    ]
+   ]
+  },
+  "northern-bobwhite": {
+   "intro": "Kay forè pen fèy long yo, yo rele l \"zwazo dife\" paske li depann de tè ki boule souvan.",
+   "range": "Nan tout rejyon an kote abita a bon. Pi lwen pase rejyon sa a: lès Etazini, kote li pi plis.",
+   "hab": "Forè pen granmoun ki louvri sou tè wo, ki boule souvan, ansanm ak jaden ak savann zèb.",
+   "ident": [
+    "Yon zwazo kò won ak ke ak kou kout. Mawon wouj ak tras sou kote yo."
+   ],
+   "role": [
+    "Kantite bobwhite nan Florid desann anviwon 70% depi 1980. Pèt tè louvri, ke dife kenbe louvri, se prensipal kòz la."
+   ],
+   "move": "Li rete tout ane a",
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Yo fikse sezon ak kantite yo chak ane pou pwoteje popilasyon an. Gade paj aktyèl FWC sou kay.",
+    "Bobwhite yo bezwen dife souvan ki pa twò fò. Sipòte boule planifye sou tè piblik ede yo."
+   ],
+   "gap": "Valè nitritif bobwhite poko pran nan USDA FoodData Central. Rechèch la ap tann (dènye verifikasyon 2026-11-24).",
+   "calGap": "Mwa nich ak mwa ze kale pou rejyon sa a poko verifye. Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Moun chase li pou manje nan sezon, menm si kantite bobwhite sovaj bese sou anpil tan.",
+   "calx": [
+    [
+     "Mal yo ap sifle \"bob-white\"",
+     "Prentan",
+     "Nan tout Florida"
+    ],
+    [
+     "Sezon lachas",
+     "Anviwon novanm rive kòmansman mas. Yo fikse dat yo chak ane.",
+     "Nan tout Florida"
+    ]
+   ]
+  },
+  "sandhill-crane": {
+   "intro": "De kalite pataje Florid. Anviwon 4,000 a 5,000 gri sandhill Florid viv isit la tout ane a. Chak ivè anviwon 25,000 gwo gri sandhill vole vini soti nan rejyon Gran Lak yo.",
+   "range": "Gri ki pase ivè yo sèvi ak nò Florid. Gri sandhill Florid ki rete tout tan an viv depi marekaj Okefenokee desann nan sid nan penensil la.",
+   "hab": "Marekaj dlo dous ki pa fon, savann, patiraj ak tè agrikòl.",
+   "ident": [
+    "Yon gwo zwazo gri ki vole ak kou l lonje dwat devan.",
+    "De sou-espès yo sanble. Zwazo nò yo rasanble an pi gwo bann."
+   ],
+   "role": [
+    "Nich yo se tapi plant anviwon de pye lajè, ki fèt nan dlo ki pa fon.",
+    "Jèn sandhill crane yo rete ak paran yo anviwon dis mwa."
+   ],
+   "move": "Li vwayaje selon sezon (plis yon sou-espès ki rete nan Florid)",
+   "share": [
+    "Pa bay gri manje, epi gade yo de lwen.",
+    "Machin ki frape yo se youn nan pi gwo kòz lanmò gri sandhill Florid yo. Ralanti kote y ap manje bò wout."
+   ],
+   "kind": [
+    "Gri sandhill Florida a klase kòm Menase depi 1974, sitou paske preri mouye ouvè kote li fè nich yo kontinye ap disparèt.",
+    "Si ou wè yon moun k ap anmède gri yo oswa ba yo manje, rele FWC Wildlife Alert Hotline: 888-404-3922."
+   ],
+   "labelNote": "Menase nan Florida. Kite li anpè.",
+   "calx": [
+    [
+     "Gri nò yo la",
+     "Yo rive nan oktòb ak novanm epi yo pati soti janvye rive mas",
+     "Nan tout Florida"
+    ],
+    [
+     "Gri sandhill Florida ap fè nich",
+     "Fen ivè ak prentan",
+     "Nan tout Florida, apeprè"
+    ]
+   ]
+  },
+  "red-cockaded-woodpecker": {
+   "intro": "Yon ti sèpantye ansyen forè pen yo, epi sèl sèpantye nan Amerik di Nò ki fouye twou nich li nan pyebwa vivan.",
+   "range": "Forè pen Panhandle la, ansanm ak Apalachicola National Forest ak Tate's Hell State Forest. Pi lwen pase rejyon sa a: depi sidès Virginia ak lès North Carolina desann nan sid rive Panhandle Florid, epi nan lwès atravè Alabama, Mississippi ak Arkansas.",
+   "hab": "Forè pen granmoun ki louvri, dife kenbe l louvri.",
+   "ident": [
+    "Nwa e blan, ak yon gwo tach blan sou machwè a."
+   ],
+   "role": [
+    "Li chwazi pye pen vivan ki gen kè mou. Lòt sèpantye fè nich nan pyebwa mouri ki kanpe.",
+    "Gwoup pyebwa ki gen twou yo rele cluster. Te gen anviwon 1,470 cluster nan ane 1970 yo e anviwon 7,800 nan 2024."
+   ],
+   "move": "Li rete tout ane a",
+   "kind": [
+    "Estati li amelyore soti An danje pou rive Menase nan mwa novanm 2024, apre plis pase 50 ane travay pou refè li.",
+    "Li toujou depann de jesyon abita a, ak bwat nich atifisyèl yo mete nan pen vivan kote twou natirèl yo manke.",
+    "Siklòn se yon gwo risk. Hurricane Michael te andomaje gwoup nich nan Apalachicola National Forest."
+   ],
+   "calGap": "Mwa nich pou rejyon sa a poko verifye. Nou pa janm montre kote pyebwa ki gen twou yo ye.",
+   "labelNote": "Menase. L ap refè dousman apre 50 ane swen. Bay pyebwa nich li yo espas."
+  },
+  "american-alligator": {
+   "n": "Aligatò Ameriken",
+   "intro": "Yon siksè konsèvasyon. Popilasyon aligatò Florid la estab epi li an sante ase pou sipòte yon ti rekòt chak ane, ki te kòmanse an 1988.",
+   "range": "Nan tout rejyon an. Pi lwen pase rejyon sa a: zòn lamare North Carolina, South Carolina, Georgia, Florid, Alabama, Mississippi, Louisiana, Arkansas ak nan lwès rive mitan Texas.",
+   "hab": "Lak dlo dous, rivyè dousman ak tè mouye yo. Pafwa dlo somat.",
+   "ident": [
+    "Yon bouch laj e won ak yon kò fonse."
+   ],
+   "role": [
+    "Femèl yo bati yon nich an pil ak tè ak plant, e yo ponn an mwayèn 32 a 46 ze. Ze yo pran anviwon 63 a 68 jou pou kale.",
+    "Anviwon yon tyè nich yo pèdi akòz predatè, sitou raton lavè, oswa akòz inondasyon."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm bay kayiman manje. Yo raman mòde moun sof lè gen manje nan koze a.",
+    "Rete lwen, sitou lwen nich yo. Femèl ki sou nich ka soufle sou moun ki pwoche.",
+    "Si yon kayiman ap menase, rele Nuisance Alligator Hotline: 866-FWC-GATOR (866-392-4286)."
+   ],
+   "food": [
+    "Se sèlman chasè yo chwazi nan tiraj osò ki pran aligatò. Kou gratis eta a sou jan pou manyen aligatò san danje gen lyen anba a."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje.",
+    "Avi eta a sou mèki nan vyann aligatò poko verifye ni mete lyen pou yo."
+   ],
+   "kind": [
+    "Chak chasè yo chwazi nan tiraj osò ka pran de aligatò nan yon zòn yo nonmen. Apeprè twa fwa plis moun aplike pase kantite plas ki genyen.",
+    "Yo fikse kantite ak dat yo chak ane selon popilasyon an. Gade paj aktyèl FWC sou aligatò."
+   ],
+   "gap": "Valè nitritif vyann aligatò poko pran nan yon sous laboratwa. Rechèch la ap tann (dènye verifikasyon 2026-11-24).",
+   "calGap": "Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Yo pran li an ti kantite, nan zòn yo fikse, soti mitan out rive kòmansman novanm, kidonk popilasyon an rete an sante.",
+   "calx": [
+    [
+     "Fè lakou",
+     "Kòmanse nan kòmansman avril",
+     "Nan tout Florida"
+    ],
+    [
+     "Kwazman",
+     "Me oswa jen",
+     "Nan tout Florida"
+    ],
+    [
+     "Yo ponn ze",
+     "Fen jen oswa kòmansman jiyè",
+     "Nan tout Florida"
+    ],
+    [
+     "Ze yo kale",
+     "Soti mitan out rive kòmansman septanm",
+     "Nan tout Florida"
+    ],
+    [
+     "Sezon rekòt",
+     "Soti 15 out rive 1 novanm, sèlman chasè yo chwazi nan tiraj osò",
+     "Nan tout Florida"
+    ]
+   ]
+  },
+  "gopher-tortoise": {
+   "n": "Tòti gopher",
+   "intro": "Yon tòti tè ki fouye twou fon kote anpil lòt bèt jwenn abri. Li se kle forè pen sèk yo.",
+   "range": "Tè wo sèk nan tout rejyon an. Pi lwen pase rejyon sa a: plèn kotyè depi sid South Carolina rive lès Louisiana, sitou nan Florid.",
+   "hab": "Tè sab ki byen drene pou fouye, anpil ti plant ba pou manje, ak tè louvri ki gen solèy pou fè nich ak chofe kò l.",
+   "ident": [
+    "Yon karapas bonbe mawon oswa gri, pye dèyè kout e gwo, ak pye devan plat tankou pèl."
+   ],
+   "role": [
+    "Pami bèt ki depann de twou tòti a gen koulèv indigo lès, Florida pine snake, Florida mouse, krapo gopher ak koulèv sonèt dyaman lès.",
+    "Femèl yo fè nich nan kote louvri ki gen solèy, souvan nan pil sab mou ki devan antre twou a.",
+    "Mal yo vin granmoun vè 9 a 12 ane. Femèl yo ka pran 10 a 21 ane."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa manyen, pa deplase, pa kenbe yon tòti tè, epi pa deranje yon twou. Atlas sa a pa montre ki kote twou yo ye."
+   ],
+   "kind": [
+    "Klase kòm Menase nan Florida depi 2007. Anvan ou bati oswa netwaye yon tè ki gen twou tòti, kontakte FWC pou yo ka deplase tòti yo san danje.",
+    "An 2022, yo te jije popilasyon lès li yo, ansanm ak pa Florida a, kenbe ase byen pou yo pa bezwen klasman nasyonal; popilasyon lwès yo rete Menase.",
+    "Gopher Tortoise Day se 10 avril."
+   ],
+   "calGap": "Mwa ki parèt yo te anrejistre pou North Florida ak Florida an antye; mwa lòt rejyon yo poko ajoute.",
+   "labelNote": "Menase nan Florida. Twou li se kay plizyè santèn lòt bèt; kite tou de anpè.",
+   "calx": [
+    [
+     "Sezon repwodiksyon",
+     "Soti mas rive oktòb",
+     "Nan tout Florida"
+    ],
+    [
+     "Sitou nan twou",
+     "Nan nò Florida, tòti yo rete anndan pandan mwa frèt yo epi yo soti pran solèy nan jou cho",
+     "Yo etidye l isit la"
+    ]
+   ]
+  },
+  "eastern-indigo-snake": {
+   "n": "Koulèv indigo lès",
+   "intro": "Yon gwo koulèv nwa-ble klere ki pa gen venen. Nan nò Florid li depann de twou tòti gopher pou l pase ivè.",
+   "range": "Nan tan lontan, nan tout Florid ak plèn kotyè Georgia, Alabama ak Mississippi.",
+   "hab": "Forè pen fèy long ak forè pen sèk; li sèvi ak tè mouye ak lòt abita nan mwa cho yo.",
+   "ident": [
+    "Nwa-ble klere toupatou. Lè li santi l menase li ka plati tèt li, soufle epi souke ke l, men li raman mòde."
+   ],
+   "role": [
+    "Nan nò li kenbe zòn ete ak zòn ivè apa, e souvan li tounen sou menm ti mòn sab yo chak ivè.",
+    "Li te bese akòz moun ki pran li pou komès bèt kay, pèt forè longleaf pine, ak chasè koulèv sonèt ki mete gaz nan twou tòti."
+   ],
+   "move": "Li deplase ant zòn ete ak zòn ivè",
+   "share": [
+    "Kite l anpè epi ba l espas. Atlas sa a pa montre ki kote tanyè ak twou yo ye."
+   ],
+   "look": [
+    "Li pa fè mal epi li ra. Pa touye yon gwo koulèv fonse paske ou panse li ka danjere."
+   ],
+   "kind": [
+    "FWC mande piblik la rapòte lè yo wè koulèv indigo.",
+    "Pwoteje koloni tòti gopher yo pwoteje koulèv indigo yo."
+   ],
+   "labelNote": "Menase depi 1978. Li pa fè moun mal; kite li anpè.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti oktòb rive fevriye, ak pi gwo moman soti novanm rive janvye",
+     "Nan tout zòn li (Florida ak Georgia)"
+    ],
+    [
+     "Yo ponn ze",
+     "Soti avril rive jen",
+     "Nan tout zòn li (Florida ak Georgia)"
+    ],
+    [
+     "Ti piti yo kale",
+     "Soti fen jiyè rive oktòb",
+     "Nan tout zòn li (Florida ak Georgia)"
+    ],
+    [
+     "Y ap pran abri nan twou tòti",
+     "Ivè, nan pati nò zòn li",
+     "Nan tout zòn li (Florida ak Georgia)"
+    ]
+   ]
+  },
+  "eastern-diamondback-rattlesnake": {
+   "n": "Koulèv sonèt dyaman lès",
+   "intro": "Pi gwo koulèv sonèt nan lemonn, epi yon bèt k ap diminye nan forè pen Sidès la.",
+   "range": "Plèn kotyè depi North Carolina, atravè Florid, rive Mississippi. Pi lwen pase rejyon sa a: plèn kotyè depi sid North Carolina, atravè Florid, ak nan lwès rive lès Louisiana.",
+   "hab": "Forè pen sèk. Li pran abri tou nan twou tòti gopher.",
+   "ident": [
+    "Yon koulèv kò lou ak yon ranje dyaman fonse sou do l ak yon sonèt nan ke l."
+   ],
+   "role": [
+    "Li se youn nan bèt ki depann de twou tòti gopher."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Li gen venen. Rete byen lwen epi pa janm eseye manyen l ni touye l. Pifò mòde rive lè moun eseye fè sa.",
+    "Si yon koulèv mòde ou, rele 911. Sant kontwòl pwazon Ozetazini se 1-800-222-1222."
+   ],
+   "kind": [
+    "Bès li a te mennen nan yon revizyon nasyonal sou estati li ki te kòmanse an 2012. Rezilta a pa t konfime nan rechèch sa a (2026-11-24).",
+    "Pèt abita, touye yo espre, ranmase yo pou po yo ak lanmò sou wout se pi gwo menas yo."
+   ],
+   "calGap": "Kalandriye sezon pou rejyon sa a poko verifye. Nou pa janm montre kote twou yo ye.",
+   "labelNote": "Li gen venen. Kantite li ap bese nan anpil kote li viv; yon revizyon nasyonal sou estati li te toujou ouvè nan dènye verifikasyon an."
+  },
+  "eastern-coral-snake": {
+   "n": "Koulèv koray lès",
+   "intro": "Yon koulèv mens ak bag koulè vif, ki gen yon venen danjere. De koulèv ki pa fè mal kopye koulè l.",
+   "range": "Nan tout rejyon an. Pi lwen pase rejyon sa a: plèn kotyè depi sidès North Carolina, atravè Florid, ak nan lwès sou longè Gòlf la rive lès Louisiana.",
+   "hab": "Bwa ak tè sab, souvan kache anba fèy mouri.",
+   "ident": [
+    "Bag wouj, jòn ak nwa ki fè tout wonn kò a. Bag wouj ak bag jòn yo touche. Bouch la nwa.",
+    "Se sèl koulèv ki gen venen nan Florid ki ponn ze."
+   ],
+   "role": [
+    "Li manje sitou lòt koulèv."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Li gen venen. Pa manyen l. Gade ki kote w ap mete men ou lè w ap deplase bout bwa oswa fèy mouri.",
+    "Si yon koulèv mòde ou, rele 911. Sant kontwòl pwazon Ozetazini se 1-800-222-1222."
+   ],
+   "look": [
+    "Koulèv wa wouj (li pa fè mal): menm twa koulè yo, men bag wouj ak bag jòn yo pa janm touche paske nwa a chita nan mitan yo. Pwent bouch li wouj.",
+    "Koulèv wouj (li pa fè mal): bann yo pa fè tout wonn kò a, vant li blan krèm san mak, epi pwent bouch li wouj e pwenti.",
+    "Pi rapid fason pou tcheke se pwent bouch la: nwa sou koulèv koray la, wouj sou de sa ki sanble avè l yo.",
+    "Pa konte sèlman sou yon ti pawòl sou koulè. Koulèv koray Key Largo yo manke pifò jòn nan, epi ti pawòl la pa mache deyò Etazini. Pa janm ranmase yon koulèv ki gen bag."
+   ],
+   "kind": [
+    "Moun souvan touye koulèv wa wouj ki pa fè mal pa erè. Aprann diferans lan epi kite tout twa yo anpè."
+   ],
+   "calGap": "Kalandriye sezon pou rejyon sa a poko verifye.",
+   "labelNote": "Li gen venen. Estati rekòt la poko konfime."
+  },
+  "gopher-frog": {
+   "n": "Krapo gopher",
+   "intro": "Yon krapo gwo kò ak tach byen make, ki pase jounen l anndan twou tòti gopher epi ki mache al nan ma dlo sezon pou fè pitit.",
+   "range": "Yon gwo pati nan eta a, kote tè wo sèk ak ma dlo sezon toupre youn ak lòt.",
+   "hab": "Tè wo sab ki sèk pou abri, ak ma dlo tanporè pou fè pitit.",
+   "ident": [
+    "Gwosè mwayen e gwo kò, ak tach fonse byen make."
+   ],
+   "role": [
+    "Granmoun yo ka vwayaje jiska 1.2 mil ant twou sou tè wo ak ma dlo kote yo fè pitit.",
+    "Yon femèl ponn yon sèl grap ki gen plizyè milye ze. Ze yo kale nan kat a senk jou, e teta yo rete nan ma dlo a twa a sèt mwa."
+   ],
+   "move": "Li deplase ant tè wo ak ma dlo kote li fè pitit",
+   "share": [
+    "Pa manyen krapo, pa ranmase ti krapo. Atlas sa a pa montre ki kote ma dlo kote yo fè pitit yo ye."
+   ],
+   "look": [
+    "Krapo leyopa a ka nan menm letan yo. Li pi mens, ak do ki vèt rive mawon."
+   ],
+   "kind": [
+    "Li toujou sou lis Florida pou espès an peril ki bezwen swen aktif. Li pa klase nan nivo nasyonal.",
+    "Li bezwen ni twou tòti ni ma dlo sezon ki pa gen pwason, kidonk li disparèt lè youn nan yo pèdi."
+   ],
+   "labelNote": "Li ra epi kantite li ap bese. Kite li, ti krapo li yo ak ma dlo li yo anpè.",
+   "calx": [
+    [
+     "Y ale nan ma dlo yo epi yo fè pitit",
+     "Soti oktòb rive avril",
+     "Nan tout Florida"
+    ]
+   ]
+  },
+  "flatwoods-salamanders": {
+   "intro": "De salamann ra ki sanble anpil, rivyè Apalachicola separe yo. Sa yo rele frosted la viv nan lès, reticulated la nan lwès.",
+   "range": "Frosted: depi mitan-nò Florid ale nan lwès rive rivyè Apalachicola. Reticulated: Panhandle la nan lwès rivyè Apalachicola.",
+   "hab": "Forè pen fèy long ki ba e plat ak savann ki gen ma dlo sezon.",
+   "ident": [
+    "Ti salamann mens e fonse ak mak pal tankou filè oswa tankou jivraj.",
+    "Ou pa ka distenge de espès yo ak je yon fason ki sèten. Kote ou ye a, nan lès oswa nan lwès rivyè Apalachicola, se gid pratik la."
+   ],
+   "role": [
+    "Yo te rekonèt yo kòm de espès an 2009.",
+    "Ze yo ponn sou tè, nan fon ma dlo ki sèk, e yo kale lè dlo a monte e li kouvri yo. Apre sa ti yo grandi nan ma dlo a anvan yo tounen nan bwa pen an."
+   ],
+   "move": "Yo deplase ant bwa pen plat ak ma dlo kote yo fè pitit",
+   "share": [
+    "Pa manyen salamann, pa ranmase yo."
+   ],
+   "kind": [
+    "Yo bezwen ma dlo sezon ak dife souvan nan bwa pen ki alantou yo. Sechrès, chanjman nan koule dlo ak pèt dife se pi gwo menas yo."
+   ],
+   "calGap": "Mwa sezon repwodiksyon yo poko verifye ak yon sous prensipal. Nou pa janm montre kote ma dlo yo ye.",
+   "labelNote": "Salamann flatwoods jivre: Menase. Salamann flatwoods retikile: An danje.",
+   "calx": [
+    [
+     "Ti piti yo kite ma dlo yo",
+     "Soti avril rive jen",
+     "Sous segondè ki pa verifye"
+    ]
+   ]
+  },
+  "eastern-gray-squirrel": {
+   "n": "Ekirèy gri lès",
+   "intro": "Ekirèy pyebwa komen nan bwa ak vil lès yo, epi youn nan prensipal bèt ki plante chenn ak hickory nan forè a.",
+   "range": "Lès Etazini, rive yon ti jan nan lwès rivyè Mississippi.",
+   "hab": "Bwa granmoun ki gen plizyè kalite plant anba, pi plis kote chenn ak nwaye pouse; tou nan vil ak katye.",
+   "ident": [
+    "Do gri fonse rive gri pal, pafwa ak ton kannèl; zòrèy ak bò ke yo gri pal rive blan.",
+    "Mal ak femèl sanble."
+   ],
+   "role": [
+    "Li antere nwa e li bliye kèk, sa ki plante pyebwa. Li gaye espò twouf tou.",
+    "De pòte pa ane, anjeneral 2 a 4 pitit.",
+    "Manje pou mink, rena, bobcat, koyòt ak malfini.",
+    "Yo jwenn li nan tout Tennessee, soti nan gwo forè bwa di rive nan pak lavil ak lakou kay."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm bay ekirèy manje nan men ou."
+   ],
+   "kind": [
+    "Vye pyebwa ki gen twou nich ak pyebwa ki bay nwa se sa ekirèy yo pi bezwen. Kite yo kanpe kote ou kapab.",
+    "Gade paj aktyèl ajans bèt sovaj eta a anvan ou al lachas; yo fikse kantite ak dat yo chak ane selon popilasyon an."
+   ],
+   "calGap": "Mwa repwodiksyon sa yo se pou tout zòn kote li viv; mwa yo etidye nan chak rejyon Sidès la poko ajoute.",
+   "labelNote": "Yon bèt jibye komen nan Tennessee, kote ajans lan pa rapòte okenn enkyetid pou konsèvasyon. Estati li nan lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti desanm rive fevriye",
+     "Nan tout zòn li"
+    ],
+    [
+     "Dezyèm repwodiksyon",
+     "Soti me rive jen",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "eastern-cottontail": {
+   "n": "Lapen ke koton lès",
+   "intro": "Lapen tout moun konnen bò jaden, bò lantouraj ak nan jaden kay.",
+   "range": "Atravè Etazini, depi lès rive Great Plains.",
+   "hab": "Bò ant raje bwa ak tè louvri: preri, tè agrikòl, jaden fwi, lantouraj ak raje k ap repouse.",
+   "ident": [
+    "Do mawon jòn, dèyè ak kote gri, yon tach wouy sou dèyè kou a ak anba kò a blan, ke a tou.",
+    "Anviwon 40 a 48 cm longè; femèl yo pi gwo."
+   ],
+   "role": [
+    "Li manje sitou zèb nan ete, ak ti branch ak ekòs nan ivè.",
+    "Pòte yo gen an mwayèn 5 pitit, e yon femèl ka fè plizyè pòte pa ane.",
+    "Manje pou malfini, koukou, rena, koyòt ak belèt.",
+    "Nan Tennessee yon femèl anjeneral fè 3 oswa 4 pòte pa ane."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yon lapen ki lan, ki twò dou oswa ki sanble malad, kite l anpè."
+   ],
+   "eat": [
+    "Lapen ka pote tilaremi, yon maladi moun ka pran lè yo manyen yon bèt ki enfekte. Mete gan, epi pa manyen yon lapen ki te sanble malad.",
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Bòdi raje ak rebò jaden ki gen ti pyebwa se kote lapen yo kache."
+   ],
+   "labelNote": "Moun chase li pou manje nan sezon nan North Carolina, kote se lapen ki pi gaye; komen nan Tennessee. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti fevriye rive septanm",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "american-beaver": {
+   "n": "Kastò Ameriken",
+   "intro": "Pi gwo wonjè Amerik di Nò, epi bèt ki bati tè mouye pou tout lòt yo.",
+   "range": "Nan tout Amerik di Nò, eksepte byen lwen nan nò ak dezè sid yo. Nou poko konfime isit la si li rive nan penensil Florid.",
+   "hab": "Ma dlo, lak, rivyè ak ti rivyè nan peyi forè.",
+   "ident": [
+    "Pwal klere mawon wouj oswa mawon nwa, yon ke laj, plat e ki gen ekay, ak dan devan zoranj."
+   ],
+   "role": [
+    "Baraj li yo fè letan ak tè mouye, yo fè dlo anba tè monte, e yo ralanti ewozyon ak inondasyon.",
+    "Li manje ekòs ak kouch vivan ki anba li, sitou sòl, erab, pepliye ak aspen, plis plant dlo.",
+    "Yon pòte pa ane, an mwayèn 3 oswa 4 pitit.",
+    "Lontan, anpil pyèj te fè kantite li desann anpil nan Tennessee; depi lè sa a li refè.",
+    "Baraj li yo fè tè mouye. Nan Massachusetts li viv nan pifò eta a, men pa sou Cape Cod ni sou zile yo."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa mache sou yon baraj oswa yon kay kastò, pa defèt yo. Gen yon fanmi kastò k ap viv ladan l."
+   ],
+   "kind": [
+    "Gwo pyèj te fè kastò yo prèske disparèt nan anpil kote vè 1900. Retounen yo pandan dènye syèk la refè anpil popilasyon.",
+    "Gade paj aktyèl ajans bèt sovaj eta a anvan ou al lachas; yo fikse kantite ak dat yo chak ane selon popilasyon an."
+   ],
+   "labelNote": "Komen nan tout Tennessee, kote yo pran li pou vyann ak fouri, epi gaye nan Massachusetts, kote yo pran li nan pyèj pou fouri. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fen novanm rive desanm nan Sid la",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Soti avril rive jen (sous yo pa dakò)",
+     "Nan tout zòn li"
+    ],
+    [
+     "Kwazman",
+     "Janvye ak fevriye",
+     "Nan tout Tennessee"
+    ],
+    [
+     "Repwodiksyon nan Massachusetts",
+     "Soti janvye rive mas",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo fèt nan Massachusetts",
+     "Soti avril rive jen, 1 a 9 ti piti",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "bobcat": {
+   "intro": "Yon chat sovaj timid ak ke kout. Sidès la gen plis bobcat pase nenpòt lòt pati Etazini.",
+   "range": "Depi sid Kanada rive sid Meksik; pi plis nan sidès Etazini.",
+   "hab": "Forè, mòn ak raje; li repoze nan pyebwa kre, raje sere oswa fant wòch.",
+   "ident": [
+    "Yon ke kout ak pwent nwa, ti touf pwal kout sou zòrèy yo, dèyè zòrèy yo nwa ak pwal long sou machwè yo tankou fawori.",
+    "Pwal ki soti jòn pal rive mawon ak tach oswa tras fonse; 4 a 15 kg."
+   ],
+   "role": [
+    "Li chase sitou rat ak lapen, e pafwa zwazo atè oswa ti sèf.",
+    "Pòte yo gen an mwayèn anviwon 3 pitit, ki fèt 50 a 70 jou apre kwazman.",
+    "Li viv nan tout Tennessee, sitou nan forè ki sere."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Ba l espas epi kite l ale."
+   ],
+   "kind": [
+    "Gwo bwa ak raje ki konekte kenbe bobcat yo sou tè a."
+   ],
+   "calGap": "Mwa ti pitit yo fèt nan chak rejyon Sidès la poko verifye.",
+   "labelNote": "Li ka anpil nan bon abita nan Tennessee, epi li komen nan sant ak lwès Massachusetts, kote l ap gaye nan sidès. Yo pran li pou fouri li, pa pou manje, kidonk atlas sa a pa ba li etikèt rekòt.",
+   "calx": [
+    [
+     "Kwazman",
+     "Kòmansman prentan",
+     "Nan tout zòn li"
+    ],
+    [
+     "Kwazman",
+     "Kòmanse nan desanm epi dabitid rive nan pi gwo moman li nan mas",
+     "Nan tout Tennessee"
+    ],
+    [
+     "Repwodiksyon nan Massachusetts",
+     "Fevriye ak mas",
+     "Massachusetts"
+    ],
+    [
+     "Ti chat yo fèt nan Massachusetts",
+     "Avril oswa me, dabitid anviwon 2",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "river-otter": {
+   "n": "Lout rivyè Amerik di Nò",
+   "intro": "Yon najè fen nan rivyè, marekaj ak kòt, ki tounen nan anpil dlo kote li te disparèt.",
+   "range": "Pifò Etazini.",
+   "hab": "Rivyè, lak, marekaj, bouch rivyè ak kòt ki gen manje tout tan; twou nan bò dlo, anba bwa tonbe oswa nan twou tè.",
+   "ident": [
+    "Kò long e fen, ke epè ki vin pi mens, pye kout ak pat ki gen po ant zòtèy yo.",
+    "Mawon fonse anlè, pi klè anba, ak yon gòj mawon dore."
+   ],
+   "role": [
+    "Li manje sitou pwason ki dousman, plis krapo, kribich dlo dous ak krab.",
+    "Pòte 1 a 6 pitit, anjeneral 2 oswa 3.",
+    "Massachusetts di li tounen gras ak swen tè mouye yo, dlo ki pi pwòp ak plis kastò."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Gade yo de lwen epi pa janm ba yo manje."
+   ],
+   "kind": [
+    "Yo te pran lout yo nan pyèj pou fouri yo jiskaske yo disparèt nan anpil kote yo te viv; retounen yo ede yo refè.",
+    "Yo sansib ak dlo ki polye, kidonk rivyè pwòp se fason pou ede yo."
+   ],
+   "labelNote": "Li te ra nan Massachusetts yon lè epi kounye a l ap ogmante, epi li ase komen nan tout Washington. Yo pran li nan pyèj pou fouri, pa pou manje, kidonk atlas sa a pa ba li etikèt rekòt.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fen ivè rive kòmansman prentan",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Soti novanm rive me, pifò nan mas ak avril",
+     "Nan tout zòn li"
+    ],
+    [
+     "Repwodiksyon nan Massachusetts",
+     "Soti mas rive avril",
+     "Massachusetts"
+    ],
+    [
+     "Ti chyo yo fèt nan Washington",
+     "Soti mas rive me, de a kat",
+     "Washington"
+    ]
+   ]
+  },
+  "raccoon": {
+   "n": "Raton lavè",
+   "intro": "Bèt lannuit ki gen mask ak ke bag, k ap chache manje nan bwa, marekaj ak lakou.",
+   "range": "Pifò Etazini.",
+   "hab": "Bwa imid anvan tout bagay, men tou fèm, katye ak vil, toujou toupre dlo.",
+   "ident": [
+    "Yon mask nwa sou je yo ak yon ke toufi ki gen 4 a 10 bag nwa.",
+    "Pwal ki soti gri rive mawon wouj."
+   ],
+   "role": [
+    "Li manje prèske tout bagay: plant, kribich dlo dous, ensèk, rat, krapo, pwason, ze ak bèt mouri.",
+    "Pòte 3 a 7 pitit, anjeneral 4.",
+    "Li dòmi pandan gwo fredi men li pa ibène.",
+    "Yo jwenn li nan tout Tennessee; li pito marekaj bwa di, marekaj ak forè tè ba."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm manyen ni bay yon bèt sovaj ki bay tete manje, menm si li sanble dou oswa malad. Bèt sa a ka pote laraj. Si li mòde ou oswa grifonnen ou, lave blese a epi wè yon doktè menm jou a.",
+    "Pa janm bay raton manje, epi kenbe fatra ak manje bèt kay byen fèmen."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Kite rakoun yo sovaj, san ba yo manje, se pi bon bagay pou yo.",
+    "Gade paj aktyèl ajans bèt sovaj eta a anvan ou al lachas; yo fikse kantite ak dat yo chak ane selon popilasyon an."
+   ],
+   "labelNote": "Moun chase li nan Tennessee, kote li ka anpil nan anpil zòn. Estati li nan lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fevriye rive jen, ak pi gwo moman nan mas",
+     "Nan tout zòn li"
+    ],
+    [
+     "Pi gwo moman repwodiksyon",
+     "Fevriye, pafwa li dire jis nan prentan",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "virginia-opossum": {
+   "n": "Opossum Virginia",
+   "intro": "Yon masipyal: manman an pote pitit li nan yon pòch.",
+   "range": "Nan lès Rocky Mountains ak sou longè kòt Lwès la, fredi ak nèj fon limite l.",
+   "hab": "Bwa ak kote moun rete, anjeneral toupre ti rivyè oswa marekaj.",
+   "ident": [
+    "Pwal gri, figi pal, zòrèy san pwal ak yon long ke san pwal ki ka kenbe.",
+    "Gwo kò ak pye kout, ak pat fonse."
+   ],
+   "role": [
+    "Li manje ensèk, ti bèt, fwi, plant ak bèt mouri, e li gaye grenn.",
+    "Jiska twa pòte pa ane nan kote ki cho. Pitit yo rete kole nan pòch la anviwon 50 a 70 jou.",
+    "Nan Tennessee yon pòte gen an mwayèn 9 pitit, ki fèt sèlman 12 a 13 jou apre kwazman.",
+    "Nan Kawolin di Nò yon pòte ka gen jiska 15 pitit, men anjeneral sèlman 4 a 7 rive nan pòch la."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Kite l, epi pa janm manyen l."
+   ],
+   "kind": [
+    "Kite opossum yo sovaj epi pa ba yo manje. Pou youn ki blese, rele yon moun ki swaye bèt sovaj."
+   ],
+   "labelNote": "Moun chase li epi pran li nan pyèj nan sezon nan North Carolina, kote li komen nan tout eta a; komen nan Tennessee. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti janvye rive out nan Sid la",
+     "Nan tout zòn li"
+    ],
+    [
+     "Pi gwo moman repwodiksyon",
+     "Dezyèm semèn fevriye",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "gray-fox": {
+   "n": "Rena gri",
+   "intro": "Sèl manm fanmi chen ki monte pyebwa.",
+   "range": "Pifò de tyè anba Amerik di Nò.",
+   "hab": "Bwa fèy laj ki gen raje, sitou kote bwa kontre ak tè agrikòl, anjeneral toupre dlo.",
+   "ident": [
+    "Pwal melanje gri, wouj ak blan, ak yon ke ki gen pwent nwa.",
+    "Pye pi kout ak pat pi piti pase pa yon rena wouj."
+   ],
+   "role": [
+    "Lapen ak rat nan ivè; nan prentan fwi ka fè pifò manje li.",
+    "Pòte yo gen an mwayèn anviwon 4 pitit.",
+    "Li fè kay nan pyebwa kre ak twon kre, fant wòch oswa twou."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm manyen ni bay yon bèt sovaj ki bay tete manje, menm si li sanble dou oswa malad. Bèt sa a ka pote laraj. Si li mòde ou oswa grifonnen ou, lave blese a epi wè yon doktè menm jou a."
+   ],
+   "kind": [
+    "Bwa ki gen rebò plen raje se sa rena gri yo bezwen."
+   ],
+   "labelNote": "Eta popilasyon li nan chak eta Sidès la poko tcheke, kidonk nou pa bay etikèt rekòt. Nou te tcheke Arizona ak New Mexico tou, men nou pa jwenn okenn kantite eta a bay.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti desanm rive mas",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Sitou nan avril",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "striped-skunk": {
+   "n": "Moufèt ak tras",
+   "intro": "Nwa ak yon V blan sou do l, epi yon avètisman ki vo lapenn pou respekte.",
+   "range": "Pifò tè kontinantal Etazini, depi yon kòt rive nan lòt la.",
+   "hab": "Bwa, savann zèb epi, de plizanpli, katye ak tè agrikòl.",
+   "ident": [
+    "Prèske tout nwa, ak yon ti tras blan mens sou figi a ak yon tach blan sou dèyè kou a ki souvan separe an V sou do a.",
+    "Ke toufi."
+   ],
+   "role": [
+    "Li manje sitou ensèk nan mwa cho yo, ak ti rat chan, ze ak plant selon sezon.",
+    "Pòte anjeneral 4 a 7 pitit.",
+    "Li pa ibène, men li rete kache pandan fredi, e femèl yo souvan rete ansanm.",
+    "Se moufèt ki pi komen nan Tennessee, e li viv nan tout eta a."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yon moufèt bay avètisman anvan: li koube do l, li leve ke l epi li frape pye l atè. Fè bak dousman. Jè li rive anviwon 6 mèt e li ka fè moun malad ak avèg pou yon ti tan.",
+    "Pa janm manyen ni bay yon bèt sovaj ki bay tete manje, menm si li sanble dou oswa malad. Bèt sa a ka pote laraj. Si li mòde ou oswa grifonnen ou, lave blese a epi wè yon doktè menm jou a."
+   ],
+   "kind": [
+    "Moufèt yo manje sitou ensèk nan mwa cho yo. Kite yo fè sa."
+   ],
+   "labelNote": "Li anpil nan kèk pati Tennessee, san enkyetid pou konsèvasyon. Yo pran li la pou fouri li, pa pou manje, kidonk atlas sa a pa ba li etikèt rekòt.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fevriye rive avril",
+     "Nan tout zòn li"
+    ],
+    [
+     "Repwodiksyon kòmanse",
+     "Fen fevriye",
+     "Nan tout Tennessee"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Me oswa jen",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "woodchuck": {
+   "intro": "Groundhog la: yon gwo ekirèy ki fouye twou, ki nan limit sid zòn li isit la.",
+   "range": "Li gaye nan nò; limit sid li pase nan North Carolina, Georgia, Alabama, nò Louisiana ak lès Oklahoma.",
+   "hab": "Bwa ba, ti bwa, jaden, patiraj ak lantouraj ki gen tè byen drene pou twou li.",
+   "ident": [
+    "Gwo kò, ak pwal gri rive mawon fonse, yon ke kout, toufi e fonse, ak pat fonse."
+   ],
+   "role": [
+    "Li manje trèf, pisanli ak lòt plant.",
+    "Vye twou li yo bay lapen, moufèt, raton lavè ak rena kote pou yo kache.",
+    "Pòte anjeneral 3 a 5 pitit.",
+    "Li fè pitit nan kòmansman prentan, kou li soti nan ibènasyon."
+   ],
+   "move": "Li dòmi pandan ivè (li ibène; kèk bèt nan sid ka rete aktif)",
+   "share": [
+    "Veye twou bèt yo lè w ap mache oswa monte cheval nan jaden."
+   ],
+   "kind": [
+    "Kite yon vye twou nan plas li kite yon kay pou lòt bèt."
+   ],
+   "calGap": "Mwa ibènasyon nan zòn ki lwen nan sid konsa pa pibliye nan sous nou yo, kidonk yo rete vid.",
+   "labelNote": "Komen nan abita li nan tout Tennessee. Estati rekòt li poko tcheke.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fevriye rive me, selon latitid la",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Dabitid nan kòmansman me",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "fox-squirrel": {
+   "intro": "Yon gwo ekirèy pyebwa, souvan koulè wouy epi, nan Sidès la, pafwa nwa.",
+   "range": "Lès ak mitan Etazini.",
+   "hab": "Forè fèy laj ak forè melanje ki gen anpil kalite pyebwa; tou nan vil ak bò rivyè.",
+   "ident": [
+    "Do ki soti jòn pal rive zoranj ak anba kò wouy; kèk bèt nan Sidès la nwa.",
+    "Souvan li pouse touf pwal sou zòrèy li nan ivè."
+   ],
+   "role": [
+    "Li antere grenn ak nwa, sa ki gaye pyebwa e ki bay forè a fòm li.",
+    "Anjeneral yon pòte pa ane, 2 oswa 3 pitit.",
+    "Nan Tennessee li pito forè chèn ak hickory ki gen laj, ak do mòn sou tè wo."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm bay ekirèy manje nan men ou."
+   ],
+   "kind": [
+    "Plizyè kalite ekirèy rena an difikilte akòz twòp lachas ak pèt vye forè. Kiyès nan Sidès la poko nonmen isit la.",
+    "Gade paj aktyèl ajans bèt sovaj eta a anvan ou al lachas; yo fikse kantite ak dat yo chak ane selon popilasyon an."
+   ],
+   "labelNote": "Yon bèt jibye anpil moun renmen nan Tennessee, kote li komen e san enkyetid pou konsèvasyon. Estati li nan lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti desanm rive fevriye",
+     "Nan tout zòn li"
+    ],
+    [
+     "Dezyèm repwodiksyon",
+     "Soti me rive jen",
+     "Nan tout zòn li"
+    ],
+    [
+     "Pòte yo fèt",
+     "Fevriye oswa mas",
+     "Nan tout Tennessee"
+    ],
+    [
+     "Dezyèm pòte yo fèt",
+     "Jiyè oswa out",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "marsh-rabbit": {
+   "n": "Lapen marekaj (marsh rabbit)",
+   "intro": "Yon ti lapen koulè fonse nan marekaj yo, ki naje fasil.",
+   "range": "Depi sidès Virginia desann nan sid sou kòt la rive sid Georgia, lès Alabama ak penensil Florid ak zile li yo.",
+   "hab": "Marekaj dlo dous nan tè ba ak bouch rivyè, toupre dlo ki la tout tan.",
+   "ident": [
+    "Mawon fonse rive mawon wouj, ak zòrèy kout e won ak ti pat.",
+    "Anba ke li fonse, li pa blan tankou pa lòt lapen ke koton yo."
+   ],
+   "role": [
+    "Li manje zèb marekaj, cattail e, nan ivè, ekòs.",
+    "Li plonje nan dlo pou chape anba danje.",
+    "Jiska kat pòte pa sezon, 2 a 4 pitit."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yon lapen ki sanble malad, kite l anpè."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Lapen marekaj Lower Keys la an danje paske abita li kase an ti moso. Kenbe marekaj la antye se fason pou ede."
+   ],
+   "labelNote": "Eta popilasyon li nan chak eta Sidès la poko tcheke, kidonk nou pa bay etikèt rekòt.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti fevriye rive septanm; tout ane a nan sid Florida",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "swamp-rabbit": {
+   "intro": "Pi gwo lapen ke koton an, alèz nan tè ba ki inonde.",
+   "range": "Pi komen nan Alabama, Mississippi ak Louisiana; tou nan kèk pati Georgia, South Carolina, Tennessee ak eta nan nò ak lwès.",
+   "hab": "Tè ba marekaj, plèn inondasyon ak marekaj siprè.",
+   "ident": [
+    "Gwo, ak zòrèy ki pito piti; mawon fonse, wouy oswa nwa anlè, ak gòj, vant ak ke blan."
+   ],
+   "role": [
+    "Li manje zèb, jon, touf bwa, ekòs ak ti branch.",
+    "Li chape lè li glise nan dlo e li rete san bouje, ak nen li sèlman deyò.",
+    "De oswa twa pòte pa ane, an mwayèn 3 pitit."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yon lapen ki sanble malad, kite l anpè."
+   ],
+   "food": [
+    "Lachas ak koupe vyann anseye nan kou sekirite pou chasè eta ou a."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Forè tè ba ki konn inonde se lakay li. Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou al lachas."
+   ],
+   "labelNote": "Moun chase li pou manje: se dezyèm lapen moun chase plis Ozetazini, epi popilasyon li klase kòm ki bay mwens enkyetid.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti mitan fevriye rive out",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "elk": {
+   "intro": "Li te disparèt nan mòn sa yo pandan plis pase yon syèk, epi kounye a li tounen.",
+   "range": "Nan Sidès la, sid Appalachian yo. Nan Great Smoky Mountains National Park yo wè yo bò North Carolina: Cataloochee, Balsam Mountain ak Oconaluftee. Nan Nòdwès la, Washington gen ni elk Rocky Mountain ni elk Roosevelt, yo jere yo an dis twoupo, tankou twoupo North Cascades, Mount St. Helens, Colockum ak Blue Mountains (Washington Department of Fish and Wildlife). Nan Sidwès la, elk Merriam, natif natal Arizona, te disparèt nan fen ane 1800 yo; elk Rocky Mountain jodi a soti nan 83 bèt yo te lage nan Cabin Draw toupre Chevelon Creek an fevriye 1913 (Arizona Game and Fish Department; Arizona Auditor General).",
+   "hab": "Vale ak preri mòn: pi wo nan ete, pi ba nan ivè.",
+   "ident": [
+    "Mawon fonse nan ivè ak mawon pal nan ete, ak dèyè jòn pal.",
+    "Mal yo peze jiska 1,000 liv ak femèl yo jiska 600; mal yo pote gwo kòn ki gen branch."
+   ],
+   "role": [
+    "Twòp lachas ak pèt kote pou viv te fini ak elk nan Kawolin di Nò nan fen ane 1700 yo, e nan Tennessee nan mitan ane 1800 yo.",
+    "An 2001 yo te lage 25 elk nan vale Cataloochee, ak 27 anplis an 2002.",
+    "Li manje zèb ak lòt plant ba nan ete, ak pous bwa nan ivè. Anjeneral yon sèl pitit.",
+    "Tennessee te mennen elk tounen sou plato North Cumberland depi desanm 2000, ak bèt ki soti nan Elk Island National Park nan Kanada. Moun ka gade yo depi nan tou Hatfield Knob la."
+   ],
+   "move": "Li monte e li desann pant mòn",
+   "share": [
+    "Rete omwen a 25 yad (75 pye). Si yon wapiti sispann manje oswa chanje direksyon, ou twò pre.",
+    "Fè plis atansyon nan sezon kwazman otòn ak bò kote ti bèt yo nan kòmansman ete."
+   ],
+   "kind": [
+    "Gade yo nan douvanjou ak nan solèy kouche bò wout la, epi pa janm ba yo manje ni pwoche yo.",
+    "Gade paj aktyèl ajans bèt sovaj eta a anvan ou al lachas; yo fikse kantite ak dat yo chak ane selon popilasyon an."
+   ],
+   "labelNote": "Rekòlte ak swen: twoupo Tennessee a te kòmanse ak 201 elk yo te lage apati desanm 2000, epi se sèlman yon ti kantite mal yo pran chak ane. Nan Washington, twoupo North Cascades la, ki pi piti nan dis twoupo eta a, te estime a 1,621 elk an 2023, kont yon objektif 1,700 a 2,000; twoupo Blue Mountains la estab men li byen anba objektif li (Washington Department of Fish and Wildlife). Twoupo Arizona a grandi rive prèske 35,000 (Arizona Game and Fish Department), epi pa New Mexico a se anviwon 70,000 (New Mexico Department of Game and Fish, selon goHUNT). Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Kòn yo tonbe",
+     "Dabitid mas",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Ti bèt yo fèt",
+     "Pifò femèl fè pitit anvan kòmansman jen",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Soti kòmansman septanm rive fen oktòb",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Sezon kwazman nan Tennessee",
+     "Septanm ak oktòb",
+     "Nan tout Tennessee"
+    ],
+    [
+     "Ti bèt yo fèt nan Tennessee",
+     "Soti fen me rive jen",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "wood-duck": {
+   "n": "Kanna bwa (wood duck)",
+   "intro": "Yon kanna marekaj ki gen bwa, ki fè nich nan pyebwa, yo sove l lè li te prèske disparèt.",
+   "range": "Sou longè kòt Lès la rive Florid ak Gòlf Meksik la. Zwazo sid yo rete tout ane a; zwazo nò yo desann nan sidès pou ivè.",
+   "hab": "Lak, rivyè, ti rivyè, ma kastò ak marekaj ki gen bwa, ak twou nich a mwens pase yon mil de dlo a.",
+   "ident": [
+    "Mal: tèt klere vèt, ble ak mov, je wouj, pwatrin koulè wouy.",
+    "Femèl: gri mawon, ak yon bag blan otou je a ak yon gòj blan."
+   ],
+   "role": [
+    "Li fè nich nan twou pyebwa oswa nan bwat nich, e li ponn 6 a 15 ze. Koup nan sid yo souvan leve de kouve.",
+    "Li manje glan, grenn ak ensèk dlo."
+   ],
+   "move": "Li rete tout ane a nan Sid (zwazo nò yo rive pou ivè)",
+   "share": [
+    "Rete lwen pyebwa ki gen nich ak bwat nich nan fen sezon fredi ak nan prentan."
+   ],
+   "kind": [
+    "Twòp lachas ak pèt forè marekaj te prèske fini ak kanna bwa a nan kòmansman ane 1900s yo. Pwoteksyon ak bwat nich te fè li tounen.",
+    "Vye pyebwa ki gen twou toupre dlo se toujou sa li bezwen."
+   ],
+   "labelNote": "Eta popilasyon li nan chak eta Sidès la poko tcheke, kidonk nou pa bay etikèt rekòt.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti fevriye rive kòmansman mas nan Sid la",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "mourning-dove": {
+   "n": "Toutrèl (mourning dove)",
+   "intro": "Toutrèl mens ak vwa dous nan jaden, sou fil ak nan lakou.",
+   "range": "Tout Etazini, sid Kanada ak desann nan sid rive Panama.",
+   "hab": "Bwa louvri ak bò forè bò jaden; pi komen nan zòn agrikòl ak katye.",
+   "ident": [
+    "Mens ak ke long, ble gri rive mawon, ak tach nwa sou zèl yo ak pwent ke blan.",
+    "Ti bèk nwa ak pye wouj."
+   ],
+   "role": [
+    "Li manje prèske sèlman grenn.",
+    "Li ponn de ze blan, e li fè nich plizyè fwa nan yon sezon."
+   ],
+   "move": "Li rete tout ane a (zwazo nò yo rive pou ivè)",
+   "share": [
+    "Toutrèl fè nich soti fevriye rive oktòb. Gade si gen nich anvan ou taye pyebwa ak ti bwa nan mwa sa yo."
+   ],
+   "food": [
+    "Lachas ak netwaye zwazo jibye anseye nan kou sekirite pou chasè eta ou a."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Yo fikse kantite moun ka pran chak ane selon popilasyon an. Gade paj aktyèl sou toutrèl ajans bèt sovaj eta ou a anvan ou al lachas."
+   ],
+   "labelNote": "Moun chase li pou manje: se premye zwazo jibye nan Amerik di Nò, epi popilasyon li klase kòm ki bay mwens enkyetid.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti fevriye rive oktòb",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "american-woodcock": {
+   "intro": "Yon zwazo won ak bèk long nan raje imid, yo konnen l pou dans mal la fè nan syèl la lè solèy kouche.",
+   "range": "Byen gaye nan lès Etazini. Nan ivè li sèvi ak bwa fèy laj nan tè ba ak forè pen.",
+   "hab": "Bwa melanje ak espas louvri, sitou jèn forè bò ansyen jaden.",
+   "ident": [
+    "Kout e won, ak yon bèk ki long anpil.",
+    "Tachte mawon, jòn pal ak gri, ak twa bann fonse sou dèyè tèt la."
+   ],
+   "role": [
+    "Vè tè fè mwatye oswa plis nan manje li.",
+    "Li ponn 1 a 5 ze, anjeneral 4, atè.",
+    "Li vwayaje lannuit."
+   ],
+   "move": "Li vwayaje selon sezon",
+   "share": [
+    "Li fè nich atè. Kenbe chen nan kòd nan jèn bwa nan avril ak me."
+   ],
+   "kind": [
+    "Jèn forè bò kote vye jaden se kote bekas yo kache."
+   ],
+   "calGap": "Mwa bekas yo rive pou ivè ak mwa yo kite chak rejyon Sidès la poko ajoute.",
+   "labelNote": "Kite li anpè pou kounye a: nan Vermont kantite li ap bese, anviwon 2.5% chak ane nan Lès la depi ane 1970s yo. Ki kote li ka sipòte lachas poko tcheke.",
+   "calx": [
+    [
+     "Fè lakou ak fè nich",
+     "Pi plis aktivite nan avril ak me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Fè nich nan Vermont",
+     "Soti avril rive kòmansman me",
+     "Vermont"
+    ],
+    [
+     "Nan Vermont",
+     "Li rive depi mas epi dabitid li pati anvan fen oktòb",
+     "Vermont"
+    ]
+   ]
+  },
+  "ruby-throated-hummingbird": {
+   "n": "Wanga nègès gòj wouj (ruby-throated hummingbird)",
+   "intro": "Yon ti zwazo vwayajè ki travèse Gòlf Meksik la san rete.",
+   "range": "Li fè nich nan tout lès Etazini; li pase ivè depi sid Meksik rive Costa Rica ak nan Antiy yo.",
+   "hab": "Forè, bò forè, jaden fwi ak jaden.",
+   "ident": [
+    "Mal: gòj wouj klere, do vèt klere, ke fann an de.",
+    "Femèl: gòj gri ak yon ke kare ki gen pwent blan."
+   ],
+   "role": [
+    "Yon polinizatè enpòtan. Li manje nektar ak ti ensèk, ak sèv pyebwa lè flè ra.",
+    "Anvan li travèse Gòlf la, li prèske double pwa li.",
+    "Li ponn 2 ze, pafwa 1 oswa 3."
+   ],
+   "move": "Li vwayaje selon sezon",
+   "share": [
+    "Kite nich yo anpè, epi gade de kèk pa dèyè."
+   ],
+   "kind": [
+    "Plante flè natif ki nan Atlas Plant la, epi kite nich yo kote ou jwenn yo."
+   ],
+   "calGap": "Mwa yo rive nan prentan ak mwa yo pati nan otòn pou chak rejyon Sidès la poko ajoute.",
+   "labelNote": "Yon polinizatè ki gwosè yon ti zwazo k ap chante. Pwofite gade li, ba li manje, epi kite nich li anpè.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti mas rive jiyè, ak pi gwo moman nan mitan me",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "eastern-box-turtle": {
+   "n": "Tòti bwat lès",
+   "intro": "Yon tòti tè ki ka fèmen karapas li nèt, epi ki ka viv pi lontan pase moun ki jwenn li an.",
+   "range": "Sidès Etazini, ansanm ak penensil Florid ak kòt Gòlf la nan lwès rive Texas.",
+   "hab": "Bwa louvri, patiraj ak preri marekaj, souvan toupre ti rivyè ak ma dlo.",
+   "ident": [
+    "Yon karapas wo e bonbe, ak yon chanyè anba ki pèmèt li fèmen nèt.",
+    "Kalite Florid la fè anviwon 11 cm longè, ak liy jòn sou yon karapas fonse."
+   ],
+   "role": [
+    "Li gaye grenn ti fwi li manje yo. Granmoun yo manje sitou plant, fwi ak djondjon.",
+    "Li ponn 3 a 8 ze, ki pran anviwon twa mwa pou kale.",
+    "Li ka viv plis pase 100 ane nan lanati."
+   ],
+   "move": "Li dòmi pandan ivè nan nò rejyon an; li rete aktif pi lontan nan sid",
+   "share": [
+    "Kite tòti bwat kote ou jwenn yo, epi pa janm pote youn lakay ou.",
+    "Lave men ou apre ou fin manyen nenpòt tòti."
+   ],
+   "kind": [
+    "Menas li yo se pèt abita, lanmò sou wout ak moun ki pran yo kòm bèt kay. Kite tòti sovaj yo sovaj."
+   ],
+   "labelNote": "Kantite li ap bese. Li klase kòm prèske menase, epi chak grenn yo pran konte paske yo fè pitit dousman epi yo ka viv yon syèk.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti me rive jiyè",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "copperhead": {
+   "intro": "Yon koulèv ki gen venen, ak bann koulè kuiv ak mawon.",
+   "range": "Depi sid New England desann nan sid rive Panhandle Florid ak nan lwès rive lès Texas.",
+   "hab": "Forè fèy laj, mòn wòch, bwa mouye ak bò marekaj, bò ti rivyè ak katye.",
+   "ident": [
+    "Bann an travè koulè mawon pal, kuiv ak mawon sou yon kò mawon wouj, ak yon tèt mawon ini.",
+    "Jèn yo pi gri, ak pwent ke jòn."
+   ],
+   "role": [
+    "Granmoun yo manje sitou rat; jèn yo manje krapo, zandolit ak ensèk.",
+    "Li fè pitit vivan, anviwon 6 nan yon pòte.",
+    "Li pase ivè nan fant wòch, twon kre, souch ak vye fondasyon, souvan ansanm ak lòt koulèv.",
+    "Yo jwenn li nan tout Tennessee, sitou nan forè ak sou pant mòn ki gen wòch ak bwa. Moun ki touye li ak lanmò sou wout fè kantite li frajil."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou ivè)",
+   "share": [
+    "Bay tout koulèv espas epi pa janm ranmase youn, menm si li mouri.",
+    "Si yon moun pran mòde, rele 911 ak Sant Kontwòl Pwazon nan 1-800-222-1222.",
+    "Anviwon yon tyè mòde yo bezwen tretman lopital e anviwon youn sou dis grav; lanmò ra. Gade ki kote w ap mete men ak pye ou bò bout bwa, wòch ak pil fèy."
+   ],
+   "kind": [
+    "Copperhead yo kenbe kantite wonjè yo ba. Fè wonn yo epi kite yo anpè."
+   ],
+   "calGap": "Mwa yo rete nan twou nan Sidès la poko verifye.",
+   "labelNote": "Yon koulèv ki gen venen pou ou konnen epi kite anpè.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fevriye rive me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Dezyèm sezon kwazman",
+     "Soti out rive oktòb",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt nan Tennessee",
+     "Fen ete oswa kòmansman otòn; yon pòte gen anviwon 7 an mwayèn",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "timber-rattlesnake": {
+   "n": "Koulèv sonèt bwa",
+   "intro": "Yon gwo koulèv sonèt ki fè pitit dousman, nan forè mòn ak marekaj sid yo.",
+   "range": "Nan tan lontan, pifò lès Etazini, desann nan sid rive Panhandle Florid; kounye a li disparèt nan anpil zòn.",
+   "hab": "Mòn wòch ki gen forè nan nò zòn li ak peyi marekaj nan sid.",
+   "ident": [
+    "Granmoun 36 a 60 pous, ak bann fonse sou yon kò jòn oswa nwa ak yon sonèt.",
+    "Yon twou sou chak bò figi a, ant je a ak twou nen an."
+   ],
+   "role": [
+    "Li manje ti mamifè e pafwa zwazo.",
+    "Femèl yo fè pitit sèlman chak 2 a 6 ane, e yo fè 6 a 10 pitit, kidonk chak granmoun ki pèdi konte.",
+    "Nan peyi frèt li pase jiska sèt mwa nan ane a nan twou wòch.",
+    "Nan Tennessee li rete nan forè ki gen laj e ki gen anpil bwa, sitou sou pant wòch ki bay sou sid, falèz ak rebò wòch."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou ivè)",
+   "share": [
+    "Bay tout koulèv espas epi pa janm ranmase youn, menm si li mouri.",
+    "Si yon moun pran mòde, rele 911 ak Sant Kontwòl Pwazon nan 1-800-222-1222.",
+    "Nan New York: rete omwen a 6 pye epi kite koulèv la ale. Yon koulèv sonèt pap kouri dèyè moun ni atake moun sof si yo menase l oswa pwovoke l (NY DEC).",
+    "Apre yon mòde, jwenn swen medikal touswit oswa rele 911. San tretman, venen an ka touye, menm si pa gen okenn lanmò akòz koulèv sonèt sovaj ki anrejistre nan New York nan dènye dizèn ane yo (NY DEC)."
+   ],
+   "kind": [
+    "Menas li yo se pèt abita, moun ki touye yo ak moun ki ranmase yo. Nou pa janm montre kote twou yo ye isit la.",
+    "Pa janm touye youn ni ranmase youn, epi di yon biwo rejyonal bèt sovaj New York DEC lè ou wè youn la (NY DEC)."
+   ],
+   "calGap": "Mwa yo rete nan twou pou chak rejyon Sidès la poko verifye.",
+   "labelNote": "Kite li anpè: kantite li ap bese nan tout rejyon an akòz forè ki pèdi ak ki kase an moso, lanmò sou wout ak moun k ap touye li. Ba li espas epi ale. Menase nan New York (NY DEC), kote li siviv nan gwoup izole nan sidès New York, Southern Tier ak rebò lès Catskills ak Adirondacks.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti mitan jiyè rive oktòb",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Soti out rive oktòb",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt nan Tennessee",
+     "Fen ete oswa kòmansman otòn, dabitid chak dezan, 5 a 14 ti piti",
+     "Nan tout Tennessee"
+    ],
+    [
+     "Aktif nan New York",
+     "Soti fen avril rive mitan oktòb; nan nò New York li souvan pa soti anvan mitan me",
+     "New York"
+    ],
+    [
+     "Ti piti yo fèt nan New York",
+     "Soti fen out rive mitan septanm: 4 a 14 ti piti, 9 an mwayèn, chak twa a senk ane",
+     "New York"
+    ]
+   ]
+  },
+  "cottonmouth": {
+   "intro": "Water moccasin nan: yon koulèv lou ki gen venen nan marekaj sid yo.",
+   "range": "Depi sidès Virginia desann nan sid rive Florida Keys ak nan lwès rive Texas ak Missouri.",
+   "hab": "Marekaj, bò lak ak ti rivyè, bè ak kanal.",
+   "ident": [
+    "Mawon, nwa oswa oliv ak bann an travè fonse ak yon gwo tèt fòm pèl.",
+    "Anndan bouch la blan klere, li montre l lè li louvri bouch li byen laj kòm avètisman. Jèn yo gen pwent ke jòn."
+   ],
+   "role": [
+    "Li manje sitou pwason ak ti mamifè, plis krapo, tòti, koulèv ak zwazo.",
+    "Li fè 5 a 9 pitit vivan.",
+    "Nan Tennessee li viv sèlman nan lwès, ak kèk konte nan nò Highland Rim."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Bay tout koulèv espas epi pa janm ranmase youn, menm si li mouri.",
+    "Si yon moun pran mòde, rele 911 ak Sant Kontwòl Pwazon nan 1-800-222-1222.",
+    "Li ka mòde sou tè oswa nan dlo."
+   ],
+   "look": [
+    "Yon gid kòt a kòt, ki soti nan yon sous eta a, pou distenge li ak koulèv dlo ki pa fè mal poko ajoute. Jis lè sa a, bay nenpòt koulèv kò epè toupre dlo espas."
+   ],
+   "kind": [
+    "Kite tout koulèv ki toupre dlo anpè epi ou p ap janm bezwen distenge yo de prè."
+   ],
+   "labelNote": "Yon koulèv ki gen venen pou ou konnen epi kite anpè.",
+   "calx": [
+    [
+     "Kwazman",
+     "Sitou avril ak me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Dabitid out oswa septanm",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt nan Tennessee",
+     "Fen ete",
+     "Nan tout Tennessee"
+    ]
+   ]
+  },
+  "eastern-hellbender": {
+   "intro": "Pi gwo salamann nan Amerik di Nò, ki viv anba wòch plat nan ti rivyè mòn.",
+   "range": "Mòn Appalachian yo, depi sidwès New York rive nò Georgia ak Alabama, ak pi gwo kantite yo nan Kentucky, Tennessee, Virginia ak North Carolina. Nan New York li viv sèlman nan basen rivyè Susquehanna ak Allegheny ak branch yo (NY DEC).",
+   "hab": "Ti rivyè rapid ak dlo klè, ak gwo wòch plat ak fon gravye.",
+   "ident": [
+    "Yon tèt plat e laj, pli po lach sou kote yo ak pa gen po je.",
+    "Mawon oswa nwa; 30 a 69 cm longè."
+   ],
+   "role": [
+    "Li manje sitou kribich dlo dous.",
+    "Mal la fouye yon nich anba yon gwo wòch, e apre femèl la ponn 150 a 450 ze, li veye yo jiskaske yo kale, 45 a 80 jou apre.",
+    "Nan Tennessee kantite li desann anpil akòz rivyè ki gen baraj ak polisyon. Li viv nan rivyè klè e rapid nan de tyè lès eta a. Mal la veye ze yo pandan 68 a 84 jou jiskaske yo kale."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Kite l nan dlo a epi pa manyen l.",
+    "Pechè: hellbender yo pa danjere e yo pa fini pwason moun peche yo. Kite yo san fè yo mal (NY DEC)."
+   ],
+   "kind": [
+    "Pa deplase ni anpile wòch nan ti rivyè mòn yo. Yon wòch plat ka kay ak nich yon hellbender.",
+    "Menas li yo se labou fen ak polisyon nan ti rivyè yo. Nou pa janm montre ti rivyè egzak yo isit la."
+   ],
+   "labelNote": "Kantite li ap bese epi li klase kòm prèske menase. Li bezwen dlo pwòp, frèt ki koule vit, epi li soufri lè moun deplase wòch li yo. New York klase li Special Concern (NY DEC).",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti mitan septanm rive mitan oktòb",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ponn ze nan New York",
+     "Kòmanse anviwon kòmansman septanm, apre yo fin fè lakou nan fen ete",
+     "New York"
+    ],
+    [
+     "Ze yo kale nan New York",
+     "Anviwon 68 a 75 jou apre, nan novanm",
+     "New York"
+    ]
+   ]
+  },
+  "green-treefrog": {
+   "n": "Krapo pyebwa vèt",
+   "intro": "Krapo vèt klere ki sou fenèt la nan yon nuit ete.",
+   "range": "Depi Eastern Shore Virginia rive sid Florid ak nan lwès rive mitan Texas.",
+   "hab": "Ma dlo, lak, marekaj ak ti rivyè ki gen plant k ap flote ak zèb.",
+   "ident": [
+    "Po lis, vèt-jòn klere, souvan ak ti tach dore, ak yon tras pal sou kote a.",
+    "34 a 62 mm longè; femèl yo pi gwo."
+   ],
+   "role": [
+    "Li manje mouch, moustik ak lòt ti ensèk.",
+    "Yon etid nan Florid te konte anviwon 400 ze nan yon ponn. Ze yo kale nan anviwon 5 jou, e pye teta yo pouse 8 a 10 semèn apre."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Lave men ou apre ou fin manyen nenpòt krapo."
+   ],
+   "kind": [
+    "Letan ak marekaj kote li fè pitit se sa li bezwen. Kite yo jan yo ye a."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Pwofite gade li kote li ye a.",
+   "calx": [
+    [
+     "Chante ak repwodiksyon",
+     "Soti mas rive septanm, plis lè jou yo vin pi long epi pi cho",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "spring-peeper": {
+   "intro": "Yon krapo gwosè yon zong, kè sifle li make chanjman ane a.",
+   "range": "Lès Etazini desann nan sid rive lès Texas ak nò Florid, men pa penensil Florid.",
+   "hab": "Bwa marekaj ak tè ba toupre ma dlo ak marekaj. Li fè pitit nan ma dlo ki pa gen pwason, souvan sa ki konn seche.",
+   "ident": [
+    "20 a 25 mm longè; mawon, gri oswa oliv, ak yon X fonse sou do a ak bann fonse sou pye yo."
+   ],
+   "role": [
+    "Li manje ti ensèk ak zarenyen; teta yo manje alg.",
+    "Chak femèl ponn 800 a 1,000 ze. Teta yo pran 45 a 90 jou pou vin krapo.",
+    "Chante li se yon sifle wo, ki repete."
+   ],
+   "move": "Li dòmi pandan ivè (anba twon bwa ak nan twou pyebwa)",
+   "share": [
+    "Lave men ou apre ou fin manyen nenpòt krapo."
+   ],
+   "kind": [
+    "Ti ma dlo ki seche nan ete se kote ti bèt yo grandi, se pa tè ki gaspiye. Pa bouche yo."
+   ],
+   "calGap": "Mwa sa yo se pou tout zòn kote li viv; mwa yo chante pou chak rejyon Sidès la poko ajoute.",
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Koute li epi pa deranje ma dlo li yo.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti mas rive jen",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "american-bullfrog": {
+   "n": "Krapo towo Ameriken",
+   "intro": "Pi gwo krapo Amerik di Nò, ak yon rèl tankou yon towo byen lwen.",
+   "range": "Natif natal depi Nova Scotia rive mitan Florid ak nan lwès rive Great Plains. Yo pote l tou nan eta lwès yo ak sou lòt kontinan.",
+   "hab": "Dlo cho, ki pa fon e ki pa deplase: lak, ma dlo, rivyè dousman ak marekaj tè nwa.",
+   "ident": [
+    "Gwo, mawon rive vèt, souvan tachte, ak pye dèyè ki gen po nèt ant zòtèy yo.",
+    "Tanbou zòrèy won mal la pi gwo anpil pase je l, epi gòj li vin jòn nan sezon repwodiksyon."
+   ],
+   "role": [
+    "Li manje prèske tout sa li ka vale: ensèk, kribich dlo dous, krapo, menm ti koulèv.",
+    "Li ponn jiska 20,000 ze. Teta yo pran youn a twa zan pou vin krapo.",
+    "Chante li, yon 'jug-o-rum' ba, tande pi lwen pase yon kilomèt."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Lave men ou apre ou fin manyen nenpòt krapo."
+   ],
+   "food": [
+    "Se pye yo moun manje."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Pa janm deplase krapo towo ni ti krapo yo nan yon nouvo letan. Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou pran youn."
+   ],
+   "labelNote": "Yo pran li pou pye krapo, epi popilasyon li klase kòm ki bay mwens enkyetid.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti fevriye rive oktòb nan Sid la",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "red-wolf": {
+   "n": "Lou wouj",
+   "intro": "Lou Sidès la menm, ki te nan tout rejyon an epi ki kounye a ap kenbe nan yon sèl zòn kote yo remete l.",
+   "range": "Nan tan lontan, pifò Sidès la; apre sa, sèlman pwent sidès Texas ak sidwès Louisiana. Yo remete l nan lanati nan Alligator River, nan lès North Carolina.",
+   "hab": "Nan tan lontan, mòn, forè tè ba ak tè mouye; jodi a, marekaj bò kòt.",
+   "ident": [
+    "Pi piti e pi mens pase yon lou gri, ak pye ak zòrèy pi long ak pwal pi kout."
+   ],
+   "role": [
+    "Li manje raton lavè, sèf, lapen, rat ak bèt mouri.",
+    "Pòte anjeneral 3 a 6 pitit.",
+    "Yo te touye lou yo nèt paske moun te pè pou bèt yo gade."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Ralanti sou wout ki pase nan zòn lou wouj la, sitou lannwit."
+   ],
+   "kind": [
+    "Sous la konte yon ti kras plis pase 200 lou wouj antou, pifò ladan yo nan pwogram elvaj; li pa bay dat ni kantite ki nan lanati. Yon kantite aktyèl nan lanati poko ajoute."
+   ],
+   "calGap": "Yon kantite aktyèl lou wouj nan lanati ak mwa egzak ti lou yo fèt poko ajoute.",
+   "labelNote": "An danje kritik. Youn nan lou ki pi ra sou Latè.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti janvye rive mas",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Prentan",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "florida-panther": {
+   "n": "Pantè Florid",
+   "intro": "Pi gwo nan de chat sovaj natif natal Florid yo, epi dènye puma nan Lès la.",
+   "range": "Yo wè l nan yon gwo pati penensil Florid, e menm rive Georgia; prensipal popilasyon k ap fè pitit la nan sid lak Okeechobee.",
+   "hab": "Detay sou abita ki soti nan yon sous Florid poko ajoute.",
+   "ident": [
+    "Pi gwo anpil pase yon bobcat. Afich FWC pou distenge pantè ak bobcat, ki gen lyen sou paj pantè li a, montre diferans lan."
+   ],
+   "role": [
+    "Florida Fish and Wildlife estime gen anviwon 120 a 230 pantè granmoun; paj li a pa bay dat kont la."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Kondi dousman lannwit nan zòn pantè a.",
+    "Si ou wè yon pantè malad, blese oswa mouri, rele 888-404-FWCC (3922); sou yon selilè peze #FWC oswa *FWC."
+   ],
+   "kind": [
+    "Pataje sa ou wè nan myfwc.com/panthersightings. Chak grenn ede byolojis yo konnen kote pantè yo ye."
+   ],
+   "calGap": "Mwa repwodiksyon ak mwa ti pitit, sa li manje ak sa ki lakòz lanmò poko ajoute apati yon paj ki gen sous.",
+   "labelNote": "An danje. Rete anviwon 120 a 230 granmoun."
+  },
+  "key-deer": {
+   "n": "Sèf Keys yo (Key deer)",
+   "intro": "Pi piti sèf ke blan an, ki viv sèlman nan Florida Keys anba yo.",
+   "range": "Anviwon 25 zile, depi Big Pine Key rive Sugarloaf Key.",
+   "hab": "Forè pen sou wòch ak ti bwa fèy laj (hammocks) sou tè wo.",
+   "ident": [
+    "Granmoun yo fè sèlman 25 a 30 pous wotè nan zepòl.",
+    "Mal yo peze 55 a 75 liv ak femèl yo 45 a 65."
+   ],
+   "role": [
+    "Li manje plis pase 160 kalite plant, pami yo mangliye wouj ak blackbead.",
+    "Lontan twòp lachas te prèske fini ak yo; lachas la te sispann nan ane 1950 yo."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa pwoche sèf Key yo, pa ba yo manje.",
+    "Si ou wè yon sèf blese, rele FWC Wildlife Hotline: 888-404-3922."
+   ],
+   "kind": [
+    "Kenbe distans ou epi kenbe manje ou pou tèt ou se èd yo pi bezwen an."
+   ],
+   "calGap": "Sous nou an pa bay yon kantite aktyèl pou popilasyon an.",
+   "labelNote": "An danje. Yon ti sèf tou piti ki nan anviwon 25 zile epi okenn lòt kote.",
+   "calx": [
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Soti septanm rive janvye, ak pi gwo moman nan oktòb",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Ti sèf yo fèt",
+     "Pi gwo moman nan avril ak me, menm si moun wè ti sèf nan tout mwa",
+     "Yo etidye l isit la"
+    ]
+   ]
+  },
+  "gray-bat": {
+   "n": "Chovsouri gri",
+   "intro": "Yon chovsouri gwòt tout ane a: gwòt cho nan ete, gwòt frèt nan ivè.",
+   "range": "Gwòt nan Tennessee, Alabama, Kentucky, Arkansas ak Missouri, ak kèk koloni nan lòt eta.",
+   "hab": "Gwòt toupre rivyè ak lak. Li pase ivè nan anviwon yon sèl gwòt sou mil.",
+   "ident": [
+    "Pwal gri fonse menm jan toupatou; pi gwo nan ti chovsouri mawon lès yo.",
+    "Po zèl la kontre ak pye a nan je pye a."
+   ],
+   "role": [
+    "Li chase papiyon lannuit, mouch ak vonvon anlè dlo, lannuit.",
+    "Li kwaze nan otòn nan gwòt ivè yo."
+   ],
+   "move": "Li vwayaje selon sezon (ant gwòt ete ak gwòt ivè)",
+   "share": [
+    "Pa janm manyen yon chovsourit. Yon chovsourit ou ka ranmase ka malad, e chovsourit ka pote laraj. Si youn touche ou, wè yon doktè menm jou a."
+   ],
+   "kind": [
+    "Moun ki antre nan gwòt ivè li ak gwòt kote li fè pitit se pi gwo menas li. Rete deyò gwòt chovsourit, pou byen chovsourit yo; Atlas Mòn ak Gwòt la di ki gwòt ki mande vizitè rete lwen."
+   ],
+   "labelNote": "An danje. Prèske tout popilasyon an depann de yon ti ponyen gwòt.",
+   "calx": [
+    [
+     "Nan ibènasyon",
+     "Depi yo rive nan otòn jiskaske yo kòmanse soti nan fen mas",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Jen; yon sèl ti piti chak ane",
+     "Nan tout zòn li"
+    ],
+    [
+     "Migrasyon otòn",
+     "Anviwon septanm rive kòmansman novanm",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "indiana-bat": {
+   "n": "Chovsouri Indiana",
+   "intro": "Yon ti chovsouri ki pase ivè kole sere ansanm nan gwòt wòch kalkè epi ki pase ete anba ekòs gwo pyebwa.",
+   "range": "Depi Iowa ak Missouri ale nan lès rive lwès Virginia ak North Carolina, ak nan nò rive New England. Nan New York, gen uit kote yo konnen li pase ivè, nan konte Albany, Essex, Warren, Jefferson, Onondaga ak Ulster; yo te konte anviwon 13,000 chovsouri la (NY DEC).",
+   "hab": "Gwòt wòch kalkè nan ivè; nan ete, anba ekòs lach gwo pyebwa epi pafwa anba pon.",
+   "ident": [
+    "Piti, anviwon 7 gram, ak pwal dous gri fonse oswa mawon."
+   ],
+   "role": [
+    "Li manje vonvon, mouch, papiyon lannuit ak caddisfly."
+   ],
+   "move": "Li dòmi pandan ivè (li ibène soti oktòb rive avril)",
+   "share": [
+    "Pa janm manyen yon chovsourit. Yon chovsourit ou ka ranmase ka malad, e chovsourit ka pote laraj. Si youn touche ou, wè yon doktè menm jou a.",
+    "Pa antre nan gwòt ak min kote chovsourit pase sezon fredi: lè vizitè reveye yo, se sa ki pi gwo menas pou yo nan New York (NY DEC)."
+   ],
+   "kind": [
+    "Menas li yo se sendwòm nen blan, moun nan gwòt li yo, ak koupe pyebwa kote li repoze nan ete. Kite gwo pyebwa mouri kanpe kote sa san danje."
+   ],
+   "labelNote": "An danje. An danje nan New York (NY DEC), kote konte yo depi kòmansman ane 1980s yo sijere kantite yo rete menm jan oswa ap monte.",
+   "calx": [
+    [
+     "Nan ibènasyon",
+     "Soti oktòb rive avril",
+     "Nan tout zòn li"
+    ],
+    [
+     "Kwazman",
+     "Fen oktòb, anvan ibènasyon",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Soti fen jen rive kòmansman jiyè; yon sèl ti piti chak ane",
+     "Nan tout zòn li"
+    ],
+    [
+     "Kwazman nan New York",
+     "Out ak kòmansman septanm",
+     "New York"
+    ],
+    [
+     "Ti piti yo fèt nan New York",
+     "Yon sèl ti piti anviwon fen jen",
+     "New York"
+    ]
+   ]
+  },
+  "whooping-crane": {
+   "intro": "Gri ki pi ra nan Amerik di Nò: blan, ak pwent zèl nwa.",
+   "range": "Prensipal bann sovaj la pase ivè sou kòt Texas. Yo te mete yon bann ki pa vwayaje nan Kissimmee Prairie, Florid.",
+   "hab": "Tè mouye louvri, marekaj ak lak ki pa fon.",
+   "ident": [
+    "Prèske tout blan, ak pwent zèl nwa ak pye nwa. Gri sandhill yo gri e pi piti.",
+    "130 a 160 cm longè, ak zèl ki louvri sou 200 a 230 cm."
+   ],
+   "role": [
+    "Anjeneral li ponn de ze.",
+    "Soti 21 zwazo an 1954, kont la te monte rive anviwon 260 nan 2009, dènye chif nan sous nou an."
+   ],
+   "move": "Li vwayaje selon sezon (plis yon bann ki pa vwayaje, yo mete nan Florid)",
+   "share": [
+    "Rete byen lwen nenpòt gri, epi pa janm ba l manje."
+   ],
+   "kind": [
+    "Si ou wè yon gri blan, ba li espas epi di ajans bèt sovaj eta ou a sa."
+   ],
+   "calGap": "Kantite aktyèl yo, eta bann zwazo Florida a jodi a, ak bann zwazo k ap vwayaje nan lès la poko ajoute.",
+   "labelNote": "An danje. Se sèlman 21 ki te vivan nan ivè 1954."
+  },
+  "florida-scrub-jay": {
+   "intro": "Yon jay ble ki gen kouraj, san krèt, ki pa egziste okenn lòt kote sou Latè pase nan raje sab Florid.",
+   "range": "Florid sèlman: jodi a depi konte Flagler, Marion ak Citrus desann nan sid rive Palm Beach County.",
+   "hab": "Raje sab ki gen pen sab ak touf chenn, sitou kote dife fèk pase; tou sou din bò lanmè.",
+   "ident": [
+    "25 a 30 cm longè, ak tèt, zèl ak ke ble pal ak do ak vant gri pal.",
+    "Pa gen krèt."
+   ],
+   "role": [
+    "Li viv an gwoup fanmi, anjeneral twa: jèn ki fin grandi yo rete pou veye teritwa a e bay pwochen kouve a manje.",
+    "Li antere glan pou pita, sa ki plante pye chèn.",
+    "Yon ponn pa ane, 3 oswa 4 ze."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yo dou e yo kirye, men pa ba yo manje."
+   ],
+   "kind": [
+    "Menas li se pèt raje. Kenbe chat yo anndan kay nan zòn scrub-jay."
+   ],
+   "labelNote": "Menase epi klase kòm vilnerab. Li viv sèlman nan Florida.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti kòmansman mas rive fen jen",
+     "Nan tout Florida"
+    ]
+   ]
+  },
+  "western-rat-snake": {
+   "n": "Koulèv rat lwès",
+   "intro": "Yon long koulèv nwa ki monte, yo jwenn li souvan nan depo ak ansyen kay.",
+   "range": "Mitan Etazini, desann nan sid sou longè rivyè Mississippi rive kòt Gòlf la.",
+   "hab": "Pant wòch, bwa ak bò yo, marekaj, tè agrikòl ak ansyen kay.",
+   "ident": [
+    "Granmoun yo nwa klere anlè, souvan ak ti tach mawon, zoranj oswa jòn, ak yon vant blan krèm.",
+    "Jèn yo gri ak tach mawon pal ki vin pi fonse ak laj."
+   ],
+   "role": [
+    "Li manje sitou rat, plis zwazo ak ze yo.",
+    "Li monte pyebwa pou rive nan nich ak twou.",
+    "Li ponn anviwon 15 ze, ki pran 65 a 70 jou pou kale.",
+    "Li pataje twou ivè ak lòt koulèv."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou ivè, soti oktòb rive fevriye)",
+   "share": [
+    "Li pa gen venen e li mòde sèlman pou l defann tèt li. Kite l anpè epi l ap ale."
+   ],
+   "look": [
+    "Koulèv rat lès Sidès la, nan lès basen Mississippi a, poko ajoute kòm paj pa yo."
+   ],
+   "kind": [
+    "Yon koulèv rat nan depo a ap manje sourit yo. Kite li rete."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Yon koulèv ki pa fè mal epi ki itil pou genyen alantou.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti avril rive jen",
+     "Nan tout zòn li"
+    ],
+    [
+     "Twou ivè",
+     "Soti oktòb rive fevriye",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "moose": {
+   "intro": "Pi gwo sèf sou Latè, nan limit sid zòn li nan Forè Nò yo.",
+   "range": "Alaska, Kanada ak tè ki jis nan sid fwontyè Kanada. Sous nou an pa nonmen okenn eta Nòdès, kidonk nou montre l pou Forè Nò yo sèlman.",
+   "hab": "Forè frèt nan nò ki gen nèj nan ivè, souvan toupre dlo.",
+   "ident": [
+    "Wo anpil, jiska 2.3 m nan zepòl, ak yon long bouch ki pandye ak yon moso po, klòch la, anba gòj la.",
+    "Mawon fonse rive nwa ak anba pye yo pi pal; mal yo pote kòn laj e plat."
+   ],
+   "role": [
+    "Li manje sòl ak lòt pous bwa nan ivè, ak fèy ak plant dlo nan ete.",
+    "Anjeneral yon sèl pitit, men marasa komen.",
+    "Winter tick ak brainworm, ki touye moose, se prensipal menas pou sante li.",
+    "Moose te tounen poukont yo nan New York depi ane 1980 yo. Nan Massachusetts yo viv nan pifò lwès ak mitan eta a."
+   ],
+   "move": "Kèk twoupo deplase ak sezon yo",
+   "share": [
+    "Li difisil pou wè orignal sou wout lannwit, e prèske 3,000 machin frape youn chak ane nan Amerik di Nò. Ralanti lè fè nwa nan zòn orignal.",
+    "Rete byen lwen, sitou lwen femèl ki gen pitit."
+   ],
+   "look": [
+    "Machin touye anpil orignal, epi yon aksidan ka touye chofè a. Orignal yo deplase plis soti solèy kouche rive douvanjou: kondui dousman lè sa a."
+   ],
+   "kind": [
+    "Gade yo sou wout la oswa bò dlo a, epi bay femèl ki gen pitit plis espas."
+   ],
+   "calGap": "Sous nou an pa bay mwa yo fè pitit.",
+   "labelNote": "Kite li anpè: Massachusetts pa chase orignal, epi New York konsidere li kòm pwoteje; anviwon 600 a 700 t ap viv nan Adirondacks an 2018. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Septanm ak oktòb",
+     "Nan tout zòn li"
+    ],
+    [
+     "Sezon kwazman nan New York",
+     "Soti fen septanm rive kòmansman oktòb",
+     "New York"
+    ],
+    [
+     "Ti bèt yo fèt nan Massachusetts",
+     "Mitan me, dabitid youn oswa de",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "american-black-bear": {
+   "n": "Lous nwa Ameriken",
+   "intro": "Lous ki pi gaye nan Amerik di Nò. Lous nwa Florid la gen pwòp paj li.",
+   "range": "Pifò Etazini, prèske tout Kanada ak rive nan Meksik.",
+   "hab": "Forè epè ak raje ki gen anpil manje, lwen moun.",
+   "ident": [
+    "Anjeneral nwa ak yon bouch pal.",
+    "Mal yo peze 47 a 409 kg ak femèl yo 39 a 236 kg."
+   ],
+   "role": [
+    "Li manje sitou plant, ak kèk ensèk ak bèt mouri.",
+    "Pòte 1 a 5 ti lous, anjeneral 2 oswa 3, ki rete nan twou a ak manman yo pandan tout ivè a.",
+    "Nan Kawolin di Nò lous komen sou kòt la ak nan mòn yo, ra nan Piedmont, e yo viv sou anviwon 60% tè eta a.",
+    "Nan New York anviwon mwatye lous yo viv nan Adirondacks e anviwon yon tyè nan Catskills."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou li)",
+   "share": [
+    "Pa janm bay yon lous manje, epi kenbe manje, fatra ak grenn zwazo kote lous pa ka rive.",
+    "Rete lwen epi pa janm pwoche yon lous, sitou yon manman ki gen pitit."
+   ],
+   "eat": [
+    "Vyann lous ka pote trichinella. Kwit li nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Yon lous ki pa janm jwenn manje toupre moun rete sovaj epi rete vivan."
+   ],
+   "calGap": "Mwa yo antre ak mwa yo soti nan twou pou chak rejyon Nòdès la poko ajoute.",
+   "labelNote": "Rekòlte ak swen: lous yo te tounen apre kantite yo te ba anpil, epi moun chase yo nan North Carolina, Massachusetts, Vermont ak New York. Nan Massachusetts gen plis pase 4,500 epi y ap ogmante toujou; pa Vermont yo nan pi wo nivo yo depi anviwon 200 ane. Nan Florida, gade paj lous nwa Florida a.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti jen rive mitan jiyè",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti lous yo fèt nan twou a",
+     "Sitou janvye ak fevriye, pandan manman an nan twou a",
+     "Nan tout zòn li"
+    ],
+    [
+     "Nan twou nan North Carolina",
+     "Lous yo antre nan twou soti novanm rive janvye epi yo soti nan mas oswa kòmansman avril",
+     "Nan tout North Carolina"
+    ],
+    [
+     "Repwodiksyon nan Vermont",
+     "Jen ak jiyè",
+     "Vermont"
+    ],
+    [
+     "Nan twou nan Massachusetts",
+     "Yo antre soti mitan novanm rive kòmansman desanm; yo soti depi kòmansman mas rive mitan avril",
+     "Massachusetts"
+    ],
+    [
+     "Ti lous yo fèt nan Massachusetts",
+     "Soti mitan rive fen janvye, dabitid de oswa twa, nan twou a",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "snowshoe-hare": {
+   "intro": "Yon lyèv ki vin blan pou ivè epi ki mache sou nèj ak gwo pye dèyè li.",
+   "range": "Pati ki pi nan nò Etazini, li desann nan sid sou longè Appalachian yo.",
+   "hab": "Marekaj, raje bò rivyè, marekaj sèd ak tè ba ki gen pyebwa konifè, ansanm ak jaden louvri ak liy lantouraj.",
+   "ident": [
+    "Mawon wouy oswa mawon gri nan ete ak prèske tout blan nan ivè, ak pwent zòrèy nwa.",
+    "Gwo pye dèyè ak pwal rèd."
+   ],
+   "role": [
+    "Li manje fèy vèt nan ete, ak boujon, ti branch, ekòs ak pye pen nan ivè.",
+    "Jiska kat pòte pa ane, de a kat pitit.",
+    "Kantite li chanje anpil soti yon ane rive nan yon lòt.",
+    "Nan Vermont li viv nan tout eta a, plis nan mòn pase nan vale ak tè jaden."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yon lyèv ki sanble malad, kite l anpè."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Jèn pyebwa konifè ki sere se kote li kache."
+   ],
+   "calGap": "Sous nou an pa bay mwa pwal li chanje.",
+   "labelNote": "Eta popilasyon li nan chak eta Nòdès la poko tcheke, kidonk nou pa bay etikèt rekòt.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti mitan mas rive out",
+     "Nan tout zòn li"
+    ],
+    [
+     "Repwodiksyon nan Vermont",
+     "Soti mas rive jiyè; youn a kat pòte chak ane",
+     "Vermont"
+    ]
+   ]
+  },
+  "north-american-porcupine": {
+   "n": "Pòkepik Amerik di Nò",
+   "intro": "Yon wonjè dousman ki monte pyebwa, ki gen anviwon 30,000 pikan pou pwoteje l.",
+   "range": "Nan tout lwès ak nòdès Etazini, ak etid nan New York ak Massachusetts.",
+   "hab": "Forè. Nan New York li viv sitou nan pyebwa.",
+   "ident": [
+    "Gwo kò e dousman, mawon fonse rive nwa ak pikan ki gen pwent blan; 60 a 90 cm longè.",
+    "Yon bann nwa desann sou anba do a ak ke a."
+   ],
+   "role": [
+    "Li manje ekòs, ti branch ak fèy zegwi pye pen nan ivè; nan Lès, ekòs anndan hemlock.",
+    "Anjeneral yon sèl pitit, ki fèt anviwon 210 jou apre kwazman.",
+    "Nan ivè li rete nan fant wòch oswa nan pyebwa, pafwa plizyè ansanm."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pikan yo gen ti kwòk e yo dekole lè yo touche yon bagay. Kenbe chen nan kòd, epi wè yon veterinè si youn pran pikan."
+   ],
+   "kind": [
+    "Pa deranje pyebwa ki gen twou bèt ak twou nan wòch."
+   ],
+   "calGap": "Sous nou an pa bay mwa pitit yo fèt.",
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Yon bèt lan pou ou pwofite gade de lwen.",
+   "calx": [
+    [
+     "Kwazman",
+     "Oktòb ak novanm",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "fisher": {
+   "intro": "Yon manm fanmi belèt ki fonse e ki monte pyebwa, epi youn nan kèk bèt ki chase pòkepik.",
+   "range": "Sèlman nan Amerik di Nò, depi Sierra Nevada Kalifòni rive Appalachian Virginia ak West Virginia. L ap refè nan New York ak New England.",
+   "hab": "Forè konifè ak forè melanje ki gen anpil kouvèti anlè ak pyebwa kre pou twou li.",
+   "ident": [
+    "Mawon mwayen rive mawon fonse, ak tèt ak zepòl koulè ajan ak pye ak ke nwa.",
+    "Mal yo pi gwo pase femèl yo."
+   ],
+   "role": [
+    "Li manje pòkepik, ekirèy, snowshoe hare, zwazo ak sourit, ak kèk fwi.",
+    "Pòte yo gen an mwayèn 3 pitit, ki fèt prèske yon ane apre kwazman.",
+    "Fisher te disparèt nan Massachusetts nan ane 1800 yo lè fèm te koupe forè a, e yo te prèske disparèt nan New York andeyò Adirondacks. New York te mennen yo tounen nan Catskills nan ane 1970 yo, e kounye a yo komen nan nò eta a."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm manyen ni bay yon bèt sovaj ki bay tete manje, menm si li sanble dou oswa malad. Bèt sa a ka pote laraj. Si li mòde ou oswa grifonnen ou, lave blese a epi wè yon doktè menm jou a."
+   ],
+   "kind": [
+    "Pyèj pou fouri te fè kantite li bese anpil yon lè; presyon sa a diminye. Gwo bwa ak vye pyebwa kre se sa li bezwen."
+   ],
+   "labelNote": "Li refè nan Massachusetts ak New York, kote yo pran li nan pyèj pou fouri, pa pou manje, kidonk atlas sa a pa ba li etikèt rekòt.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti mas rive me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Repwodiksyon nan Massachusetts",
+     "Soti fevriye rive mas",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo fèt nan New York",
+     "Mas oswa avril, dabitid 2 oswa 3",
+     "New York"
+    ]
+   ]
+  },
+  "common-loon": {
+   "intro": "Zwazo plonjè ki gen yon chante ki travèse lak nò yo.",
+   "range": "Li fè nich nan Kanada ak nò Etazini; li pase ivè sou de kòt yo. Nan Vermont li fè nich sou lak ak ma dlo fon, epi kèk pase ivè sou lak Champlain si dlo a rete louvri (Vermont Fish & Wildlife).",
+   "hab": "Lak ak gwo ma dlo nan ete; lanmè bò kòt ki pa fon nan ivè.",
+   "ident": [
+    "Granmoun nan sezon nich gen tèt ak bèk nwa, yon kolye ak ba ak yon do an kare.",
+    "Nan ivè yo gri anlè ak blan anba."
+   ],
+   "role": [
+    "Li manje pwason, kribich dlo dous ak lòt bèt dlo.",
+    "Li ponn 1 a 3 ze, anjeneral 2, sou yon zile oswa sou plant k ap flote."
+   ],
+   "move": "Li vwayaje selon sezon",
+   "share": [
+    "Rete omwen a 300 pye de zòn nich yo soti me rive out, epi respekte siy ki make nich yo (Vermont Fish & Wildlife).",
+    "Si yon plonjon rele sou ou, ou twò pre: fè bak."
+   ],
+   "kind": [
+    "Plon lapèch ak lè an plon anpwazonnen loon ki vale yo, epi fil lapèch mare yo. Peche san plon epi pote fil ou lakay ou.",
+    "Lòt menas li yo se chanjman nan nivo dlo, konstriksyon sou rivaj, deranjman, mèki, lapli asid, lwil ki devèse ak filè lapèch."
+   ],
+   "labelNote": "Kite li anpè: li fasil pou fè li kite nich li. Vermont gen yon ti kras plis pase 100 koup k ap fè pitit ak 300 a 500 loon granmoun nan ete, epi li te retire loon nan sou lis espès an danje li an 2005 (Vermont Fish & Wildlife). Gade de byen lwen.",
+   "calx": [
+    [
+     "Fè nich",
+     "Prentan ak ete, touswit apre glas la ale",
+     "Nan tout zòn li"
+    ],
+    [
+     "Y ap pati pou kòt la",
+     "Kòmanse nan septanm",
+     "Nan tout zòn li"
+    ],
+    [
+     "Sezon repwodiksyon nan Vermont",
+     "Soti me rive out; youn oswa de ze",
+     "Vermont"
+    ]
+   ]
+  },
+  "ruffed-grouse": {
+   "intro": "Yon zwazo bwa yo konnen pou tanbou mal la bat.",
+   "range": "Kanada ak 38 eta; nan Lès la li desann nan sid rive nò Georgia.",
+   "hab": "Forè nan peyi difisil e frèt, raje ak marekaj ki pwoteje. Li evite jaden louvri.",
+   "ident": [
+    "Anviwon 18 pous longè, mawon wouj ak yon do tachte ak yon ke laj ki gen 18 plim.",
+    "Jòn pal anba ak ba fonse."
+   ],
+   "role": [
+    "Plis pase yon ka nan manje li se fwi tankou blueberry ak frèz, plis boujon bouleau, pepliye ak sòl. Ti poul yo manje sitou ensèk.",
+    "Li fè nich atè e li ponn anviwon 11 ze.",
+    "Mal la bat zèl li tankou tanbou pou rele femèl e pou defye lòt mal.",
+    "Nan Vermont se yon zwazo ase komen tout ane a nan forè melanje ak forè bwa di."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Li fè nich atè. Kenbe chen nan kòd nan bwa nan prentan."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Moun chase li. Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou al lachas."
+   ],
+   "calGap": "Sous nou an pa bay mwa li bat tanbou ak mwa li fè nich.",
+   "labelNote": "Eta popilasyon li nan chak eta Nòdès la poko tcheke, kidonk nou pa bay etikèt rekòt.",
+   "calx": [
+    [
+     "Bat tanbou nan Vermont",
+     "Avril, nan sezon repwodiksyon",
+     "Vermont"
+    ],
+    [
+     "Ti zwazo yo kale nan Vermont",
+     "Fen me oswa kòmansman jen",
+     "Vermont"
+    ]
+   ]
+  },
+  "wood-turtle": {
+   "n": "Tòti bwa (wood turtle)",
+   "intro": "Yon tòti bò ti rivyè ak karapas ki sanble yo eskilte l, ki frape tè a pou fè vè soti.",
+   "range": "Nò New England, Pennsylvania, nò New Jersey ak nò Virginia, ak nan lwès rive eta ki anwo Gran Lak yo.",
+   "hab": "Ti rivyè ak rivyè ki gen fon sab oswa gravye, ak bwa ak preri ki bò kote yo.",
+   "ident": [
+    "Karapas mawon 16 a 25 cm longè, chak plak gen ti do ak bag kwasans.",
+    "Tèt nwa, ak yon gòj wouj-zoranj oswa jòn."
+   ],
+   "role": [
+    "Li frape tè a ak pye devan li pou fè vè tè monte.",
+    "Li ponn 3 a 18 ze."
+   ],
+   "move": "Li dòmi pandan ivè (anba dlo ti rivyè a)",
+   "share": [
+    "Kite tòti bwa kote ou jwenn yo, epi pa janm pote youn lakay ou.",
+    "Lave men ou apre ou fin manyen nenpòt tòti."
+   ],
+   "kind": [
+    "Menas li yo se moun ki ranmase yo kòm bèt kay, lanmò sou wout, pèt abita ak machin agrikòl. Nou pa janm montre ti rivyè egzak yo isit la."
+   ],
+   "calGap": "Sous nou an pa bay mwa ibènasyon nan Nòdès la (soti oktòb rive avril nan nò Michigan).",
+   "labelNote": "Vilnerab. Pran menm youn nan lanati fè mal yon popilasyon ki grandi trè dousman.",
+   "calx": [
+    [
+     "Fè nich",
+     "Me oswa jen, sou rebò sab ki gen solèy",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "gila-monster": {
+   "intro": "Yon zandolit dezè ki lou, dousman, ak po tankou grenn kolye, epi youn nan sèlman de zandolit ki gen venen nan lemonn.",
+   "range": "Arizona, sidwès New Mexico, sid Nevada, sidwès Utah ak San Bernardino County, Kalifòni.",
+   "hab": "Peyi sèk ak kaktis, ti pyebwa ak mesquite gaye; pant wòch ak fon kanyon.",
+   "ident": [
+    "Gwo kò, jiska 56 cm longè, ak yon ke kout e gra.",
+    "Ekay tankou grenn kolye, jòn, woz ak nwa."
+   ],
+   "role": [
+    "Li manje jèn lapen ak jèn rat, zwazo, zandolit ak ze, e li ka pran anviwon yon tyè pwa kò li nan yon sèl repa.",
+    "Li ponn 1 a 12 ze."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Mòde li gen venen, e li sèvi ak li pou l defann tèt li. Pa janm manyen l ni ranmase l. Si li mòde ou, rele 911 ak Sant Kontwòl Pwazon nan 1-800-222-1222."
+   ],
+   "kind": [
+    "Moun touye li paske yo pè epi yo pran li pou komès bèt kay. Kite li kote li ye a epi l ap kite ou anpè."
+   ],
+   "labelNote": "Prèske menase. Youn nan sèlman de zandolit ki gen venen, epi sa ki fè li plis mal se moun k ap touye li oswa ranmase li.",
+   "calx": [
+    [
+     "Kwazman",
+     "Dabitid me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Yo ponn ze",
+     "Jiyè oswa out, anba tè",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo soti",
+     "Mwa me apre a, anviwon dis mwa pita",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "javelina": {
+   "intro": "Yon bèt dezè ki viv an twoupo, ki sanble yon ti kochon sovaj men ki pa youn.",
+   "range": "Sid Arizona, New Mexico ak Texas.",
+   "hab": "Dezè mwatye sèk, savann zèb, kanyon wòch ak gwòt.",
+   "ident": [
+    "Pwal gri rive nwa ak yon kolye blanchat otou kou a.",
+    "Ti dan long kout ki pwente anba soti nan machwè anba a."
+   ],
+   "role": [
+    "Li manje sitou plant. Nan yon etid nan Texas, prickly pear ak lòt kaktis te fè pifò manje li ak dlo li.",
+    "Li viv an twoupo anviwon 5 a 15. Anjeneral de pitit.",
+    "Nan Texas, kote li pi fò se South Texas Plains ak Trans-Pecos, ak ti twoupo pi piti nan Edwards Plateau ak Rolling Plains, kote l ap gaye pou ale nan nò. Moun souvan pran l pou yon kochon mawon; chèche kolye pwal pal ki otou kou li."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Toupre vil yo, javelina ka aji ak agresivite sou moun ak bèt kay. Kenbe chen yo nan lès epi pa janm ba yo manje.",
+    "Yo pote parazit ak maladi ki ka pase sou moun ak bèt. Pa manyen youn."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Kite yo sovaj epi pa ba yo manje."
+   ],
+   "labelNote": "Yon gwo bèt jibye natif, yo pran pou manje nan sezon. Texas aksepte sa nan konte yo fikse. Arizona jere li kòm gwo jibye depi 1929 epi li gen anviwon 60,000; New Mexico fè menm bagay la depi 1937. Kantite New Mexico yo poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Tout ane a, ak pi gwo moman nan sezon lapli",
+     "Nan tout zòn li"
+    ],
+    [
+     "Repwodiksyon",
+     "Sèl bèt sovaj ki gen zago nan Amerik yo ki fè pitit tout ane a; dabitid de ti piti",
+     "Texas"
+    ]
+   ]
+  },
+  "pronghorn": {
+   "intro": "Bèt tè ki pi rapid nan Amerik di Nò, ki fèt pou peyi louvri.",
+   "range": "Plèn, basen ak dezè lwès Etazini.",
+   "hab": "Savann zèb, sagebrush, chaparral ak dezè.",
+   "ident": [
+    "Do mawon wouj, anba kò krèm ak yon tach blan sou dèyè a.",
+    "Mal yo gen yon tach nwa sou machwè ak kòn ki gen yon pwent ki bay devan."
+   ],
+   "role": [
+    "Li kouri jiska 86 km/h e li ka kenbe 59 a 65 km/h.",
+    "Li manje sagebrush, flè sovaj, zèb ak kèk kaktis.",
+    "Anjeneral yon sèl pitit premye ane a, e marasa apre sa. Twoupo ivè yo ka vwayaje jiska 160 km pou soti nan nèj fon.",
+    "Pronghorn te disparèt nan Washington nan ane 1800 yo. Twa esè pou mennen yo tounen, soti nan fen ane 1930 yo rive 1968, pa t mache.",
+    "Nan Oregon pronghorn viv nan anpil nan lès la, sou gwo plat sagebrush ki gen lak sezon."
+   ],
+   "move": "Li vwayaje selon sezon (twoupo yo deplase pou soti nan nèj fon)",
+   "share": [
+    "Gade de lwen epi pa suiv yon twoupo."
+   ],
+   "kind": [
+    "Pronghorn Sonoran dezè Sidwès la an danje."
+   ],
+   "calGap": "Sous nou an pa bay mwa egzak ti sèf yo fèt.",
+   "labelNote": "Rekòlte ak swen. Wyoming Game and Fish te estime anviwon 388,500 pronghorn apre sezon 2020 la, plis pase pifò lòt eta yo mete ansanm, men konte 2023 li yo montre kèk twoupo gen dwa pèdi plis pase mwatye bèt yo nan 18 mwa. New Mexico Game and Fish konte anviwon 64,000 pronghorn, ak pifò twoupo ki estab oswa k ap bese yon ti kras. Arizona gen anviwon 9,000 a 10,000, epi kantite yo chanje anpil de yon ane a yon lòt. Pronghorn Sonoran nan sidwès Arizona te desann jiska sèlman 21 bèt an 2002 epi li te anviwon 211 nan konte desanm 2022 a: kite li anpè, epi kenbe distans ou.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti jiyè rive oktòb nan sid; soti mitan septanm rive oktòb nan nò",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti sèf yo fèt",
+     "Prentan",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "bighorn-sheep": {
+   "n": "Mouton gwo kòn (bighorn)",
+   "intro": "Mouton sovaj falèz ak kanyon yo, depi Rockies yo rive nan chenn mòn dezè yo.",
+   "range": "Rocky Mountains desann nan sid rive Colorado; bighorn dezè a viv depi Nevada ak Kalifòni rive lwès Texas.",
+   "hab": "Pant ki gen zèb ak preri toupre falèz wòch.",
+   "ident": [
+    "Mal yo pote gwo kòn woule; femèl yo gen ti kòn ki yon ti jan koube.",
+    "Bighorn dezè yo pi piti, ak kòn pi plat e pi laj."
+   ],
+   "role": [
+    "Li manje zèb ak lòt plant ba, ak touf bwa nan ivè.",
+    "Li pase ete anwo, nan anviwon 6,000 a 8,500 pye, e ivè pi ba, nan vale ki pwoteje.",
+    "Nemoni yo pran nan men mouton domestik te ede fè yo disparèt nan Washington, e li toujou yon menas alontèm."
+   ],
+   "move": "Li monte e li desann pant mòn",
+   "share": [
+    "Rete byen lwen mouton yo sou falèz ak bò dlo."
+   ],
+   "kind": [
+    "Nemoni li pran nan mouton domestik se youn nan pi gwo menas li. Kenbe mouton ak kabrit domestik lwen zòn bighorn."
+   ],
+   "labelNote": "Rekòlte ak swen: bighorn yo te disparèt nan Washington nan mitan ane 1920s yo epi yo te mennen yo tounen pou fè 17 twoupo la; se sèlman kèk grenn yo pran chak ane. Rete mwens pase 70,000 nan Amerik di Nò, pandan yo te estime 1.5 a 2 milyon nan kòmansman ane 1800s yo. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Sezon kwazman, bighorn dezè",
+     "Soti jiyè rive desanm",
+     "Nan tout zòn li"
+    ],
+    [
+     "Sezon kwazman, twoupo mòn",
+     "Soti otòn rive kòmansman ivè",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti mouton yo fèt",
+     "Prentan",
+     "Nan tout zòn li"
+    ],
+    [
+     "Sezon kwazman nan Washington",
+     "Soti oktòb rive janvye",
+     "Washington"
+    ],
+    [
+     "Ti mouton yo fèt nan Washington",
+     "Soti kòmansman avril rive jen, dabitid youn",
+     "Washington"
+    ]
+   ]
+  },
+  "desert-tortoise": {
+   "n": "Tòti dezè",
+   "intro": "Yon tòti ki pase prèske tout long lavi l anba tè.",
+   "range": "Dezè Mojave ak Sonora nan Kalifòni, Nevada, Utah ak Arizona.",
+   "hab": "Vale dezè nan Mojave; pant wòch ak raje dezè nan Sonora.",
+   "ident": [
+    "Karapas mawon tèn rive jòn, 15 a 36 cm longè.",
+    "Mal yo pi gwo, ak ke pi long."
+   ],
+   "role": [
+    "Li pase anviwon 98 pousan lavi li nan twou oswa nan abri.",
+    "Li manje fèy, tij, flè ak fwi.",
+    "Li ponn 1 a 14 ze, anjeneral 3 a 5."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou)",
+   "share": [
+    "Kite tòti yo kote ou jwenn yo, epi pa janm pote youn lakay ou."
+   ],
+   "kind": [
+    "Menas li yo se pèt abita, wout, moun ki ranmase yo, bèt elvaj, predatè ak maladi."
+   ],
+   "labelNote": "Vilnerab epi menase. Li ka viv 50 a 80 ane, epi chak grenn ki pèdi konte.",
+   "calx": [
+    [
+     "Fè nich",
+     "Prentan",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ze yo kale",
+     "Soti septanm rive oktòb",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "greater-roadrunner": {
+   "intro": "Yon zwazo fanmi koukou ki rete atè epi ki kouri dèyè manje l jiska 17 mil alè.",
+   "range": "Kalifòni, Arizona, Nevada, Utah, Colorado, New Mexico ak Texas, ak nan lès rive Kansas, Oklahoma, Arkansas ak Louisiana.",
+   "hab": "Dezè sèk ak raje ki gen savann zèb louvri.",
+   "ident": [
+    "Tras mawon fonse ak nwa anlè, pwatrin blan, yon krèt nwa ki leve ak yon ke long.",
+    "Je jòn klere ak pye ble."
+   ],
+   "role": [
+    "Li manje ensèk, eskòpyon, zandolit, koulèv ak sourit; koulèv sonèt sèlman raman.",
+    "Li ponn 2 a 8 ze."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Gade li de kèk pa dèyè epi pa janm ba li manje."
+   ],
+   "kind": [
+    "Raje ak tè ouvè ansanm se sa li bezwen."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Yon zwazo pou ou pwofite gade apye.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti me rive septanm",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "mule-deer": {
+   "n": "Sèf milèt (mule deer)",
+   "intro": "Sèf gwo zòrèy Lwès la.",
+   "range": "Pifò lwès Amerik di Nò, nan lwès meridyen 100 la; bò lès li pase nan Dakota yo, Nebraska, Kansas ak lwès Texas.",
+   "hab": "Dezè, savann zèb, chaparral, forè ak mòn.",
+   "ident": [
+    "Yon tach blan sou dèyè a, yon tach blan nan gòj la ak yon V fonse ant je yo, pi make sou mal yo."
+   ],
+   "role": [
+    "Li manje fèy ak ti branch, ak glan, grenn ak ti fwi.",
+    "Marasa se sa ki pi komen.",
+    "Li deplase soti sou tè wo ete al sou tè pi ba ivè pou soti nan fredi ak nèj fon."
+   ],
+   "move": "Li monte e li desann pant mòn",
+   "share": [
+    "Ralanti nan douvanjou ak nan solèy kouche, sitou nan sezon kwazman nan fen otòn.",
+    "Pa janm bay sèf manje."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Bay sèf yo espas nan zòn ivè yo; fredi ak nèj fon deja di pou yo."
+   ],
+   "labelNote": "Popilasyon an sante, moun chase li pou manje nan sezon. Arizona Game and Fish di sèf milè Rocky Mountain se sèf ki pi plis nan eta a. New Mexico Game and Fish rapòte twoupo sèf li yo estab, pifò ap grandi, epi yo pran anviwon 11,000 sèf chak ane. Nan Idaho, Fish and Game rapòte 83% ti sèf milè ki gen kolye te siviv ivè 2025–26 la, kont 57% dabitid, apre yon ivè ki te di anpil te diminye twoupo lès Idaho yo. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Pi gwo moman soti fen novanm rive mitan desanm",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti sèf yo fèt",
+     "Sitou jen; pi gwo moman soti 16 jen rive 6 jiyè",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "black-tailed-jackrabbit": {
+   "intro": "Yon lyèv zòrèy long nan peyi louvri, ki chape anba danje pandan l ap kouri an zigzag.",
+   "range": "Eta sidwès yo, nan lès rive Missouri, nan nò rive Washington, Idaho ak Nebraska ak nan lwès rive Kalifòni.",
+   "hab": "Dezè, preri, tè agrikòl, din ak raje, depi nivo lanmè rive anviwon 3,800 m.",
+   "ident": [
+    "Yon tras nwa sou do a, yon tach nwa sou dèyè a ak anlè ke a nwa.",
+    "Zòrèy ak pye ki long anpil."
+   ],
+   "role": [
+    "Li rive 30 a 35 mil alè nan yon kous an zigzag.",
+    "Li manje sitou zèb ak plant mou.",
+    "Twa oswa kat pòte pa ane, 3 oswa 4 pitit.",
+    "Nan Oregon li viv nan tout peyi sagebrush nan lès Cascade yo; nan lwès yo, sèlman nan vale Rogue, Umpqua ak Willamette."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Yon lyèv ki sanble malad, kite l anpè."
+   ],
+   "eat": [
+    "Kwit tout vyann jibye nèt epi sèvi ak yon tèmomèt manje."
+   ],
+   "kind": [
+    "Dezè ouvè ak preri se lakay li."
+   ],
+   "labelNote": "Eta popilasyon li nan chak eta Sidwès la poko tcheke, kidonk nou pa bay etikèt rekòt. Nou te tcheke Arizona ak New Mexico tou, men nou pa jwenn okenn kantite eta a bay.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti desanm rive septanm nan Arizona",
+     "Arizona"
+    ]
+   ]
+  },
+  "western-diamondback-rattlesnake": {
+   "n": "Koulèv sonèt dyaman lwès",
+   "intro": "Gwo koulèv sonèt Sidwès dezè a.",
+   "range": "Texas, New Mexico, Arizona ak sid Kalifòni.",
+   "hab": "Dezè sèk, ki gen wòch ak ti pyebwa, savann zèb ak chaparral.",
+   "ident": [
+    "Dyaman fonse ak bò pal sou do a, ak yon ke blan ak bag nwa ki fini ak yon sonèt.",
+    "Yon kò gra ak yon tèt laj fòm triyang."
+   ],
+   "role": [
+    "Li manje ti mamifè ak zwazo.",
+    "Li fè 10 a 20 pitit vivan.",
+    "Li pase ivè nan fant wòch oswa, nan kote ki pi frèt, nan twou prairie dog, souvan plizyè ansanm."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou ivè)",
+   "share": [
+    "Bay tout koulèv espas epi pa janm ranmase youn, menm si li mouri.",
+    "Si yon moun pran mòde, rele 911 ak Sant Kontwòl Pwazon nan 1-800-222-1222.",
+    "Mòde li ka touye, epi li lakòz plis lanmò pase nenpòt lòt koulèv Ozetazini. Gade kote ou mete men ou ak pye ou."
+   ],
+   "kind": [
+    "Li kenbe kantite wonjè yo ba. Fè wonn li epi kite li anpè."
+   ],
+   "calGap": "Sous nou an pa bay mwa pitit yo fèt ni mwa yo rete nan twou.",
+   "labelNote": "Yon koulèv ki gen venen pou ou konnen epi kite anpè.",
+   "calx": [
+    [
+     "Kwazman",
+     "Prentan, apre yo kite twou ivè a",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "california-condor": {
+   "n": "Kondò Kalifòni",
+   "intro": "Pi gwo zwazo ki vole nan Amerik di Nò, ak zèl ki fè prèske dis pye lajè.",
+   "range": "Mitan sid Kalifòni. Sous nou an pa kouvri lòt zòn kote yo lage yo.",
+   "hab": "Peyi dezè ak chaparral ki gen falèz wòch pou fè nich.",
+   "ident": [
+    "Nwa, ak gwo tach blan anba zèl yo ak yon tèt ak yon kou san plim, wouj-zoranj.",
+    "Zèl louvri jiska 9.8 pye."
+   ],
+   "role": [
+    "Li manje bèt mouri, sitou gwo bèt tankou sèf ak bèf.",
+    "Li fè nich nan gwòt falèz. Yo te pran dènye kondò sovaj la mete nan yon pwogram elvaj an 1987."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm pwoche yon kondò ni ba li manje."
+   ],
+   "kind": [
+    "Plon bal ki rete nan kadav bèt anpwazonnen kondò yo. Chasè yo ka ede lè yo sèvi ak minisyon ki pa fèt ak plon.",
+    "Sous nou an konte plis pase 120 vivan, pifò nan pwogram elvaj, san dat; yon kantite aktyèl poko ajoute."
+   ],
+   "calGap": "Yon kantite aktyèl kondò nan lanati ak kote yo vole jodi a poko ajoute.",
+   "labelNote": "An danje kritik. Mwens pase 25 te vivan nan fen ane 1970s yo.",
+   "calx": [
+    [
+     "Yo ponn ze a",
+     "Soti fevriye rive avril; yon ze chak dezan",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "kit-fox": {
+   "intro": "Pi piti chen sovaj nan Amerik di Nò, ak gwo zòrèy pou dezè a.",
+   "range": "Depi anndan sèk Oregon rive sidwès Colorado: Nevada, Utah, sidès Kalifòni, Arizona, New Mexico ak lwès Texas.",
+   "hab": "Dezè, raje dezè, chaparral ak savann zèb; tou tè agrikòl ak bò vil.",
+   "ident": [
+    "Zòrèy ki gwo anpil e ki toupre youn ak lòt, ak pwal jòn pal rive gri ak yon do fonse.",
+    "Mak fonse sou nen an ak sou pwent ke a."
+   ],
+   "role": [
+    "Li manje sitou rat ak lapen.",
+    "Pòte yo gen an mwayèn 4 pitit.",
+    "Li repoze lajounen nan twou, souvan twou prairie dog oswa badger fouye, e li deplase ant plizyè."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm manyen ni bay yon bèt sovaj ki bay tete manje, menm si li sanble dou oswa malad. Bèt sa a ka pote laraj. Si li mòde ou oswa grifonnen ou, lave blese a epi wè yon doktè menm jou a."
+   ],
+   "kind": [
+    "Rena kit San Joaquin pèdi abita li akòz tè agrikòl. Kite twou yo anpè."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid an jeneral, men rena kit San Joaquin an danje.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti desanm rive fevriye",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti chyo yo fèt",
+     "Soti fevriye rive mitan mas",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "ringtail": {
+   "intro": "Yon kouzen raton lavè gwosè yon chat, ak yon long ke bag nwa e blan, ki soti lannuit sèlman.",
+   "range": "Depi sidwès Oregon ak lès Kansas desann nan sid atravè Kalifòni, Nevada, Utah, Colorado, Arizona, New Mexico, Oklahoma ak Texas.",
+   "hab": "Wòch ki parèt deyò, kanyon ak pant wòch lach nan peyi sèk, chaparral, bwa ak bò ti rivyè.",
+   "ident": [
+    "Yon ke toufi ak bag nwa e blan, yon figi tankou rena ak gwo zòrèy oval.",
+    "Bag fonse otou je yo, anndan tach pal."
+   ],
+   "role": [
+    "Li manje sitou rat, lapen ak ensèk, plis zwazo, reptil, glan ak fwi.",
+    "Pòte 1 a 4."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Pa janm manyen ni bay yon bèt sovaj ki bay tete manje, menm si li sanble dou oswa malad. Bèt sa a ka pote laraj. Si li mòde ou oswa grifonnen ou, lave blese a epi wè yon doktè menm jou a."
+   ],
+   "kind": [
+    "Pa deranje twou nan wòch ak vye bilding li sèvi yo."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Yon bèt lannuit moun pa wè souvan.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti fevriye rive me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Me oswa jen",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "grizzly-bear": {
+   "n": "Lous grizzly (lous mawon)",
+   "intro": "Gwo lous Rockies Nò yo, ki disparèt nan pifò Lwès kote li te konn mache.",
+   "range": "Gen mwens pase 1,000 ki rete nan 48 eta anba yo; lous Sierra Nevada ak Rockies sid yo disparèt. Sous nou an nonmen Yellowstone National Park.",
+   "hab": "Peyi louvri tankou preri alpin ak kòt, ak raje sere pou repoze lajounen.",
+   "ident": [
+    "Pi gwo pase yon lous nwa. Grizzly Rocky Mountain yo gen pwal sou zepòl ak do ki sanble gen jivraj blan sou li."
+   ],
+   "role": [
+    "Li manje plant, ensèk, pwason, bèt mouri ak ti mamifè; kèk chase gwo bèt ki gen zago.",
+    "Anjeneral 2 oswa 3 ti lous."
+   ],
+   "move": "Li dòmi pandan ivè (nan twou li)",
+   "share": [
+    "Lous yo konn evite moun, sof si yo sezi, si yo gen pitit oswa si y ap veye manje. Pa sipriz youn, epi pa janm mete tèt ou ant yon manman ak pitit li.",
+    "Pa janm bay yon lous manje, epi kenbe tout manje kote lous pa ka rive."
+   ],
+   "kind": [
+    "Yon lous ki pa janm jwenn manje nan men moun rete sovaj."
+   ],
+   "labelNote": "Rete mwens pase 1,000 nan 48 eta ki kole yo. Kenbe distans ou epi pa janm ba li manje.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti me rive jiyè",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti lous yo fèt nan twou a",
+     "Soti janvye rive mas",
+     "Nan tout zòn li"
+    ],
+    [
+     "Nan twou",
+     "Li vin trankil anviwon oktòb rive desanm; li soti depi mas rive me",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "mountain-goat": {
+   "n": "Kabrit mòn (mountain goat)",
+   "intro": "Yon bèt blan ki monte sou falèz ki pi wo yo.",
+   "range": "Natif natal Rockies nò yo, depi sidès Alaska atravè Washington, lwès Montana ak mitan Idaho. Yo mennen l nan kèk pati Colorado, South Dakota ak Washington kote li pa t viv anvan.",
+   "hab": "Falèz apik ak wòch nan zòn alpin ak sou-alpin.",
+   "ident": [
+    "Pwal blan, ak kòn nwa mens sou ni mal ni femèl.",
+    "Mal yo pi gwo, ak kòn ki koube plis sou dèyè."
+   ],
+   "role": [
+    "Li manje zèb, plant bwa, limon ak lichen, e li jwenn pifò dlo li nan manje ak nan pil nèj.",
+    "Li vwayaje anpil kilomèt nan prentan pou rive kote li niche sèl mineral.",
+    "Anjeneral yon sèl pitit."
+   ],
+   "move": "Li monte e li desann pant mòn",
+   "share": [
+    "Rete byen lwen, epi deplase si youn ap mache vin sou ou."
+   ],
+   "look": [
+    "Rete omwen 50 yad lwen, epi pa janm bay yon kabrit manje.",
+    "Kabrit yo chache sèl: pa pipi nan mwens pase 50 yad ak yon santye.",
+    "Kite bèt kay yo lakay. Pa kwense kabrit yo ni kouri dèyè yo; si youn vin sou ou, rele fò oswa souke bra ou.",
+    "Evite mache poukont ou kote kabrit yo abitye ak moun."
+   ],
+   "kind": [
+    "Gade li de lwen sou falèz li yo."
+   ],
+   "labelNote": "Kite li anpè: gen dwa mwens pase 3,000 k ap viv nan Washington, kont plis pase 10,000 an 1961, epi twoupo North Cascades yo ap bese depi anviwon 2016. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Soti fen novanm rive kòmansman janvye",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti kabrit yo fèt",
+     "Soti me rive jen",
+     "Nan tout zòn li"
+    ],
+    [
+     "Repwodiksyon nan Washington",
+     "Soti mitan novanm rive kòmansman desanm",
+     "Washington"
+    ],
+    [
+     "Ti kabrit yo fèt nan Washington",
+     "Fen me oswa kòmansman jen",
+     "Washington"
+    ]
+   ]
+  },
+  "american-bison": {
+   "n": "Bizon Ameriken",
+   "intro": "Bèf sovaj Plèn yo, yo refè l apati mwens pase mil bèt.",
+   "range": "Nan tan lontan, depi Alaska rive nò Meksik. Jodi a sou tè yo sere ak tè prive nan lwès Etazini ak Kanada; prensipal twoupo Etazini sous nou an nonmen an nan Yellowstone National Park.",
+   "hab": "Savann zèb.",
+   "ident": [
+    "Yon bòs sou zepòl, yon tèt ki gwo anpil, pwal mawon ak kòn nwa ki koube anlè.",
+    "Mal yo peze 318 a 900 kg."
+   ],
+   "role": [
+    "Li manje sitou zèb, ak sagebrush lè manje ra.",
+    "Bizon ka pote maladi briselòz, ki ka pase bay bèf yo."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Rete byen lwen bizon yo, epi rete nan machin ou lè yo sou wout la."
+   ],
+   "kind": [
+    "Konesans zansèt sou bizon an se pou anpil nasyon Plains yo, epi n ap ajoute li sèlman apati sous chak nasyon pibliye li menm."
+   ],
+   "labelNote": "Prèske menase. Anviwon 60 milyon te konn viv isit la; mwens pase 1,000 te rete nan 1890.",
+   "calx": [
+    [
+     "Ti bèt yo fèt",
+     "Soti mitan avril rive me",
+     "Nan tout zòn li"
+    ],
+    [
+     "Sezon kwazman (repwodiksyon)",
+     "Soti fen jen rive septanm",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "wolverine": {
+   "intro": "Yon manm fanmi belèt ki gen fòs e ki vwayaje lwen, ki viv kote nèj la rete lontan.",
+   "range": "Nan 48 eta anba yo, mòn ki sou longè kòt Pasifik la, desann nan sid rive Sierra Nevada Kalifòni. Li te konn rive pi lwen nan sid ak nan lès.",
+   "hab": "Forè alpin ak tundra nan klima frèt. Femèl yo fè twou yo nan nèj.",
+   "ident": [
+    "Gwo kò, mawon rive prèske nwa, ak yon tras jòn oswa dore sou chak kote ki kontre sou dèyè a.",
+    "Yon gwo tèt ak ti zòrèy won."
+   ],
+   "role": [
+    "Li chase e li manje bèt mouri: gwo bèt ki gen zago, ti mamifè, ze ak bèt mouri.",
+    "Yon mal mache sou 600 a 1,000 kilomèt kare. Anviwon 3 pitit nan yon pòte."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Moun pa wè li souvan. Si ou wè youn, konsidere ou gen chans epi di ajans bèt sovaj eta ou a sa."
+   ],
+   "kind": [
+    "Nèj ki dire pandan tout prentan se sa yon manman wolverine bezwen pou twou li."
+   ],
+   "labelNote": "Li ra nan 48 eta ki kole yo. Li bezwen nèj fon ki dire jis nan prentan.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti me rive out",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Soti janvye rive avril",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "american-pika": {
+   "intro": "Yon ti fanmi lapen ak zòrèy won, ki sere zèb sèk sou pant wòch mòn yo.",
+   "range": "Mòn lwès Amerik di Nò, depi New Mexico ak Kalifòni monte nan nò rive British Columbia ak nan lès rive Colorado.",
+   "hab": "Pant wòch lach (talus) bò preri alpin, sitou pi wo pase limit pyebwa yo.",
+   "ident": [
+    "Piti e san ke, ak zòrèy won ak pwal mawon gri.",
+    "Li bay ti rèl alam kout ki repete."
+   ],
+   "role": [
+    "Li koupe plant e li seche yo an 'pil zèb sèk' nan ete, e li viv sou yo pandan ivè a, je klè anba nèj la.",
+    "Anjeneral de pòte pa ane, anviwon twa pitit.",
+    "Li ka mouri nan inèdtan lè lè a pi cho pase 75 °F."
+   ],
+   "move": "Li rete tout ane a (li aktif anba nèj la)",
+   "share": [
+    "Rete sou santye a lè w ap travèse pil wòch ki glise yo."
+   ],
+   "kind": [
+    "Pant mòn ki fre se sèl kay li. Gade epi koute, epi kite zèb sèk li kote li ye a."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid an jeneral, men sèt kalite vilnerab. Li pa ka sipòte chalè.",
+   "calx": [
+    [
+     "Ti piti yo fèt",
+     "Soti mas rive jen; repwodiksyon kòmanse anviwon yon mwa anvan nèj la fonn",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "spotted-owl": {
+   "n": "Koukou tachte (spotted owl)",
+   "intro": "Yon koukou je fonse nan ansyen forè lwès ki gen lonbraj.",
+   "range": "Depi sidwès British Columbia atravè Washington, Oregon ak Kalifòni, ak nan mòn Utah, Colorado, Arizona, New Mexico ak lwès Texas.",
+   "hab": "Forè konifè melanje ki imid, ravin ki gen bwa ak kanyon.",
+   "ident": [
+    "Gwosè mwayen e mawon fonse, ak yon tèt won, gwo je fonse ak tach blan sou tèt, kou ak pwatrin."
+   ],
+   "role": [
+    "Li manje ti mamifè ki viv nan pyebwa, zwazo, chovsouri ak gwo ensèk.",
+    "Li fè nich nan twou pyebwa, sou rebò falèz oswa nan vye nich malfini ak kònèy, e li ponn 2 oswa 3 ze."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Rete lwen nenpòt nich."
+   ],
+   "kind": [
+    "Koupe vye forè se pi gwo menas li."
+   ],
+   "calGap": "Sous nou an pa bay mwa li fè nich.",
+   "labelNote": "Prèske menase. Li depann de vye forè."
+  },
+  "greater-sage-grouse": {
+   "intro": "Pi gwo zwazo fanmi sa a nan Amerik di Nò, ki pa ka viv san sagebrush.",
+   "range": "Depi nò Kalifòni ale nan lès rive Dakota yo; estab nan Montana, Wyoming ak Idaho; disparèt nan Arizona, New Mexico, Nebraska ak Oklahoma.",
+   "hab": "Peyi sagebrush, ak preri mouye kote femèl yo elve ti pitit yo.",
+   "ident": [
+    "Mal la gen yon kolye plim blan, yon tach nwa sou vant ak yon ke long ak ba; femèl la tachte gri-mawon."
+   ],
+   "role": [
+    "Fèy sagebrush fè 60 a 80 pousan manje li nan ete, e prèske tout nan ivè. Ti poul yo kòmanse ak ensèk.",
+    "Li ponn 7 oswa 8 ze toupre teren dans la."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Rete byen lwen yon teren dans soti mas rive me, epi gade nan machin ou."
+   ],
+   "kind": [
+    "Pèt sagebrush ak preri natif se menas li. Kite sagebrush la kanpe."
+   ],
+   "calGap": "Sous nou an pa bay mwa li fè nich.",
+   "labelNote": "Prèske menase. Li disparèt nan kat eta, epi l ap pèdi sagebrush li.",
+   "calx": [
+    [
+     "Teren dans (leks)",
+     "Soti mas rive me, nan douvanjou ak nan solèy kouche",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "rough-skinned-newt": {
+   "intro": "Yon ti salamann fonse ak vant zoranj klere ak yon pwazon nan po l ki fò ase pou touye yon moun.",
+   "range": "Kòt Pasifik la depi Santa Cruz County, Kalifòni, monte nan nò rive Juneau, Alaska, ak gwoup izole nan Idaho ak Montana.",
+   "hab": "Forè, souvan anba bwa pouri; li tounen nan ma dlo, lak ak ti rivyè dousman pou fè pitit.",
+   "ident": [
+    "Po fonse e ki gen grenn anlè ak yon vant zoranj rive jòn-zoranj.",
+    "Lè li santi l menase li koube tèt li sou dèyè epi li woule ke l pou montre vant klere a."
+   ],
+   "role": [
+    "Li manje sitou ensèk, plis kalmason.",
+    "Li ponn ze li youn pa youn sou plant dlo; yo kale nan 3 a 4 semèn."
+   ],
+   "move": "Li deplase ant tè ak dlo kote li fè pitit",
+   "share": [
+    "Po li gen tetwodotoksin, ase pou touye plizyè moun si yo vale li. Pa janm mete youn toupre bouch ou, kenbe li lwen timoun ak bèt kay, epi lave men ou apre nenpòt kontak."
+   ],
+   "kind": [
+    "Kite li kote li ye a. Letan ak vye twon bwa se sa li bezwen."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid. Li ka touye si moun manje li: gade, epi pa manyen li.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti janvye rive me nan kote ki ba; soti fen ete rive kòmansman otòn anwo nan wotè",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "canada-lynx": {
+   "n": "Lenks Kanada",
+   "intro": "Yon chat forè ak touf pwal nwa sou zòrèy li ak gwo pat plen pwal.",
+   "range": "Nan 48 eta anba yo: lwès Montana, Idaho ak Washington, ak ti gwoup nan New England ak Utah.",
+   "hab": "Forè granmoun ki gen raje epè anba.",
+   "ident": [
+    "Zòrèy ak touf pwal nwa, gwo pat plen pwal ak yon ke kout ki gen pwent nwa."
+   ],
+   "role": [
+    "Snowshoe hare se prensipal bèt li chase, e kantite lenks suiv sik hare yo, ki dire anviwon dis zan.",
+    "Anjeneral 2 oswa 3 pitit."
+   ],
+   "move": "Li rete tout ane a",
+   "share": [
+    "Li evite moun. Ba li espas epi kite li ale."
+   ],
+   "kind": [
+    "Forè ki gen nèj fon ak anpil lyèv se sa li bezwen."
+   ],
+   "calGap": "Sous nou an pa bay mwa pitit yo fèt.",
+   "labelNote": "Li ra nan 48 eta ki kole yo. Kantite li monte epi desann ansanm ak lyèv snowshoe a.",
+   "calx": [
+    [
+     "Kwazman",
+     "Fevriye ak mas",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "trumpeter-swan": {
+   "n": "Siy twonpèt (trumpeter swan)",
+   "intro": "Yon siy ki gwo anpil ak yon rèl tankou yon klewon ba.",
+   "range": "Alaska, Kanada ak nò Etazini. Sa k ap vwayaje yo kanpe nan Yellowstone, epi anpil pase ivè sou kòt Washington.",
+   "hab": "Tè mouye ki gen dlo louvri, rivyè ak ti rivyè.",
+   "ident": [
+    "Fwon an fè yon V ki gen kwen kote li kontre ak bèk la. Pa tundra swan nan koube oswa dwat, epi bèk li souvan montre yon gout jòn.",
+    "Jiska 13.5 kg, ak zèl ki louvri sou 2.0 a 2.4 m."
+   ],
+   "role": [
+    "Li ponn 4 a 6 ze. Bati nich la pran 2 a 5 semèn."
+   ],
+   "move": "Li vwayaje selon sezon",
+   "share": [
+    "Rete byen lwen siy k ap fè nich."
+   ],
+   "kind": [
+    "Plon anpwazonnen siy yo. Peche ak chase ak materyèl ak ti bal ki pa fèt ak plon ede yo.",
+    "Pèt tè mouye se gen dwa pi gwo menas li."
+   ],
+   "labelNote": "Li klase kòm ki bay mwens enkyetid apre twòp lachas te fè kantite li bese anpil yon lè.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti mas rive me",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "white-nosed-coati": {
+   "intro": "Yon fanmi raton lavè ak bouch long ak ke long ki vwayaje an bann; nan Etazini li rive sèlman nan sidès Arizona.",
+   "range": "Nan Etazini, sidès Arizona; desann nan sid atravè Meksik ak Amerik Santral.",
+   "hab": "Depi tè ba twopikal rive forè mòn sèk.",
+   "ident": [
+    "Yon bèt mawon ak yon bouch long ki leve anlè ak yon ke long li souvan kenbe dwat."
+   ],
+   "role": [
+    "Li manje sitou ensèk, ak fwi e pafwa ti bèt."
+   ],
+   "move": "Li rete tout ane a",
+   "kind": [
+    "Pa janm bay koati yo manje; gade yo de lwen."
+   ],
+   "labelNote": "Li bay mwens enkyetid an jeneral. Estati li nan Arizona poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Fevriye oswa mas",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Anviwon 77 jou apre, de a sèt",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "mountain-beaver": {
+   "intro": "Ni yon kastò ni yon bèt dlo: yon wonjè gwo kò ki fouye twou nan forè mouye Nòdwès Pasifik la.",
+   "range": "Depi sid British Columbia atravè Washington ak Oregon rive mitan Kalifòni, ant kòt la ak Cascades yo ak Sierra Nevada.",
+   "hab": "Forè imid k ap repouse ak forè nò ki gen plant sere, anpil lapli, tè fon e imid ak pant ki bay sou nò.",
+   "ident": [
+    "Yon wonjè gwo kò ak ke kout, gwosè yon ti lapen."
+   ],
+   "role": [
+    "Li manje sitou foujè, e tou pye pen, zèb ak touf bwa, e li sere manje nan twou li yo."
+   ],
+   "move": "Li rete tout ane a",
+   "kind": [
+    "Twou li yo plen nan pant mouye yo; rete sou santye yo."
+   ],
+   "labelNote": "Li bay mwens enkyetid an jeneral; yon sou-espès California an danje.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti fevriye rive me; de a sis ti piti chak ane",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "northern-flying-squirrel": {
+   "n": "Ekirèy volan nò",
+   "intro": "Yon ekirèy forè konifè ki plane lannuit, li glise ant pyebwa ak pli po li.",
+   "range": "Atravè nò Amerik di Nò; nan Lwès la desann nan sid rive nò Kalifòni ak Colorado, ak ti zòn mòn wo nan Sierra Nevada ak Black Hills.",
+   "hab": "Sitou forè konifè, tou forè fèy laj ak forè melanje; li fè nich 3 a 60 pye wotè nan konifè.",
+   "ident": [
+    "Yon ekirèy dous, gri-mawon, ak gwo je fonse ak yon ke plat."
+   ],
+   "role": [
+    "Li manje nwa, grenn, djondjon ak lichen."
+   ],
+   "move": "Li rete tout ane a",
+   "kind": [
+    "Kite pyebwa mouri ki gen twou kanpe; se la li fè nich."
+   ],
+   "labelNote": "Li bay mwens enkyetid an jeneral; sou-espès Appalachian an danje.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti mas rive me; yon pòte chak ane ki gen de a kat",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "harlequin-duck": {
+   "n": "Kanna arleken (harlequin duck)",
+   "intro": "Yon ti kanna ak desen byen make ki fè nich sou ti rivyè mòn rapid ki gen wòch epi ki pase ivè nan vag bò lanmè.",
+   "range": "Li fè pitit depi Alaska ak Yukon desann nan sid rive Wyoming ak Kalifòni; li pase ivè sou kòt Pasifik yo.",
+   "hab": "Ti rivyè ak rivyè rapid ki gen wòch nan ete; kòt wòch nan ivè.",
+   "ident": [
+    "Mal la ble adwaz ak tach blan ak kote mawon wouj; femèl la mawon ak tach blan sou figi."
+   ],
+   "role": [
+    "Li manje sitou ensèk, kristase ak molisk, ak kèk ti pwason."
+   ],
+   "move": "Li fè pitit sou ti rivyè mòn; li pase ivè sou kòt la",
+   "kind": [
+    "Bay kanna k ap fè nich espas sou ti rivyè mòn yo nan mwa me ak jen."
+   ],
+   "labelNote": "Li bay mwens enkyetid an jeneral. Estati li nan chak eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Me ak jen",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "american-marten": {
+   "intro": "Yon belèt fen ki monte pyebwa nan ansyen forè nò yo.",
+   "range": "Depi Alaska desann nan sid rive Rocky Mountains ak Kalifòni; gaye nan nò Nòdès la ak Gran Lak yo.",
+   "hab": "Forè nò granmoun e konplèks ki gen spruce, lodgepole pine, Douglas fir ak bwa fèy laj melanje.",
+   "ident": [
+    "Yon belèt gwosè yon chat ak pwal mawon rich ak yon tach pal nan gòj."
+   ],
+   "role": [
+    "Li chase sitou ekirèy ak lòt ti mamifè, e li manje zwazo, fwi, nwa ak ensèk."
+   ],
+   "move": "Li rete tout ane a",
+   "kind": [
+    "Vye forè ki gen twon bwa tonbe se lakay li; kite li kanpe."
+   ],
+   "labelNote": "Li bay mwens enkyetid an jeneral, menm si pyèj pou po li fè kantite a bese nan kèk pati zòn kote li viv.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Soti jen rive out; ze a tann jiska fevriye pou li grandi",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Fen mas oswa kòmansman avril, anviwon de oswa twa",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "snapping-turtle": {
+   "n": "Tòti mòde (snapping turtle)",
+   "intro": "Yon gwo tòti ki viv lontan nan prèske tout kalite tè mouye, trankil nan dlo epi rapid pou mòde sou tè.",
+   "range": "Li nan tout Massachusetts, nan tout 14 konte yo. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Prèske nenpòt tè mouye, depi rivyè somat ki gen lamare rive ma kastò ki wo; sitou rivyè ak lak ki gen labou ak zèb, men tou ti rivyè twit, marekaj, ti ma dlo ak ma prentan.",
+   "role": [
+    "Li manje plant dlo, ti bèt san zo rèl do, pwason, bèt mouri ak zwazo dlo.",
+    "Li ka viv 50 ane oswa plis.",
+    "Femèl yo souvan fè nich nan jaden, gazon ak tè sab louvri tankou pakin ak bò wout."
+   ],
+   "move": "Femèl yo vwayaje sou tè pou fè nich",
+   "look": [
+    "Tòti k ap mòde yo mòde fò lè yo sou tè oswa lè yo retire yo nan dlo. Nan dlo yo konn kalm epi nòmalman yo pa yon danje pou moun k ap naje (MassWildlife). Pa ranmase youn."
+   ],
+   "kind": [
+    "Veye femèl k ap fè nich sou wout ak gazon nan fen me ak nan mwa jen."
+   ],
+   "calGap": "Mwa ze yo kale pa bay: ze yo pran anviwon 90 jou, epi ti yo ka rete nan nich la pandan ivè epi soti nan prentan apre a.",
+   "labelNote": "Pou konfime: MassWildlife di moun konn rekòlte tòti k ap mòde pou vyann yo, men li pa bay okenn chif sou jan kantite yo ye. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Fè nich",
+     "Soti fen me rive nan jen; souvan 20 a 40 ze nan tè ki lach",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "osprey": {
+   "intro": "Malfini pwason an: yon gwo zwazo k ap chase sou kòt ak dlo, ki tounen chak prentan nan menm nich la.",
+   "range": "Li viv nan Massachusetts nan prentan ak ete; li pase ivè depi Florid rive Amerik di Sid. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Toupre dlo, sitou sou longè kòt la. Li fè nich nan espas louvri, sou tèt pyebwa oswa falèz, epi souvan sou kay, poto kouran, antèn telefòn, bato, waf ak platfòm.",
+   "role": [
+    "Li manje sitou pwason.",
+    "Nich yo se pil branch ak ti bwa ki grandi chak ane, pafwa 3 a 6 pye lajè."
+   ],
+   "move": "Li vwayaje selon sezon",
+   "look": [
+    "Nich sou poto kouran ka elektwokite zwazo yo epi limen dife. Si ou wè youn, rele konpayi kouran an (MassWildlife)."
+   ],
+   "calGap": "Sous nou an pa bay mwa ti zwazo yo kite nich la.",
+   "labelNote": "Kite li anpè: MassWildlife mande nenpòt moun ki gen yon nich sou tè li pou tcheke anvan si gen ze oswa ti zwazo, epi pou kite yon nich aktif anpè sof si yon ajans bèt sovaj ladan l; li rekòmande anpil pou mete yon platfòm nich pito. Sous nou an pa bay chif popilasyon. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Bati nich",
+     "Avril; dabitid li tounen nan menm nich la",
+     "Massachusetts"
+    ],
+    [
+     "Ze yo kale",
+     "Fen me oswa kòmansman jen; youn a kat ze",
+     "Massachusetts"
+    ],
+    [
+     "Li pati pou sid",
+     "Kòmanse nan fen out",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "blue-spotted-salamander": {
+   "n": "Salamann tach ble",
+   "intro": "Yon salamann fonse ak ti tach ble syèl, ki viv anba tè nan bwa epi ki soti nan nuit lapli prentan pou fè pitit.",
+   "range": "Nan Massachusetts, sitou nan konte Essex, Middlesex ak lès Worcester, ak gwoup gaye lòt kote. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Forè granmoun fèy laj oswa melanje ki gen tè lach, fèy mouri, bwa tonbe ak twou; li fè pitit nan ma prentan, marekaj ak marekaj bwa ki gen dlo fonse e ki pa gen pwason k ap manje lòt.",
+   "ident": [
+    "Gwosè mwayen, gri fonse rive nwa, ak tach ble syèl gaye san lòd."
+   ],
+   "role": [
+    "Ze yo kale nan 3 a 4 semèn.",
+    "Li fè pati yon gwoup mole salamander ki gen ladan Jefferson salamander ak fòm ibrid ki gen femèl sèlman."
+   ],
+   "move": "Li mache al nan ma dlo kote li fè pitit nan prentan",
+   "share": [
+    "Kondui mwens nan bwa nan nuit lapli nan kòmansman prentan ak nan mitan rive fen ete.",
+    "Kenbe chen yo deyò tè mouye yo nan prentan ak ete, epi pa janm jete fatra lakou oswa lòt fatra nan yon tè mouye.",
+    "Mete pwoteksyon sou twou fenèt anba tè ak pisin ki fouye nan tè, epi kite espas nan mi wòch ak kloti ba pou salamann yo ka pase (MassWildlife)."
+   ],
+   "kind": [
+    "Kite fèy mouri ak branch ki tonbe kote yo ye a, epi evite angrè ak pestisid toupre tè mouye."
+   ],
+   "labelNote": "Kite li anpè: MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. Pi gwo menas li yo se forè ki pèdi ak ki kase an moso, lanmò sou wout, polisyon ak dlo k ap koule sou tè, jete fatra, tè mouye k ap seche, ak maladi. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Yo mache al nan ma dlo pou fè pitit",
+     "Soti fen fevriye rive kòmansman avril, nan nuit lapli ki pi wo pase anviwon 40°F, sitou depi inèdtan apre solèy kouche rive minwi",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo kite dlo a",
+     "Jiyè oswa out, apre 2 a 3 mwa kòm lav",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "marbled-salamander": {
+   "n": "Salamann mab",
+   "intro": "Yon salamann nwa gwo kò ak bann blanchat byen make, ki pa òdinè paske li ponn ze l sou tè sèk nan otòn epi li tann ma a plen.",
+   "range": "Nan Massachusetts, sitou nan kèk pati konte Bristol, Franklin, Hampden, Hampshire, Norfolk ak Worcester, ak kèk gwoup nan Middlesex ak Plymouth ak yon gwoup apa nan Berkshire. Yo te note anviwon 95 gwoup lokal nan 61 vil depi 2000 rive 2024. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Forè granmoun fèy laj oswa melanje, anba fèy mouri, bwa tonbe oswa nan tinèl wonjè; li fè pitit nan marekaj san pwason, ma sezon ak ma dlo nan forè oswa bò forè ki kenbe dlo omwen depi janvye rive me.",
+   "ident": [
+    "Gwo kò e gwosè mwayen, 3 a 5 pous longè, ak pye kout ak yon bouch laj e won.",
+    "Do nwa ak bann an travè byen make, gri rive blanchat; mal yo anjeneral gen bann ki pi blan."
+   ],
+   "role": [
+    "Si ma dlo a rete sèk, anjeneral ze yo abandone vè mitan oswa fen oktòb.",
+    "Lav yo gen koulè fonse sou manton an, sa ki fè yo diferan ak lòt lav mole salamander nan Massachusetts."
+   ],
+   "move": "Li mache al nan fon ma dlo sèk nan fen ete",
+   "share": [
+    "Kondui mwens nan forè nan nuit lapli prentan ak ete, lè salamann yo ap travèse wout.",
+    "Pa janm bouche yon tè mouye, fouye kanal ladan li oswa jete fatra lakou ladan li, epi kenbe chen yo deyò ma dlo yo nan prentan.",
+    "Mete pwoteksyon vètikal sou twou fenèt anba tè ak pisin; rapòte bay MassWildlife lè ou wè yo ak lè anpil anfibyen mouri ansanm."
+   ],
+   "kind": [
+    "Kenbe fèy mouri ak bwa ki tonbe, evite angrè ak pestisid, epi netwaye bòt ak materyèl ant yon tè mouye ak yon lòt pou ralanti maladi."
+   ],
+   "labelNote": "Kite li anpè. Menase nan Massachusetts (MassWildlife). MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. Massachusetts toupre rebò nò zòn kote li viv, pifò gwoup la piti, epi konte yo sijere 10 gwoup lokal oswa plis disparèt nan dènye deseni yo. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Yo mache al kote yo fè pitit",
+     "Fen out oswa kòmansman septanm, selon lapli ak imidite",
+     "Massachusetts"
+    ],
+    [
+     "Yo ponn ze",
+     "Pi gwo moman nan mitan septanm; anviwon 50 a 150 ze pou chak femèl. Ze yo kale ant kèk èdtan ak de twa jou apre ma dlo a plen",
+     "Massachusetts"
+    ],
+    [
+     "Lav yo pase ivè nan ma dlo a",
+     "Lav yo pase ivè nan tè mouye kote yo te kale a",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo kite dlo a",
+     "Pi gwo moman soti fen me rive kòmansman jen",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "blandings-turtle": {
+   "n": "Tòti Blanding",
+   "intro": "Yon tòti gwosè mwayen ak yon karapas lis ki wo e won ak yon gòj jòn klere, alèz nan ma dlo ak marekaj ki gen labou ak zèb.",
+   "range": "Nan Massachusetts, sitou nan konte Essex, Middlesex, nò Worcester ak Norfolk, nan yon ark ki soti apeprè Worcester rive Merrimac, ak kèk gwoup nan sid ak lès I-90. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Ma dlo ki gen fon mou ak labou, plant dlo epè ak bwa pou chofe kò l: twou glasye, ma prentan, marekaj fon, marekaj ti pyebwa, bò ma dlo ak plèn inondasyon rivyè dousman. Li fè nich nan tè sab oswa gravye ki gen solèy; li pase ivè nan tè mouye ki la tout tan oswa nan twou dlo fon.",
+   "ident": [
+    "Karapas 6 a 9 pous longè, lis e bonbe, gri fonse ak tach oswa mak tankou ti vè.",
+    "Gòj jòn klere ini. Spotted turtle yo pi piti anpil; slider yo gen tras sou figi ak bò dèyè karapas la tankou dan si."
+   ],
+   "role": [
+    "Ti ki fèk kale yo gen sèlman anviwon 1.5 pous longè.",
+    "Raton lavè, moufèt ak chipmunk, ki byen viv toupre moun, piye nich e manje jèn tòti."
+   ],
+   "move": "Femèl yo travèse tè pou fè nich nan kòmansman ete",
+   "share": [
+    "Ralanti sou wout ki toupre tè mouye soti fen me rive kòmansman jiyè, lè femèl yo ap travèse pou fè nich.",
+    "Gade epi fè foto tòti k ap pran solèy de lwen ak yon lantiy long; pa janm pote youn lakay ou kòm bèt kay.",
+    "Rapòte bay MassWildlife, ak foto, lè ou wè yo ak tòti machin kraze sou wout."
+   ],
+   "kind": [
+    "Kite espas ouvè ki gen solèy ak sab oswa gravye toupre tè mouye pou nich, epi rache plant anvayisan kote ou kapab."
+   ],
+   "labelNote": "Kite li anpè. Menase nan Massachusetts (MassWildlife). MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. Femèl yo pran 14 a 20 ane pou yo vin granmoun, epi se kèk nich ak ti piti ki siviv, kidonk chak granmoun ki pèdi sou yon wout konte. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Kwazman",
+     "Soti avril rive out",
+     "Massachusetts"
+    ],
+    [
+     "Fè nich",
+     "Soti fen me rive kòmansman jiyè, nan tè wo ki ouvè; femèl yo souvan travèse wout pou rive kote yo fè nich",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo soti",
+     "Fen out ak septanm",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "eastern-spadefoot": {
+   "intro": "Yon bèt ki sanble krapo e ki fouye tè, ak yon \"pèl\" di sou chak pye dèyè ak je tankou chat, ki ka rete anba tè pou lontan epi fè pitit nan yon sèl nuit lapli.",
+   "range": "Nan Massachusetts, 20 nan 33 gwoup yo te note depi 2000 rive 2024 te sou Cape Cod; anviwon 11 lòt nan konte Bristol, Dukes, Hampden, Hampshire ak sid Franklin, youn sou Plum Island (limit nò zòn li) ak youn nan Wayland. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Tè sab ki byen drene ak ti kouvèti plant: din bò lanmè, tè sab pòv ak sab glasye. Li fè pitit nan ma lapli louvri san pwason ki kenbe dlo mwens pase de mwa chak fwa.",
+   "ident": [
+    "1.7 a 3.2 pous longè, oliv rive mawon nwa ak mak jòn, souvan fòm lir oswa sabliye sou do a, pi klè lè li mouye.",
+    "Nwa je yo se fant vètikal lè yo sere; chak pye dèyè gen yon pèl fòm kouto digo pou fouye."
+   ],
+   "role": [
+    "Se pa yon vrè grenouy ni yon vrè krapo: li nan fanmi spadefoot.",
+    "Ti yo rete toupre ma dlo a plizyè jou rive de semèn konsa anvan yo gaye."
+   ],
+   "move": "Li soti nan twou li pou fè pitit apre gwo lapli",
+   "share": [
+    "Kondui mwens lannuit pandan ak apre gwo lapli prentan ak ete, lè krapo pye pèl yo ap travèse wout.",
+    "Pa janm bouche ma dlo lapli, epi pa janm lage anfibyen kay deyò.",
+    "Rapòte bay MassWildlife lè ou wè yo ak lè anpil anfibyen mouri ansanm."
+   ],
+   "kind": [
+    "Nan lakou ki gen sab, pa sèvi ak pestisid ni angrè, kenbe yon pati tè a ouvè, sèvi sèlman ak yon kouch pay fen ki mens, epi evite baryè ki bloke deplasman."
+   ],
+   "labelNote": "Kite li anpè. Menase nan Massachusetts (MassWildlife). MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. Pifò gwoup andeyò Cape Cod piti, izole epi yo depann de yon sèl ma dlo pou fè pitit, epi li disparèt nan Boston, Cambridge ak Salem. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Dabitid soti avril rive out, apre gwo lapli oswa lapli ki dire lontan ak lè a pi wo pase anviwon 50°F; pifò repwodiksyon fèt nan yon sèl nuit",
+     "Massachusetts"
+    ],
+    [
+     "Ti krapo dlo yo tounen jèn krapo",
+     "Anviwon 5 a 6 semèn pou ti krapo dlo avril ak me, anviwon 4 semèn nan fen prentan ak mwens pase 3 semèn nan ete; ze yo kale nan mwens pase 48 èdtan nan mwa cho yo",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "spotted-turtle": {
+   "n": "Tòti tachte (spotted turtle)",
+   "intro": "Youn nan pi piti tòti Amerik di Nò: yon karapas nwa lis ki plen ti pwen jòn klere.",
+   "range": "Li nan tout 14 konte Massachusetts yo, ak pi piti gwoup nan vale rivyè Housatonic ak Connecticut; yo note l nan plis pase 200 vil. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Tè mouye ki pa fon ak fon mou ak plant dlo: preri marekaj, marekaj tè nwa, ti ma dlo, ti rivyè, kanal ak ma sezon nan prentan ak kòmansman ete. Nan fen ete li repoze kote ki fre e imid, tankou labou, twou rat mis oswa pil mous sphagnum; li pase ivè an gwoup byen fon nan labou oswa anba rasin ki anba dlo.",
+   "ident": [
+    "Karapas 3 a 5 pous, lis, nwa, ak tach jòn won ki pa menm kantite sou chak bèt.",
+    "Jèn Blanding's turtle yo pi gwo epi yo gen liy olye de tach won."
+   ],
+   "role": [
+    "Ti ki fèk kale yo gen anviwon 1.1 pous longè.",
+    "Raton lavè, moufèt ak opossum pran anpil nich ak jèn tòti."
+   ],
+   "move": "Li deplase ant tè mouye pandan ane a",
+   "share": [
+    "Pa janm pote youn lakay ou: tòti takte yo pami tòti moun pran pi souvan nan lanati pou komès bèt kay.",
+    "Ralanti sou wout ki travèse tè mouye.",
+    "Rapòte bay MassWildlife lè ou wè yo."
+   ],
+   "kind": [
+    "Kenbe tè mouye yo ak tè ki ant yo konekte epi san konstriksyon kote ou kapab."
+   ],
+   "labelNote": "Kite li anpè: MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. Gwoup Massachusetts yo konn gen mwens pase 100 tòti, anpil gen mwens pase 12, epi etid sou anpil tan rapòte yon bès prèske 50% sou 25 a 30 ane. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Fè lakou ak kwazman",
+     "Soti mas rive me, dabitid nan dlo; ankò nan otòn",
+     "Massachusetts"
+    ],
+    [
+     "Fè nich",
+     "Sitou jen, dabitid nan fen apremidi oswa aswè; ze yo pran 10 a 12 semèn",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo soti",
+     "Out oswa septanm; kèk rete nan nich la pandan ivè",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "piping-plover": {
+   "intro": "Yon ti zwazo bò lanmè koulè sab, ak pye zoranj ak yon bann nwa nan kou l, ki fè nich nan yon ti twou sou plaj louvri.",
+   "range": "Li fè nich sou longè kòt Massachusetts, ansanm ak bò lanmè vil yo. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Plaj plat ki gen sab ak ti kras plant; li fè nich ant liy lamare wo a ak pye din yo, nan twou van fouye nan din yo ak sou sab yo drage, pafwa pami least tern yo.",
+   "ident": [
+    "Anviwon 7 pous longè; do koulè sab pal, blan anba, yon bann nwa sou fwon an ak yon bann nwa sou pwatrin ki ka kase.",
+    "Pye zoranj; nan ete, yon bèk zoranj ak pwent nwa. Killdeer yo pi gwo, ak de bann sou pwatrin."
+   ],
+   "role": [
+    "Koyòt, kònèy ak mwèt se prensipal predatè li, kidonk anpil koup oblije fè nich ankò."
+   ],
+   "move": "Li vwayaje; li fè nich sou plaj Massachusetts nan prentan ak ete",
+   "share": [
+    "Rete deyò zòn nich ki gen kloti ak siy.",
+    "Kenbe chen yo lwen zòn nich yo: chen ka touye ze ak ti zwazo.",
+    "Kenbe machin plaj yo lwen nich yo, pote fatra ou lakay ou, epi patisipe nan netwayaj plaj."
+   ],
+   "kind": [
+    "Diminye plastik moun sèvi yon sèl fwa: plovye yo ka manje plastik oswa mele ladan li."
+   ],
+   "calGap": "Mwa ti zwazo yo se jan Claude li dat nich yo; sous la pa bay mwa yo kite nich la.",
+   "labelNote": "Kite li anpè. Menase sou tout kòt Atlantik la (MassWildlife). MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. An 2024, 1,193 koup te fè nich nan anviwon 220 kote nan Massachusetts, pi gwo gwoup k ap fè pitit sou kòt Atlantik la epi prèske dis fwa kantite 1985 la. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Rive",
+     "Fen mas oswa avril, lè mal yo ap tabli teritwa yo",
+     "Massachusetts"
+    ],
+    [
+     "Fè nich",
+     "Soti mitan avril rive kòmansman out, pifò ze ponn nan premye semèn me yo; dabitid 4 ze, yo kouve pandan 26 a 28 jou",
+     "Massachusetts"
+    ],
+    [
+     "Ti zwazo",
+     "Ti zwazo yo vole 4 a 5 semèn apre yo kale",
+     "Massachusetts"
+    ],
+    [
+     "Pati",
+     "Kòmanse ant fen jiyè ak kòmansman septanm; kèk rete jiska fen oktòb",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "spring-salamander": {
+   "n": "Salamann sous (spring salamander)",
+   "intro": "Pi gwo salamann san poumon nan New England, koulè woz somon rive mawon wouj, ki viv nan ti rivyè frèt e klè nan mòn.",
+   "range": "Nan Massachusetts, senk konte lwès yo (Berkshire, Franklin, Hampden, Hampshire ak Worcester), sitou nan nòdwès; yo note l nan 48 vil depi 2000. Zòn li pi laj la soti lwès Maine desann nan sid rive Alabama, lwen plèn kotyè a.",
+   "hab": "Ti rivyè klè, frèt e ki gen anpil oksijèn nan mòn ki gen forè, ak sous ak kote dlo ap swente, ak anpil gwo wòch plat ak ti kras limon. Ti rivyè tèt dlo ki pa gen brook trout se yo ki gen plis.",
+   "ident": [
+    "4.3 a 8.3 pous longè; koulè somon oswa woz-zoranj lè li jèn, zoranj pi fonse rive mawon wouj ak yon desen tankou filè lè li pi gran.",
+    "Yon liy klè soti nan chak je rive nan pwent bouch la, okenn lòt salamann Massachusetts pa genyen l."
+   ],
+   "role": [
+    "Lav yo gen branchi deyò tankou plim, e yo grandi rive 3.9 a 5.5 pous anvan yo chanje."
+   ],
+   "move": "Li rete nan ti rivyè ak sous dlo frèt",
+   "share": [
+    "Pa vire wòch pou chache yo: chache yo fè salamann yo ak kay yo nan ti rivyè mal.",
+    "Rapòte bay MassWildlife nenpòt youn ou rive wè."
+   ],
+   "kind": [
+    "Kenbe forè ki bay lonbraj bò ti rivyè yo epi anpeche labou wout ak santye rive nan dlo a. Yo mande pwopriyetè ki gen vye kay sous dlo nan Worcester County ak pi lwen nan lwès pou yo kenbe yo."
+   ],
+   "calGap": "Mwa kwazman yo pa byen konnen nan Nò a. Mwa ivè yo se jan Claude li 'winter'.",
+   "labelNote": "Kite li anpè: MassWildlife nonmen li kòm yon espès ki gen pi gwo bezwen konsèvasyon. Yon konte 2019 a 2020 pa t jwenn li nan kèk kote li te konn viv anvan. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Yo ponn ze",
+     "Depi me, men ete pi nòmal; femèl yo ka veye ze yo jiskaske yo kale nan fen ete oswa kòmansman otòn",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo kite dlo a",
+     "Dabitid nan fen prentan oswa ete, apre yon etap lav ki dire plizyè ane, pi souvan 4",
+     "Massachusetts"
+    ],
+    [
+     "Ivè anba tè",
+     "Anba kabann ti rivyè a, nan fant dlo anba tè",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "bald-eagle": {
+   "n": "Èg tèt blan",
+   "intro": "Gwo èg pechè ki gen tèt blan an. Florid gen youn nan popilasyon ki pi sere nan peyi a, kote èg yo fè nich pandan ivè, epi li tounen nan Nòdès la apre li te disparèt kòm zwazo k ap fè pitit pandan pifò ane 1900 yo.",
+   "range": "Sidès: nan tout Florid toupre dlo, youn nan kote nan Etazini kote èg tèt blan yo pi konsantre; lòt rejyon Sidès yo toujou bezwen yon sous. Nòdès: sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Gwo pyebwa wo toupre lak, rivyè, kòt ak bouch rivyè, ak long bò dlo ki gen forè pou fè nich ak yon vi klè depi kote li poze a.",
+   "ident": [
+    "Granmoun yo gen tèt ak ke blan ak yon kò mawon fonse."
+   ],
+   "role": [
+    "Pifò èg ki fè pitit nan Florid rete nan eta a tout ane a.",
+    "Florid te gen mwens pase 200 teritwa nich nan pwen ki pi ba a. Nan 2007 te gen 1,218.",
+    "Pwason, dlo dous ak dlo sale, se prensipal manje li; yon jèn ti èg ka manje jiska de liv pwason pa jou.",
+    "An 1982 yo te lage 41 jèn èg ki soti Michigan ak Kanada anlè rezèvwa Quabbin. Depi lè sa a plis pase 750 ti èg vole kite nich nan Massachusetts."
+   ],
+   "move": "Li rete toupre gwo dlo; pifò ki fè pitit nan Florid rete tout ane a",
+   "share": [
+    "Gade nich yo de byen lwen epi pa janm monte al sou youn."
+   ],
+   "kind": [
+    "Rete byen lwen nich yo soti desanm rive ete, lè granmoun yo ap bati, ap kouve ze epi ap bay ti zwazo yo manje."
+   ],
+   "calGap": "Mwa yo bay pou Florida ak pou Massachusetts sèlman; mwa ti zwazo yo kite nich nan Massachusetts se jan nou li 'ten weeks after hatching'. Sous nou yo pa bay distans pou kenbe ak nich yo; sa poko ajoute.",
+   "labelNote": "Kite li anpè: li refè apre li te prèske pèdi, epi li toujou bezwen espas bò nich la. Florida te desann a mwens pase 200 teritwa nich epi li te gen 1,218 nan 2007 (FWC). Èg k ap fè pitit te disparèt nan Massachusetts nan kòmansman ane 1900s yo, akòz moun ki te touye yo, pèt abita ak polyan tankou DDT; yo te mennen jèn èg tounen apati 1982, nich te rekòmanse an 1989, epi nan 2023 te gen plis pase 80 koup k ap fè nich (MassWildlife). Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Sezon nich",
+     "Soti 1 oktòb rive 15 me. Koup yo kòmanse ranmase materyèl pou nich nan fen septanm oswa kòmansman oktòb.",
+     "Nan tout Florida"
+    ],
+    [
+     "Bati nich",
+     "Soti desanm rive fevriye",
+     "Massachusetts"
+    ],
+    [
+     "Yo ponn ze",
+     "Dabitid soti kòmansman mas rive kòmansman avril, youn a twa ze",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo kite nich la",
+     "Ti vòl kout anviwon dis semèn apre yo kale; yo fin ale anvan fen otòn",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "northern-red-bellied-cooter": {
+   "n": "Tòti vant wouj nò",
+   "intro": "Yon gwo tòti ki chofe kò l nan solèy, se sèlman tòti mòde a ki pi gwo pase l pami tòti dlo dous Massachusetts yo, yo refè l apati mwens pase 300 bèt.",
+   "range": "Nan Massachusetts, sitou nan konte Plymouth ak Bristol, ak pi piti gwoup nan konte Norfolk ak Barnstable. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Ma dlo ak rivyè ki gen plant dlo, kote pou chofe kò l ak abri anba dlo, ak tè sab toupre pou fè nich.",
+   "ident": [
+    "Karapas 10 a 13.5 pous longè, mawon rive nwa ak ba wouj; femèl yo gen anba kò woz."
+   ],
+   "role": [
+    "Depi 1984 MassWildlife leve ti ki fèk kale yo pandan yon ane anvan li lage yo: plis pase 5,000 tòti lage nan plis pase 30 kote.",
+    "Red-eared slider, tòti kay moun lage, fè konpetisyon ak li."
+   ],
+   "move": "Femèl yo kite dlo a pou fè nich nan mwa jen",
+   "share": [
+    "Ralanti sou wout ki toupre letan nan mwa jen, lè femèl yo ap travèse pou fè nich.",
+    "Ale dousman nan bato sou letan ki gen tòti: kout bato touye granmoun yo.",
+    "Pa janm lage yon tòti kay nan yon letan."
+   ],
+   "kind": [
+    "Kenbe tè sab ki gen solèy ouvè toupre letan pou nich, epi rapòte bay MassWildlife lè ou wè yo."
+   ],
+   "labelNote": "Kite li anpè. An danje nan Massachusetts (MassWildlife). Te rete mwens pase 300 an 1980; popilasyon an kounye a omwen dis fwa pi gwo, nan plis pase 43 sistèm letan ak rivyè, apre plizyè deseni y ap leve ti piti pou lage yo. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Fè nich",
+     "Jen",
+     "Massachusetts"
+    ],
+    [
+     "Ti piti yo soti",
+     "Soti fen out rive oktòb",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "short-eared-owl": {
+   "n": "Koukou zòrèy kout (short-eared owl)",
+   "intro": "Yon koukou gwosè yon kònèy nan savann zèb louvri, ki chase ba sou tè a, epi ki pa fè nich nan Massachusetts ankò.",
+   "range": "Nan Massachusetts li te konn fè nich nan konte Barnstable, Dukes ak Nantucket. Yon ti kantite pase ivè nan tout eta a kote ki gen tè louvri. Sous nou an kouvri Massachusetts sèlman.",
+   "hab": "Gwo savann zèb ak tè raje bò lanmè kote moun pa bati.",
+   "ident": [
+    "13 a 17 pous longè, koulè jòn pal, ak yon figi blan, tach fonse otou je jòn yo, ak zèl long e won ki gen bann fonse. Femèl yo pi gwo e pi fonse."
+   ],
+   "role": [
+    "Moufèt ki manje ze ak pitit li se youn nan prensipal menas li."
+   ],
+   "move": "Vizitè ivè; li rive nan fen otòn",
+   "share": [
+    "Rete byen lwen chwèt yo kote yo repoze nan ivè, epi pa janm fè yo vole pou yon foto.",
+    "Evite pwazon pou rat ak sourit: yo anpwazonnen chwèt ki manje wonjè yo."
+   ],
+   "kind": [
+    "Sipòte kenbe gwo preri bò lanmè ouvè epi san konstriksyon."
+   ],
+   "calGap": "Mwa ivè yo se jan Claude li 'late fall through winter'. Mwa nich yo dekri yon popilasyon ki te konn fè nich ki petèt pa egziste ankò nan Massachusetts.",
+   "labelNote": "Kite li anpè. An danje nan Massachusetts (MassWildlife). Pa gen okenn koup k ap fè nich yo konnen ki rete nan eta a; dènye nich yo konnen te sou Tuckernuck Island an 2010. Yon ti kantite toujou vini pou ivè. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Vizitè ivè yo la",
+     "Soti fen otòn rive tout ivè a",
+     "Massachusetts"
+    ],
+    [
+     "Fè lakou",
+     "Kòmanse nan mas",
+     "Massachusetts"
+    ],
+    [
+     "Ze ak ze k ap kale",
+     "Ze nan fen avril; yo kale nan me oswa kòmansman jen",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "bog-turtle": {
+   "intro": "Pi piti tòti New York, anviwon 4.5 pous longè, ak yon tach jòn klere oswa zoranj sou chak bò tèt li.",
+   "range": "Koloni gaye nan New York. Paj DEC a pa nonmen okenn konte, kidonk rejyon ki make isit la se lekti Claude epi yo toujou bezwen yon sous.",
+   "hab": "Preri mouye louvri ki gen solèy ak tè marekaj ki kouvri ak sedge oswa mous sphagnum.",
+   "ident": [
+    "Karapas fonse e bonbe anviwon 4.5 pous longè; yon tach jòn klere oswa zoranj sou chak bò tèt la ak kou a."
+   ],
+   "role": [
+    "Tè mouye louvri li yo disparèt lè pyebwa ak touf bwa pouse ladan yo, lè moun bati sou tè a, e lè plant anvayisè pran plas la."
+   ],
+   "move": "Li rete nan tè mouye li; li pase ivè la",
+   "share": [
+    "Pa janm pran youn nan lanati: ranmase yo pou komès bèt kay se youn nan rezon k ap fè li disparèt.",
+    "Kenbe pestisid lwen preri mouye yo."
+   ],
+   "kind": [
+    "Pwopriyetè tè ka antre nan pwogram ki refè preri mouye ouvè pou tòti marekaj yo (NY DEC)."
+   ],
+   "labelNote": "Kite li anpè. An danje nan New York (NY DEC). Se sèlman anviwon 61% nan plis pase 180 kote yo konnen ki toujou gen tòti, epi pifò gwoup vin pi piti. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Li soti",
+     "Nan mitan avril, depi lè a ak dlo a depase 50°F",
+     "New York"
+    ],
+    [
+     "Yo ponn ze",
+     "Soti kòmansman rive mitan jen, nan touf zèb marekaj ki pa gen lonbraj",
+     "New York"
+    ],
+    [
+     "Ze yo kale",
+     "Anviwon mitan septanm",
+     "New York"
+    ],
+    [
+     "Tounen nan kote ivè yo",
+     "Pi ta nan oktòb, nan plant ki sere toupre rasin pyebwa, ti rivyè oswa sous dlo",
+     "New York"
+    ]
+   ]
+  },
+  "peregrine-falcon": {
+   "n": "Fokon pèleren",
+   "intro": "Yon fokon gwosè yon kònèy ki ka rive anviwon 180 mil alè lè l ap plonje, ki tounen sou falèz ak pon New York apre li te disparèt nan Lès la.",
+   "range": "Nan New York, koup yo fè nich sou pon rivyè Hudson depi Albany rive New York City ak sou falèz Adirondack. Sous nou an kouvri New York sèlman.",
+   "hab": "Peyi louvri, kòt ak mòn; li fè nich nan yon ti twou toutouni sou yon rebò 50 a 200 pye wotè, sou falèz, pon ak gwo bilding wo.",
+   "ident": [
+    "Gri adwaz anlè, pal anba ak ti ba fonse fen, ak yon mak fonse tankou \"moustach\" anba je a. Jèn zwazo yo mawon ak tras."
+   ],
+   "role": [
+    "An 1998, 36 nan 38 koup New York yo te fè pitit e yo te leve 69 jèn.",
+    "Pestisid toujou rive sou fokon pèleren ak bèt yo chase andeyò eta a."
+   ],
+   "move": "Li fè nich sou falèz ak pon",
+   "share": [
+    "Rete lwen rebò wòch ki gen nich epi pa janm monte al sou youn."
+   ],
+   "kind": [
+    "Lage jèn zwazo, plis pase 2,000 atravè Etazini ak Kanada, ak fen itilizasyon DDT te fè li tounen."
+   ],
+   "calGap": "Sous la pa bay mwa. Yo kouve ze yo pandan 29 a 32 jou, epi ti yo vole 35 a 42 jou apre ze yo kale.",
+   "labelNote": "Kite li anpè. An danje nan New York (NY DEC). Anviwon 350 koup te konn fè nich nan lès Etazini, 40 a 50 ladan yo nan New York; tout te disparèt nan 1965, sitou paske pestisid DDT te fè kokiy ze yo vin mens. Jèn zwazo yo lage apati mitan ane 1970s yo te fè nich tounen: 38 koup te nan New York an 1998. Lòt eta poko tcheke."
+  },
+  "spruce-grouse": {
+   "intro": "Yon kouzen ruffed grouse ki pi piti e pi fonse, ki tèlman pa pè moun yo ba li ti non \"fool hen\" (poul sòt).",
+   "range": "Nan New York, li konsantre kote konte Franklin ak St. Lawrence kontre, nan pye mòn Adirondack yo. Nan fen ane 1800 yo li te komen nan konte Herkimer, Hamilton ak Franklin. Sous nou an kouvri New York sèlman.",
+   "hab": "Forè konifè ki jèn oswa ki gen laj mwayen, ak spruce, tamarack ak balsam fir, sitou tè ba mouye ki gen ti plant kalite blueberry anba. Bwa kote li rete yo gen an mwayèn anviwon 44 a 49 an.",
+   "ident": [
+    "15 a 17 pous longè. Mal la nwa sou gòj ak anwo pwatrin, ak yon krèt wouj fonse anlè chak je. Femèl la mawon ak ba nwa."
+   ],
+   "role": [
+    "Li viv sou fèy zegwi ak boujon pye pen, sitou nan ivè, ak ti fwi, grenn, djondjon, fèy ak ensèk.",
+    "Pi gwo menas yo se forè li ki ap vyeyi e ki ap kase an moso; yon klima ki pi cho ka chanje kay li nan tè ba."
+   ],
+   "move": "Li rete nan forè pye pen li tout ane a",
+   "share": [
+    "Li kite moun mache rive kèk pye bò kote li. Pwofite gade li epi fè bak; pa manyen li ni kouri dèyè li."
+   ],
+   "look": [
+    "Ruffed grouse: pi gwo epi pi pal. Nan zòn spruce grouse, asire ou se ki zwazo anvan ou tire: femèl moun tire pa erè se yon vrè pèt pou gwoup ki piti konsa (NY DEC)."
+   ],
+   "kind": [
+    "Femèl la fè nich atè anba branch ki ba oswa bò kote yon pyebwa ki tonbe.",
+    "Plan pou refè li New York la mande pou chasè ak piblik la aprann estati li ak jan pou distenge li ak ruffed grouse (NY DEC)."
+   ],
+   "calGap": "Sous la pa bay mwa. Femèl la ponn 4 a 7 ze epi li kouve yo pandan 17 a 24 jou.",
+   "labelNote": "Kite li anpè. An danje nan New York (NY DEC). Yon estimasyon SUNY-ESF mete zwazo k ap fè pitit nan eta a ant 175 ak 315, nan gwoup ki gaye epi ki kase an moso. Nan mwa out 2025, DEC te mennen 50 granmoun soti Ontario. Lòt eta poko tcheke."
+  },
+  "eastern-massasauga": {
+   "intro": "Pi piti nan twa koulèv ki gen venen nan New York: yon ti koulèv sonèt gwo kò nan tè mouye marekaj, ki rete kounye a nan de kote sèlman yo konnen nan eta a.",
+   "range": "Mitan New York. Paj DEC a pa nonmen okenn konte ni kote, kidonk rejyon ki make isit la se lekti Claude epi li toujou bezwen yon sous. Sous nou an kouvri New York sèlman.",
+   "hab": "Tè mouye marekaj ki gen forè. Nan ete li souvan soti al nan bwa ak jaden ki pi sèk sou tè wo; li pase ivè nan tè ba mouye, souvan anba pil mous sphagnum, kote li fè pitit li tou.",
+   "ident": [
+    "18 a 40 pous longè, 27.5 an mwayèn, ak yon kò gwo ak yon tèt laj. Yon ranje gwo mak nwa oswa mawon fonse fòm sabliye desann sou yon do gri oswa gri mawon; kèk tout nwa. Nèf gwo ekay sou tèt la, ak yon sonèt nan pwent ke a."
+   ],
+   "role": [
+    "Li manje sitou ti rat, ak lòt koulèv, shrew e detanzantan krapo oswa zwazo nan nich.",
+    "De kote li yo nan New York pa an danje konstriksyon, men pyebwa ak touf bwa k ap fèmen sou yo fè yo mwens bon avèk tan."
+   ],
+   "move": "Li deplase ant tè mouye nan ivè ak tè pi sèk nan ete",
+   "share": [
+    "Li gen venen. Paj DEC sou massasauga a pa bay konsèy pou mòde; men konsèy DEC bay pou koulèv sonèt New York yo, nan paj li sou koulèv sonèt bwa a: rete omwen 6 pye lwen epi kite koulèv la ale, epi apre nenpòt mòde chache swen medikal touswit oswa rele 911.",
+    "Pa janm touye youn paske ou pè. Moun ki fè sa se youn nan rezon ki fè li prèske disparèt."
+   ],
+   "kind": [
+    "Pa janm ranmase youn. Ranmase yo te ede fè kantite li bese."
+   ],
+   "labelNote": "Kite li anpè. An danje nan New York (NY DEC), kote se sèlman de popilasyon yo konnen ki rete, tou de nan tè mouye ki gen labou ak pyebwa. Pèt tè mouye li yo akòz konstriksyon ak agrikilti, lachas, moun ki ranmase li ak moun ki touye li paske yo pè, tout te fè kantite li bese. Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Kwazman",
+     "Sitou me ak jen; li ka fèt soti fen avril rive septanm",
+     "New York"
+    ],
+    [
+     "Ti piti yo fèt",
+     "Soti mitan out rive septanm: yo fèt vivan, 3 a 19 nan yon pòte, dabitid 7 a 10, chak 2 a 3 ane",
+     "New York"
+    ],
+    [
+     "Dòmi ivè",
+     "Soti fen oktòb rive fen avril, nan tè ba ki mouye; li pa rasanble nan twou yo pataje",
+     "New York"
+    ]
+   ]
+  },
+  "new-england-cottontail": {
+   "n": "Lapen New England",
+   "intro": "Lapen ke koton New England lan menm, yon lapen raje epè ki difisil anpil pou distenge ak lapen ke koton lès la, ki pi gwo.",
+   "range": "Sidès New Hampshire. Sous nou an kouvri New Hampshire sèlman; rejyon ki make isit la se jan Claude li \"sidès\".",
+   "hab": "Jèn raje k ap repouse, tè ti pyebwa ak tè mouye ki gen ti pyebwa.",
+   "ident": [
+    "15 a 17 pous longè, ak yon pwal mawon e gri ki rete menm jan tout ane a. Yon tach nwa ant zòrèy yo ak yon liy nwa sou bò devan chak zòrèy ka ede, men yo pa toujou la."
+   ],
+   "role": [
+    "Nan ete li manje zèb ak lòt plant mou; nan ivè, ekòs, ti branch ak boujon touf bwa ak jèn pyebwa."
+   ],
+   "move": "Li rete tout ane a",
+   "look": [
+    "Lapen ke koton lès: pi gwo, san mak sa yo sou tèt ak zòrèy. Yo de a sanble tèlman ke tès ADN se dabitid pi bon fason pou distenge yo (New Hampshire Fish and Game). Si ou pa ka sèten, konsidere yon lapen ke koton nan sidès New Hampshire kòm sa a epi kite li anpè."
+   ],
+   "kind": [
+    "Pa kenbe youn, pa gade youn lakay, pa kouri dèyè youn, pa fè youn mal. Sous nou an pa dekri menas li yo ni sa pwopriyetè tè ka fè; sa poko ajoute."
+   ],
+   "labelNote": "Kite li anpè. An danje nan New Hampshire (New Hampshire Fish and Game). Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Repwodiksyon",
+     "Pandan tout prentan ak ete, pafwa jis nan otòn: 3 a 8 ti piti nan yon pòte, 2 a 3 pòte chak ane",
+     "New Hampshire"
+    ]
+   ]
+  },
+  "common-nighthawk": {
+   "intro": "Yon zwazo gwosè yon toutrèl nan syèl aswè a, ki kenbe ensèk pandan l ap vole epi ki ponn ze l sou tè toutouni oswa gravye, san fè nich ditou.",
+   "range": "Nan tout New Hampshire. Sous nou an kouvri New Hampshire sèlman.",
+   "hab": "Tè sab ki gen pen, espas louvri nan forè chenn ak pen, tèt mòn wòch ak vil. Ze yo rete deyò sou tè toutouni, gravye melanje, ti wòch won oswa ekòs kraze.",
+   "ident": [
+    "Anviwon 9 pous longè ak zèl ki louvri sou 21 a 22 pous, tachte mawon, nwa ak gri. Chache gwo tach blan anba pati deyò chak zèl ak zèl long, pwenti e pliye lè l ap vole."
+   ],
+   "role": [
+    "Li manje ensèk k ap vole, sitou vonvon, foumi ak papiyon lannuit.",
+    "Si premye nich la pa mache, koup la anjeneral eseye ankò si sezon an pa twò ta."
+   ],
+   "move": "Vizitè ete; sous nou an pa di ki kote li pase ivè",
+   "kind": [
+    "Ze ak ti zwazo yo chita aklè sou gravye ak tè toutouni. Si ou jwenn yo, fè bak epi kenbe moun ak bèt kay lwen plas la.",
+    "Sous nou an pa bay menas li yo; li nonmen fèy enfòmasyon Wildlife Action Plan New Hampshire la ak Project Nighthawk NH Audubon pou plis enfòmasyon."
+   ],
+   "labelNote": "Kite li anpè. An danje nan New Hampshire (New Hampshire Fish and Game). Lòt eta poko tcheke.",
+   "calx": [
+    [
+     "Nan New Hampshire",
+     "Dabitid li tounen nan fen me; nich la dire soti fen me rive kòmansman out",
+     "New Hampshire"
+    ],
+    [
+     "Ze",
+     "Dabitid de, yo ponn ant fen me ak mitan jiyè epi yo kouve pandan anviwon 16 a 20 jou",
+     "New Hampshire"
+    ],
+    [
+     "Ti piti",
+     "Yo kite plas nich la touswit apre yo kale, yo vole premye fwa nan 18 a 23 jou epi yo vole byen nan 25 a 30 jou",
+     "New Hampshire"
+    ]
+   ]
+  }
+ }
+}

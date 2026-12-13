@@ -1,0 +1,2408 @@
+{
+ "ranges": [
+  {
+   "id": "great-smoky-mountains",
+   "n": "Great Smoky Mountains",
+   "region": "Appalachian Mountains",
+   "care": "National Park Service (Great Smoky Mountains National Park)",
+   "facts": [
+    [
+     "Highest point",
+     "Kuwohi (formerly Clingmans Dome), 6,643 ft. Kuwohi is its Cherokee name.",
+     "NPS"
+    ],
+    [
+     "Elevation range",
+     "About 875 ft at the mouth of Abrams Creek to 6,643 ft; sixteen peaks rise above 6,000 ft",
+     "NPS"
+    ],
+    [
+     "The crest",
+     "An unbroken chain of peaks above 5,000 ft for more than 36 miles",
+     "NPS"
+    ],
+    [
+     "Life by elevation",
+     "Forests change with height, ending in spruce-fir forest on the highest peaks. Called the Salamander Capital of the World for its 30 or so salamander species",
+     "NPS · NPCA"
+    ],
+    [
+     "Water from the high ground",
+     "Kuwohi drains entirely to the Tennessee River",
+     "USGS / Wikipedia"
+    ]
+   ],
+   "safe": [
+    "Weather on the high peaks can turn cold, wet and windy fast, even in summer. Carry layers and rain gear.",
+    "Black bears live throughout the park. Keep your distance and never feed them (see the Land Animal Atlas).",
+    "Check the park's alerts and road closures before you go."
+   ],
+   "links": [
+    [
+     "Great Smoky Mountains: alerts and conditions",
+     "https://www.nps.gov/grsm/planyourvisit/conditions.htm"
+    ]
+   ],
+   "src": [
+    [
+     "NPS: Mountains of the Smokies",
+     "https://www.nps.gov/grsm/learn/nature/mountains.htm"
+    ],
+    [
+     "NPS: Park statistics",
+     "https://home.nps.gov/grsm/learn/management/statistics.htm"
+    ],
+    [
+     "NPS: Clingmans Dome / Kuwohi",
+     "https://www.nps.gov/grsm/planyourvisit/clingmansdome.htm"
+    ],
+    [
+     "NPCA: Explore the Smokies (2023)",
+     "https://www.npca.org/articles/3561-explore-the-smokies"
+    ],
+    [
+     "Wikipedia: Clingmans Dome",
+     "https://Www.Wikipedia.org/wiki/Clingmans_Dome"
+    ]
+   ]
+  },
+  {
+   "id": "cumberland-plateau",
+   "n": "Cumberland Plateau",
+   "region": "Appalachian Mountains",
+   "care": "Mixed: state parks and natural areas, national forests, private land",
+   "facts": [
+    [
+     "Where",
+     "The southern end of the Appalachian Plateau, from eastern Kentucky through Tennessee into northern Alabama and northwest Georgia",
+     "PeakVisor"
+    ],
+    [
+     "Height",
+     "The South Cumberland Plateau averages about 1,800 ft",
+     "Tennessee Wildlife Resources Agency"
+    ],
+    [
+     "Hollow ground",
+     "Tennessee's caves are densest along the plateau's western edge, where limestone is exposed in the escarpment",
+     "PLOS ONE 2013 · USGS 2024"
+    ],
+    [
+     "Life underground",
+     "The southern plateau is a hotspot for animals that live only in caves",
+     "USGS 2024"
+    ]
+   ],
+   "safe": [
+    "Escarpment trails run along high cliffs and waterfalls. Stay on the trail and keep children close.",
+    "Sinkholes and cave entrances can open in the woods. Keep back from the edges."
+   ],
+   "links": [],
+   "src": [
+    [
+     "PeakVisor: Cumberland Plateau",
+     "https://peakvisor.com/range/cumberland-plateau.html"
+    ],
+    [
+     "TWRA: South Cumberland Plateau conservation area",
+     "https://tn.gov/content/dam/tn/twra/documents/swap/coa/SouthCumberlandPlateauCOA2015TNSWAP.pdf"
+    ],
+    [
+     "Niemiller & Zigler 2013: Tennessee cave biodiversity (PLOS ONE)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3661478"
+    ],
+    [
+     "USGS SIR 2024-5089: southern Cumberland Plateau karst",
+     "https://pubs.usgs.gov/publication/sir20245089/full"
+    ]
+   ]
+  },
+  {
+   "id": "mount-mitchell",
+   "n": "Mount Mitchell",
+   "region": "Appalachian Mountains",
+   "care": "NC State Parks (Mount Mitchell State Park)",
+   "facts": [
+    [
+     "Height",
+     "6,684 ft, the highest point east of the Mississippi River",
+     "NC State Parks"
+    ],
+    [
+     "Summit forest",
+     "Fraser fir forest",
+     "NC State Parks"
+    ],
+    [
+     "A first",
+     "The park was the beginning of North Carolina's state parks system",
+     "NC State Parks"
+    ],
+    [
+     "Getting there",
+     "By the Blue Ridge Parkway, which closes sections when icy",
+     "NC State Parks"
+    ],
+    [
+     "Not yet added",
+     "The name of its range and the year the park began are not given by our source",
+     "—"
+    ]
+   ],
+   "safe": [
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear.",
+    "The park closes often and for long spells in winter, and ahead of severe weather. Check its page before you drive up.",
+    "The summit is often several degrees colder than the town of Burnsville below."
+   ],
+   "links": [
+    [
+     "Mount Mitchell State Park: current conditions",
+     "https://www.ncparks.gov/state-parks/mount-mitchell-state-park"
+    ]
+   ],
+   "src": [
+    [
+     "NC State Parks: Mount Mitchell State Park",
+     "https://www.ncparks.gov/state-parks/mount-mitchell-state-park"
+    ]
+   ]
+  },
+  {
+   "id": "cheaha-mountain",
+   "n": "Cheaha Mountain",
+   "region": "Appalachian Mountains (foothills)",
+   "care": "Cheaha State Park, within Talladega National Forest",
+   "facts": [
+    [
+     "Height",
+     "2,407 ft above sea level, the highest point in Alabama",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "Where",
+     "Clay and Cleburne Counties, in the foothills of the Appalachian Mountains, surrounded by Talladega National Forest",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "Rock",
+     "Quartzite forms the cliff at Pulpit Rock",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "The park",
+     "Opened to the public in 1933",
+     "Encyclopedia of Alabama"
+    ]
+   ],
+   "safe": [
+    "Pulpit Rock is a cliff. Stay back from the edge and keep children close.",
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear."
+   ],
+   "links": [],
+   "src": [
+    [
+     "Encyclopedia of Alabama: Cheaha State Park",
+     "https://encyclopediaofalabama.org/article/cheaha-state-park/"
+    ]
+   ],
+   "anc": [
+    [
+     "The mountain's name comes from the Creek name 'chaha', meaning 'high place'.",
+     "Encyclopedia of Alabama"
+    ]
+   ]
+  },
+  {
+   "id": "stone-mountain",
+   "n": "Stone Mountain",
+   "region": "Piedmont",
+   "care": "Not stated by our source",
+   "facts": [
+    [
+     "What it is",
+     "A granite dome 650 ft tall, considered the largest exposed mass of granite on Earth",
+     "New Georgia Encyclopedia"
+    ],
+    [
+     "Where",
+     "DeKalb County, Georgia, about ten miles northeast of downtown Atlanta",
+     "New Georgia Encyclopedia"
+    ],
+    [
+     "A flower of its own",
+     "The Stone Mountain yellow daisy grows in the thin soils on its granite. It occurs naturally only within about 60 miles of the mountain and was first identified in 1846",
+     "New Georgia Encyclopedia"
+    ],
+    [
+     "Not yet added",
+     "The rock's age and how the dome formed are not covered by our source",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Bare granite is slick when wet. Stay off the steep slopes in rain.",
+    "The thin soil pockets on the rock hold rare plants. Walk on bare rock, not on the plants."
+   ],
+   "links": [],
+   "src": [
+    [
+     "New Georgia Encyclopedia: Stone Mountain",
+     "https://www.georgiaencyclopedia.org/articles/geography-environment/stone-mountain/"
+    ]
+   ]
+  },
+  {
+   "id": "brasstown-bald",
+   "n": "Brasstown Bald",
+   "region": "Appalachian Mountains (Blue Ridge)",
+   "care": "U.S. Forest Service (Chattahoochee-Oconee National Forests)",
+   "facts": [
+    [
+     "Height",
+     "4,784 feet above sea level, the highest point in Georgia",
+     "USDA Forest Service"
+    ],
+    [
+     "The view",
+     "On clear days the summit looks out over four states: Georgia, Tennessee, North Carolina and South Carolina",
+     "USDA Forest Service"
+    ],
+    [
+     "Where",
+     "In the Blue Ridge Mountains on the line between Towns and Union counties, south of Hiawassee",
+     "Wikipedia"
+    ]
+   ],
+   "anc": [
+    [
+     "The Cherokee name for the mountain is Enotah.",
+     "Wikipedia"
+    ],
+    [
+     "The name Brasstown comes from the Cherokee word Itse'yi, 'new green place'.",
+     "Georgia historical marker at the summit, as transcribed on Waymarking"
+    ]
+   ],
+   "safe": [
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear."
+   ],
+   "links": [
+    [
+     "Brasstown Bald Visitor Information Center",
+     "https://fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+    ]
+   ],
+   "src": [
+    [
+     "USDA Forest Service: Brasstown Bald Visitor Information Center",
+     "https://fs.usda.gov/r08/chattahoochee-oconee/recreation/brasstown-bald-visitor-information-center"
+    ],
+    [
+     "USDA Forest Service (archived): Brasstown Bald overview",
+     "https://webarchive.library.unt.edu/eot2008/20090115042657/http://www.fs.fed.us/conf/rec/btb_overview.shtml"
+    ],
+    [
+     "Wikipedia: Brasstown Bald",
+     "https://en.wikipedia.org/wiki/Brasstown_Bald"
+    ],
+    [
+     "Georgia historical marker text (Waymarking)",
+     "https://www.waymarking.com/waymarks/WM762V_HIGHEST_Brasstown_Bald_The_Highest_Point_in_Georgia"
+    ]
+   ]
+  },
+  {
+   "id": "mount-washington",
+   "n": "Mount Washington",
+   "area": "ne",
+   "region": "North Woods (ME, NH, VT, Adirondacks)",
+   "care": "Mount Washington State Park on the summit; White Mountain National Forest around it",
+   "facts": [
+    [
+     "Height",
+     "6,288 ft (1,917 m), the highest peak in the Northeast, in New Hampshire's Presidential Range",
+     "Wikipedia"
+    ],
+    [
+     "Wind",
+     "On April 12, 1934 the summit recorded a wind of 231 mph, the world record until 1996. Hurricane-force gusts blow on about 110 days a year",
+     "Wikipedia"
+    ],
+    [
+     "Getting up",
+     "On foot, by the Cog Railway or by the Mount Washington Auto Road",
+     "Wikipedia"
+    ]
+   ],
+   "safe": [
+    "The weather here is erratic and has killed many people: more than 161 had died in this range by 2019. Check the summit forecast, carry winter layers even in summer, and turn back early.",
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear, and turn back if the weather turns."
+   ],
+   "links": [],
+   "src": [
+    [
+     "Wikipedia: Mount Washington",
+     "https://en.wikipedia.org/wiki/Mount_Washington"
+    ]
+   ],
+   "anc": [
+    [
+     "The Abenaki name for the mountain is Agiochook. Its meaning touches on the sacred, so it is named here and not explained.",
+     "Wikipedia"
+    ]
+   ]
+  },
+  {
+   "id": "katahdin",
+   "n": "Katahdin",
+   "area": "ne",
+   "region": "North Woods (ME, NH, VT, Adirondacks)",
+   "care": "Baxter State Park",
+   "facts": [
+    [
+     "Height",
+     "5,269 ft (1,606 m), the highest mountain in Maine",
+     "Wikipedia"
+    ],
+    [
+     "The rock",
+     "A steep mass of granite, laid bare by weathering",
+     "Wikipedia"
+    ],
+    [
+     "The trail's end",
+     "Its summit is the northern end of the Appalachian Trail",
+     "Wikipedia"
+    ],
+    [
+     "Knife Edge",
+     "The best-known route follows a narrow ridge carved by glaciers between Pamola Peak and Baxter Peak",
+     "Wikipedia"
+    ],
+    [
+     "Alpine life",
+     "Fragile alpine tundra covers the summit. The Katahdin Arctic butterfly lives only here and is endangered",
+     "Wikipedia"
+    ]
+   ],
+   "safe": [
+    "Knife Edge is a narrow ridge. Do not start across it in bad weather.",
+    "Stay on the trail above treeline: the alpine tundra is fragile.",
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear, and turn back if the weather turns."
+   ],
+   "links": [],
+   "src": [
+    [
+     "Wikipedia: Mount Katahdin",
+     "https://en.wikipedia.org/wiki/Mount_Katahdin"
+    ]
+   ],
+   "anc": [
+    [
+     "The Penobscot named the mountain. Katahdin means 'Great Mountain'.",
+     "Wikipedia"
+    ]
+   ]
+  },
+  {
+   "id": "mount-marcy",
+   "n": "Mount Marcy",
+   "area": "ne",
+   "region": "North Woods (ME, NH, VT, Adirondacks)",
+   "care": "High Peaks Wilderness Area, Adirondack Park",
+   "facts": [
+    [
+     "Height",
+     "5,343 ft (1,629 m), the highest point in New York and in the Adirondack Mountains",
+     "Wikipedia"
+    ],
+    [
+     "Water",
+     "Lake Tear of the Clouds, on its slope, is often named as the highest source of the Hudson River",
+     "Wikipedia"
+    ],
+    [
+     "Above the trees",
+     "Alpine plants grow among the rocks above treeline, and Summit Stewards help hikers keep to the marked trail",
+     "Wikipedia"
+    ],
+    [
+     "Cold",
+     "The summit's cold and wind stunt the trees. The record low is −36 °F",
+     "Wikipedia"
+    ]
+   ],
+   "safe": [
+    "Stay on the marked trail and bare rock above treeline; the alpine plants are easily crushed.",
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear, and turn back if the weather turns."
+   ],
+   "links": [],
+   "src": [
+    [
+     "Wikipedia: Mount Marcy",
+     "https://en.wikipedia.org/wiki/Mount_Marcy"
+    ]
+   ]
+  },
+  {
+   "id": "mount-mansfield",
+   "n": "Mount Mansfield",
+   "area": "ne",
+   "region": "North Woods (ME, NH, VT, Adirondacks)",
+   "care": "Mount Mansfield State Forest",
+   "facts": [
+    [
+     "Height",
+     "About 4,393 ft (1,339 m), the highest point in Vermont and in the Green Mountains",
+     "Wikipedia"
+    ],
+    [
+     "Where",
+     "Northwest Vermont, in Chittenden and Lamoille counties",
+     "Wikipedia"
+    ],
+    [
+     "Ice Age tundra",
+     "One of three places in Vermont where true alpine tundra survives from the Ice Ages; about 200 acres remain on the summit",
+     "Wikipedia"
+    ],
+    [
+     "The trail",
+     "The Long Trail follows the main ridge. A 4.5-mile toll road also climbs to 'The Nose'",
+     "Wikipedia"
+    ]
+   ],
+   "safe": [
+    "Walk only on the trail and bare rock on the ridge. The tundra here is rare.",
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear, and turn back if the weather turns."
+   ],
+   "links": [],
+   "src": [
+    [
+     "Wikipedia: Mount Mansfield",
+     "https://en.wikipedia.org/wiki/Mount_Mansfield"
+    ]
+   ]
+  },
+  {
+   "id": "slide-mountain",
+   "n": "Slide Mountain (Catskills)",
+   "area": "ne",
+   "region": "Hudson Valley & Catskills",
+   "care": "Slide Mountain Wilderness Area",
+   "facts": [
+    [
+     "Height",
+     "About 4,180 ft (1,270 m) on maps, the highest peak in the Catskills; its exact height has never been officially measured",
+     "Wikipedia"
+    ],
+    [
+     "Where",
+     "Shandaken, Ulster County, New York, in the largest wilderness area in the Catskills (47,500 acres)",
+     "Wikipedia"
+    ],
+    [
+     "Summit forest",
+     "Balsam fir dominates the high forest",
+     "Wikipedia"
+    ],
+    [
+     "A bird first found here",
+     "Bicknell's thrush was first identified on its summit",
+     "Wikipedia"
+    ],
+    [
+     "Water",
+     "Both upper branches of the Neversink River begin on its slopes",
+     "Wikipedia"
+    ]
+   ],
+   "safe": [
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear, and turn back if the weather turns."
+   ],
+   "links": [],
+   "src": [
+    [
+     "Wikipedia: Slide Mountain (Ulster County, New York)",
+     "https://en.wikipedia.org/wiki/Slide_Mountain_(Ulster_County,_New_York)"
+    ]
+   ]
+  },
+  {
+   "id": "cadillac-mountain",
+   "n": "Cadillac Mountain",
+   "area": "ne",
+   "region": "New England Coast & Islands",
+   "care": "National Park Service (Acadia National Park)",
+   "facts": [
+    [
+     "Height",
+     "1,530 ft (466 m), described by the park as the highest point on the U.S. eastern seaboard",
+     "NPS"
+    ],
+    [
+     "First light",
+     "From October 7 to March 6 it is the first place in the country to see the sun rise",
+     "NPS"
+    ],
+    [
+     "Driving up",
+     "A vehicle reservation is needed from mid-May to mid-October, booked ahead through Recreation.gov",
+     "NPS"
+    ],
+    [
+     "Summit plants",
+     "Roped-off areas on top are being restored",
+     "NPS"
+    ]
+   ],
+   "safe": [
+    "The bare granite is slippery when wet.",
+    "Wind, rain, fog and cold can come on quickly, even in summer.",
+    "Stay on the marked paths and out of the roped areas so the summit plants can grow back."
+   ],
+   "links": [
+    [
+     "Acadia: Cadillac Mountain visiting details",
+     "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm"
+    ]
+   ],
+   "src": [
+    [
+     "NPS: Cadillac Mountain, Acadia National Park",
+     "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm"
+    ]
+   ]
+  },
+  {
+   "id": "grand-canyon",
+   "n": "Grand Canyon",
+   "area": "sw",
+   "region": "Colorado Plateau & canyon country",
+   "care": "National Park Service (Grand Canyon National Park)",
+   "facts": [
+    [
+     "Size",
+     "277 miles long, up to 18 miles wide and, on average, 4,000 feet deep; 6,000 feet at its deepest",
+     "NPS"
+    ],
+    [
+     "The river",
+     "Cut by the Colorado River",
+     "NPS"
+    ],
+    [
+     "Life by elevation",
+     "Five life zones from rim to river, from Lower Sonoran desert to Hudsonian forest",
+     "NPS"
+    ],
+    [
+     "How much lives here",
+     "More than 1,500 kinds of plants, 355 birds, 89 mammals, 47 reptiles, 9 amphibians and 17 fish",
+     "NPS"
+    ],
+    [
+     "Living soil",
+     "The dark, crusty soil is alive and fragile: the park says one footprint can set it back for decades",
+     "NPS"
+    ],
+    [
+     "Age of the rocks",
+     "The oldest, in the inner gorge, are close to 2 billion years old",
+     "NPS"
+    ],
+    [
+     "Age of the canyon",
+     "The Colorado River began cutting it 5 to 6 million years ago",
+     "NPS"
+    ],
+    [
+     "The river's fall",
+     "The river drops about 2,000 feet on its 277 miles through the canyon",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Rim elevations are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Do not try to hike from the rim to the river and back in one day, above all from May to September. The round trip is about 28 miles and drops almost 6,000 feet.",
+    "In summer, hike before 10 a.m. and after 4 p.m., and rest in the shade during the heat of the day. Heat sickens or kills unprepared hikers every year, and rescue can be slow in extreme heat.",
+    "Stay on the trail. The living soil crust beside it takes decades to recover from a single step.",
+    "Carry more water than you think you need.",
+    "Stay well back from the rim."
+   ],
+   "links": [
+    [
+     "Grand Canyon: current conditions",
+     "https://www.nps.gov/grca/planyourvisit/conditions.htm"
+    ]
+   ],
+   "src": [
+    [
+     "NPS: Grand Canyon, Nature",
+     "https://www.nps.gov/grca/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Grand Canyon, Geology",
+     "https://www.nps.gov/grca/learn/nature/grca-geology.htm"
+    ],
+    [
+     "NPS: Grand Canyon, Day Hiking",
+     "https://www.nps.gov/grca/planyourvisit/day-hiking.htm"
+    ],
+    [
+     "NPS: Grand Canyon urges visitors to hike safely (2025)",
+     "https://www.nps.gov/grca/learn/news/grand-canyon-urges-visitors-to-hike-safely.htm"
+    ],
+    [
+     "NPS: Hike Smart",
+     "https://home.nps.gov/grca/planyourvisit/hike-smart.htm"
+    ],
+    [
+     "NPS: Hiker fatality along Bright Angel Trail (2023)",
+     "https://www.nps.gov/grca/learn/news/hiker-fatality-along-bright-angel-trail-may-2023.htm"
+    ]
+   ]
+  },
+  {
+   "id": "guadalupe-mountains",
+   "n": "Guadalupe Mountains",
+   "area": "sw",
+   "region": "Chihuahuan Desert",
+   "care": "National Park Service (Guadalupe Mountains National Park)",
+   "facts": [
+    [
+     "An ancient reef",
+     "The mountains are a fossil reef about 265 million years old, built by sponges, algae and other sea life along 400 miles of an ancient shore",
+     "NPS"
+    ],
+    [
+     "From desert to forest",
+     "Chihuahuan Desert below, oak and maple woods along the streams, and ponderosa pine and Douglas fir on the mountaintops",
+     "NPS"
+    ],
+    [
+     "How much lives here",
+     "More than 1,000 kinds of plants, 60 mammals, 289 birds and 55 reptiles",
+     "NPS"
+    ],
+    [
+     "Wind",
+     "Powerful winds shape this landscape",
+     "NPS"
+    ],
+    [
+     "Highest point in Texas",
+     "Guadalupe Peak, 8,751 feet above sea level",
+     "NPS"
+    ],
+    [
+     "The reef",
+     "Part of the Capitan Reef, a mostly buried, 400-mile, U-shaped fossil reef under west Texas and southeastern New Mexico; about 12 miles of it are exposed in the park",
+     "NPS"
+    ]
+   ],
+   "safe": [
+    "Winds here are powerful. Check the forecast before heading for the high trails.",
+    "Carry more water than you think you need, and do not hike in the heat of the day in summer.",
+    "The Guadalupe Peak Trail climbs 3,000 feet and is strenuous; the summit can be crowded on weekends."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Guadalupe Mountains, Nature",
+     "https://www.nps.gov/gumo/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Guadalupe Mountains, Park overview",
+     "https://www.nps.gov/gumo/whatssospecial.htm"
+    ],
+    [
+     "NPS: Guadalupe Peak",
+     "https://www.nps.gov/places/gumo_guadalupe_peak.htm"
+    ]
+   ]
+  },
+  {
+   "id": "great-basin-ranges",
+   "n": "Great Basin National Park (Snake Range)",
+   "area": "sw",
+   "region": "Great Basin",
+   "care": "National Park Service (Great Basin National Park)",
+   "facts": [
+    [
+     "Height",
+     "The park and the country around it run from 5,000 to 13,000 feet",
+     "NPS"
+    ],
+    [
+     "Old trees",
+     "Ancient bristlecone pines grow here",
+     "NPS"
+    ],
+    [
+     "Ice",
+     "The park holds a lone glacier",
+     "NPS"
+    ],
+    [
+     "Animals",
+     "73 mammals, 238 birds, 18 reptiles and 8 fish in the park and the valleys beside it, among them mountain lions and Clark's nutcrackers",
+     "NPS"
+    ],
+    [
+     "Wheeler Peak",
+     "13,063 feet, the second-highest peak in Nevada; the summit trail starts near 10,000 feet",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "The age of the bristlecones is not described by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Above 10,000 feet the air is thin. Climb slowly, drink water, and go down if you feel sick or dizzy."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Great Basin, Nature",
+     "https://www.nps.gov/grba/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Wheeler Peak Overlook",
+     "https://www.nps.gov/places/wheeler-peak-overlook.htm"
+    ],
+    [
+     "NPS: Summit Trailhead",
+     "https://www.nps.gov/places/summit-trailhead.htm"
+    ]
+   ]
+  },
+  {
+   "id": "southern-sierra-nevada",
+   "n": "Southern Sierra Nevada (Sequoia & Kings Canyon)",
+   "area": "sw",
+   "region": "Sierra Nevada",
+   "care": "National Park Service (Sequoia & Kings Canyon National Parks)",
+   "facts": [
+    [
+     "Height",
+     "The parks span more than 13,000 feet, from the Sierra foothills to the high peaks",
+     "NPS"
+    ],
+    [
+     "Giant sequoias",
+     "Home of the giant sequoias, whose groves depend on fire",
+     "NPS"
+    ],
+    [
+     "Caves",
+     "More than 200 caves, with rare minerals, Ice Age fossils and animals found nowhere else",
+     "NPS"
+    ],
+    [
+     "Animals",
+     "Nearly 300 kinds of native animals, among them black bears and alpine chipmunks",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Mount Whitney's height and the depth of the canyons are not given by our source",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Black bears live here. Store all food as the park directs, and never feed a bear.",
+    "High country weather turns fast. Carry layers and rain gear."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Sequoia & Kings Canyon, Nature",
+     "https://www.nps.gov/seki/learn/nature/index.htm"
+    ]
+   ]
+  },
+  {
+   "id": "rocky-mountain-front-range",
+   "n": "Rocky Mountain National Park (Front Range)",
+   "area": "sw",
+   "region": "Southern Rockies",
+   "care": "National Park Service (Rocky Mountain National Park)",
+   "facts": [
+    [
+     "Height",
+     "Life here reaches up to 14,000 feet above sea level",
+     "NPS"
+    ],
+    [
+     "Life by elevation",
+     "Wet meadows and streamsides low down, evergreen forest and mountain lakes higher, and alpine tundra on top",
+     "NPS"
+    ],
+    [
+     "Animals",
+     "Elk, and dense wildlife in the lower valleys",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Longs Peak's height, the Continental Divide and how much of the park is tundra are not given by our source",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Lightning hurts and sometimes kills people here every year. Start early, check the forecast, and if you see lightning or hear thunder, get off peaks, ridges and open meadows and away from lone trees.",
+    "Altitude sickness affects many visitors. Know the signs (headache, nausea, dizziness); the only cure is to go down to a lower elevation.",
+    "Stay on the trail: stepping off it kills plants, some of them decades or centuries old. Keep well back from elk."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Rocky Mountain, Nature",
+     "https://www.nps.gov/romo/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Lightning Safety in the High Country (Rocky Mountain)",
+     "https://www.nps.gov/romo/lightening_safety.htm"
+    ],
+    [
+     "NPS: Climbing safety (Rocky Mountain)",
+     "https://www.nps.gov/romo/planyourvisit/climbing-safety.htm"
+    ],
+    [
+     "NPS: Rocky Mountain park newspaper, summer 2026 (NPS History archive)",
+     "https://npshistory.com/publications/romo/newspaper/summer-2026.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "mount-rainier",
+   "n": "Mount Rainier",
+   "area": "nw",
+   "region": "Cascades",
+   "care": "National Park Service (Mount Rainier National Park)",
+   "facts": [
+    [
+     "Height",
+     "14,410 feet, the tallest volcano in the Cascades and the most glaciated peak in the lower 48 states",
+     "NPS"
+    ],
+    [
+     "A volcano",
+     "Mount Rainier is a volcano, watched together with the U.S. Geological Survey",
+     "NPS"
+    ],
+    [
+     "Ice",
+     "Massive glaciers come down from its summit",
+     "NPS"
+    ],
+    [
+     "Life by elevation",
+     "Climate and height change so much on its slopes that it holds many habitats, with wildflower meadows in the subalpine zone",
+     "NPS"
+    ],
+    [
+     "Pressures",
+     "The park says people's use has the greatest effect on its land; fire, newcomer species and a changing climate that could affect its glaciers and water are also named",
+     "NPS"
+    ],
+    [
+     "Glaciers",
+     "28 major glaciers, plus many unnamed patches of snow and ice",
+     "NPS"
+    ],
+    [
+     "Largest glacier",
+     "Emmons Glacier, 4.3 square miles",
+     "NPS"
+    ],
+    [
+     "Ice and snow",
+     "About 30 square miles in all",
+     "NPS"
+    ],
+    [
+     "Floods from the ice",
+     "Glaciers here can let go sudden bursts of water, and these, heavy rain or a stream changing course can send debris flows down the valleys",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "The rivers that begin here are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Mountain weather turns fast. Carry layers and rain gear, and turn back if it closes in.",
+    "Stay on the paths in the flower meadows."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Mount Rainier, Nature",
+     "https://www.nps.gov/mora/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Mount Rainier, Glaciers",
+     "https://www.nps.gov/mora/learn/nature/glaciers.htm"
+    ],
+    [
+     "NPS: Mount Rainier park brochure",
+     "https://home.nps.gov/mora/planyourvisit/park-brochure.htm"
+    ]
+   ]
+  },
+  {
+   "id": "mount-st-helens",
+   "n": "Mount St. Helens",
+   "area": "nw",
+   "region": "Cascades",
+   "care": "U.S. Forest Service (Mount St. Helens National Volcanic Monument); watched by the USGS Cascades Volcano Observatory",
+   "facts": [
+    [
+     "Most active",
+     "The most active volcano in the Cascades, and the most likely of the lower 48's volcanoes to erupt in the future",
+     "USGS"
+    ],
+    [
+     "May 18, 1980",
+     "The volcano lost about 1,300 feet of its height and an estimated 3.4 billion cubic yards of rock, leaving a horseshoe-shaped crater open to the north",
+     "USGS"
+    ],
+    [
+     "Height",
+     "9,677 feet before 1980; about 8,330 feet in a 2009 survey",
+     "USGS"
+    ],
+    [
+     "The ash cloud",
+     "Rose about 80,000 feet in less than 15 minutes",
+     "USGS"
+    ],
+    [
+     "Since then",
+     "Small eruptions from 1980 to 1986 built a lava dome in the crater; it erupted again from 2004 to 2008",
+     "USGS"
+    ]
+   ],
+   "safe": [
+    "This is an active volcano. Check the USGS volcano status before you go.",
+    "Mountain weather turns fast. Carry layers and rain gear, and turn back if it closes in."
+   ],
+   "links": [
+    [
+     "USGS: Mount St. Helens current status",
+     "https://www.usgs.gov/volcanoes/mount-st-helens"
+    ]
+   ],
+   "src": [
+    [
+     "USGS: Mount St. Helens",
+     "https://www.usgs.gov/volcanoes/mount-st.-helens"
+    ],
+    [
+     "USGS FAQ: How high was Mount St. Helens before and after 1980?",
+     "https://www.usgs.gov/faqs/how-high-was-mount-st-helens-may-18-1980-eruption-how-high-was-it-after?page=0"
+    ],
+    [
+     "USGS Fact Sheet 036-00: Mount St. Helens, from the 1980 eruption to 2000",
+     "https://pubs.usgs.gov/fs/old.2000/fs036-00/"
+    ]
+   ]
+  },
+  {
+   "id": "mount-hood",
+   "n": "Mount Hood",
+   "area": "nw",
+   "region": "Cascades",
+   "care": "U.S. Forest Service (Mount Hood National Forest); watched by the USGS Cascades Volcano Observatory",
+   "facts": [
+    [
+     "Highest in Oregon",
+     "Oregon's highest peak and an active volcano of the Cascades; the USGS gives its height as 11,240 feet",
+     "USGS"
+    ],
+    [
+     "Ice",
+     "Glaciers and lasting snowfields cover about 5 square miles and hold more than 300 million cubic meters of ice and snow",
+     "USGS"
+    ],
+    [
+     "Risk",
+     "An active volcano close to growing towns, recreation areas and major roads, so it carries heightened risk",
+     "USGS"
+    ],
+    [
+     "Not yet added",
+     "Its last eruptions and the number of glaciers are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "This is an active volcano. Check the USGS volcano status before you go.",
+    "High summits are colder, wetter and windier than the valleys, in every season. Carry layers and rain gear."
+   ],
+   "links": [
+    [
+     "USGS: Mount Hood",
+     "https://www.usgs.gov/volcanoes/mount-hood"
+    ]
+   ],
+   "src": [
+    [
+     "USGS: Mount Hood",
+     "https://www.usgs.gov/volcanoes/mount-hood"
+    ],
+    [
+     "USGS: Mount Hood geology and history",
+     "https://www.usgs.gov/volcanoes/mount-hood/science/geology-and-history"
+    ]
+   ]
+  },
+  {
+   "id": "olympic-mountains",
+   "n": "Olympic Mountains",
+   "area": "nw",
+   "region": "Pacific coast & Coast Ranges",
+   "care": "National Park Service (Olympic National Park)",
+   "facts": [
+    [
+     "Three worlds",
+     "922,651 acres holding glacier-capped mountains, a wild Pacific coast and old-growth temperate rain forest",
+     "NPS"
+    ],
+    [
+     "Why so varied",
+     "The peninsula is cut off, and height, temperature and rainfall change sharply across it",
+     "NPS"
+    ],
+    [
+     "Life",
+     "Hundreds of kinds of animals and more than 1,100 kinds of plants",
+     "NPS"
+    ],
+    [
+     "Fire",
+     "Fires happen here naturally, in spite of the heavy rain",
+     "NPS"
+    ],
+    [
+     "Highest peak",
+     "Mount Olympus, 7,980 feet",
+     "NPS"
+    ],
+    [
+     "Glaciers",
+     "266 glaciers in 1982; 184 in 2009",
+     "NPS"
+    ],
+    [
+     "Ice lost",
+     "Glacier area fell 34% between the late 1970s and 2009. The Anderson Glacier was all but gone by 2015, and the Lillian Glacier vanished between 1905 and 2010",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Rainfall figures and a glacier count newer than 2009 are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Rising tides can cover beach routes. Check tide times and plan coastal hikes around them.",
+    "Stream and river crossings are risky. Cross only where you can do it safely, or turn back.",
+    "Snow travel has its own dangers; learn them before you set out.",
+    "Weather here is extremely variable by season and place. Carry layers and rain gear, and turn back if it closes in.",
+    "In an emergency, call 911."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Olympic, Nature",
+     "https://www.nps.gov/olym/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Olympic, Glaciers",
+     "https://www.nps.gov/olym/learn/nature/glaciers.htm"
+    ],
+    [
+     "NPS: Olympic, Safety",
+     "https://www.nps.gov/olym/planyourvisit/safety.htm"
+    ]
+   ]
+  },
+  {
+   "id": "north-cascades",
+   "n": "North Cascades",
+   "area": "nw",
+   "region": "Cascades",
+   "care": "National Park Service (North Cascades National Park)",
+   "facts": [
+    [
+     "Steep country",
+     "More than 9,000 feet from the valley floors to the peaks, with glaciers on the heights",
+     "NPS"
+    ],
+    [
+     "Wet side, dry side",
+     "Temperate rain forest on the wet west side and dry ponderosa pine country to the east",
+     "NPS"
+    ],
+    [
+     "Plants",
+     "More than 1,600 kinds found so far",
+     "NPS"
+    ],
+    [
+     "Animals",
+     "Deer and black bears among them; this is bear country",
+     "NPS"
+    ],
+    [
+     "Glaciers",
+     "More than 300, the most ice of any place in the United States outside Alaska",
+     "NPS"
+    ],
+    [
+     "Ice lost",
+     "Most of its glaciers have shrunk a great deal in the last hundred years; the park says salmon and other water life may struggle as the ice goes",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Figures for how much ice has been lost are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "This is bear country. Keep your distance and store food as the park directs.",
+    "Mountain conditions can change quickly, even on a day trip. Carry the ten essentials, a map and compass, and proper footwear, and stay on the trail.",
+    "Phones often have no signal here. Tell someone where you are going and when you expect to be back.",
+    "Burned areas can be dangerous even years after a wildfire.",
+    "Break-ins happen at trailheads along State Route 20. Take valuables with you."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: North Cascades, Nature",
+     "https://www.nps.gov/noca/learn/nature/index.htm"
+    ],
+    [
+     "NPS: North Cascades, Glaciers",
+     "https://www.nps.gov/noca/learn/nature/glaciers.htm"
+    ],
+    [
+     "NPS: North Cascades, Safety",
+     "https://www.nps.gov/noca/planyourvisit/safety.htm"
+    ]
+   ]
+  },
+  {
+   "id": "glacier-national-park",
+   "n": "Glacier National Park (Northern Rockies)",
+   "area": "nw",
+   "region": "Northern Rockies",
+   "care": "National Park Service (Glacier National Park)",
+   "facts": [
+    [
+     "Melting ice",
+     "The park had more than 100 glaciers when it was set aside in 1910. The park says that today they are all melting",
+     "NPS"
+    ],
+    [
+     "Where waters part",
+     "It sits at the head of waters that flow to the Pacific, the Atlantic and Hudson Bay",
+     "NPS"
+    ],
+    [
+     "Animals",
+     "Bighorn sheep, mountain lions, eagles and bears",
+     "NPS"
+    ],
+    [
+     "Fire",
+     "Fire is part of the park's natural cycle",
+     "NPS"
+    ],
+    [
+     "Glaciers today",
+     "About 150 glaciers in the early 1900s; in 2015, 26 named glaciers were still large enough (25 acres) to count as glaciers",
+     "USGS"
+    ],
+    [
+     "Bears",
+     "Both grizzly and black bears live in the park; an estimated 300 grizzlies",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "The park's size and species counts are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "This is grizzly and black bear country. Never hike alone or after dark, and store food and trash as the park directs.",
+    "Carry bear spray where you can reach it at once, not inside your pack, and know how to use it. It works only at short range, about 10 to 30 feet, and wind, cold, rain and age can weaken it. It is no substitute for the other precautions.",
+    "The lakes and streams are extremely cold even in summer.",
+    "Mountain weather turns fast. Carry layers and rain gear, and turn back if it closes in."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Glacier, Nature",
+     "https://www.nps.gov/glac/learn/nature/index.htm"
+    ],
+    [
+     "USGS: Time series of glacier retreat (Glacier National Park)",
+     "https://www.usgs.gov/centers/norock/science/time-series-glacier-retreat"
+    ],
+    [
+     "NPS: Glacier, Bear Safety",
+     "https://www.nps.gov/glac/planyourvisit/bears.htm"
+    ],
+    [
+     "NPS: Glacier news release on grizzly monitoring (2019)",
+     "https://www.nps.gov/glac/learn/news/19-20.htm"
+    ],
+    [
+     "NPS: Glacier news release on bear spray (2006)",
+     "https://www.nps.gov/glac/learn/news/news032106.htm"
+    ],
+    [
+     "NPS: Glacier, Have Fun and Stay Safe",
+     "https://home.nps.gov/glac/planyourvisit/safety.htm"
+    ]
+   ]
+  },
+  {
+   "id": "yellowstone",
+   "n": "Yellowstone",
+   "area": "nw",
+   "region": "Northern Rockies",
+   "care": "National Park Service (Yellowstone National Park)",
+   "facts": [
+    [
+     "Geysers",
+     "The park was set aside mainly to protect hot-water features that include about half of the world's active geysers",
+     "NPS"
+    ],
+    [
+     "A volcano",
+     "A volcano is one of the forces that shaped this land",
+     "NPS"
+    ],
+    [
+     "Animals",
+     "67 kinds of mammals, 285 birds, 16 fish, 5 amphibians and 6 reptiles; bison, elk and pika among them",
+     "NPS"
+    ],
+    [
+     "Hot ground",
+     "Thin crust can hide scalding water in the hot-spring areas",
+     "NPS"
+    ],
+    [
+     "Room for animals",
+     "The park asks for 100 yards from bears, wolves and cougars, and 25 yards from bison and elk",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Elevations and the caldera are not given by our sources",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Stay on the boardwalks in hot-spring areas. Do not touch the water or its runoff, and never swim or soak in a hot spring: thin crust can hide scalding water.",
+    "If you feel ill in a thermal area, leave at once.",
+    "Stay 100 yards from bears, wolves and cougars, and 25 yards from bison and elk. Never go toward or feed them.",
+    "Carry bear spray, know how to use it, and hike in groups of three or more.",
+    "Do not drink untreated water, and watch for altitude sickness.",
+    "Roads are where most people are hurt here: drive slowly and never stop in the road."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Yellowstone, Nature",
+     "https://www.nps.gov/yell/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Yellowstone, Safety",
+     "https://www.nps.gov/yell/planyourvisit/safety.htm"
+    ]
+   ]
+  },
+  {
+   "id": "crater-lake",
+   "n": "Crater Lake (Mount Mazama)",
+   "area": "nw",
+   "region": "Cascades",
+   "care": "National Park Service (Crater Lake National Park)",
+   "facts": [
+    [
+     "Deepest lake",
+     "About 1,943 feet deep, the deepest lake in the United States",
+     "NPS"
+    ],
+    [
+     "How it formed",
+     "About 7,700 years ago a huge eruption emptied Mount Mazama and its center fell in, leaving a great bowl",
+     "NPS"
+    ],
+    [
+     "The bowl",
+     "5 to 6 miles across",
+     "NPS"
+    ],
+    [
+     "Its water",
+     "Only rain and snowmelt fill it; what comes in is matched by what evaporates and seeps away",
+     "NPS"
+    ],
+    [
+     "Highest point on the rim",
+     "Hillman Peak, 8,151 feet",
+     "NPS"
+    ],
+    [
+     "Wizard Island",
+     "A volcano inside the bowl that began to grow before the lake filled",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Plants, animals, snowfall and the park's safety guidance are not given by our source",
+     "—"
+    ]
+   ],
+   "safe": [
+    "Mountain weather turns fast. Carry layers and rain gear, and turn back if it closes in.",
+    "Stay well back from the rim."
+   ],
+   "links": [],
+   "src": [
+    [
+     "NPS: Crater Lake",
+     "https://www.nps.gov/crla/learn/nature/crater-lake.htm"
+    ]
+   ]
+  }
+ ],
+ "karst": [
+  {
+   "id": "tag-karst",
+   "n": "TAG karst (Tennessee–Alabama–Georgia)",
+   "facts": [
+    [
+     "Known caves",
+     "More than 14,000: about 9,200 in Tennessee, 4,800 in Alabama and 600 in Georgia",
+     "National Geographic"
+    ],
+    [
+     "Cave life",
+     "Northeast Alabama is considered the most important place in North America for cave animals",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "A rediscovery",
+     "The Shelta Cave crayfish, feared extinct and unseen since 1988, was sighted again in 2022",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "How it forms",
+     "Slightly acidic rainwater dissolves limestone, carving caves, sinkholes and disappearing streams",
+     "Encyclopedia of Alabama"
+    ]
+   ],
+   "src": [
+    [
+     "National Geographic: TAG caves",
+     "https://www.nationalgeographic.com/magazine/article/tag-caves"
+    ],
+    [
+     "Encyclopedia of Alabama: Caves of Alabama",
+     "https://encyclopediaofalabama.org/article/caves/"
+    ],
+    [
+     "Georgia Encyclopedia: Caves",
+     "https://www.georgiaencyclopedia.org/articles/geography-environment/caves/"
+    ]
+   ]
+  }
+ ],
+ "caves": [
+  {
+   "id": "russell-cave",
+   "n": "Russell Cave",
+   "tier": 1,
+   "where": "Russell Cave National Monument, near Bridgeport, Jackson County, Alabama",
+   "range": "cumberland-plateau",
+   "status": "Closed",
+   "statusNote": "The rock shelter at the cave mouth is open to visitors. The cave beyond it has been closed to protect it since at least 2002 (the park said in 2012 it had been closed more than ten years).",
+   "care": "National Park Service",
+   "formed": "About 9,000 to 12,000 years ago, a cavern roof collapsed beneath a hillside, opening a sinkhole and exposing the cave.",
+   "found": [
+    [
+     "Bats",
+     "Bats live in the cave system, and the park monitors them. White-nose syndrome was confirmed in the park's bats in 2012.",
+     "NPS 2012"
+    ],
+    [
+     "Size",
+     "About 10 km (6 miles) of passages",
+     "NPS"
+    ],
+    [
+     "Water",
+     "A stream runs through the cave; the park also holds sinkholes and sandstone outcrops",
+     "NPS"
+    ],
+    [
+     "Human history",
+     "One of the most complete records of human life in the Southeast, spanning thousands of years. Finds shown by the park include signs of atlatl (spear-thrower) use",
+     "NPS · Encyclopedia of Alabama"
+    ],
+    [
+     "Birds",
+     "Visitors on the park's trail have recorded about 115 bird species",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "A shelter for people",
+     "People sheltered here for about 12,000 years, from about 10,000 BC to 1650 AD; it holds one of the most complete records of early peoples in the Southeast. Visitors cannot go into the cave",
+     "NPS"
+    ],
+    [
+     "How it opened",
+     "About 9,000 to 12,000 years ago a cavern roof collapsed into a sinkhole and exposed the cave",
+     "NPS"
+    ]
+   ],
+   "wns": "Confirmed in the park (Jackson County, Alabama), 2012",
+   "link": [
+    "Russell Cave National Monument",
+    "https://www.nps.gov/ruca/"
+   ],
+   "src": [
+    [
+     "NPS: White-nose syndrome confirmed in park bats (2012)",
+     "https://www.nps.gov/ruca/learn/news/white-nose-syndrome-confirmed-in-park-bats.htm"
+    ],
+    [
+     "NPS: Nature & science",
+     "https://www.nps.gov/ruca/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Natural resource condition assessment",
+     "https://home.nps.gov/subjects/science/nrca_ruca.htm"
+    ],
+    [
+     "NPS: Inventory and monitoring",
+     "https://home.nps.gov/im/cupn/ruca.htm"
+    ],
+    [
+     "Encyclopedia of Alabama: Russell Cave",
+     "https://encyclopediaofalabama.org/article/russell-cave/"
+    ],
+    [
+     "NPS: Russell Cave National Monument (article)",
+     "https://www.nps.gov/articles/russellcave.htm"
+    ],
+    [
+     "NPS: Russell Cave, Nature & Science",
+     "https://www.nps.gov/ruca/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Russell Cave home",
+     "https://home.nps.gov/ruca/index.htm"
+    ]
+   ]
+  },
+  {
+   "id": "cathedral-caverns",
+   "n": "Cathedral Caverns",
+   "tier": 1,
+   "where": "Cathedral Caverns State Park, near Grant, Marshall County, Alabama",
+   "range": "cumberland-plateau",
+   "status": "Open to visit",
+   "statusNote": "Guided tours year-round; book through Alabama State Parks.",
+   "care": "Alabama State Parks",
+   "formed": "A limestone cave in the TAG karst; first opened to visitors in the 1950s as Bats Cave, it became a state park in 2000.",
+   "found": [
+    [
+     "Bats",
+     "Tricolored bats (once called eastern pipistrelles) and big brown bats live in the cave",
+     "America's State Parks (2026)"
+    ],
+    [
+     "Goliath",
+     "One of the largest stalagmites in the world: 45 ft tall and 243 ft around",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "The entrance",
+     "About 126 ft wide and 25 ft high, among the widest of any show cave",
+     "Alabama State Parks · Lonely Planet"
+    ],
+    [
+     "Other formations",
+     "A stalagmite forest, a 35-ft stalagmite only about 3 inches thick, a 135-ft flowstone wall and a \"frozen waterfall\"",
+     "Encyclopedia of Alabama"
+    ],
+    [
+     "Water",
+     "An underground stream known as the Mystery River",
+     "America's State Parks"
+    ],
+    [
+     "Human history",
+     "Archaeologists excavated the entrance area in 1988",
+     "Showcaves.com"
+    ],
+    [
+     "Temperature",
+     "About 60 °F all year",
+     "AJC"
+    ]
+   ],
+   "wns": "The fungus has been found here. A researcher studying Alabama's bats said in 2017 that the cave's tricolored bats, once as many as in the state's largest colony, had all but disappeared",
+   "link": [
+    "Cathedral Caverns State Park",
+    "https://alapark.com/cathedral-caverns"
+   ],
+   "src": [
+    [
+     "Alabama State Parks: Cathedral Caverns",
+     "https://alapark.com/CathedralCaverns"
+    ],
+    [
+     "Encyclopedia of Alabama: Cathedral Caverns State Park",
+     "https://encyclopediaofalabama.org/?p=16442"
+    ],
+    [
+     "America's State Parks: Cathedral Caverns",
+     "https://www.americasstateparks.org/state-park/cathedral-caverns"
+    ],
+    [
+     "Showcaves.com: Cathedral Caverns",
+     "https://showcaves.com/english/usa/showcaves/CathedralAL.html"
+    ],
+    [
+     "Lonely Planet: Cathedral Caverns",
+     "https://www.lonelyplanet.com/usa/attractions/cathedral-caverns-state-park/a/poi-sig/1613683/362186"
+    ],
+    [
+     "Alabama Public Radio: Fungus could wipe out state's largest bat colony (2017)",
+     "https://www.apr.org/news/2017-11-26/fungus-could-wipe-out-states-largest-bat-colony"
+    ]
+   ]
+  },
+  {
+   "id": "ruby-falls",
+   "n": "Ruby Falls",
+   "tier": 1,
+   "where": "Inside Lookout Mountain, Chattanooga, Tennessee",
+   "range": "cumberland-plateau",
+   "status": "Open to visit",
+   "statusNote": "Guided tours run by the operator; see their page for hours and tickets.",
+   "care": "Privately owned show cave",
+   "formed": "Ruby Falls Cave had no natural opening. It was found in 1928 while workers drilled an elevator shaft down to the older Lookout Mountain Cave below it.",
+   "found": [
+    [
+     "The waterfall",
+     "An underground waterfall the operator describes as the tallest and deepest open to the public in the United States. Published heights disagree (85 to 145 ft), so no figure is given here",
+     "Ruby Falls / cavern.com"
+    ],
+    [
+     "Formations",
+     "Stalactites, stalagmites, columns, drapery and flowstone",
+     "Wikipedia · TheTravel"
+    ],
+    [
+     "Bats",
+     "No published record found yet",
+     "Searched 24 Nov 2026"
+    ],
+    [
+     "Human history",
+     "Named by Leo Lambert for his wife, Ruby; opened to visitors in 1930",
+     "Ruby Falls · Tennessee Encyclopedia"
+    ]
+   ],
+   "wns": "Not yet added: our sources do not give this cave's status",
+   "link": [
+    "Ruby Falls",
+    "https://www.rubyfalls.com/"
+   ],
+   "src": [
+    [
+     "Ruby Falls: Our story",
+     "https://www.rubyfalls.com/our-story/"
+    ],
+    [
+     "Tennessee Encyclopedia: Ruby Falls",
+     "https://tennesseeencyclopedia.net/?p=1530"
+    ],
+    [
+     "cavern.com: Ruby Falls",
+     "https://cavern.com/?p=740"
+    ],
+    [
+     "Wikipedia: Ruby Falls",
+     "https://en.wikipedia.org/wiki/Ruby_Falls"
+    ]
+   ]
+  },
+  {
+   "id": "florida-caverns",
+   "n": "Florida Caverns",
+   "tier": 1,
+   "where": "Florida Caverns State Park, Marianna, Florida",
+   "karst": "",
+   "land": "North Florida & Panhandle",
+   "status": "Open to visit",
+   "statusNote": "Guided tours seven days a week, 9 a.m. to 4 p.m. Central. Tickets are sold in person on the day, first come, first served, with a few online; tours can sell out, so come early. Some dates in 2026 and 2027 are closed for maintenance.",
+   "care": "Florida State Parks (Florida Department of Environmental Protection)",
+   "formed": "How the caverns formed is not described by our source.",
+   "found": [
+    [
+     "Formations",
+     "Stalactites, stalagmites, columns, flowstone and draperies",
+     "Florida State Parks"
+    ],
+    [
+     "A rarity",
+     "The only Florida state park where visitors can take a guided tour through a large cave system",
+     "Florida State Parks"
+    ],
+    [
+     "Built by hand",
+     "In the 1930s, Civilian Conservation Corps workers enlarged the passages by hand and built the visitor center",
+     "Florida State Parks"
+    ],
+    [
+     "Cave life",
+     "Bats and other cave animals are not described by our source; still to be added",
+     "—"
+    ]
+   ],
+   "wns": "Not found in Florida so far: the state wildlife agency had not found it in Florida's caves as of 2015, and a 2023 study of Florida cave bats says the fungus has still not been detected, making the state a possible stronghold for the tricolored bat",
+   "link": [
+    "Florida Caverns State Park",
+    "https://www.floridastateparks.org/parks-and-trails/florida-caverns-state-park"
+   ],
+   "src": [
+    [
+     "Florida State Parks: Florida Caverns State Park",
+     "https://www.floridastateparks.org/parks-and-trails/florida-caverns-state-park"
+    ],
+    [
+     "Florida Fish and Wildlife Conservation Commission: White-nose syndrome",
+     "https://myfwc.com/conservation/you-conserve/wildlife/bats/health/white-nose/"
+    ],
+    [
+     "Southeastern Naturalist: Decline of tricolored bats in Florida caves (2023)",
+     "https://bioone.org/journals/southeastern-naturalist/volume-22/issue-2/058.022.0202/Decline-of-Tricolored-Bats-Perimyotis-subflavus-in-Florida-Caves-in/10.1656/058.022.0202.full"
+    ]
+   ]
+  },
+  {
+   "id": "mammoth-cave",
+   "n": "Mammoth Cave",
+   "tier": 1,
+   "where": "Mammoth Cave National Park, Kentucky",
+   "karst": "",
+   "land": "Kentucky karst",
+   "status": "Open to visit",
+   "statusNote": "A national park. See the park's page for tours and current conditions.",
+   "care": "National Park Service",
+   "formed": "Formed in layers of limestone, in karst country along the Green River.",
+   "found": [
+    [
+     "Size",
+     "The longest known cave in the world: 426 miles mapped so far",
+     "NPS"
+    ],
+    [
+     "Eyeless fish",
+     "Fish without eyes live in the deepest, darkest parts of the cave",
+     "NPS"
+    ],
+    [
+     "Kentucky cave shrimp",
+     "A cave shrimp lives here",
+     "NPS"
+    ],
+    [
+     "Bats",
+     "Small brown bats rest in the cave",
+     "NPS"
+    ],
+    [
+     "The park",
+     "Established in 1941; almost 53,000 acres",
+     "NPS"
+    ],
+    [
+     "Depth",
+     "From 412 feet above sea level at Echo River to 810 feet at the top of the Elevator Shaft",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "A count of the cave's species is not given by our source",
+     "—"
+    ]
+   ],
+   "wns": "White-nose syndrome, a fungal disease killing bats in North America, is in the cave. Some bat species have lost more than 90%. Everyone leaving a cave tour cleans their shoes on a biosecurity mat so the spores are not carried to other caves",
+   "link": [
+    "Mammoth Cave National Park",
+    "https://www.nps.gov/maca/"
+   ],
+   "src": [
+    [
+     "NPS: Mammoth Cave, Nature",
+     "https://www.nps.gov/maca/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Mammoth Cave, Bats",
+     "https://www.nps.gov/maca/learn/nature/bats.htm"
+    ],
+    [
+     "NPS: Mammoth Cave park statistics",
+     "https://home.nps.gov/maca/learn/management/statistics.htm"
+    ]
+   ]
+  },
+  {
+   "id": "howe-caverns",
+   "n": "Howe Caverns",
+   "area": "ne",
+   "tier": 1,
+   "where": "Howes Cave, New York",
+   "karst": "",
+   "land": "Hudson Valley & Catskills",
+   "status": "Open to visit",
+   "statusNote": "Privately run, by guided tour. Tickets are booked online; arrive 15 to 30 minutes early. Some tours run only in July and August.",
+   "care": "Howe Caverns (private)",
+   "formed": "How the cave formed is not described by our source.",
+   "found": [
+    [
+     "Depth",
+     "About 156 feet underground",
+     "Howe Caverns"
+    ],
+    [
+     "Temperature",
+     "A steady 52 °F all year",
+     "Howe Caverns"
+    ],
+    [
+     "The tour",
+     "A 1.25-mile walk and a boat ride across an underground lake",
+     "Howe Caverns"
+    ],
+    [
+     "Named features",
+     "The River Styx, Balancing Rock, Titan's Temple, the Pipe Organ and the Lake of Venus, among others",
+     "Howe Caverns"
+    ],
+    [
+     "Cave life",
+     "Bats and other cave animals are not described by our source; still to be added",
+     "—"
+    ]
+   ],
+   "wns": "White-nose syndrome was first documented in North America in Schoharie County, New York, where Howe Caverns lies, in 2006, and the cave is named in the earliest records of the disease. New York's wildlife agency says it has since killed more than 90 percent of bats at the state's hibernation sites. Appreciate bats from a distance",
+   "link": [
+    "Howe Caverns",
+    "https://howecaverns.com/"
+   ],
+   "src": [
+    [
+     "Howe Caverns",
+     "https://howecaverns.com/"
+    ],
+    [
+     "Journal of Cave and Karst Studies: Caves and mines with white-nose syndrome before 2009",
+     "https://legacy.caves.org/pub/journal/PDF/v73/cave-73-03-125.pdf"
+    ],
+    [
+     "NY DEC: Bat Week 2021",
+     "https://dec.ny.gov/news/press-releases/2021/10/dec-encourages-new-yorkers-to-help-safeguard-bats-during-annual-bat-week"
+    ],
+    [
+     "NY DEC: White-nose syndrome",
+     "https://dec.ny.gov/nature/animals-fish-plants/wildlife-health/animal-diseases/white-nose-syndrome"
+    ],
+    [
+     "Cornell Wildlife Health Lab: White-nose syndrome",
+     "https://cwhl.vet.cornell.edu/disease/white-nose-syndrome"
+    ]
+   ]
+  },
+  {
+   "id": "carlsbad-caverns",
+   "n": "Carlsbad Caverns",
+   "area": "sw",
+   "tier": 1,
+   "where": "Carlsbad Caverns National Park, Carlsbad, New Mexico",
+   "karst": "",
+   "land": "Chihuahuan Desert",
+   "status": "Open to visit",
+   "statusNote": "A national park. See the park's page for tours, tickets and current conditions. Visitors are asked a few questions on arrival to keep white-nose syndrome out of the cave.",
+   "care": "National Park Service",
+   "formed": "Water rich in hydrogen sulfide rose through cracks in the Capitan limestone. Where it met rainwater it made sulfuric acid, which dissolved the rock, between four and six million years ago.",
+   "found": [
+    [
+     "Bats",
+     "17 kinds of bats live in the park. The main colony in the cavern is Brazilian free-tailed bats: about 400,000 in summer 2005, and about 793,000 passing through in spring and fall that year",
+     "NPS · 2005 counts, may be out of date"
+    ],
+    [
+     "Other bats",
+     "Cave myotis and fringed myotis also use the cavern",
+     "NPS"
+    ],
+    [
+     "Evening flight",
+     "Hundreds of thousands of Brazilian free-tailed bats live in the cavern from April through October and pour out each evening to feed. In late October or early November they fly to Mexico for the winter",
+     "NPS"
+    ],
+    [
+     "Lechuguilla Cave",
+     "The park's longest cave, more than 140 miles long",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "The number of caves, the size of the Big Room and the cave's temperature are not given by our source",
+     "—"
+    ]
+   ],
+   "wns": "In May 2024 the fungus that causes white-nose syndrome was found on cave myotis bats in Carlsbad Cavern and near Rattlesnake Springs. The park does not say the bats are sick. Its Brazilian free-tailed bats do not hibernate and are not expected to be hurt the same way. The park now cleans caving gear before and after entry, and visitors' shoes. The disease does not harm people",
+   "link": [
+    "Carlsbad Caverns National Park",
+    "https://www.nps.gov/cave/"
+   ],
+   "src": [
+    [
+     "NPS: Carlsbad Caverns, Bats",
+     "https://www.nps.gov/cave/learn/nature/bats.htm"
+    ],
+    [
+     "NPS: Carlsbad Caverns, Cave and karst",
+     "https://www.nps.gov/cave/learn/nature/cave.htm"
+    ],
+    [
+     "NPS: Carlsbad Caverns, Brazilian free-tail bat outflight",
+     "https://www.nps.gov/cave/learn/nature/bft_bat_outflight.htm"
+    ],
+    [
+     "NPS: Carlsbad Caverns, Dawn of the Bats",
+     "https://home.nps.gov/cave/planyourvisit/dawn-of-the-bats.htm"
+    ],
+    [
+     "NPS (archived): Carlsbad Caverns bat flight program",
+     "https://webarchive.library.unt.edu/eot2008/20090509110418/http://www.nps.gov/cave/planyourvisit/bat_flight_program.htm"
+    ],
+    [
+     "NPS: Fungus that causes white-nose syndrome detected at Carlsbad Caverns (2024)",
+     "https://www.nps.gov/cave/learn/news/fungus-that-causes-white-nose-syndrome-detected.htm"
+    ]
+   ]
+  },
+  {
+   "id": "kartchner-caverns",
+   "n": "Kartchner Caverns",
+   "area": "sw",
+   "tier": 1,
+   "where": "Kartchner Caverns State Park, about 9 miles south of Benson, Arizona",
+   "karst": "",
+   "land": "Southern Arizona",
+   "status": "Open to visit",
+   "statusNote": "Guided tours; cave tour tickets can be reserved online.",
+   "care": "Arizona State Parks",
+   "formed": "How the cave formed is not described by our source.",
+   "found": [
+    [
+     "Formations",
+     "A great column called Kubla Khan in the Throne Room, and thin 'soda straw' formations",
+     "Arizona State Parks"
+    ],
+    [
+     "How it was found",
+     "Gary Tenen and Randy Tufts found it in November 1974 while looking for a cave no one had ever found. They told the landowners, James and Lois Kartchner, in February 1978",
+     "Arizona State Parks"
+    ],
+    [
+     "Cave life",
+     "Its bats and the months the bat nursery is closed to tours are not described by our source; still to be added",
+     "—"
+    ],
+    [
+     "Bat nursery",
+     "More than 1,000 female cave myotis bats arrive around the end of April and each gives birth to one pup in late June or early July; the colony has used these caves for about 45,000 years. The Big Room is closed from mid-April to mid-October so the mothers are not disturbed",
+     "Arizona State Parks"
+    ]
+   ],
+   "wns": "The fungus prefers caves colder than Kartchner, but cave myotis like these bats were shown in 2018 to be able to catch the disease. The park counts its colony weekly from April to October to watch its health",
+   "link": [
+    "Kartchner Caverns State Park",
+    "https://azstateparks.com/kartchner"
+   ],
+   "src": [
+    [
+     "Arizona State Parks: Kartchner Caverns",
+     "https://azstateparks.com/kartchner"
+    ],
+    [
+     "Arizona State Parks: Kartchner Caverns science",
+     "https://azstateparks.com/kartchner/explore/science"
+    ],
+    [
+     "Arizona State Parks: Kartchner bats story",
+     "https://azstateparks.com/kartchner-bats-story"
+    ],
+    [
+     "Arizona State Parks: Kartchner wildlife viewing",
+     "https://azstateparks.com/kartchner/things-to-do/wildlife-viewing"
+    ]
+   ]
+  },
+  {
+   "id": "oregon-caves",
+   "n": "Oregon Caves",
+   "area": "nw",
+   "tier": 1,
+   "where": "Oregon Caves National Monument and Preserve, Cave Junction, Oregon",
+   "karst": "",
+   "land": "Pacific coast & Coast Ranges",
+   "status": "Open to visit",
+   "statusNote": "A national monument. See the park's page for tours and current conditions.",
+   "care": "National Park Service",
+   "formed": "Water carved the caves through solid marble.",
+   "found": [
+    [
+     "Bats",
+     "Bats live in the caves, and the park tests them for white-nose syndrome",
+     "NPS"
+    ],
+    [
+     "Above ground",
+     "Old-growth forest surrounds the caves; Siskiyou chipmunks are common along the trails",
+     "NPS"
+    ],
+    [
+     "Cave life",
+     "Eight kinds of bats shelter here; Townsend's big-eared bats are most common in winter. Many cave animals live nowhere else, among them a grylloblattid insect (Grylloblatta siskiyouensis)",
+     "NPS"
+    ],
+    [
+     "River Styx",
+     "A stretch of Cave Creek inside the cave, the first underground part of the nation's Wild and Scenic River System",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Fossils and tour details are not given by our sources",
+     "—"
+    ]
+   ],
+   "wns": "The park tests its bats for the disease; our sources do not give a current result",
+   "link": [
+    "Oregon Caves National Monument and Preserve",
+    "https://www.nps.gov/orca/"
+   ],
+   "src": [
+    [
+     "NPS: Oregon Caves, Nature",
+     "https://www.nps.gov/orca/learn/nature/index.htm"
+    ],
+    [
+     "NPS: Oregon Caves, Bats",
+     "https://www.nps.gov/orca/learn/nature/bats.htm"
+    ],
+    [
+     "NPS: Checking Oregon Caves' vital signs",
+     "https://home.nps.gov/articles/checking-oregon-caves-vital-signs.htm"
+    ],
+    [
+     "NPS: Oregon Caves foundation document",
+     "https://www.nps.gov/orca/learn/management/foundation-document.htm"
+    ]
+   ]
+  },
+  {
+   "id": "lava-beds-caves",
+   "n": "Lava Beds lava tube caves",
+   "area": "nw",
+   "tier": 1,
+   "where": "Lava Beds National Monument, near Tulelake, California",
+   "karst": "",
+   "land": "Southern Cascades (northern California)",
+   "status": "Open to visit",
+   "statusNote": "A national monument with many caves open to visitors. If you have been in caves or mines east of the Rockies, in Canada, Europe or China, read the park's white-nose syndrome guidance before you enter.",
+   "care": "National Park Service",
+   "formed": "Medicine Lake Volcano has been active for about 500,000 years; its gentle eruptions coated its sides with basalt lava, which holds extensive lava tube caves.",
+   "found": [
+    [
+     "Bats",
+     "The hoary bat is among the bats recorded here",
+     "NPS"
+    ],
+    [
+     "The volcano",
+     "Medicine Lake Volcano, active for about 500,000 years",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "The number of caves and the bat colonies are not given by our source",
+     "—"
+    ]
+   ],
+   "wns": "The park asks visitors who have caved elsewhere to follow its guidance so the fungus is not carried in",
+   "link": [
+    "Lava Beds National Monument",
+    "https://www.nps.gov/labe/"
+   ],
+   "src": [
+    [
+     "NPS: Lava Beds, Nature",
+     "https://www.nps.gov/labe/learn/nature/index.htm"
+    ]
+   ]
+  },
+  {
+   "karst": "",
+   "tier": 1,
+   "id": "linville-caverns",
+   "n": "Linville Caverns",
+   "where": "Near Linville Falls, McDowell County, North Carolina, on U.S. 221",
+   "land": "Blue Ridge Mountains",
+   "status": "Open to visit",
+   "statusNote": "A privately owned show cave with guided tours. See its own page for hours.",
+   "care": "Privately owned",
+   "formed": "An active limestone cave inside Humpback Mountain, with a stream running through it.",
+   "found": [
+    [
+     "North Carolina's only show cave",
+     "The state has about 900 natural caves; Linville Caverns opened to the public on July 1, 1939",
+     "NCpedia"
+    ],
+    [
+     "How it was found",
+     "Local fishermen found it in 1822",
+     "Wikipedia"
+    ],
+    [
+     "Bats",
+     "Eastern pipistrelles and little brown bats",
+     "NCpedia"
+    ],
+    [
+     "Trout",
+     "Trout swim in its underground stream",
+     "NCpedia"
+    ]
+   ],
+   "wns": "Not yet added: our sources do not give this cave's status",
+   "link": [
+    "Linville Caverns",
+    "https://www.linvillecaverns.com/"
+   ],
+   "src": [
+    [
+     "NCpedia: Linville Caverns",
+     "https://www.ncpedia.org/linville-caverns-north-carolinas"
+    ],
+    [
+     "Wikipedia: Linville Caverns",
+     "https://en.wikipedia.org/wiki/Linville_Caverns"
+    ]
+   ]
+  },
+  {
+   "karst": "",
+   "tier": 1,
+   "id": "lehman-caves",
+   "n": "Lehman Caves",
+   "area": "sw",
+   "where": "Great Basin National Park, near Baker, Nevada",
+   "land": "Great Basin (Snake Range)",
+   "status": "Open to visit",
+   "statusNote": "Seen only on ranger-led tours. See the park's page for tours and current conditions.",
+   "care": "National Park Service",
+   "formed": "It formed entirely in marble, not limestone, the park's geologist found. Acid water, probably both sulfuric and carbonic, hollowed out the rock.",
+   "found": [
+    [
+     "Shields",
+     "More than 500 cave shields were counted in a 2020 inventory, a rare kind of formation of two flat plates; some are up to 10 feet across",
+     "NPS 2020"
+    ],
+    [
+     "Slow to heal",
+     "Soda straws growing on formations broken between 1885 and 1922 are mostly less than an inch long, about a century later",
+     "NPS"
+    ],
+    [
+     "Cave life",
+     "Home to creatures found nowhere else, such as the Great Basin cave pseudoscorpion and the Snake Range millipede, and a nursery colony of western big-eared bats",
+     "NPS (Recreation.gov)"
+    ]
+   ],
+   "wns": "Screening is required at the Lehman Caves Visitor Center. Leave behind anything that has been in another cave, and walk across the cleaning mat before going in",
+   "link": [
+    "Great Basin National Park: Lehman Caves",
+    "https://www.nps.gov/grba/learn/nature/cave-shields.htm"
+   ],
+   "src": [
+    [
+     "NPS: Lehman Caves Cave Shield Study (2020)",
+     "https://www.nps.gov/articles/000/lehman-caves-cave-shield-study.htm"
+    ],
+    [
+     "NPS: Lehman Caves Geology Reveals New Discoveries (Louise Hose, 2019)",
+     "https://www.nps.gov/articles/000/lehman-caves-geology-reveals-new-discoveries.htm"
+    ],
+    [
+     "NPS: Geologic Fundamentals of Great Basin National Park Caves (2023)",
+     "https://www.nps.gov/articles/000/grba-geologic-fundamentals.htm"
+    ],
+    [
+     "NPS: Cave Geology in Depth",
+     "https://www.nps.gov/grba/planyourvisit/cave-geology-in-depth.htm"
+    ],
+    [
+     "NPS: Lehman Caves tours",
+     "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm"
+    ],
+    [
+     "NPS: Restoring Lehman Caves infrastructure (2025)",
+     "https://www.nps.gov/articles/000/restoring-lehman-caves-infrastructure.htm"
+    ],
+    [
+     "Recreation.gov: Lehman Caves tours",
+     "https://www.recreation.gov/ticket/facility/251853/tours"
+    ]
+   ]
+  },
+  {
+   "id": "ape-cave",
+   "n": "Ape Cave",
+   "area": "nw",
+   "tier": 1,
+   "where": "Mount St. Helens National Volcanic Monument, about 9 miles east of Cougar, Washington",
+   "karst": "",
+   "land": "Cascades",
+   "status": "Closed for winter",
+   "statusNote": "The Forest Service says it reopens in May 2027, with timed tickets from mid-May to 31 October. Bring two lights for each person (a phone light is not bright enough), warm clothes even in summer and sturdy shoes. The lower cave is about three-quarters of a mile and fairly easy. The upper cave is about 1.5 miles, with an eight-foot rock wall to climb, rock piles to scramble over and a 1.5-mile walk back above ground. No pets.",
+   "care": "U.S. Forest Service (Gifford Pinchot National Forest)",
+   "formed": "A lava tube: almost 2,000 years ago, runny basalt lava flowed down the south side of Mount St. Helens; a crust hardened on top while lava kept moving below, and when it drained away the tube was left empty.",
+   "found": [
+    [
+     "Length",
+     "About 2.5 miles, the third-longest lava tube in North America",
+     "U.S. Forest Service"
+    ],
+    [
+     "Inside",
+     "42°F (5.6°C) all year, and pitch-black",
+     "U.S. Forest Service"
+    ],
+    [
+     "Cave life",
+     "Cave slime on the walls is the base of the food chain for the tiny creatures that live there. Please do not touch the walls or ceiling",
+     "U.S. Forest Service"
+    ],
+    [
+     "Not yet added",
+     "Bat species and other named cave animals are not given by our sources",
+     "—"
+    ]
+   ],
+   "wns": "Not yet added: the Forest Service links to white-nose syndrome guidance but our sources do not give this cave's status",
+   "link": [
+    "Ape Cave Interpretive Site",
+    "https://fs.usda.gov/r06/giffordpinchot/recreation/ape-cave-interpretive-site"
+   ],
+   "src": [
+    [
+     "U.S. Forest Service: Ape Cave Interpretive Site",
+     "https://fs.usda.gov/r06/giffordpinchot/recreation/ape-cave-interpretive-site"
+    ],
+    [
+     "Recreation.gov: Ape Cave timed entry",
+     "https://www.recreation.gov/timed-entry/10086990"
+    ],
+    [
+     "The Columbian: Ape Cave (2022), for how it formed",
+     "https://columbian.com/news/2022/aug/07/ape-cave-makes-for-dark-cold-creepy-adventure-in-gifford-pinchot"
+    ]
+   ]
+  },
+  {
+   "id": "lost-river-boulder-caves",
+   "n": "Lost River Gorge & Boulder Caves",
+   "area": "ne",
+   "tier": 1,
+   "where": "Lost River Reservation, Kinsman Notch, Woodstock, New Hampshire",
+   "karst": "",
+   "land": "North Woods (ME, NH, VT, Adirondacks)",
+   "status": "Open to visit",
+   "statusNote": "Open May through October; tickets are sold by the attraction's operator. Not a limestone cave: these are spaces among huge granite boulders in a narrow gorge, reached by stairs and ladders.",
+   "care": "Society for the Protection of New Hampshire Forests (owner); White Mountains Attractions Association (operator)",
+   "formed": "Raging meltwater from Ice Age glaciers shaped and scoured the boulder caves and carved huge arching potholes into the granite.",
+   "found": [
+    [
+     "The river",
+     "The brook draining the south end of Kinsman Notch disappears below the surface among the boulders, which gave Lost River its name",
+     "Wikipedia"
+    ],
+    [
+     "Protected",
+     "Bought in 1912 to save it from logging, the Forest Society's first-ever forest reservation; 157 acres",
+     "Society for the Protection of New Hampshire Forests"
+    ],
+    [
+     "Not yet added",
+     "Cave life, bats and safety advice are not given by our sources",
+     "—"
+    ]
+   ],
+   "wns": "Not yet added: our sources do not give this cave's status",
+   "link": [
+    "Lost River Reservation (Forest Society)",
+    "https://www.forestsociety.org/node/754"
+   ],
+   "src": [
+    [
+     "Forest Society: Lost River Reservation",
+     "https://www.forestsociety.org/node/754"
+    ],
+    [
+     "Forest Society: Lost River, a gift of the glaciers",
+     "https://www.forestsociety.org/natures-view/lost-river-gift-glaciers"
+    ],
+    [
+     "Forest Society: Lost River, White Mountains now and then",
+     "https://www.forestsociety.org/blog-post/forest-journal-lost-river-white-mountains-now-and-then"
+    ],
+    [
+     "Wikipedia: Lost River Reservation",
+     "https://en.wikipedia.org/wiki/Lost_River_Reservation"
+    ]
+   ]
+  },
+  {
+   "id": "timpanogos-cave",
+   "n": "Timpanogos Cave",
+   "area": "sw",
+   "tier": 1,
+   "where": "Timpanogos Cave National Monument, American Fork Canyon, Utah",
+   "karst": "",
+   "land": "Wasatch Range (northern Utah)",
+   "status": "Seasonal",
+   "statusNote": "Usually open May to October, and can close for weather and trail conditions (Visit Utah). The only way in is a strenuous 1.5-mile paved trail that climbs 1,092 feet to 6,730 feet; the hike and tour take about 3.5 hours. The trail can be very hot in summer and crosses slopes with rockfall danger. Stay on the trail and never throw rocks. In an emergency call 911.",
+   "care": "National Park Service",
+   "formed": "Three limestone caves, Hansen Cave, Middle Cave and Timpanogos Cave, high on a canyon wall below Mount Timpanogos.",
+   "found": [
+    [
+     "Formations",
+     "Brilliant white helictites in the Chimes Chamber, anthodites, and the Great Heart of Timpanogos, a giant formation of stalactites joined by draperies",
+     "NPS"
+    ],
+    [
+     "Protected",
+     "Declared a national monument on 14 October 1922, fourteen months after the cave was rediscovered; 250 acres",
+     "NPS"
+    ],
+    [
+     "Not yet added",
+     "Bats and other cave life are not given by our sources",
+     "—"
+    ]
+   ],
+   "wns": "To keep the disease out, the monument asks visitors not to bring any shoes, clothing or gear (cameras too) that have ever been in any cave or mine",
+   "link": [
+    "Timpanogos Cave National Monument",
+    "https://www.nps.gov/tica/"
+   ],
+   "src": [
+    [
+     "NPS: Timpanogos Cave, Cave tours",
+     "https://www.nps.gov/tica/planyourvisit/cavetours.htm"
+    ],
+    [
+     "NPS: Timpanogos Cave, Basic information",
+     "https://home.nps.gov/tica/planyourvisit/basicinfo.htm"
+    ],
+    [
+     "NPS: Heart of the Mountain",
+     "https://home.nps.gov/tica/learn/historyculture/heart-of-the-mountain.htm"
+    ],
+    [
+     "NPS brochure (2010, via NPS History)",
+     "https://www.npshistory.com/publications/tica/brochures/2010.pdf"
+    ],
+    [
+     "Visit Utah: Timpanogos Cave",
+     "https://visitutah.com/Places-To-Go/Parks-Outdoors/Timpanogos-Cave"
+    ],
+    [
+     "Outdoor Project: Timpanogos Cave (rockfall note)",
+     "https://outdoorproject.com/node/4331"
+    ]
+   ]
+  },
+  {
+   "id": "lewis-and-clark-caverns",
+   "n": "Lewis and Clark Caverns",
+   "area": "nw",
+   "tier": 1,
+   "where": "Lewis and Clark Caverns State Park, Whitehall, Montana",
+   "karst": "",
+   "land": "Northern Rockies",
+   "status": "Seasonal",
+   "statusNote": "Tours run May through September, with candlelight tours in December; reserve ahead and arrive 30 minutes early. The Classic tour is moderately difficult: two hours and two miles, a 300-foot climb, over 100 stairs up and over 500 down. The Paradise tour is easy: about 1.5 hours and one mile, mostly flat. The caverns are wet and slippery. In winter the roads may be icy; wear layers and waterproof footwear with good grip.",
+   "care": "Montana Fish, Wildlife & Parks (Montana State Parks)",
+   "formed": "A limestone cave. How and when it formed is not given by our source.",
+   "found": [
+    [
+     "Formations",
+     "Described by the park as one of the most highly decorated limestone caverns in North America",
+     "Montana State Parks"
+    ],
+    [
+     "The park",
+     "Montana's first state park, 3,015 acres",
+     "Montana State Parks"
+    ],
+    [
+     "Not yet added",
+     "Temperature inside, bat species and the cave's age are not given by our source",
+     "—"
+    ]
+   ],
+   "wns": "To protect the bats: if you have been in any cave or mine in the past five years, do not wear the same clothing, shoes or accessories on the tour. If you cannot avoid it, ask staff for a disinfecting wipe on the day (Montana State Parks). The page does not say whether white-nose syndrome has been found here.",
+   "link": [
+    "Lewis and Clark Caverns State Park",
+    "https://fwp.mt.gov/stateparks/lewis-and-clark-caverns"
+   ],
+   "src": [
+    [
+     "Montana State Parks (Montana Fish, Wildlife & Parks): Lewis and Clark Caverns State Park",
+     "https://fwp.mt.gov/stateparks/lewis-and-clark-caverns"
+    ]
+   ],
+   "chk": "27 November 2026"
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "meta": {
+  "seasonsText": "En las islas no hay primavera, verano, otoño e invierno. Los meses más secos suelen ser de diciembre a marzo, las lluvias son más constantes de abril a noviembre y la temporada de huracanes va del 1 de junio al 30 de noviembre. En El Yunque llueve todo el año.",
+  "ancList": "Todavía no se ha añadido nada más allá de los nombres en uso. El conocimiento taíno y de otros pueblos caribeños vendrá solo de fuentes publicadas y con nombre, reconocidas al pueblo específico.",
+  "ancEntry": "Todavía no se ha añadido nada.",
+  "checked": "Revisado el 24 de noviembre de 2026.",
+  "warnNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "firstSet": "Primer grupo.",
+  "about": "Las alturas y los huecos de Puerto Rico y las Islas Vírgenes de EE. UU.: picos de bosque nublado, un norte de caliza lleno de cuevas e islas pequeñas y empinadas.",
+  "pilot": "Siete zonas de montaña, el carso del norte, cinco lugares con cuevas en Puerto Rico, la Isla de Mona y las cuevas y refugios de murciélagos de las Islas Vírgenes. Las fotos vienen después.",
+  "kindTitle": "Cómo ayudar",
+  "ancNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "foot": "Este atlas es para aprender, no una guía para entrar en cuevas ni para escalar. Consiga entrenamiento, el visto bueno del dueño y las condiciones actuales antes de ir.",
+  "anc": [
+   "En la costa norte de St. John, en Cinnamon Bay, los arqueólogos hallaron un sitio ceremonial Taíno usado durante unos 500 años, más o menos de 1000 a 1490. Es un lugar sagrado; aquí se nombra, no se describe."
+  ]
+ },
+ "entries": {
+  "cordillera-central": {
+   "kind": "Montañas",
+   "pill": "El terreno más alto",
+   "intro": "El espinazo de montañas que recorre Puerto Rico de punta a punta y separa el norte húmedo del sur seco.",
+   "facts": [
+    [
+     "Punto más alto",
+     "Cerro de Punta, 4,389 pies (1,338 m), la cumbre más alta de Puerto Rico"
+    ],
+    [
+     "La forma de la isla",
+     "El terreno promedia menos de 500 pies en los llanos costeros, unos 1,000 pies en los montes bajos y unos 3,000 pies en las montañas"
+    ],
+    [
+     "Sombra de lluvia",
+     "La cordillera detiene la lluvia de los vientos alisios; por eso la costa sur y el bosque de Guánica son secos"
+    ]
+   ],
+   "warn": [
+    "Las carreteras de montaña son empinadas y estrechas, y las lluvias fuertes traen derrumbes e inundaciones repentinas. Revise el pronóstico y nunca cruce una carretera o un río inundados."
+   ]
+  },
+  "sierra-de-luquillo": {
+   "kind": "Montañas",
+   "pill": "Bosque lluvioso",
+   "n": "Sierra de Luquillo y El Yunque",
+   "intro": "Las primeras montañas que encuentran los vientos alisios, y el único bosque lluvioso tropical del Sistema Nacional de Bosques de EE. UU.",
+   "facts": [
+    [
+     "Altura",
+     "De unos 330 a 3,533 pies; el pico más alto es El Toro"
+    ],
+    [
+     "Lluvia",
+     "Unas 120 pulgadas al año en promedio; se han registrado hasta 250"
+    ],
+    [
+     "Vida por altura: abajo",
+     "Bosque de tabonuco, por debajo de unos 2,000 pies: árboles altos, la zona más cálida"
+    ],
+    [
+     "Vida por altura: en medio",
+     "Bosque de palo colorado, sobre unos 2,000 pies, en suelos mojados; bosque de palma de sierra en laderas empinadas y orillas de quebradas"
+    ],
+    [
+     "Vida por altura: arriba",
+     "Bosque nublado (enano) en los picos: árboles bajos, torcidos y cubiertos de musgo"
+    ],
+    [
+     "Árboles",
+     "Más de 240 especies de árboles nativos; 23 crecen solo aquí"
+    ]
+   ],
+   "warn": [
+    "Los ríos de aquí crecen en minutos después de llover río arriba. Si el agua se pone marrón o sube, salga de inmediato.",
+    "Los senderos son resbalosos y frescos arriba; lleve ropa para la lluvia y agua."
+   ]
+  },
+  "vi-high-points": {
+   "kind": "Montañas",
+   "pill": "Islas empinadas",
+   "n": "Puntos más altos de las Islas Vírgenes",
+   "intro": "St. Thomas y St. John son abruptas desde la orilla hasta la cresta; las lomas de St. Croix se agrupan en su lado norte.",
+   "facts": [
+    [
+     "St. Thomas",
+     "Crown Mountain, unos 1,555 pies (474 m), el punto más alto de las Islas Vírgenes de EE. UU."
+    ],
+    [
+     "St. John",
+     "Bordeaux Mountain, 1,277 pies según Britannica (1,286 en otras fuentes), dentro del Parque Nacional de las Islas Vírgenes"
+    ],
+    [
+     "St. Croix",
+     "Mount Eagle. Las alturas publicadas no coinciden: 1,088 pies en Britannica y 1,160 en otras fuentes"
+    ]
+   ],
+   "warn": [
+    "Los senderos son calurosos y sin sombra. Lleve más agua de la que cree necesitar; las islas casi no tienen arroyos donde rellenar."
+   ],
+   "anc": [
+    "Hay sitios ceremoniales Taíno en Cinnamon Bay y Trunk Bay, bajo las crestas de St. John. Se nombran, no se describen."
+   ]
+  },
+  "northern-karst": {
+   "kind": "Carso",
+   "pill": "Tierra hueca",
+   "n": "Carso del norte de Puerto Rico",
+   "intro": "Una franja de caliza a lo largo del norte de Puerto Rico, disuelta en sumideros, cuevas y ríos subterráneos. Guarda el acuífero más rico de la isla.",
+   "facts": [
+    [
+     "Cuevas",
+     "Solo el sistema del Río Camuy tiene más de 220 cuevas en mapa y se cree que guarda muchas más"
+    ],
+    [
+     "Vida",
+     "En las cuevas del carso las boas cazan murciélagos, y sus bosques albergan ranas, lagartijos y culebras"
+    ],
+    [
+     "Agua",
+     "Vea el Atlas del Agua: el acuífero de Caliza de la Costa Norte corre por esta roca"
+    ],
+    [
+     "Síndrome de nariz blanca",
+     "Un análisis del USGS sugirió que esta enfermedad de murciélagos quizás no llegue tan al sur como Puerto Rico"
+    ]
+   ],
+   "warn": [
+    "Las cuevas pueden matar sin entrenamiento y equipo: inundaciones, caídas, perderse y aire malo. Nunca vaya solo, cuéntele a alguien su plan, lleve tres luces.",
+    "Las cuevas calientes de murciélagos son peligrosamente calurosas y tienen poco aire bueno. No entre, por su bien y el de los murciélagos.",
+    "Las formaciones tardan miles de años en crecer. No se lleve nada, no deje nada, ninguna marca en las paredes.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis).",
+    "Gran parte del carso es terreno privado. Pregunte al dueño antes de ir; los lugares siguen abiertos cuando los dueños pueden confiar en los visitantes."
+   ],
+   "anc": [
+    "Las cuevas eran lugares sagrados para los Taíno. Muchas cuevas de Puerto Rico guardan petroglifos Taíno y fueron lugares de ceremonia y entierro. Lo nombramos y no describimos las ceremonias."
+   ]
+  },
+  "rio-camuy-caves": {
+   "kind": "Cueva · cueva turística, ubicación publicada",
+   "pill": "Abierta al público",
+   "n": "Parque de las Cavernas del Río Camuy",
+   "intro": "Un parque en Camuy, Hatillo y Lares donde el Río Camuy corre bajo tierra por enormes salones de caliza.",
+   "status": "Visitas guiadas; reabrió en febrero de 2023 tras cerrar por el huracán Fiona. Los días y horarios cambian, así que consulte con el parque antes de ir.",
+   "facts": [
+    [
+     "El río",
+     "El Río Camuy, descrito a menudo como uno de los ríos subterráneos más grandes del mundo"
+    ],
+    [
+     "Cueva Clara",
+     "La cueva principal abierta al público; un salón de sumidero mide más de 700 pies de ancho"
+    ],
+    [
+     "Murciélagos",
+     "En las cuevas viven murciélagos. Las cifras y el número de especies publicados no coinciden, así que aquí no se dan"
+    ],
+    [
+     "Gente",
+     "Conocida por los primeros pobladores de la isla mucho antes de la exploración de 1958 que la hizo famosa"
+    ],
+    [
+     "El parque",
+     "268 acres, creado en 1987"
+    ]
+   ],
+   "warn": [
+    "Los senderos están mojados y resbalosos y la caminata es empinada. Use zapatos que agarren bien.",
+    "Las formaciones tardan miles de años en crecer. No se lleve nada, no deje nada, ninguna marca en las paredes.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis)."
+   ]
+  },
+  "cueva-de-los-culebrones": {
+   "kind": "Cueva · lugar de estudio en el carso del norte",
+   "pill": "Pregunte primero",
+   "intro": "Una cueva caliente en el carso del norte donde, cada atardecer, un remolino de murciélagos sale pasando junto a las boas que esperan colgadas.",
+   "status": "Un lugar de estudio, no una cueva para visitantes. Pregunte primero a quienes manejan el terreno, y espere que la respuesta sea que no.",
+   "facts": [
+    [
+     "La cueva",
+     "182 metros de largo, con una entrada de unos 5 metros de ancho"
+    ],
+    [
+     "Murciélagos",
+     "Varios cientos de miles de murciélagos de varias especies"
+    ],
+    [
+     "Boas",
+     "Las boas puertorriqueñas cuelgan de bejucos en la boca para atrapar murciélagos en vuelo"
+    ],
+    [
+     "Otra vida cercana",
+     "Un estudio aquí y en una cueva vecina halló 4 anfibios, 7 lagartijos, 3 culebras y 8 especies de murciélagos"
+    ]
+   ],
+   "warn": [
+    "Las cuevas pueden matar sin entrenamiento y equipo: inundaciones, caídas, perderse y aire malo. Nunca vaya solo, cuéntele a alguien su plan, lleve tres luces.",
+    "Las cuevas calientes de murciélagos son peligrosamente calurosas y tienen poco aire bueno. No entre, por su bien y el de los murciélagos.",
+    "Las formaciones tardan miles de años en crecer. No se lleve nada, no deje nada, ninguna marca en las paredes.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis)."
+   ],
+   "n": "Cueva de las boas"
+  },
+  "vi-caves-and-roosts": {
+   "kind": "Cuevas · solo áreas generales",
+   "pill": "Pregunte primero",
+   "n": "Cuevas y refugios de murciélagos de las Islas Vírgenes",
+   "intro": "Las Islas Vírgenes son islas volcánicas y empinadas con poca caliza, así que hay pocas cuevas verdaderas. Los murciélagos se las arreglan con cuevitas en acantilados del mar, grietas en las rocas y viejos edificios de piedra.",
+   "status": "No se muestran los lugares exactos de cuevas ni dormideros. La mayoría está en terrenos privados o en el parque nacional; pregunte antes de acercarse.",
+   "facts": [
+    [
+     "St. John",
+     "Pocas cuevas de murciélagos por el terreno; hay algunas cuevas en las costas sureste, sur y oeste, y muchos dormideros están en la costa sur"
+    ],
+    [
+     "St. Croix",
+     "La colonia de murciélagos más grande conocida vive en una antigua fábrica de ron; cientos de murciélagos de cueva antillanos duermen en una vieja torre de pozo que la St. Croix Environmental Association conserva para ellos"
+    ],
+    [
+     "St. Thomas",
+     "Un dormidero conocido en el lado norte tiene unos 30 murciélagos"
+    ],
+    [
+     "Después de las tormentas",
+     "Algunas cuevas quedaron vacías justo después de los huracanes de 2017 y luego volvieron a llenarse"
+    ],
+    [
+     "Ver murciélagos",
+     "La St. Croix Environmental Association organiza actividades al atardecer para ver salir los murciélagos de la torre"
+    ]
+   ],
+   "warn": [
+    "Las cuevas pueden matar sin entrenamiento y equipo: inundaciones, caídas, perderse y aire malo. Nunca vaya solo, cuéntele a alguien su plan, lleve tres luces.",
+    "Las formaciones tardan miles de años en crecer. No se lleve nada, no deje nada, ninguna marca en las paredes.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis).",
+    "Las cuevas marinas se inundan con las olas y las mareas. Nunca entre en una desde el agua ni con la marea subiendo."
+   ],
+   "local": "Cuevas y refugios de murciélagos"
+  },
+  "carite-forest": {
+   "n": "Bosque Estatal de Carite",
+   "intro": "Un bosque estatal en la Sierra de Cayey, las montañas del sureste de Puerto Rico, a lo largo de la Ruta Panorámica.",
+   "facts": [
+    [
+     "Tamaño y altura",
+     "Unos 6,500 acres; su cima, el Cerro La Santa, mide 2,962 pies (903 m), el punto más alto de la Sierra de Cayey"
+    ],
+    [
+     "Pueblos",
+     "Caguas, Cayey, Guayama, Patillas y San Lorenzo"
+    ],
+    [
+     "Protegido",
+     "Reservado por proclama en 1935; lo cuida el DRNA"
+    ],
+    [
+     "Animales raros",
+     "El DRNA cuenta aquí como en peligro crítico al guaraguao de bosque, al halcón de sierra y al coquí de Eneida"
+    ]
+   ],
+   "kind": "Bosque de montaña",
+   "pill": "Bosque de montaña",
+   "warn": [
+    "Las carreteras de montaña son empinadas y estrechas, y las lluvias fuertes traen derrumbes e inundaciones repentinas. Revise el pronóstico y nunca cruce una carretera o un río inundados."
+   ]
+  },
+  "maricao-forest": {
+   "n": "Bosque Estatal de Maricao",
+   "intro": "Un bosque de montaña en el oeste de Puerto Rico, también llamado Monte del Estado, que crece sobre un raro suelo de serpentina.",
+   "facts": [
+    [
+     "El suelo",
+     "Casi todo viene de la serpentinita, una roca pobre en nutrientes; muchas plantas y animales de aquí no viven en ningún otro sitio"
+    ],
+    [
+     "Tamaño y edad",
+     "El mayor de los bosques estatales de Puerto Rico, reservado en 1919"
+    ],
+    [
+     "Reinita de bosque enano",
+     "El lugar más seguro de la isla para ver esta ave, descrita por la ciencia en 1974; la reina mora también es común aquí"
+    ],
+    [
+     "Dos reinitas juntas",
+     "El único bosque donde la reinita mariposera y la reinita de bosque enano viven juntas; se han registrado 73 especies de aves"
+    ],
+    [
+     "Halcón de sierra",
+     "El halcón de sierra de Puerto Rico se descubrió aquí, en 1912"
+    ]
+   ],
+   "kind": "Bosque de montaña",
+   "pill": "Bosque de montaña",
+   "warn": [
+    "Las carreteras de montaña son empinadas y estrechas, y las lluvias fuertes traen derrumbes e inundaciones repentinas. Revise el pronóstico y nunca cruce una carretera o un río inundados."
+   ]
+  },
+  "toro-negro-forest": {
+   "n": "Bosque Estatal de Toro Negro",
+   "intro": "El bosque nublado más alto de Puerto Rico, sobre los tres picos más altos de la Cordillera Central.",
+   "facts": [
+    [
+     "Los picos",
+     "Cerro de Punta, Cerro Jayuya y Cerro Rosa, los tres más altos de la isla; el Cerro de Punta mide unos 4,390 pies (1,338 m)"
+    ],
+    [
+     "El lago más alto",
+     "El Lago Guineo, el lago más alto de la isla"
+    ],
+    [
+     "Cascada",
+     "El Salto de Doña Juana, de unos 200 pies"
+    ],
+    [
+     "Tamaño",
+     "7,968 acres en siete partes separadas entre Ponce, Jayuya, Orocovis, Ciales y Juana Díaz"
+    ],
+    [
+     "Halcones",
+     "Junto a Maricao, por mucho tiempo el refugio principal del guaraguao de bosque y del halcón de sierra"
+    ]
+   ],
+   "kind": "Bosque de montaña",
+   "pill": "El terreno más alto",
+   "warn": [
+    "Las carreteras de montaña son empinadas y estrechas, y las lluvias fuertes traen derrumbes e inundaciones repentinas. Revise el pronóstico y nunca cruce una carretera o un río inundados.",
+    "El camino que sube al Cerro de Punta es corto pero muy empinado. Vaya despacio y regrese si llueve fuerte."
+   ]
+  },
+  "guilarte-forest": {
+   "n": "Bosque Estatal de Guilarte",
+   "intro": "Un bosque estatal alrededor del Monte Guilarte en Adjuntas, en lo alto de la Cordillera Central.",
+   "facts": [
+    [
+     "Tamaño y altura",
+     "4,822 acres; el Monte Guilarte sube a unos 3,950 pies (1,200 m)"
+    ],
+    [
+     "Pueblos",
+     "Adjuntas, Guayanilla, Peñuelas y Yauco"
+    ],
+    [
+     "Cómo empezó",
+     "En 1935 la Administración de Reconstrucción de Puerto Rico compró 3,500 acres alrededor del Monte Guilarte para conservarlos como bosque"
+    ],
+    [
+     "Halcón de sierra",
+     "Uno de los pocos bosques de montaña donde todavía anida el halcón de sierra de Puerto Rico"
+    ]
+   ],
+   "kind": "Bosque de montaña",
+   "pill": "Bosque de montaña",
+   "warn": [
+    "Las carreteras de montaña son empinadas y estrechas, y las lluvias fuertes traen derrumbes e inundaciones repentinas. Revise el pronóstico y nunca cruce una carretera o un río inundados."
+   ]
+  },
+  "cueva-ventana": {
+   "n": "Cueva Ventana",
+   "intro": "Una cueva en lo alto de un risco de caliza en Arecibo, cuya boca se abre como una ventana sobre el valle del Río Grande de Arecibo.",
+   "status": "Privada, solo con visita guiada. Reabrió el 20 de mayo de 2024. Reserve con tiempo y confirme el horario antes de ir.",
+   "facts": [
+    [
+     "Dónde",
+     "Junto a la carretera 10, cerca de la línea entre Arecibo y Utuado"
+    ],
+    [
+     "La visita",
+     "Una caminata guiada por la cueva hasta la ventana, con casco y linterna incluidos"
+    ],
+    [
+     "Dos cuevas",
+     "Hay dos cuevas a las que se puede entrar, una al lado de la otra"
+    ],
+    [
+     "Murciélagos",
+     "En las cuevas vive una colonia de murciélagos"
+    ]
+   ],
+   "kind": "Cueva · abierta al público",
+   "pill": "Abierta al público",
+   "warn": [
+    "Los senderos están mojados y resbalosos y la caminata es empinada. Use zapatos que agarren bien.",
+    "Las formaciones tardan miles de años en crecer. No se lleve nada, no deje nada, ninguna marca en las paredes.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis)."
+   ]
+  },
+  "cueva-del-indio": {
+   "n": "Cueva del Indio, Arecibo",
+   "intro": "Una cueva marina en los riscos de caliza de la costa atlántica de Arecibo, llamada así por los petroglifos taínos de sus paredes.",
+   "status": "Reserva natural del DRNA en costa abierta. El DRNA quitó la escalera de la cueva en 2017 por seguridad; la cueva está abierta al cielo y se puede ver desde arriba.",
+   "facts": [
+    [
+     "Protegida",
+     "La Reserva Natural Cueva del Indio, a cargo del DRNA; el mar frente a ella pasó a ser reserva marina en 2015"
+    ],
+    [
+     "Petroglifos",
+     "Se dice que tiene más petroglifos que cualquier otro lugar de la costa"
+    ],
+    [
+     "La costa",
+     "Arcos naturales de roca bordean la orilla alrededor de la cueva"
+    ],
+    [
+     "Daños",
+     "Algunas paredes han sido marcadas por visitantes"
+    ]
+   ],
+   "kind": "Cueva marina · reserva natural",
+   "pill": "Lugar sagrado",
+   "warn": [
+    "Las olas rompen sobre estos acantilados sin aviso y la roca es filosa. Aléjese del borde y nunca le dé la espalda al mar.",
+    "Nunca toque, marque ni calque los petroglifos."
+   ],
+   "anc": [
+    "Los petroglifos los hicieron los Taíno. Es un lugar sagrado; aquí se nombra, no se describe."
+   ]
+  },
+  "aguas-buenas-caves": {
+   "n": "Sistema de cuevas de Aguas Buenas",
+   "intro": "Un sistema de cuevas y cavernas en las lomas de Aguas Buenas y Cidra, donde nace el Río Cagüitas.",
+   "status": "Reserva natural a cargo del DRNA. Las cuevas no tienen facilidades para visitantes. Pregunte al DRNA antes de ir.",
+   "facts": [
+    [
+     "Protegida",
+     "Declarada reserva natural en octubre de 2002"
+    ],
+    [
+     "Tamaño",
+     "Unas 1,800 cuerdas de cuenca que alimentan el Río Cagüitas"
+    ],
+    [
+     "Agua bajo tierra",
+     "La lluvia se filtra en el suelo y corre por la superficie y bajo tierra a través de las cuevas"
+    ],
+    [
+     "Murciélagos",
+     "Una de las zonas cársicas más antiguas de la isla y un refugio importante de murciélagos"
+    ],
+    [
+     "Vecinos",
+     "Un comité, el Comité de Ciudadanos Pro Cuevas de Aguas Buenas, trabaja para proteger las cuevas y la reserva"
+    ]
+   ],
+   "kind": "Cuevas · reserva natural",
+   "pill": "Pregunte primero",
+   "warn": [
+    "Las cuevas pueden matar sin entrenamiento y equipo: inundaciones, caídas, perderse y aire malo. Nunca vaya solo, cuéntele a alguien su plan, lleve tres luces.",
+    "Las formaciones tardan miles de años en crecer. No se lleve nada, no deje nada, ninguna marca en las paredes.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis)."
+   ]
+  },
+  "mona-island": {
+   "n": "Isla de Mona",
+   "intro": "Una isla de caliza deshabitada en el Canal de la Mona: una meseta plana rodeada de acantilados y llena de cuevas.",
+   "status": "Reserva natural del DRNA. Consulte al DRNA antes de ir a acampar, caminar, pescar o cazar; es quien cuida la isla. Se llega en bote alquilado. Solo viven allí guardabosques e investigadores.",
+   "facts": [
+    [
+     "La isla",
+     "Toda la isla es una meseta de caliza con acantilados casi verticales por todos lados"
+    ],
+    [
+     "Cuevas",
+     "Unas 200 cuevas; el Servicio de Parques Nacionales llama a sus cuevas marinas de las más grandes y raras del mundo"
+    ],
+    [
+     "Guano",
+     "El excremento de murciélagos y aves marinas se extrajo de las cuevas como abono hasta 1927"
+    ],
+    [
+     "Iguana de Mona",
+     "No vive en ningún otro lugar; se refugia en cuevas y grietas. Los cerdos, cabras y gatos introducidos son su mayor amenaza"
+    ],
+    [
+     "Protegida",
+     "38,893 acres de tierra y mar, el área natural protegida más grande de Puerto Rico"
+    ]
+   ],
+   "kind": "Isla · meseta y cuevas",
+   "pill": "Consulte al DRNA",
+   "warn": [
+    "En la isla no hay tienda, agua ni ayuda. Lleve toda su comida y agua, y más agua de la que cree necesitar.",
+    "Las cuevas pueden matar sin entrenamiento y equipo: inundaciones, caídas, perderse y aire malo. Nunca vaya solo, cuéntele a alguien su plan, lleve tres luces.",
+    "El polvo de los excrementos de murciélago puede causar una infección pulmonar (histoplasmosis)."
+   ],
+   "anc": [
+    "Las cuevas de Mona guardan petroglifos Taíno y otras marcas. Son lugares sagrados; aquí se nombran, no se describen."
+   ]
+  }
+ }
+}

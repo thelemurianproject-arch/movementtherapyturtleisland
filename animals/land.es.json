@@ -1,0 +1,3760 @@
+{
+ "notice": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+ "animals": {
+  "white-tailed-deer": {
+   "n": "Venado cola blanca",
+   "intro": "El animal grande más extendido de la región y su principal animal de caza. Los venados del noroeste de Florida se reproducen más tarde que los de casi cualquier otra parte del país.",
+   "range": "En todo el norte de Florida y el Panhandle. Más allá de esta región: todo el territorio continental de Estados Unidos, salvo unos pocos estados del oeste.",
+   "hab": "Bosques, pantanos, tierras de cultivo y los bordes entre ellos.",
+   "ident": [
+    "Café rojizo en verano y más gris en invierno, con la parte de abajo de la cola blanca, que destella cuando el venado corre.",
+    "Los machos echan y botan las astas cada año."
+   ],
+   "role": [
+    "Florida tiene el abanico más amplio de fechas de cría de venados de todos los estados: de julio en el extremo sur a febrero en el noroeste. Los biólogos han registrado cría en todos los meses menos mayo.",
+    "Carolina del Norte tenía unos 10,000 venados en 1900. Se trajeron unos 4,000 venados entre los años 1940 y los 1970, y el estado calcula hoy cerca de un millón."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Reduzca la velocidad al amanecer y al anochecer, sobre todo durante el celo de invierno, cuando los machos se mueven sin cuidado.",
+    "Nunca dé de comer a los ciervos."
+   ],
+   "food": [
+    "Coma carne de caza solo de un animal que se vea sano. No coma carne de un venado que se vea enfermo o que dé positivo en la prueba de la enfermedad de desgaste crónico.",
+    "La caza y el despiece se enseñan en el curso estatal de seguridad para cazadores, enlazado abajo."
+   ],
+   "eat": [
+    "La enfermedad de desgaste crónico (CWD) se encontró por primera vez en Florida en un venado de Holmes County en junio de 2023, y un segundo caso en Holmes County se confirmó en octubre de 2025. La tabla de pruebas del estado (julio de 2022 a abril de 2026) muestra cuatro detecciones, todas en Holmes County.",
+    "Una CWD Management Zone cubre las partes de los condados Holmes, Jackson y Washington al norte de Interstate 10, al este de State Road 81 y al oeste de U.S. Highway 231. Los cuerpos enteros y las partes de alto riesgo no deben salir de la zona.",
+    "No se ha demostrado que la CWD infecte a las personas, pero el CDC aconseja no comer carne de un animal infectado. La cocción no destruye el agente que causa la CWD.",
+    "Haga analizar los venados de la zona: llame a la línea estatal de CWD al 866-CWD-WATCH (866-293-9282)."
+   ],
+   "kind": [
+    "Las temporadas y los números se fijan cada año para que la manada siga sana. Vea la página actual de FWC sobre venados antes de cazar.",
+    "Informe a la línea de CWD de venados enfermos o que se comporten de forma extraña."
+   ],
+   "calGap": "Los meses de nacimiento de cervatillos para esta región aún no están verificados, así que se dejan en blanco. Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Población sana, cazada para alimento en temporada. Tenga más cuidado dentro de la zona de la enfermedad de desgaste crónico. En North Carolina es el animal de caza más cazado; sus números se han estabilizado y están bajando en la mayoría de las áreas.",
+   "calx": [
+    [
+     "Celo (reproducción)",
+     "De mediados de enero a febrero en el noroeste de Florida, hasta principios de marzo en el extremo noroeste",
+     "Estudiado aquí"
+    ]
+   ]
+  },
+  "florida-black-bear": {
+   "n": "Oso negro de Florida",
+   "intro": "El único oso de Florida y su mamífero terrestre más grande. El estado calcula unos 4,050 osos, y el este del Panhandle tiene una de las poblaciones principales.",
+   "range": "El este del Panhandle, incluida la zona de Apalachicola, y el norte de Florida cerca de la zona de Osceola.",
+   "hab": "Bosques grandes y pantanos.",
+   "ident": [
+    "Pelaje negro, hocico café. La única especie de oso en Florida."
+   ],
+   "role": [
+    "Las hembras crían por primera vez hacia los tres años y medio y suelen tener oseznos un año sí y otro no.",
+    "Los oseznos se destetan en otoño y pasan su primer verano y otoño aprendiendo de su madre a buscar alimento."
+   ],
+   "move": "Entra en letargo (pasa el invierno en la guarida)",
+   "share": [
+    "Nunca dé de comer a los osos, ni a propósito ni dejando comida o basura fuera. Los osos alimentados pierden el miedo a la gente, y a los osos que causan problemas cerca de las casas a menudo se les sacrifica.",
+    "Nunca se acerque a un oso. Los osos están más activos y se ven más en primavera y en la época de cría de junio a agosto.",
+    "Los osos negros por lo general no son agresivos, pero han herido a personas en Florida."
+   ],
+   "food": [
+    "La carne de oso debe cocinarse por completo. Vea las notas de seguridad abajo."
+   ],
+   "eat": [
+    "La carne de oso puede portar Trichinella, un parásito que causa triquinelosis. El CDC dice que se cocine la carne de caza hasta una temperatura interna de al menos 165°F (74°C), medida con un termómetro de alimentos.",
+    "Congelar, ahumar, secar y curar no matan de forma fiable al parásito en la carne de caza."
+   ],
+   "kind": [
+    "La población de osos de Florida se recuperó lo suficiente como para que el estado dejara de clasificarla como amenazada en 2012.",
+    "Florida realizó una cacería de osos en 2025, la primera desde 2015. Se tomaron cincuenta y dos osos. La cacería de 2026 se realiza en diciembre con 193 cazadores sorteados en todo el estado, 78 de ellos en la zona East Panhandle, más un pequeño programa en tierras privadas.",
+    "Los números y las fechas se fijan cada año según la población. Vea la página actual de FWC sobre osos."
+   ],
+   "calGap": "Las fechas de entrada a la guarida para el Panhandle aún no están verificadas.",
+   "labelNote": "Solo se toma un pequeño número de osos, en zonas fijadas, durante unas semanas en diciembre, así que la población sigue creciendo.",
+   "calx": [
+    [
+     "Reproducción",
+     "De junio a agosto",
+     "En toda Florida"
+    ],
+    [
+     "Nacen los oseznos en la guarida",
+     "De fines de enero a principios de febrero",
+     "En toda Florida"
+    ],
+    [
+     "Madres y oseznos en las guaridas",
+     "Los oseznos maman en la guarida hasta abril",
+     "En toda Florida"
+    ]
+   ]
+  },
+  "nine-banded-armadillo": {
+   "n": "Armadillo de nueve bandas",
+   "intro": "Un excavador acorazado que llegó al Panhandle por su cuenta en los últimos cien años.",
+   "range": "Tierras altas de toda la región. Más allá de esta región: desde Texas hacia el este hasta Florida, y común hacia el norte hasta Misuri.",
+   "hab": "Lugares con sombra, como matorral, bosque y pinar, en suelos arenosos o francos fáciles de excavar.",
+   "ident": [
+    "Un caparazón óseo con bandas flexibles en el medio. Los adultos pesan unas 8 a 17 libras.",
+    "Vista y oído pobres, pero un olfato muy fino."
+   ],
+   "role": [
+    "Cada camada es de cuatro crías idénticas del mismo sexo, porque las cuatro nacen de un solo óvulo.",
+    "Un armadillo cava y mantiene unas diez madrigueras en su territorio, de hasta 7 pies de hondo y 20 pies de largo.",
+    "El frío limita hasta dónde pueden vivir los armadillos hacia el norte.",
+    "Llegó a Tennessee apenas en los últimos treinta años más o menos y se extiende de oeste a este. Es más común en el sur y el oeste del estado y todavía no ha ocupado el este de Tennessee."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "No manipule armadillos. Se ha hallado que armadillos silvestres de Luisiana, Texas, Misisipi y México portan la bacteria de la lepra en tasas del 0.5% al 10%. Un estudio más antiguo de la University of Florida de más de 2,500 armadillos de Florida no halló ninguno infectado.",
+    "Los armadillos saltan hacia arriba cuando se asustan, y por eso tantos son atropellados. Reduzca la velocidad de noche."
+   ],
+   "kind": [
+    "El estado de la población en Florida aún está por confirmarse con fuentes de FWC."
+   ],
+   "gap": "No se trata como animal de alimento en este atlas hasta que se confirmen el estado de su población en Florida y las orientaciones de salud.",
+   "expand": "Una llegada reciente. Los armadillos cruzaron de Mexico a Texas en los 1850s y se extendieron hacia el este hasta el Florida Panhandle durante el último siglo. La gente también los soltó en la costa atlántica de Florida entre aproximadamente 1920 y 1970, y los dos grupos se encontraron después.",
+   "calGap": "Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Común y sin disminución en las fuentes revisadas hasta ahora. El estado de la cosecha aún está por confirmarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "Fines de julio",
+     "En toda Florida"
+    ],
+    [
+     "Nacen las crías",
+     "Febrero o marzo, tras una gestación retrasada",
+     "En toda Florida"
+    ],
+    [
+     "Apareamiento en Tennessee",
+     "Verano; cuatro crías del mismo sexo nacen unos siete meses después",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "coyote": {
+   "n": "Coyote",
+   "intro": "Un perro silvestre de tamaño mediano que entró caminando al Panhandle hace unos cincuenta años y hoy vive en toda Florida.",
+   "range": "En toda la región, en zonas rurales, suburbanas y urbanas. Más allá de esta región: todo Estados Unidos.",
+   "hab": "Casi cualquier bosque o tierra de cultivo.",
+   "ident": [
+    "Pelaje de gris a café rojizo. El coyote promedio de Florida pesa unas 28 libras.",
+    "Las huellas miden unas 2.5 pulgadas de largo y 2 pulgadas de ancho, más angostas que las de un perro."
+   ],
+   "role": [
+    "Los coyotes suelen cazar solos o en pareja. Comen mamíferos pequeños como roedores y conejos, frutas y bayas, e insectos.",
+    "Las camadas son de 4 a 6 cachorros. Los padres cuidan a los cachorros hasta que tienen unos 9 meses.",
+    "Quitar coyotes rara vez baja su número por mucho tiempo. Responden criando más jóvenes y sacando adelante más cachorros."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Los coyotes suelen ser tímidos. Si uno se acerca, haga ruido y agite los brazos para que siga desconfiando de la gente.",
+    "Nunca dé de comer a los coyotes. Mantenga bien guardados la comida de mascotas y la basura, y a las mascotas pequeñas cerca."
+   ],
+   "kind": [
+    "El estado de la población en Florida aún está por confirmarse con fuentes de FWC."
+   ],
+   "gap": "No se trata como animal de alimento en este atlas hasta que se confirmen el estado de su población en Florida y las orientaciones de salud.",
+   "expand": "Una llegada reciente por expansión natural. Los coyotes empezaron a entrar al noroeste de Florida en los 1970s, a medida que su área crecía desde los estados del oeste. Ahora se encuentran en los 67 condados de Florida.",
+   "calGap": "Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Común en toda North Carolina, donde apareció por primera vez en los 1980s, y bien establecido en todo Massachusetts. No se ha comprobado si se toma como alimento, así que no se da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Reproducción",
+     "Fines del invierno",
+     "En toda Florida, aproximado"
+    ],
+    [
+     "Nacen los cachorros",
+     "Primavera, unos 63 días después de la reproducción",
+     "En toda Florida, aproximado"
+    ],
+    [
+     "Apareamiento en North Carolina",
+     "Aproximadamente de febrero a marzo",
+     "En toda North Carolina"
+    ],
+    [
+     "Nacen los cachorros en North Carolina",
+     "De abril a mayo",
+     "En toda North Carolina"
+    ],
+    [
+     "Pico de reproducción en Massachusetts",
+     "Mediados de febrero",
+     "Massachusetts"
+    ],
+    [
+     "Nacen los cachorros en Massachusetts",
+     "Abril o mayo, por lo general de 4 a 8",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "wild-turkey": {
+   "n": "Guajolote silvestre (del este)",
+   "intro": "Los guajolotes del Panhandle son el guajolote silvestre del este. El otro guajolote de Florida, el Osceola, vive solo en la península.",
+   "range": "El norte de Florida y el Panhandle. Los guajolotes del este y las aves mezcladas con Osceola se encuentran al norte y al oeste de la península. Más allá de esta región: la mayor parte del este de Estados Unidos.",
+   "hab": "Bosques: de hoja ancha, pinares y pantanos de ciprés.",
+   "ident": [
+    "El Osceola es un poco más oscuro que el guajolote del este, con menos barras blancas en las alas."
+   ],
+   "role": [
+    "El número de guajolotes en Florida se rehízo con trabajos de restauración. El condado de Holmes reabrió una temporada completa de primavera tras unos 20 años de restauración.",
+    "Los guajolotes casi habían desaparecido de Carolina del Norte hacia 1900. Desde 1953 el estado trasladó 6,031 aves a 358 sitios, y la población creció de unas 2,000 en 1970 a unas 270,000 en 2020."
+   ],
+   "move": "Se queda todo el año",
+   "food": [
+    "La caza y el manejo se enseñan en el curso estatal de seguridad para cazadores, enlazado abajo."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Las temporadas y los números se fijan cada año para que la bandada siga sana. Vea la página actual de FWC sobre pavos.",
+    "Deje las plumas, los nidos y los huevos de aves silvestres donde los encuentre. Muchas aves vuelven a usar sus nidos, y un huevo puede estar vivo todavía."
+   ],
+   "gap": "Los valores de nutrientes del pavo silvestre aún no se han tomado de USDA FoodData Central. Búsqueda pendiente (última revisión 2026-11-24).",
+   "calGap": "Los meses de anidación y eclosión para esta región aún no están verificados, así que se dejan en blanco. Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Población sana, cazada para alimento en temporada. En North Carolina es común en todos los condados.",
+   "calx": [
+    [
+     "Temporada de caza de primavera",
+     "De fines de marzo a fines de abril al norte de State Road 70. Las fechas se fijan cada año.",
+     "En toda Florida"
+    ]
+   ]
+  },
+  "northern-bobwhite": {
+   "n": "Codorniz cotuí",
+   "intro": "La codorniz de los bosques de pino de hoja larga, llamada \"ave de fuego\" porque depende de terrenos que se queman con frecuencia.",
+   "range": "En toda la región donde el hábitat es adecuado. Más allá de esta región: el este de Estados Unidos, donde es más abundante.",
+   "hab": "Pinar maduro y abierto de tierras altas que se quema con frecuencia, además de campos de cultivo y pastizales.",
+   "ident": [
+    "Un ave de cuerpo redondo, con cola y cuello cortos. Café rojizo con los costados rayados."
+   ],
+   "role": [
+    "El número de codornices cotuí en Florida ha caído cerca de un 70% desde 1980. La pérdida de hábitat abierto, mantenido por el fuego, es la causa principal."
+   ],
+   "move": "Se queda todo el año",
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Las temporadas y los números se fijan cada año para proteger la población. Vea la página actual de FWC sobre codornices.",
+    "Las codornices bobwhite necesitan fuego frecuente y de baja intensidad. Apoyar las quemas planificadas en tierras públicas las ayuda."
+   ],
+   "gap": "Los valores de nutrientes de la codorniz bobwhite aún no se han tomado de USDA FoodData Central. Búsqueda pendiente (última revisión 2026-11-24).",
+   "calGap": "Los meses de anidación y eclosión para esta región aún no están verificados. Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Se caza para alimento en temporada, aunque los números de bobwhite silvestre han bajado a largo plazo.",
+   "calx": [
+    [
+     "Machos silbando \"bob-white\"",
+     "Primavera",
+     "En toda Florida"
+    ],
+    [
+     "Temporada de caza",
+     "Aproximadamente de noviembre a principios de marzo. Las fechas se fijan cada año.",
+     "En toda Florida"
+    ]
+   ]
+  },
+  "sandhill-crane": {
+   "n": "Grulla canadiense",
+   "intro": "Dos tipos comparten Florida. Unas 4,000 a 5,000 grullas canadienses de Florida viven aquí todo el año. Cada invierno llegan volando unas 25,000 grullas canadienses mayores desde la región de los Grandes Lagos.",
+   "range": "Las grullas invernantes usan el norte de Florida. La grulla canadiense de Florida, residente, se extiende desde el pantano Okefenokee hacia el sur por la península.",
+   "hab": "Marismas de agua dulce poco profundas, praderas, pastos y tierras de cultivo.",
+   "ident": [
+    "Un ave gris y alta que vuela con el cuello estirado hacia adelante.",
+    "Las dos subespecies se parecen. Las aves del norte se juntan en bandadas más grandes."
+   ],
+   "role": [
+    "Los nidos son esteras de plantas de unos dos pies de ancho, hechas en agua poco profunda.",
+    "Las grullas jóvenes se quedan con sus padres unos diez meses."
+   ],
+   "move": "Migrante de temporada (más una subespecie residente en Florida)",
+   "share": [
+    "No dé de comer a las grullas, y obsérvelas desde lejos.",
+    "Los atropellos son una de las principales causas de muerte de las grullas canadienses de Florida. Reduzca la velocidad donde se alimentan junto a las carreteras."
+   ],
+   "kind": [
+    "La grulla canadiense de Florida está clasificada como Amenazada desde 1974, sobre todo porque las praderas húmedas abiertas donde anida siguen desapareciendo.",
+    "Si ve a alguien acosando o alimentando grullas, llame a la FWC Wildlife Alert Hotline: 888-404-3922."
+   ],
+   "labelNote": "Amenazada en Florida. Déjela en paz.",
+   "calx": [
+    [
+     "Grullas del norte presentes",
+     "Llegan en octubre y noviembre y se van de enero a marzo",
+     "En toda Florida"
+    ],
+    [
+     "Grullas canadienses de Florida anidando",
+     "Fines del invierno y primavera",
+     "En toda Florida, aproximado"
+    ]
+   ]
+  },
+  "red-cockaded-woodpecker": {
+   "n": "Carpintero de cresta roja (red-cockaded woodpecker)",
+   "intro": "Un carpintero pequeño de los pinares viejos, y el único carpintero de Norteamérica que excava sus nidos en árboles vivos.",
+   "range": "Pinares del Panhandle, incluidos el Bosque Nacional Apalachicola y el Bosque Estatal Tate's Hell. Más allá de esta región: del sureste de Virginia y el este de Carolina del Norte hacia el sur hasta el Panhandle de Florida, y hacia el oeste por Alabama, Misisipi y Arkansas.",
+   "hab": "Pinar maduro y abierto, que el fuego mantiene abierto.",
+   "ident": [
+    "Blanco y negro, con una mancha blanca grande en la mejilla."
+   ],
+   "role": [
+    "Escoge pinos vivos de corazón blando. Otros carpinteros anidan en árboles muertos en pie.",
+    "Los grupos de árboles con cavidades se llaman clusters. Había unos 1,470 clusters en los años 1970 y unos 7,800 para 2024."
+   ],
+   "move": "Se queda todo el año",
+   "kind": [
+    "Su estado mejoró de En peligro a Amenazada en noviembre de 2024, después de más de 50 años de trabajo de recuperación.",
+    "Todavía depende del manejo del hábitat y de cajas nido artificiales colocadas dentro de pinos vivos donde faltan huecos naturales.",
+    "Los huracanes son un riesgo mayor. Hurricane Michael dañó grupos de nidos en el Apalachicola National Forest."
+   ],
+   "calGap": "Los meses de anidación para esta región aún no están verificados. Las ubicaciones de los árboles con cavidades nunca se muestran.",
+   "labelNote": "Amenazado. Se recupera lentamente tras 50 años de cuidado. Dé espacio a sus árboles de nido."
+  },
+  "american-alligator": {
+   "n": "Aligátor americano",
+   "intro": "Un éxito de conservación. La población de aligátores de Florida es estable y lo bastante sana para sostener una pequeña cosecha anual, que comenzó en 1988.",
+   "range": "En toda la región. Más allá de esta región: la zona de mareas de Carolina del Norte, Carolina del Sur, Georgia, Florida, Alabama, Misisipi, Luisiana, Arkansas y hacia el oeste hasta el centro de Texas.",
+   "hab": "Lagos de agua dulce, ríos lentos y sus humedales. A veces agua salobre.",
+   "ident": [
+    "Hocico ancho y redondeado y cuerpo oscuro."
+   ],
+   "role": [
+    "Las hembras hacen un nido en montículo de tierra y plantas y ponen en promedio de 32 a 46 huevos. Los huevos tardan de 63 a 68 días en eclosionar.",
+    "Cerca de un tercio de los nidos se pierde por depredadores, sobre todo mapaches, o por inundación."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca dé de comer a los caimanes. Rara vez muerden a la gente salvo cuando hay comida de por medio.",
+    "Mantenga la distancia, sobre todo de los nidos. Las hembras que anidan pueden bufar a quien se acerque.",
+    "Avise de un caimán amenazante a la Nuisance Alligator Hotline: 866-FWC-GATOR (866-392-4286)."
+   ],
+   "food": [
+    "Solo los cazadores elegidos por sorteo toman caimanes. El curso gratuito del estado sobre cómo manejar caimanes con seguridad está enlazado abajo."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos.",
+    "Los avisos estatales sobre mercurio en la carne de caimán aún están por revisarse y enlazarse."
+   ],
+   "kind": [
+    "Cada cazador sorteado puede tomar dos caimanes en una zona designada. Se presentan unas tres veces más personas que lugares disponibles.",
+    "Los números y las fechas se fijan cada año según la población. Vea las páginas actuales de FWC sobre caimanes."
+   ],
+   "gap": "Los valores de nutrientes de la carne de caimán aún no se han tomado de una fuente de laboratorio. Búsqueda pendiente (última revisión 2026-11-24).",
+   "calGap": "Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Se toma en pequeños números, en áreas fijadas, de mediados de agosto a principios de noviembre, así que la población sigue sana.",
+   "calx": [
+    [
+     "Cortejo",
+     "Comienza a principios de abril",
+     "En toda Florida"
+    ],
+    [
+     "Apareamiento",
+     "Mayo o junio",
+     "En toda Florida"
+    ],
+    [
+     "Puesta de huevos",
+     "Fines de junio o principios de julio",
+     "En toda Florida"
+    ],
+    [
+     "Eclosión",
+     "De mediados de agosto a principios de septiembre",
+     "En toda Florida"
+    ],
+    [
+     "Temporada de cosecha",
+     "Del 15 de agosto al 1 de noviembre, solo cazadores elegidos por sorteo",
+     "En toda Florida"
+    ]
+   ]
+  },
+  "gopher-tortoise": {
+   "n": "Tortuga de tierra gopher",
+   "intro": "Una tortuga terrestre cuyas madrigueras profundas dan refugio a muchos otros animales. Es la pieza clave de los pinares secos.",
+   "range": "Tierras altas secas de toda la región. Más allá de esta región: la llanura costera desde el sur de Carolina del Sur hasta el este de Luisiana, sobre todo en Florida.",
+   "hab": "Suelo arenoso bien drenado para excavar, muchas plantas bajas para comer y terreno abierto y soleado para anidar y asolearse.",
+   "ident": [
+    "Un caparazón abombado, café o gris, patas traseras rechonchas y patas delanteras aplanadas, como palas."
+   ],
+   "role": [
+    "Entre los animales que dependen de las madrigueras de la tortuga están la culebra índigo del este, la culebra de pino de Florida, el ratón de Florida, la rana gopher y la cascabel diamante del este.",
+    "Las hembras anidan en sitios abiertos y soleados, a menudo en el montículo de arena suelta de la entrada de la madriguera.",
+    "Los machos llegan a adultos hacia los 9 a 12 años. Las hembras pueden tardar de 10 a 21 años."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "No toque, mueva ni se quede con una tortuga, y no moleste una madriguera. Este atlas no muestra dónde están las madrigueras."
+   ],
+   "kind": [
+    "Clasificada como Amenazada en Florida desde 2007. Antes de construir o despejar un terreno con madrigueras, comuníquese con FWC para que las tortugas puedan trasladarse con seguridad.",
+    "En 2022 se juzgó que sus poblaciones orientales, incluida la de Florida, se mantienen lo bastante bien como para no necesitar clasificación nacional; las poblaciones occidentales siguen Amenazadas.",
+    "Gopher Tortoise Day es el 10 de abril."
+   ],
+   "calGap": "Los meses que se muestran se registraron para North Florida y Florida en conjunto; los meses de otras regiones aún no se han añadido.",
+   "labelNote": "Amenazada en Florida. Su madriguera es hogar de cientos de otros animales; deje en paz a ambas.",
+   "calx": [
+    [
+     "Temporada de reproducción",
+     "De marzo a octubre",
+     "En toda Florida"
+    ],
+    [
+     "Mayormente en madrigueras",
+     "En el norte de Florida, las tortugas se quedan dentro durante los meses fríos y salen a tomar el sol en los días cálidos",
+     "Estudiado aquí"
+    ]
+   ]
+  },
+  "eastern-indigo-snake": {
+   "n": "Culebra índigo del este",
+   "intro": "Una culebra grande, de color negro azulado brillante, que no es venenosa. En el norte de Florida depende de las madrigueras de la tortuga gopher para pasar el invierno.",
+   "range": "Históricamente en toda Florida y en la llanura costera de Georgia, Alabama y Misisipi.",
+   "hab": "Bosque de pino de hoja larga y pinares secos; en los meses cálidos usa humedales y otros hábitats.",
+   "ident": [
+    "Negro azulado brillante por todas partes. Cuando se siente amenazada puede aplanar la cabeza, silbar y agitar la cola, pero rara vez muerde."
+   ],
+   "role": [
+    "En el norte mantiene áreas separadas de verano y de invierno y a menudo vuelve a las mismas colinas de arena cada invierno.",
+    "Disminuyó por la captura para el comercio de mascotas, la pérdida del bosque de pino de hoja larga y el uso de gas en las madrigueras de tortuga por los cazadores de cascabeles."
+   ],
+   "move": "Se mueve entre áreas de verano y de invierno",
+   "share": [
+    "Déjelo en paz y dele espacio. Este atlas no muestra dónde están las guaridas ni las madrigueras."
+   ],
+   "look": [
+    "Es inofensiva y rara. No mate una serpiente grande y oscura por creer que podría ser peligrosa."
+   ],
+   "kind": [
+    "FWC pide al público que informe de los avistamientos de serpientes índigo.",
+    "Proteger las colonias de tortugas de madriguera protege a las serpientes índigo."
+   ],
+   "labelNote": "Amenazada desde 1978. Inofensiva para las personas; déjela en paz.",
+   "calx": [
+    [
+     "Reproducción",
+     "De octubre a febrero, con pico de noviembre a enero",
+     "En toda su área (Florida y Georgia)"
+    ],
+    [
+     "Puesta de huevos",
+     "De abril a junio",
+     "En toda su área (Florida y Georgia)"
+    ],
+    [
+     "Nacen las crías del huevo",
+     "De fines de julio a octubre",
+     "En toda su área (Florida y Georgia)"
+    ],
+    [
+     "Refugiadas en madrigueras de tortuga",
+     "Invierno, en la parte norte de su área",
+     "En toda su área (Florida y Georgia)"
+    ]
+   ]
+  },
+  "eastern-diamondback-rattlesnake": {
+   "n": "Cascabel diamante del este",
+   "intro": "La serpiente de cascabel más grande del mundo, y un animal en disminución de los pinares del sureste.",
+   "range": "La llanura costera desde Carolina del Norte, por Florida, hasta Misisipi. Más allá de esta región: la llanura costera desde el sur de Carolina del Norte, por Florida, y hacia el oeste hasta el este de Luisiana.",
+   "hab": "Pinares secos. También se refugia en madrigueras de tortuga gopher.",
+   "ident": [
+    "Una serpiente de cuerpo pesado, con una hilera de rombos oscuros en el lomo y un cascabel en la cola."
+   ],
+   "role": [
+    "Es uno de los animales que dependen de las madrigueras de la tortuga gopher."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Venenosa. Manténgase bien lejos y nunca intente manipularla ni matarla. La mayoría de las mordeduras ocurren cuando la gente lo intenta.",
+    "Ante una mordedura de serpiente, llame al 911. El centro de control de envenenamientos en EE. UU. es el 1-800-222-1222."
+   ],
+   "kind": [
+    "Su disminución llevó a una revisión nacional de su estado que comenzó en 2012. El resultado no se confirmó en esta búsqueda (2026-11-24).",
+    "La pérdida de hábitat, la matanza deliberada, la recolección por sus pieles y las muertes en carretera son las principales amenazas."
+   ],
+   "calGap": "El calendario estacional para esta región aún no está verificado. Las ubicaciones de las guaridas nunca se muestran.",
+   "labelNote": "Venenosa. En disminución en gran parte de su área; una revisión nacional de su estado seguía abierta en la última comprobación."
+  },
+  "eastern-coral-snake": {
+   "n": "Coralillo del este",
+   "intro": "Una serpiente delgada, de anillos de colores vivos, con un veneno peligroso. Dos serpientes inofensivas copian sus colores.",
+   "range": "En toda la región. Más allá de esta región: la llanura costera desde el sureste de Carolina del Norte, por Florida, y hacia el oeste a lo largo del Golfo hasta el este de Luisiana.",
+   "hab": "Bosques y terreno arenoso, a menudo escondida bajo la hojarasca.",
+   "ident": [
+    "Anillos rojos, amarillos y negros que dan la vuelta completa al cuerpo. Los anillos rojos y amarillos se tocan. El hocico es negro.",
+    "Es la única serpiente venenosa de Florida que pone huevos."
+   ],
+   "role": [
+    "Come sobre todo otras serpientes."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Venenosa. No la manipule. Mire dónde pone las manos al mover troncos u hojarasca.",
+    "Ante una mordedura de serpiente, llame al 911. El centro de control de envenenamientos en EE. UU. es el 1-800-222-1222."
+   ],
+   "look": [
+    "Serpiente rey escarlata (inofensiva): los mismos tres colores, pero los anillos rojos y amarillos nunca se tocan porque el negro queda entre ellos. Su hocico es rojo.",
+    "Serpiente escarlata (inofensiva): las bandas no dan toda la vuelta, el vientre es de un blanco cremoso liso y el hocico es rojo y puntiagudo.",
+    "La comprobación más rápida es el hocico: negro en la serpiente de coral, rojo en las dos parecidas.",
+    "No confíe solo en una rima de colores. A las serpientes de coral de Key Largo les falta casi todo el amarillo, y la rima falla fuera de Estados Unidos. Nunca levante una serpiente con anillos."
+   ],
+   "kind": [
+    "Las inofensivas serpientes rey escarlata a menudo se matan por error. Aprenda la diferencia y deje en paz a las tres."
+   ],
+   "calGap": "El calendario estacional para esta región aún no está verificado.",
+   "labelNote": "Venenosa. El estado de la cosecha aún está por confirmarse."
+  },
+  "gopher-frog": {
+   "n": "Rana gopher",
+   "intro": "Una rana robusta, de manchas marcadas, que pasa los días dentro de las madrigueras de la tortuga gopher y camina hasta charcas temporales para reproducirse.",
+   "range": "Gran parte del estado, donde las tierras altas secas y las charcas temporales están cerca unas de otras.",
+   "hab": "Tierras altas arenosas y secas para refugiarse, y charcas temporales para reproducirse.",
+   "ident": [
+    "Mediana y robusta, con manchas oscuras marcadas."
+   ],
+   "role": [
+    "Los adultos pueden viajar hasta 1.2 millas entre las madrigueras de tierras altas y las charcas de cría.",
+    "Una hembra pone un solo racimo de miles de huevos. Los huevos eclosionan en cuatro o cinco días, y los renacuajos se quedan en la charca de tres a siete meses."
+   ],
+   "move": "Se mueve entre tierras altas y charcas de cría",
+   "share": [
+    "No manipule ranas ni recoja renacuajos. Este atlas no muestra dónde están las charcas de cría."
+   ],
+   "look": [
+    "La rana leopardo puede compartir los mismos estanques. Es más delgada, con el lomo de verde a marrón."
+   ],
+   "kind": [
+    "Sigue en la lista de Florida de especies en riesgo que necesitan cuidado activo. Sin clasificación nacional.",
+    "Necesita tanto madrigueras de tortuga como charcas estacionales sin peces, así que desaparece cuando se pierde cualquiera de las dos."
+   ],
+   "labelNote": "Rara y en disminución. Déjela en paz, junto con sus renacuajos y sus charcas.",
+   "calx": [
+    [
+     "Van a las charcas y se reproducen",
+     "De octubre a abril",
+     "En toda Florida"
+    ]
+   ]
+  },
+  "flatwoods-salamanders": {
+   "n": "Salamandras de los pinares llanos (flatwoods)",
+   "intro": "Dos salamandras raras y muy parecidas, separadas por el río Apalachicola. La escarchada vive al este y la reticulada al oeste.",
+   "range": "Escarchada: del centro-norte de Florida hacia el oeste hasta el río Apalachicola. Reticulada: el Panhandle al oeste del río Apalachicola.",
+   "hab": "Pinares llanos y bajos de pino de hoja larga y sabanas con charcas temporales.",
+   "ident": [
+    "Salamandras pequeñas, delgadas y oscuras, con marcas pálidas en forma de red o como escarcha.",
+    "Las dos especies no se pueden distinguir a simple vista de manera confiable. El lugar donde usted está, al este o al oeste del río Apalachicola, es la guía práctica."
+   ],
+   "role": [
+    "Se reconocieron como dos especies en 2009.",
+    "Los huevos se ponen en tierra, en cuencas de charca secas, y eclosionan cuando el agua sube y las inunda. Las crías crecen luego en la charca antes de volver al pinar."
+   ],
+   "move": "Se mueven entre los pinares llanos y las charcas de cría",
+   "share": [
+    "No manipule ni recoja salamandras."
+   ],
+   "kind": [
+    "Necesitan charcas estacionales y fuego frecuente en los pinares de alrededor. La sequía, los cambios en el flujo del agua y la pérdida del fuego son las principales amenazas."
+   ],
+   "calGap": "Los meses de la temporada de reproducción aún no están verificados con una fuente primaria. Las ubicaciones de las charcas nunca se muestran.",
+   "labelNote": "Salamandra de flatwoods escarchada: Amenazada. Salamandra de flatwoods reticulada: En peligro.",
+   "calx": [
+    [
+     "Las crías dejan las charcas",
+     "De abril a junio",
+     "Fuente secundaria no verificada"
+    ]
+   ]
+  },
+  "eastern-gray-squirrel": {
+   "n": "Ardilla gris del este",
+   "intro": "La ardilla arborícola común de los bosques y pueblos del este, y una de las principales sembradoras de robles y nogales americanos del bosque.",
+   "range": "El este de Estados Unidos, hasta un poco al oeste del río Misisipi.",
+   "hab": "Bosque maduro con sotobosque variado, más abundante donde crecen robles y nogales; también pueblos y suburbios.",
+   "ident": [
+    "Lomo de gris oscuro a gris pálido, entrecano, a veces con tonos canela; orejas y bordes de la cola de gris pálido a blanco.",
+    "Machos y hembras se ven iguales."
+   ],
+   "role": [
+    "Entierra nueces y olvida algunas, con lo que planta árboles. También esparce las esporas de las trufas.",
+    "Dos camadas al año, por lo general de 2 a 4 crías.",
+    "Alimento de visones, zorros, gatos monteses, coyotes y gavilanes.",
+    "Se encuentra en todo Tennessee, del bosque profundo de frondosas a los parques de ciudad y los patios."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca dé de comer a las ardillas con la mano."
+   ],
+   "kind": [
+    "Los árboles viejos con huecos para nidos y los árboles de nueces son lo que más necesitan las ardillas. Déjelos en pie donde pueda.",
+    "Vea la página actual de la agencia estatal de vida silvestre antes de cazar; los números y las fechas se fijan cada año según la población."
+   ],
+   "calGap": "Estos meses de reproducción son para toda su área; los meses estudiados en cada región del Sureste aún no se han añadido.",
+   "labelNote": "Un animal de caza común en Tennessee, donde la agencia no informa de ninguna preocupación de conservación. Su estado en otros estados aún está por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "De diciembre a febrero",
+     "En toda su área"
+    ],
+    [
+     "Segunda reproducción",
+     "De mayo a junio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "eastern-cottontail": {
+   "n": "Conejo de cola de algodón del este",
+   "intro": "El conejo conocido de los bordes de campos, los setos y los huertos.",
+   "range": "Por todo Estados Unidos, desde el este hasta las Grandes Llanuras.",
+   "hab": "Bordes entre vegetación leñosa y terreno abierto: praderas, tierras de cultivo, huertos de frutales, setos y matorral de segundo crecimiento.",
+   "ident": [
+    "Lomo café amarillento, grupa y costados grises, una mancha rojiza en la nuca y la parte de abajo blanca, incluida la cola.",
+    "Unos 40 a 48 cm de largo; las hembras son más grandes."
+   ],
+   "role": [
+    "Come sobre todo pastos en verano y ramitas y corteza en invierno.",
+    "Las camadas tienen en promedio 5 crías, y una hembra puede tener varias camadas al año.",
+    "Alimento de gavilanes, búhos, zorros, coyotes y comadrejas.",
+    "En Tennessee una hembra suele tener 3 o 4 camadas al año."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "A un conejo lento, manso o con aspecto enfermo hay que dejarlo en paz."
+   ],
+   "eat": [
+    "Los conejos pueden portar tularemia, que las personas pueden contraer al manipular un animal infectado. Use guantes y no manipule un conejo que se veía enfermo.",
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Los setos y los bordes de campo con arbustos son el refugio que usan los conejos."
+   ],
+   "labelNote": "Se caza para alimento en temporada en North Carolina, donde es el conejo más extendido; común en Tennessee. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "De febrero a septiembre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "american-beaver": {
+   "n": "Castor americano",
+   "intro": "El roedor más grande de Norteamérica, y el animal que construye humedales para todos los demás.",
+   "range": "En toda Norteamérica, salvo el extremo norte y los desiertos del sur. Aquí aún está por confirmarse si llega a la península de Florida.",
+   "hab": "Charcas, lagos, ríos y arroyos en zonas boscosas.",
+   "ident": [
+    "Pelaje brillante, café rojizo o negruzco, una cola ancha, plana y escamosa, y dientes delanteros anaranjados."
+   ],
+   "role": [
+    "Sus presas forman estanques y humedales, suben el nivel del agua subterránea y frenan la erosión y las crecidas.",
+    "Come corteza y la capa viva que hay debajo, sobre todo de sauce, arce, álamo y álamo temblón, además de plantas acuáticas.",
+    "Una camada al año, de 3 o 4 crías en promedio.",
+    "El trampeo intenso redujo mucho su número en Tennessee en otro tiempo; desde entonces se ha recuperado.",
+    "Sus presas forman humedales. En Massachusetts vive en la mayor parte del estado, pero no en Cape Cod ni en las islas."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "No camine sobre un dique o una madriguera de castor ni los deshaga. Una familia de castores vive de ello."
+   ],
+   "kind": [
+    "La captura intensa dejó a los castores casi desaparecidos de muchos lugares hacia 1900. Devolverlos durante el último siglo ha restaurado muchas poblaciones.",
+    "Vea la página actual de la agencia estatal de vida silvestre antes de cazar; los números y las fechas se fijan cada año según la población."
+   ],
+   "labelNote": "Común en todo Tennessee, donde se toma por su carne y su piel, y extendido en Massachusetts, donde se atrapa por su piel. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De fines de noviembre a diciembre en el Sur",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "De abril a junio (las fuentes varían)",
+     "En toda su área"
+    ],
+    [
+     "Apareamiento",
+     "Enero y febrero",
+     "En todo Tennessee"
+    ],
+    [
+     "Reproducción en Massachusetts",
+     "De enero a marzo",
+     "Massachusetts"
+    ],
+    [
+     "Nacen las crías en Massachusetts",
+     "De abril a junio, de 1 a 9 crías",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "bobcat": {
+   "n": "Gato montés (lince rojo)",
+   "intro": "Un felino silvestre, tímido y de cola corta. El sureste tiene más gatos monteses que cualquier otra parte de Estados Unidos.",
+   "range": "Del sur de Canadá al sur de México; más abundante en el sureste de Estados Unidos.",
+   "hab": "Bosques, montañas y matorrales; descansa en árboles huecos, matorrales densos o grietas de rocas.",
+   "ident": [
+    "Una cola corta con la punta negra, mechones cortos en las orejas, orejas negras por detrás y pelos largos en las mejillas, como patillas.",
+    "Pelaje de amarillento a café con manchas o rayas oscuras; 4 a 15 kg."
+   ],
+   "role": [
+    "Caza sobre todo roedores y conejos, y a veces aves de suelo o venados pequeños.",
+    "Las camadas tienen en promedio unos 3 cachorros, que nacen de 50 a 70 días después del apareamiento.",
+    "Vive en todo Tennessee, sobre todo en bosque espeso."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Dele espacio y deje que se aleje."
+   ],
+   "kind": [
+    "Los bosques y matorrales grandes y conectados mantienen a los linces rojos en la tierra."
+   ],
+   "calGap": "Los meses en que nacen las crías en cada región del Sureste aún no están verificados.",
+   "labelNote": "Puede ser abundante en buen hábitat en Tennessee, y es común en el centro y oeste de Massachusetts, donde se extiende hacia el sureste. Se toma por su piel, no como alimento, así que este atlas no le da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Principios de primavera",
+     "En toda su área"
+    ],
+    [
+     "Apareamiento",
+     "Comienza en diciembre y suele alcanzar su pico en marzo",
+     "En todo Tennessee"
+    ],
+    [
+     "Reproducción en Massachusetts",
+     "Febrero y marzo",
+     "Massachusetts"
+    ],
+    [
+     "Nacen los gatitos en Massachusetts",
+     "Abril o mayo, por lo general unas 2",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "river-otter": {
+   "n": "Nutria de río norteamericana",
+   "intro": "Una nadadora ágil de ríos, pantanos y costas, que ha vuelto a muchas aguas de las que había desaparecido.",
+   "range": "La mayor parte de Estados Unidos.",
+   "hab": "Ríos, lagos, marismas, pantanos, estuarios y costas con alimento constante; madrigueras en las orillas, bajo troncos o en cuevas excavadas.",
+   "ident": [
+    "Cuerpo largo y aerodinámico, cola gruesa que se adelgaza, patas cortas y pies palmeados.",
+    "Café oscuro arriba, más claro abajo, con la garganta café dorada."
+   ],
+   "role": [
+    "Come sobre todo peces lentos, además de ranas, cangrejos de río y cangrejos.",
+    "Camadas de 1 a 6 crías, por lo general 2 o 3.",
+    "Massachusetts atribuye su regreso al cuidado de los humedales, al agua más limpia y a que hay más castores."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Obsérvelos desde lejos y nunca les dé de comer."
+   ],
+   "kind": [
+    "Las nutrias fueron atrapadas por su piel hasta que desaparecieron de gran parte de su área; devolverlas las ha ayudado a recuperarse.",
+    "Son sensibles al agua contaminada, así que los ríos limpios son la forma de ayudar."
+   ],
+   "labelNote": "Antes raro en Massachusetts y ahora en aumento, y bastante común en todo Washington. Se atrapa por su piel, no como alimento, así que este atlas no le da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De fines del invierno a principios de primavera",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cachorros",
+     "De noviembre a mayo, la mayoría en marzo y abril",
+     "En toda su área"
+    ],
+    [
+     "Reproducción en Massachusetts",
+     "De marzo a abril",
+     "Massachusetts"
+    ],
+    [
+     "Nacen los cachorros en Washington",
+     "De marzo a mayo, de dos a cuatro",
+     "Washington"
+    ]
+   ]
+  },
+  "raccoon": {
+   "n": "Mapache",
+   "intro": "El buscador nocturno de antifaz y cola anillada de bosques, pantanos y patios.",
+   "range": "La mayor parte de Estados Unidos.",
+   "hab": "Sobre todo bosque húmedo, pero también granjas, suburbios y ciudades, siempre cerca del agua.",
+   "ident": [
+    "Un antifaz negro sobre los ojos y una cola espesa con 4 a 10 anillos negros.",
+    "Pelaje de gris a café rojizo."
+   ],
+   "role": [
+    "Come casi de todo: plantas, cangrejos de río, insectos, roedores, ranas, peces, huevos y carroña.",
+    "Camadas de 3 a 7 crías, por lo general 4.",
+    "Duerme durante las rachas de frío fuerte, pero no hiberna.",
+    "Se encuentra en todo Tennessee; prefiere pantanos de frondosas, marismas y bosque de tierras bajas."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca toque ni dé de comer a un mamífero silvestre, aunque parezca manso o enfermo. Este animal puede portar la rabia. Si le muerde o le araña, lave la herida y vea a un médico el mismo día.",
+    "Nunca dé de comer a los mapaches, y mantenga la basura y la comida de mascotas bien guardadas."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Dejar a los mapaches en estado silvestre, sin darles comida, es lo más amable para ellos.",
+    "Vea la página actual de la agencia estatal de vida silvestre antes de cazar; los números y las fechas se fijan cada año según la población."
+   ],
+   "labelNote": "Se caza en Tennessee, donde puede ser abundante en muchas áreas. Su estado en otros estados aún está por comprobarse.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De febrero a junio, con pico en marzo",
+     "En toda su área"
+    ],
+    [
+     "Pico de reproducción",
+     "Febrero, a veces hasta entrada la primavera",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "virginia-opossum": {
+   "n": "Tlacuache de Virginia (zarigüeya)",
+   "intro": "Un marsupial: la madre lleva a sus crías en una bolsa.",
+   "range": "Al este de las Montañas Rocosas y a lo largo de la costa oeste, limitado por el frío y la nieve profunda.",
+   "hab": "Bosques y zonas pobladas, por lo general cerca de arroyos o pantanos.",
+   "ident": [
+    "Pelaje grisáceo, cara pálida, orejas sin pelo y una cola larga y pelada que puede agarrar.",
+    "Robusto y de patas cortas, con los pies oscuros."
+   ],
+   "role": [
+    "Come insectos, animales pequeños, fruta, plantas y carroña, y esparce semillas.",
+    "Hasta tres camadas al año en lugares cálidos. Las crías siguen prendidas en la bolsa de 50 a 70 días.",
+    "En Tennessee una camada tiene en promedio 9 crías, que nacen apenas 12 a 13 días después del apareamiento.",
+    "En Carolina del Norte una camada puede tener hasta 15 crías, pero por lo general solo de 4 a 7 llegan a la bolsa."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Déjelo estar, y nunca lo manipule."
+   ],
+   "kind": [
+    "Deje a las zarigüeyas silvestres y sin alimentarlas. Si hay una herida, llame a un rehabilitador de vida silvestre."
+   ],
+   "labelNote": "Se caza y se atrapa en temporada en North Carolina, donde es común en todo el estado; común en Tennessee. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "De enero a agosto en el Sur",
+     "En toda su área"
+    ],
+    [
+     "Pico de reproducción",
+     "La segunda semana de febrero",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "gray-fox": {
+   "n": "Zorro gris",
+   "intro": "El único miembro de la familia de los perros que trepa a los árboles.",
+   "range": "La mayor parte de los dos tercios inferiores de Norteamérica.",
+   "hab": "Bosques caducifolios con matorral, sobre todo donde el bosque se encuentra con tierras de cultivo, por lo general cerca del agua.",
+   "ident": [
+    "Pelaje entrecano de gris, rojo y blanco, con la cola de punta negra.",
+    "Patas más cortas y pies más pequeños que los de un zorro rojo."
+   ],
+   "role": [
+    "Conejos y roedores en invierno; en primavera la fruta puede ser la mayor parte de su dieta.",
+    "Las camadas tienen en promedio unos 4 cachorros.",
+    "Hace su guarida en árboles y troncos huecos, grietas de roca o madrigueras."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca toque ni dé de comer a un mamífero silvestre, aunque parezca manso o enfermo. Este animal puede portar la rabia. Si le muerde o le araña, lave la herida y vea a un médico el mismo día."
+   ],
+   "kind": [
+    "Los bosques con bordes de matorral son lo que necesitan los zorros grises."
+   ],
+   "labelNote": "El estado de su población en cada estado del Sureste aún no se ha comprobado, así que no se da etiqueta de cosecha. También se revisaron Arizona y New Mexico, pero no se encontró ningún conteo estatal de sus números.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De diciembre a marzo",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cachorros",
+     "Sobre todo en abril",
+     "En toda su área"
+    ]
+   ]
+  },
+  "striped-skunk": {
+   "n": "Zorrillo rayado",
+   "intro": "Negro con una V blanca en el lomo, y una advertencia que vale la pena atender.",
+   "range": "La mayor parte del territorio continental de Estados Unidos, de costa a costa.",
+   "hab": "Bosques, pastizales y, cada vez más, suburbios y tierras de cultivo.",
+   "ident": [
+    "Casi todo negro, con una raya blanca delgada en la cara y una mancha blanca en la nuca que a menudo se divide en una V sobre el lomo.",
+    "Cola espesa."
+   ],
+   "role": [
+    "Come sobre todo insectos en los meses cálidos, con topillos, huevos y plantas según la temporada.",
+    "Camadas por lo general de 4 a 7 crías.",
+    "No hiberna, pero se resguarda durante las rachas de frío, y las hembras a menudo lo hacen juntas.",
+    "Es el zorrillo más común de Tennessee y vive en todo el estado."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Una mofeta avisa primero: arquea el lomo, levanta la cola y patea el suelo. Retroceda despacio. Su chorro alcanza unos 6 metros y puede causar malestar y ceguera breve.",
+    "Nunca toque ni dé de comer a un mamífero silvestre, aunque parezca manso o enfermo. Este animal puede portar la rabia. Si le muerde o le araña, lave la herida y vea a un médico el mismo día."
+   ],
+   "kind": [
+    "Los zorrillos comen sobre todo insectos en los meses cálidos. Déjelos hacerlo."
+   ],
+   "labelNote": "Abundante en partes de Tennessee, sin preocupación de conservación. Allí se toma por su piel, no como alimento, así que este atlas no le da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De febrero a abril",
+     "En toda su área"
+    ],
+    [
+     "Comienza la reproducción",
+     "Fines de febrero",
+     "En todo Tennessee"
+    ],
+    [
+     "Nacen las crías",
+     "Mayo o junio",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "woodchuck": {
+   "n": "Marmota canadiense",
+   "intro": "La marmota de tierra: una ardilla grande y excavadora que aquí está en el borde sur de su área.",
+   "range": "Extendida hacia el norte; su límite sur pasa por Carolina del Norte, Georgia, Alabama, el norte de Luisiana y el este de Oklahoma.",
+   "hab": "Bosques bajos, arboledas, campos, pastos y setos con suelo bien drenado para sus madrigueras.",
+   "ident": [
+    "Robusta, con pelaje entrecano de gris a café oscuro, una cola corta, espesa y oscura, y patas oscuras."
+   ],
+   "role": [
+    "Come trébol, diente de león y otras plantas.",
+    "Sus madrigueras viejas dan refugio a conejos, zorrillos, mapaches y zorros.",
+    "Camadas por lo general de 3 a 5 crías.",
+    "Cría a principios de la primavera, en cuanto sale de la hibernación."
+   ],
+   "move": "Entra en letargo (hiberna; algunos animales del sur pueden seguir activos)",
+   "share": [
+    "Cuidado con los agujeros de madrigueras al caminar o cabalgar por los campos."
+   ],
+   "kind": [
+    "Dejar una madriguera vieja en su lugar deja un hogar para otros animales."
+   ],
+   "calGap": "Los meses de hibernación tan al sur no están publicados en nuestras fuentes, así que se dejan en blanco.",
+   "labelNote": "Común en su hábitat en todo Tennessee. Su estado de cosecha aún no se ha comprobado.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De febrero a mayo, según la latitud",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "Por lo general a principios de mayo",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "fox-squirrel": {
+   "n": "Ardilla zorro",
+   "intro": "Una ardilla arborícola grande, a menudo rojiza y, en el sureste, a veces negra.",
+   "range": "El este y el centro de Estados Unidos.",
+   "hab": "Bosques caducifolios y mixtos con muchos tipos de árboles; también pueblos y riberas.",
+   "ident": [
+    "Lomo de amarillento a anaranjado y parte de abajo rojiza; algunos animales del sureste son negros.",
+    "A menudo le crecen mechones en las orejas en invierno."
+   ],
+   "role": [
+    "Entierra semillas y nueces, lo que esparce árboles y da forma a cómo crece el bosque.",
+    "Por lo general una camada al año de 2 o 3 crías.",
+    "En Tennessee prefiere el bosque maduro de roble y nogal americano y las crestas de tierras altas."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca dé de comer a las ardillas con la mano."
+   ],
+   "kind": [
+    "Varias clases de ardilla zorro están en dificultades por la caza excesiva y la pérdida de bosque viejo. Aún falta nombrar aquí cuáles son las del Sureste.",
+    "Vea la página actual de la agencia estatal de vida silvestre antes de cazar; los números y las fechas se fijan cada año según la población."
+   ],
+   "labelNote": "Un animal de caza popular en Tennessee, donde es común y sin preocupación de conservación. Su estado en otros estados aún está por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "De diciembre a febrero",
+     "En toda su área"
+    ],
+    [
+     "Segunda reproducción",
+     "De mayo a junio",
+     "En toda su área"
+    ],
+    [
+     "Nacen las camadas",
+     "Febrero o marzo",
+     "En todo Tennessee"
+    ],
+    [
+     "Nacen las segundas camadas",
+     "Julio o agosto",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "marsh-rabbit": {
+   "n": "Conejo de marisma",
+   "intro": "Un conejo pequeño y oscuro de las marismas, que nada con facilidad.",
+   "range": "Del sureste de Virginia hacia el sur por la costa hasta el sur de Georgia, el este de Alabama y la península de Florida y sus islas.",
+   "hab": "Marismas de agua dulce de tierras bajas y estuarios, cerca de agua permanente.",
+   "ident": [
+    "De café oscuro a café rojizo, con orejas cortas y redondeadas y pies pequeños.",
+    "La parte de abajo de la cola es oscura, no blanca como la de otros conejos de cola de algodón."
+   ],
+   "role": [
+    "Come pastos de marisma, espadañas y, en invierno, corteza.",
+    "Se lanza al agua para escapar del peligro.",
+    "Hasta cuatro camadas por temporada, de 2 a 4 crías."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "A un conejo que parece enfermo hay que dejarlo en paz."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "El conejo de marisma de los Lower Keys está en peligro porque su hábitat se ha partido en pedazos pequeños. Mantener entera la marisma es la forma de ayudar."
+   ],
+   "labelNote": "El estado de su población en cada estado del Sureste aún no se ha comprobado, así que no se da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Reproducción",
+     "De febrero a septiembre; todo el año en el sur de Florida",
+     "En toda su área"
+    ]
+   ]
+  },
+  "swamp-rabbit": {
+   "n": "Conejo de pantano",
+   "intro": "El conejo de cola de algodón más grande, a gusto en las tierras bajas inundadas.",
+   "range": "Más común en Alabama, Misisipi y Luisiana; también en partes de Georgia, Carolina del Sur, Tennessee y estados al norte y al oeste.",
+   "hab": "Tierras bajas pantanosas, marismas, llanuras de inundación y pantanos de ciprés.",
+   "ident": [
+    "Grande, con orejas más bien pequeñas; café oscuro, rojizo o negro arriba, con garganta, vientre y cola blancos."
+   ],
+   "role": [
+    "Come pastos, juncias, arbustos, corteza y ramitas.",
+    "Escapa metiéndose en el agua y quedándose quieto, con solo la nariz fuera.",
+    "Dos o tres camadas al año, de 3 crías en promedio."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "A un conejo que parece enfermo hay que dejarlo en paz."
+   ],
+   "food": [
+    "La caza y el despiece se enseñan en el curso de seguridad para cazadores de su estado."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "El bosque de tierras bajas que se inunda es su hogar. Vea la página actual de la agencia de vida silvestre de su estado antes de cazar."
+   ],
+   "labelNote": "Se caza para alimento: es el segundo conejo más cazado en Estados Unidos, y su población está calificada como de preocupación menor.",
+   "calx": [
+    [
+     "Reproducción",
+     "De mediados de febrero a agosto",
+     "En toda su área"
+    ]
+   ]
+  },
+  "elk": {
+   "n": "Wapití (elk)",
+   "intro": "Desaparecido de estas montañas durante más de un siglo, y ahora de vuelta.",
+   "range": "En el sureste, el sur de los Apalaches. En el Parque Nacional Great Smoky Mountains se ven del lado de Carolina del Norte: Cataloochee, Balsam Mountain y Oconaluftee. En el noroeste, Washington alberga wapitíes de las Montañas Rocosas y de Roosevelt, manejados como diez manadas, entre ellas las de North Cascades, Mount St. Helens, Colockum y Blue Mountains (Washington Department of Fish and Wildlife). En el suroeste, el wapití de Merriam, nativo de Arizona, desapareció a fines del siglo XIX (los años 1800); los wapitíes de las Montañas Rocosas de hoy descienden de 83 animales liberados en Cabin Draw, cerca de Chevelon Creek, en febrero de 1913 (Arizona Game and Fish Department; Arizona Auditor General).",
+   "hab": "Valles y praderas de montaña: más arriba en verano, más abajo en invierno.",
+   "ident": [
+    "Café oscuro en invierno y canela en verano, con la grupa amarillenta.",
+    "Los machos pesan hasta 1,000 libras y las hembras hasta 600; los machos llevan astas grandes y ramificadas."
+   ],
+   "role": [
+    "La caza excesiva y la pérdida de hábitat acabaron con el wapití en Carolina del Norte a fines de los años 1700 y en Tennessee a mediados de los años 1800.",
+    "En 2001 se soltaron 25 wapitíes en el valle de Cataloochee, y 27 más en 2002.",
+    "Come pastos y otras plantas bajas en verano y brotes leñosos en invierno. Por lo general una cría.",
+    "Tennessee trajo de vuelta al wapití a la meseta North Cumberland a partir de diciembre de 2000, con animales del Parque Nacional Elk Island, en Canadá. Se los puede observar desde la torre de Hatfield Knob."
+   ],
+   "move": "Sube y baja por las laderas",
+   "share": [
+    "Manténgase al menos a 25 yardas (75 pies). Si un wapití deja de comer o cambia de dirección, usted está demasiado cerca.",
+    "Tenga el mayor cuidado en el celo de otoño y cerca de las crías a principios del verano."
+   ],
+   "kind": [
+    "Observe al amanecer y al anochecer desde el borde del camino, y nunca los alimente ni se les acerque.",
+    "Vea la página actual de la agencia estatal de vida silvestre antes de cazar; los números y las fechas se fijan cada año según la población."
+   ],
+   "labelNote": "Coseche con cuidado: la manada de Tennessee se inició con 201 wapitíes liberados desde diciembre de 2000, y solo se toma un número muy pequeño de machos cada año. En Washington, la manada de North Cascades, la más pequeña de las diez del estado, se estimó en 1,621 wapitíes en 2023, frente a una meta de 1,700 a 2,000; la manada de Blue Mountains está estable pero muy por debajo de su meta (Washington Department of Fish and Wildlife). La manada de Arizona ha crecido hasta casi 35,000 (Arizona Game and Fish Department), y la de New Mexico es de unos 70,000 (New Mexico Department of Game and Fish, según informa goHUNT). Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Caída de las astas",
+     "Típicamente marzo",
+     "Estudiado aquí"
+    ],
+    [
+     "Nacen las crías",
+     "La mayoría de las hembras paren para principios de junio",
+     "Estudiado aquí"
+    ],
+    [
+     "Celo (reproducción)",
+     "De principios de septiembre a fines de octubre",
+     "Estudiado aquí"
+    ],
+    [
+     "Celo en Tennessee",
+     "Septiembre y octubre",
+     "En todo Tennessee"
+    ],
+    [
+     "Nacen las crías en Tennessee",
+     "De fines de mayo a junio",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "wood-duck": {
+   "n": "Pato joyuyo (pato de bosque)",
+   "intro": "Un pato que anida en árboles, de pantanos arbolados, rescatado del borde de la extinción.",
+   "range": "A lo largo de la costa este hasta Florida y el Golfo de México. Las aves del sur se quedan todo el año; las del norte se mueven al sureste para pasar el invierno.",
+   "hab": "Lagos, ríos, arroyos, charcas de castor y pantanos arbolados, con huecos para anidar a menos de una milla del agua.",
+   "ident": [
+    "Macho: cabeza brillante verde, azul y morada, ojos rojos, pecho color óxido.",
+    "Hembra: gris parduzco, con un anillo blanco alrededor del ojo y la garganta blanca."
+   ],
+   "role": [
+    "Anida en huecos de árboles o en cajas nido y pone de 6 a 15 huevos. Las parejas del sur suelen sacar dos nidadas.",
+    "Come bellotas, semillas e insectos acuáticos."
+   ],
+   "move": "Se queda todo el año en el Sur (las aves del norte llegan a pasar el invierno)",
+   "share": [
+    "Manténgase lejos de los árboles con nidos y de las cajas nido a finales del invierno y en primavera."
+   ],
+   "kind": [
+    "La caza excesiva y la pérdida del bosque de pantano casi acabaron con el pato joyuyo a principios de los 1900s. La protección y las cajas nido lo trajeron de vuelta.",
+    "Los árboles viejos con huecos cerca del agua siguen siendo lo que necesita."
+   ],
+   "labelNote": "El estado de su población en cada estado del Sureste aún no se ha comprobado, así que no se da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Anidación",
+     "De febrero a principios de marzo en el Sur",
+     "En toda su área"
+    ]
+   ]
+  },
+  "mourning-dove": {
+   "n": "Paloma huilota",
+   "intro": "La paloma esbelta y de voz suave de campos, cables y patios.",
+   "range": "Todo Estados Unidos, el sur de Canadá y hacia el sur hasta Panamá.",
+   "hab": "Bosques abiertos y bordes de bosque junto a campos; más común en zonas agrícolas y suburbios.",
+   "ident": [
+    "Esbelta y de cola larga, de azul grisáceo a café, con manchas negras en las alas y las puntas de la cola blancas.",
+    "Pico negro pequeño y patas rojas."
+   ],
+   "role": [
+    "Come casi solo semillas y granos.",
+    "Pone dos huevos blancos y anida varias veces por temporada."
+   ],
+   "move": "Se queda todo el año (las aves del norte llegan a pasar el invierno)",
+   "share": [
+    "Las palomas anidan de febrero a octubre. Busque nidos antes de podar árboles y arbustos en esos meses."
+   ],
+   "food": [
+    "La caza y la limpieza de aves de caza se enseñan en el curso de seguridad para cazadores de su estado."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Los números que se toman se fijan cada año según la población. Vea la página actual sobre palomas de la agencia de vida silvestre de su estado antes de cazar."
+   ],
+   "labelNote": "Se caza para alimento: es la principal ave de caza de Norteamérica, y su población está calificada como de preocupación menor.",
+   "calx": [
+    [
+     "Anidación",
+     "De febrero a octubre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "american-woodcock": {
+   "n": "Chocha americana",
+   "intro": "Un ave regordeta y de pico largo de los matorrales húmedos, conocida por la danza aérea del macho al anochecer.",
+   "range": "Ampliamente por el este de Estados Unidos. En invierno usa bosques de hoja ancha de tierras bajas y pinares.",
+   "hab": "Bosques mezclados con claros, sobre todo bosque joven junto a campos viejos.",
+   "ident": [
+    "Corta y redonda, con un pico muy largo.",
+    "Moteada de café, amarillento y gris, con tres bandas oscuras en la parte de atrás de la cabeza."
+   ],
+   "role": [
+    "Las lombrices son la mitad o más de su alimento.",
+    "Pone de 1 a 5 huevos, por lo general 4, en el suelo.",
+    "Migra de noche."
+   ],
+   "move": "Migrante de temporada",
+   "share": [
+    "Anida en el suelo. Lleve a los perros con correa en los bosques jóvenes en abril y mayo."
+   ],
+   "kind": [
+    "El bosque joven junto a campos viejos es el refugio que usan las becadas."
+   ],
+   "calGap": "Los meses en que las becadas llegan para el invierno y dejan cada región del Sureste aún no se han añadido.",
+   "labelNote": "Déjelo en paz por ahora: en Vermont sus números están bajando, alrededor de 2.5% al año en el Este desde los 1970s. Dónde puede soportar la caza aún está por comprobarse.",
+   "calx": [
+    [
+     "Cortejo y anidación",
+     "La mayor actividad en abril y mayo",
+     "En toda su área"
+    ],
+    [
+     "Anidación en Vermont",
+     "De abril a principios de mayo",
+     "Vermont"
+    ],
+    [
+     "En Vermont",
+     "Llega ya en marzo y por lo general se va antes de fines de octubre",
+     "Vermont"
+    ]
+   ]
+  },
+  "ruby-throated-hummingbird": {
+   "n": "Colibrí garganta rubí",
+   "intro": "Un migrante diminuto que cruza el Golfo de México sin detenerse.",
+   "range": "Anida en todo el este de Estados Unidos; pasa el invierno desde el sur de México hasta Costa Rica y en las Antillas.",
+   "hab": "Bosques, bordes de bosque, huertos de frutales y jardines.",
+   "ident": [
+    "Macho: garganta roja brillante, lomo verde reluciente, cola ahorquillada.",
+    "Hembra: garganta grisácea y cola cuadrada con puntas blancas."
+   ],
+   "role": [
+    "Un polinizador importante. Come néctar e insectos pequeños, y savia de árbol cuando escasean las flores.",
+    "Antes de cruzar el Golfo casi duplica su peso.",
+    "Pone 2 huevos, a veces 1 o 3."
+   ],
+   "move": "Migrante de temporada",
+   "share": [
+    "Deje los nidos en paz, y observe desde unos pasos atrás."
+   ],
+   "kind": [
+    "Siembre flores nativas del Atlas de Plantas y deje los nidos donde los encuentre."
+   ],
+   "calGap": "Los meses de llegada en primavera y de partida en otoño para cada región del Sureste aún no se han añadido.",
+   "labelNote": "Un polinizador del tamaño de un pájaro cantor. Disfrútelo, aliméntelo y deje su nido en paz.",
+   "calx": [
+    [
+     "Anidación",
+     "De marzo a julio, con pico a mediados de mayo",
+     "En toda su área"
+    ]
+   ]
+  },
+  "eastern-box-turtle": {
+   "n": "Tortuga de caja del este",
+   "intro": "Una tortuga terrestre que puede cerrar su caparazón por completo, y que puede vivir más que la persona que la encuentra.",
+   "range": "El sureste de Estados Unidos, incluida la península de Florida y la costa del Golfo hacia el oeste hasta Texas.",
+   "hab": "Bosques abiertos, pastos y praderas pantanosas, a menudo cerca de arroyos y charcas.",
+   "ident": [
+    "Un caparazón alto y abombado, con una bisagra abajo que le permite cerrarse por completo.",
+    "La de Florida mide unos 11 cm de largo, con líneas amarillas sobre un caparazón oscuro."
+   ],
+   "role": [
+    "Esparce las semillas de las bayas que come. Los adultos comen sobre todo plantas, fruta y hongos.",
+    "Pone de 3 a 8 huevos, que tardan unos tres meses en eclosionar.",
+    "Puede vivir más de 100 años en libertad."
+   ],
+   "move": "Entra en letargo en el norte de la región; sigue activa más tiempo en el sur",
+   "share": [
+    "Deje las tortugas de caja donde las encuentre, y nunca se lleve una a casa.",
+    "Lávese las manos después de tocar cualquier tortuga."
+   ],
+   "kind": [
+    "Sus amenazas son la pérdida de hábitat, las muertes en carretera y que se las lleven como mascotas. Deje silvestres a las tortugas silvestres."
+   ],
+   "labelNote": "En disminución. Calificada como casi amenazada, y cada una que se saca importa porque se reproducen lentamente y pueden vivir un siglo.",
+   "calx": [
+    [
+     "Anidación",
+     "De mayo a julio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "copperhead": {
+   "n": "Cabeza de cobre (copperhead)",
+   "intro": "Una serpiente venenosa con un dibujo de bandas color cobre y café.",
+   "range": "Desde el sur de Nueva Inglaterra hacia el sur hasta el Panhandle de Florida y hacia el oeste hasta el este de Texas.",
+   "hab": "Bosque caducifolio, cerros rocosos, bosques húmedos y bordes de pantanos, orillas de arroyos y suburbios.",
+   "ident": [
+    "Bandas cruzadas canela, cobre y café sobre un cuerpo café rojizo, con la cabeza café lisa.",
+    "Las crías son más grises, con la punta de la cola amarilla."
+   ],
+   "role": [
+    "Los adultos comen sobre todo roedores; las crías comen ranas, lagartijas e insectos.",
+    "Pare crías vivas, unas 6 por camada.",
+    "Pasa el invierno en grietas de roca, troncos huecos, tocones y cimientos viejos, a menudo compartidos con otras serpientes.",
+    "Se encuentra en todo Tennessee, sobre todo en bosque y en laderas rocosas y arboladas. La gente que la mata y las muertes en carretera dejan su número en situación frágil."
+   ],
+   "move": "Entra en letargo (guaridas de invierno)",
+   "share": [
+    "Dé espacio a toda serpiente y nunca recoja una, ni siquiera muerta.",
+    "Si alguien es mordido, llame al 911 y al centro de control de envenenamientos al 1-800-222-1222.",
+    "Cerca de un tercio de las mordeduras requiere tratamiento en hospital y cerca de una de cada diez es grave; las muertes son raras. Mire dónde pone manos y pies cerca de troncos, rocas y montones de hojas."
+   ],
+   "kind": [
+    "Las cabezas de cobre mantienen a raya a los roedores. Rodéelas y déjelas en paz."
+   ],
+   "calGap": "Los meses de guarida en el Sureste aún no están verificados.",
+   "labelNote": "Una serpiente venenosa que conviene conocer y dejar en paz.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De febrero a mayo",
+     "En toda su área"
+    ],
+    [
+     "Segunda temporada de apareamiento",
+     "De agosto a octubre",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías en Tennessee",
+     "Fines del verano o principios del otoño; una camada tiene en promedio unas 7 crías",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "timber-rattlesnake": {
+   "n": "Cascabel de bosque",
+   "intro": "Una cascabel grande, de reproducción lenta, de los bosques de montaña y los pantanos del sur.",
+   "range": "Antes, la mayor parte del este de Estados Unidos, hacia el sur hasta el Panhandle de Florida; hoy ha desaparecido de muchas zonas.",
+   "hab": "Cerros rocosos con bosque en el norte de su área y terreno pantanoso en el sur.",
+   "ident": [
+    "Adultos de 36 a 60 pulgadas, con bandas oscuras sobre un cuerpo amarillo o negruzco y un cascabel.",
+    "Una foseta a cada lado de la cara, entre el ojo y la fosa nasal."
+   ],
+   "role": [
+    "Come mamíferos pequeños y a veces aves.",
+    "Las hembras crían solo cada 2 a 6 años y paren de 6 a 10 crías, así que cada adulto que se pierde cuenta.",
+    "En tierras frías pasa hasta siete meses del año en guaridas de roca.",
+    "En Tennessee se mantiene en bosque maduro y muy arbolado, sobre todo en laderas rocosas que miran al sur, riscos y repisas."
+   ],
+   "move": "Entra en letargo (guaridas de invierno)",
+   "share": [
+    "Dé espacio a toda serpiente y nunca recoja una, ni siquiera muerta.",
+    "Si alguien es mordido, llame al 911 y al centro de control de envenenamientos al 1-800-222-1222.",
+    "En Nueva York: manténgase al menos a 6 pies y deje que la serpiente siga su camino. Una serpiente de cascabel no persigue ni ataca a una persona a menos que se sienta amenazada o provocada (NY DEC).",
+    "Tras una mordedura, busque atención médica de inmediato o llame al 911. Sin tratamiento, el veneno puede matar, aunque en Nueva York no se han registrado muertes por serpientes de cascabel silvestres en las últimas décadas (NY DEC)."
+   ],
+   "kind": [
+    "Sus amenazas son la pérdida de hábitat, la matanza y la recolección. Los sitios de sus guaridas nunca se muestran aquí.",
+    "Nunca mate ni recoja una, y avise a una oficina regional de vida silvestre del New York DEC cuando vea una allí (NY DEC)."
+   ],
+   "calGap": "Los meses de guarida para cada región del Sureste aún no están verificados.",
+   "labelNote": "Déjela en paz: sus números están bajando en toda la región por el bosque perdido y fragmentado, las muertes en carretera y la gente que la mata. Dele espacio y aléjese. Amenazada en New York (NY DEC), donde sobrevive en grupos aislados en el sureste de New York, el Southern Tier y los bordes del este de los Catskills y los Adirondacks.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De mediados de julio a octubre",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "De agosto a octubre",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías en Tennessee",
+     "Fines del verano o principios del otoño, por lo general cada dos años, de 5 a 14 crías",
+     "En todo Tennessee"
+    ],
+    [
+     "Activa en New York",
+     "De fines de abril a mediados de octubre; en el norte de New York a menudo no sale hasta mediados de mayo",
+     "New York"
+    ],
+    [
+     "Nacen las crías en New York",
+     "De fines de agosto a mediados de septiembre: de 4 a 14 crías, 9 en promedio, cada tres a cinco años",
+     "New York"
+    ]
+   ]
+  },
+  "cottonmouth": {
+   "n": "Mocasín de agua (cottonmouth)",
+   "intro": "La mocasín de agua: una serpiente pesada y venenosa de los pantanos del sur.",
+   "range": "Desde el sureste de Virginia hacia el sur hasta los Cayos de Florida y hacia el oeste hasta Texas y Misuri.",
+   "hab": "Pantanos, marismas, orillas de lagos y arroyos, bahías y zanjas.",
+   "ident": [
+    "Café, negra u oliva, con bandas cruzadas oscuras y una cabeza grande en forma de pala.",
+    "El interior de la boca es blanco brillante, y lo muestra cuando la abre como advertencia. Las crías tienen la punta de la cola amarilla."
+   ],
+   "role": [
+    "Come sobre todo peces y mamíferos pequeños, además de ranas, tortugas, serpientes y aves.",
+    "Pare de 5 a 9 crías vivas.",
+    "En Tennessee vive solo en el oeste, con algunos condados en el norte del Highland Rim."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Dé espacio a toda serpiente y nunca recoja una, ni siquiera muerta.",
+    "Si alguien es mordido, llame al 911 y al centro de control de envenenamientos al 1-800-222-1222.",
+    "Puede morder en tierra o en el agua."
+   ],
+   "look": [
+    "Aún falta añadir una guía comparativa, de una fuente estatal, para distinguirla de las culebras de agua inofensivas. Hasta entonces, dele espacio a cualquier serpiente de cuerpo grueso cerca del agua."
+   ],
+   "kind": [
+    "Deje en paz a toda serpiente cerca del agua y nunca tendrá que distinguirlas de cerca."
+   ],
+   "labelNote": "Una serpiente venenosa que conviene conocer y dejar en paz.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Sobre todo abril y mayo",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "Por lo general agosto o septiembre",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías en Tennessee",
+     "Fines del verano",
+     "En todo Tennessee"
+    ]
+   ]
+  },
+  "eastern-hellbender": {
+   "n": "Salamandra gigante del este (hellbender)",
+   "intro": "La salamandra más grande de Norteamérica, que vive bajo rocas planas en arroyos de montaña.",
+   "range": "Los montes Apalaches, desde el suroeste de Nueva York hasta el norte de Georgia y Alabama, con los mayores números en Kentucky, Tennessee, Virginia y Carolina del Norte. En Nueva York vive solo en las cuencas de los ríos Susquehanna y Allegheny y sus afluentes (NY DEC).",
+   "hab": "Arroyos rápidos y claros con rocas planas grandes y lechos de grava.",
+   "ident": [
+    "Cabeza plana y ancha, pliegues de piel suelta a lo largo de los costados y sin párpados.",
+    "Café o negra; 30 a 69 cm de largo."
+   ],
+   "role": [
+    "Come sobre todo cangrejos de río.",
+    "El macho cava un nido bajo una roca grande y, después de que la hembra pone de 150 a 450 huevos, los cuida hasta que eclosionan, de 45 a 80 días después.",
+    "En Tennessee su número ha caído mucho por los arroyos represados y la contaminación. Vive en ríos claros y rápidos en los dos tercios orientales del estado. El macho cuida los huevos de 68 a 84 días hasta que eclosionan."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Déjelo en el agua y no lo manipule.",
+    "Pescadores: los hellbenders no son peligrosos y no acaban con los peces de pesca deportiva. Déjelos sin daño (NY DEC)."
+   ],
+   "kind": [
+    "No mueva ni apile rocas en los arroyos de montaña. Una roca plana puede ser el hogar y el nido de un hellbender.",
+    "Sus amenazas son el sedimento y la contaminación en los arroyos. Los arroyos exactos nunca se muestran aquí."
+   ],
+   "labelNote": "En disminución y calificado como casi amenazado. Necesita agua limpia, fría y rápida, y sufre daño cuando se mueven sus rocas. New York lo califica de Special Concern (NY DEC).",
+   "calx": [
+    [
+     "Reproducción",
+     "De mediados de septiembre a mediados de octubre",
+     "En toda su área"
+    ],
+    [
+     "Puesta de huevos en New York",
+     "Comienza hacia principios de septiembre, tras el cortejo a fines del verano",
+     "New York"
+    ],
+    [
+     "Eclosión en New York",
+     "Unos 68 a 75 días después, en noviembre",
+     "New York"
+    ]
+   ]
+  },
+  "green-treefrog": {
+   "n": "Rana arborícola verde",
+   "intro": "La rana verde brillante de la ventana en una noche de verano.",
+   "range": "Desde la costa este de Virginia (Eastern Shore) hasta el sur de Florida y hacia el oeste hasta el centro de Texas.",
+   "hab": "Charcas, lagos, marismas y arroyos con plantas flotantes y pastos.",
+   "ident": [
+    "Piel lisa, verde amarillento brillante, a menudo con pequeñas manchas doradas, y una raya pálida a lo largo del costado.",
+    "34 a 62 mm de largo; las hembras son más grandes."
+   ],
+   "role": [
+    "Come moscas, mosquitos y otros insectos pequeños.",
+    "Un estudio de Florida contó unos 400 huevos por puesta. Los huevos eclosionan en unos 5 días y a los renacuajos les salen patas de 8 a 10 semanas después."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Lávese las manos después de tocar cualquier rana."
+   ],
+   "kind": [
+    "Los estanques y marismas donde se reproduce son lo que necesita. Déjelos como están."
+   ],
+   "labelNote": "Calificada como de preocupación menor. Disfrútela donde está.",
+   "calx": [
+    [
+     "Canto y reproducción",
+     "De marzo a septiembre, más a medida que los días se alargan y calientan",
+     "En toda su área"
+    ]
+   ]
+  },
+  "spring-peeper": {
+   "n": "Ranita de primavera (spring peeper)",
+   "intro": "Una rana del tamaño de una uña cuyo coro de silbidos marca el cambio de estación.",
+   "range": "El este de Estados Unidos hacia el sur hasta el este de Texas y el norte de Florida, pero no la península de Florida.",
+   "hab": "Bosques pantanosos y tierras bajas cerca de charcas y pantanos. Se reproduce en charcas sin peces, a menudo de las que se secan.",
+   "ident": [
+    "20 a 25 mm de largo; café, gris u oliva, con una X oscura en el lomo y bandas oscuras en las patas."
+   ],
+   "role": [
+    "Come insectos pequeños y arañas; los renacuajos pastan algas.",
+    "Cada hembra pone de 800 a 1,000 huevos. Los renacuajos tardan de 45 a 90 días en volverse ranas.",
+    "El canto es un silbido agudo, repetido."
+   ],
+   "move": "Entra en letargo (pasa el invierno bajo troncos y en huecos de árboles)",
+   "share": [
+    "Lávese las manos después de tocar cualquier rana."
+   ],
+   "kind": [
+    "Las charcas pequeñas que se secan en verano son criaderos, no terreno perdido. Déjelas sin rellenar."
+   ],
+   "calGap": "Estos meses son para toda su área; los meses de canto para cada región del Sureste aún no se han añadido.",
+   "labelNote": "Calificada como de preocupación menor. Escúchela y deje sus charcas sin molestar.",
+   "calx": [
+    [
+     "Reproducción",
+     "De marzo a junio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "american-bullfrog": {
+   "n": "Rana toro americana",
+   "intro": "La rana más grande de Norteamérica, con un canto como el de un toro lejano.",
+   "range": "Nativa desde Nueva Escocia hasta el centro de Florida y hacia el oeste hasta las Grandes Llanuras. También ha sido llevada a estados del oeste y a otros continentes.",
+   "hab": "Agua tibia, poco profunda y quieta: lagos, charcas, ríos lentos y turberas.",
+   "ident": [
+    "Grande, de parduzca a verde, a menudo manchada, con las patas traseras totalmente palmeadas.",
+    "El tímpano redondo del macho es mucho más grande que su ojo, y su garganta se vuelve amarilla en la época de reproducción."
+   ],
+   "role": [
+    "Come casi todo lo que puede tragar: insectos, cangrejos de río, ranas y hasta serpientes pequeñas.",
+    "Pone hasta 20,000 huevos. Los renacuajos tardan de uno a tres años en volverse ranas.",
+    "El canto, un 'jug-o-rum' grave, se oye a más de un kilómetro."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Lávese las manos después de tocar cualquier rana."
+   ],
+   "food": [
+    "Las patas son la parte que se come."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Nunca traslade ranas toro ni sus renacuajos a un estanque nuevo. Vea la página actual de la agencia de vida silvestre de su estado antes de tomar alguna."
+   ],
+   "labelNote": "Se toma por sus ancas, y su población está calificada como de preocupación menor.",
+   "calx": [
+    [
+     "Reproducción",
+     "De febrero a octubre en el Sur",
+     "En toda su área"
+    ]
+   ]
+  },
+  "red-wolf": {
+   "n": "Lobo rojo",
+   "intro": "El lobo propio del sureste, que antes estaba en toda la región y hoy resiste en una sola zona de reintroducción.",
+   "range": "Antes, la mayor parte del sureste; después, solo el extremo sureste de Texas y el suroeste de Luisiana. Devuelto a la vida silvestre en Alligator River, en el este de Carolina del Norte.",
+   "hab": "Antes, montañas, bosque de tierras bajas y humedales; hoy, pantanos costeros.",
+   "ident": [
+    "Más pequeño y delgado que un lobo gris, con patas y orejas más largas y pelaje más corto."
+   ],
+   "role": [
+    "Come mapaches, venados, conejos, roedores y carroña.",
+    "Camadas por lo general de 3 a 6 cachorros.",
+    "A los lobos se los exterminó por temor a que atacaran al ganado."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Reduzca la velocidad en las carreteras que cruzan la tierra del lobo rojo, sobre todo de noche."
+   ],
+   "kind": [
+    "La fuente cuenta poco más de 200 lobos rojos en total, la mayoría en programas de cría; no da fecha ni conteo en estado silvestre. Aún falta añadir un conteo silvestre actual."
+   ],
+   "calGap": "Un conteo actual de lobos rojos silvestres y el mes exacto en que nacen los cachorros aún no se han añadido.",
+   "labelNote": "En peligro crítico. Uno de los lobos más raros de la Tierra.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De enero a marzo",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cachorros",
+     "Primavera",
+     "En toda su área"
+    ]
+   ]
+  },
+  "florida-panther": {
+   "n": "Pantera de Florida",
+   "intro": "El más grande de los dos felinos silvestres nativos de Florida, y los últimos pumas del este.",
+   "range": "Se ve en gran parte de la península de Florida, e incluso en Georgia; la población reproductora principal está al sur del lago Okeechobee.",
+   "hab": "Aún falta agregar los detalles de hábitat de una fuente de Florida.",
+   "ident": [
+    "Mucho más grande que un gato montés. El cartel de la FWC para distinguir pantera de gato montés, enlazado desde su página de la pantera, muestra la diferencia."
+   ],
+   "role": [
+    "Florida Fish and Wildlife calcula de 120 a 230 panteras adultas; su página no da la fecha del conteo."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Conduzca despacio de noche en tierra de panteras.",
+    "Avise de una pantera enferma, herida o muerta al 888-404-FWCC (3922); desde un celular marque #FWC o *FWC."
+   ],
+   "kind": [
+    "Comparta sus avistamientos en myfwc.com/panthersightings. Cada uno ayuda a los biólogos a saber dónde están las panteras."
+   ],
+   "calGap": "Los meses de reproducción y de crías, la dieta y las causas de muerte aún no se han añadido desde una página con fuente.",
+   "labelNote": "En peligro. Quedan unos 120 a 230 adultos."
+  },
+  "key-deer": {
+   "n": "Venado de los Cayos",
+   "intro": "El venado cola blanca más pequeño, que vive solo en los Cayos bajos de Florida.",
+   "range": "Unas 25 islas, de Big Pine Key a Sugarloaf Key.",
+   "hab": "Pinares sobre roca y bosquetes de hoja ancha (hammocks) en terreno alto.",
+   "ident": [
+    "Los adultos miden solo 25 a 30 pulgadas de alto en el hombro.",
+    "Los machos pesan de 55 a 75 libras y las hembras de 45 a 65."
+   ],
+   "role": [
+    "Come más de 160 clases de plantas, entre ellas el mangle rojo y el blackbead.",
+    "La caza excesiva casi acabó con ellos en otro tiempo; la caza cesó en los años 1950."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "No se acerque a los ciervos de los Cayos ni les dé de comer.",
+    "Avise de un ciervo herido a la FWC Wildlife Hotline: 888-404-3922."
+   ],
+   "kind": [
+    "Mantener la distancia y guardar su comida para usted es la ayuda que más necesitan."
+   ],
+   "calGap": "Nuestra fuente no da un conteo actual de la población.",
+   "labelNote": "En peligro. Un venado diminuto que se encuentra en unas 25 islas y en ningún otro lugar.",
+   "calx": [
+    [
+     "Celo (reproducción)",
+     "De septiembre a enero, con pico en octubre",
+     "Estudiado aquí"
+    ],
+    [
+     "Nacen los cervatillos",
+     "Pico en abril y mayo, aunque se ven cervatillos en todos los meses",
+     "Estudiado aquí"
+    ]
+   ]
+  },
+  "gray-bat": {
+   "n": "Murciélago gris",
+   "intro": "Un murciélago de cuevas todo el año: cuevas cálidas en verano y frías en invierno.",
+   "range": "Cuevas en Tennessee, Alabama, Kentucky, Arkansas y Misuri, con unas pocas colonias en otros estados.",
+   "hab": "Cuevas cerca de ríos y lagos. Pasa el invierno en apenas una cueva de cada mil, más o menos.",
+   "ident": [
+    "Pelaje gris oscuro uniforme; el más grande de los pequeños murciélagos cafés del este.",
+    "La piel del ala se une a la pata en el tobillo."
+   ],
+   "role": [
+    "Caza polillas, moscas y escarabajos sobre el agua de noche.",
+    "Se aparea en otoño en las cuevas de invierno."
+   ],
+   "move": "Migrante de temporada (entre cuevas de verano y de invierno)",
+   "share": [
+    "Nunca manipule un murciélago. Un murciélago que se deja recoger puede estar enfermo, y los murciélagos pueden portar la rabia. Si uno le toca, vea a un médico el mismo día."
+   ],
+   "kind": [
+    "La gente que entra en sus cuevas de invierno y de cría es su mayor amenaza. No entre en cuevas de murciélagos, por el bien de los murciélagos; el Atlas de Montañas y Cuevas dice qué cuevas piden a los visitantes mantenerse alejados."
+   ],
+   "labelNote": "En peligro. Casi toda la población depende de un puñado de cuevas.",
+   "calx": [
+    [
+     "Hibernando",
+     "Desde la llegada en otoño hasta que comienza la salida a fines de marzo",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cachorros",
+     "Junio; una cría al año",
+     "En toda su área"
+    ],
+    [
+     "Migración de otoño",
+     "Aproximadamente de septiembre a principios de noviembre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "indiana-bat": {
+   "n": "Murciélago de Indiana",
+   "intro": "Un murciélago pequeño que pasa el invierno apiñado en cuevas de caliza y el verano bajo la corteza de árboles grandes.",
+   "range": "Desde Iowa y Misuri hacia el este hasta el oeste de Virginia y Carolina del Norte, y hacia el norte hasta Nueva Inglaterra. En Nueva York hay ocho sitios de invernada conocidos, en los condados de Albany, Essex, Warren, Jefferson, Onondaga y Ulster; allí se contaron unos 13,000 murciélagos (NY DEC).",
+   "hab": "Cuevas de caliza en invierno; en verano, bajo la corteza suelta de árboles grandes y a veces bajo puentes.",
+   "ident": [
+    "Pequeño, de unos 7 gramos, con pelaje suave gris oscuro o café."
+   ],
+   "role": [
+    "Come escarabajos, moscas, polillas y frigáneas."
+   ],
+   "move": "Entra en letargo (hiberna de octubre a abril)",
+   "share": [
+    "Nunca manipule un murciélago. Un murciélago que se deja recoger puede estar enfermo, y los murciélagos pueden portar la rabia. Si uno le toca, vea a un médico el mismo día.",
+    "No entre en cuevas y minas donde invernan los murciélagos: que los visitantes los despierten es la amenaza más grave para ellos en Nueva York (NY DEC)."
+   ],
+   "kind": [
+    "Sus amenazas son el síndrome de la nariz blanca, la gente en sus cuevas y la tala de los árboles donde descansa en verano. Deje en pie los árboles muertos grandes donde sea seguro."
+   ],
+   "labelNote": "En peligro. En peligro en New York (NY DEC), donde los censos desde principios de los 1980s sugieren que los números se mantienen o suben.",
+   "calx": [
+    [
+     "Hibernando",
+     "De octubre a abril",
+     "En toda su área"
+    ],
+    [
+     "Apareamiento",
+     "Fines de octubre, antes de la hibernación",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cachorros",
+     "De fines de junio a principios de julio; una cría al año",
+     "En toda su área"
+    ],
+    [
+     "Apareamiento en New York",
+     "Agosto y principios de septiembre",
+     "New York"
+    ],
+    [
+     "Nacen las crías en New York",
+     "Una sola cría hacia fines de junio",
+     "New York"
+    ]
+   ]
+  },
+  "whooping-crane": {
+   "n": "Grulla trompetera",
+   "intro": "La grulla más rara de Norteamérica: blanca, con las puntas de las alas negras.",
+   "range": "La bandada silvestre principal pasa el invierno en la costa de Texas. En la pradera Kissimmee de Florida se estableció una bandada que no migra.",
+   "hab": "Humedales abiertos, marismas y lagos poco profundos.",
+   "ident": [
+    "Casi toda blanca, con las puntas de las alas negras y las patas negras. Las grullas canadienses son grises y más pequeñas.",
+    "130 a 160 cm de largo, con alas que abarcan de 200 a 230 cm."
+   ],
+   "role": [
+    "Por lo general pone dos huevos.",
+    "De 21 aves en 1954 el conteo subió a unas 260 para 2009, la cifra más reciente de nuestra fuente."
+   ],
+   "move": "Migrante de temporada (más una bandada que no migra, establecida en Florida)",
+   "share": [
+    "Manténgase bien lejos de cualquier grulla, y nunca le dé de comer."
+   ],
+   "kind": [
+    "Si ve una grulla blanca, dele espacio y avise a la agencia de vida silvestre de su estado."
+   ],
+   "calGap": "Los números actuales, el estado de la bandada de Florida hoy y la bandada migratoria del este aún no se han añadido.",
+   "labelNote": "En peligro. Solo 21 estaban vivas en el invierno de 1954."
+  },
+  "florida-scrub-jay": {
+   "n": "Chara de los matorrales de Florida",
+   "intro": "Una chara azul, atrevida y sin cresta, que no se encuentra en ningún otro lugar de la Tierra más que en el matorral arenoso de Florida.",
+   "range": "Solo Florida: hoy desde los condados de Flagler, Marion y Citrus hacia el sur hasta el condado de Palm Beach.",
+   "hab": "Matorral arenoso de pino de arena y espesuras de roble, sobre todo donde el fuego ha pasado hace poco; también dunas costeras.",
+   "ident": [
+    "25 a 30 cm de largo, con cabeza, alas y cola azul pálido y lomo y vientre gris pálido.",
+    "Sin cresta."
+   ],
+   "role": [
+    "Vive en grupos familiares, por lo general de tres: los jóvenes ya crecidos se quedan para vigilar el territorio y alimentar a la nidada siguiente.",
+    "Entierra bellotas para después, con lo que planta robles.",
+    "Una puesta al año de 3 o 4 huevos."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Son mansos y curiosos, pero no les dé de comer."
+   ],
+   "kind": [
+    "Su amenaza es la pérdida del matorral. Mantenga a los gatos dentro de casa en tierras de la chara de matorral."
+   ],
+   "labelNote": "Amenazada y calificada como vulnerable. Vive solo en Florida.",
+   "calx": [
+    [
+     "Anidación",
+     "De principios de marzo a fines de junio",
+     "En toda Florida"
+    ]
+   ]
+  },
+  "western-rat-snake": {
+   "n": "Culebra ratonera del oeste",
+   "intro": "Una culebra negra, larga y trepadora, que a menudo se encuentra en graneros y edificios viejos.",
+   "range": "El centro de Estados Unidos, hacia el sur a lo largo del río Misisipi hasta la costa del Golfo.",
+   "hab": "Laderas rocosas, bosques y sus bordes, pantanos, tierras de cultivo y edificios viejos.",
+   "ident": [
+    "Los adultos son negro brillante arriba, a menudo con motas cafés, anaranjadas o amarillas, y el vientre blanco cremoso.",
+    "Las crías son grisáceas con manchas canela que se oscurecen con la edad."
+   ],
+   "role": [
+    "Come sobre todo roedores, además de aves y sus huevos.",
+    "Trepa a los árboles para alcanzar nidos y huecos.",
+    "Pone unos 15 huevos, que tardan de 65 a 70 días en eclosionar.",
+    "Comparte guaridas de invierno con otras serpientes."
+   ],
+   "move": "Entra en letargo (guaridas de invierno, de octubre a febrero)",
+   "share": [
+    "No tiene veneno y solo muerde para defenderse. Déjela en paz y seguirá su camino."
+   ],
+   "look": [
+    "Las serpientes ratoneras orientales del Sureste, al este de la cuenca del Mississippi, aún están por añadirse como página propia."
+   ],
+   "kind": [
+    "Una serpiente ratonera en el granero se está comiendo los ratones. Déjela quedarse."
+   ],
+   "labelNote": "Calificada como de preocupación menor. Una serpiente inofensiva que es útil tener cerca.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De abril a junio",
+     "En toda su área"
+    ],
+    [
+     "Guaridas de invierno",
+     "De octubre a febrero",
+     "En toda su área"
+    ]
+   ]
+  },
+  "moose": {
+   "n": "Alce",
+   "intro": "El ciervo más grande de la Tierra, en el borde sur de su área en los Bosques del Norte.",
+   "range": "Alaska, Canadá y las tierras justo al sur de la frontera con Canadá. Nuestra fuente no nombra estados del noreste, así que se muestra solo para los Bosques del Norte.",
+   "hab": "Bosques fríos del norte con nieve en invierno, a menudo cerca del agua.",
+   "ident": [
+    "Muy alto, hasta 2.3 m en el hombro, con un hocico largo y caído y un colgajo de piel, la campana, bajo la garganta.",
+    "De café oscuro a negro, con la parte baja de las patas más pálida; los machos llevan astas anchas y planas."
+   ],
+   "role": [
+    "Come sauce y otros brotes leñosos en invierno, y hojas y plantas acuáticas en verano.",
+    "Por lo general una cría, aunque los mellizos son comunes.",
+    "Las garrapatas de invierno y el gusano cerebral, que es mortal para el alce, son las principales amenazas para su salud.",
+    "Los alces volvieron por su cuenta a Nueva York desde los años 1980. En Massachusetts viven en la mayor parte del oeste y el centro del estado."
+   ],
+   "move": "Algunas manadas se mueven con las estaciones",
+   "share": [
+    "Los alces son difíciles de ver en las carreteras de noche, y casi 3,000 vehículos chocan con uno cada año en América del Norte. Reduzca la velocidad al anochecer en tierra de alces.",
+    "Manténgase bien lejos, sobre todo de las hembras con crías."
+   ],
+   "look": [
+    "Los autos matan a muchos alces, y un choque puede matar al conductor. Los alces se mueven más del anochecer al amanecer: conduzca despacio a esas horas."
+   ],
+   "kind": [
+    "Observe desde el camino o la orilla del agua, y dé el mayor espacio a las hembras con crías."
+   ],
+   "calGap": "Nuestra fuente no da los meses de parto.",
+   "labelNote": "Déjelo en paz: Massachusetts no caza alces, y New York lo cuenta como protegido; unos 600 a 700 vivían en los Adirondacks en 2018. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Celo (reproducción)",
+     "Septiembre y octubre",
+     "En toda su área"
+    ],
+    [
+     "Celo en New York",
+     "De fines de septiembre a principios de octubre",
+     "New York"
+    ],
+    [
+     "Nacen las crías en Massachusetts",
+     "Mediados de mayo, por lo general una o dos",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "american-black-bear": {
+   "n": "Oso negro americano",
+   "intro": "El oso más extendido de Norteamérica. El oso negro de Florida tiene su propia página.",
+   "range": "La mayor parte de Estados Unidos, casi todo Canadá y parte de México.",
+   "hab": "Bosque espeso y matorral con mucho alimento, lejos de la gente.",
+   "ident": [
+    "Por lo general negro, con el hocico pálido.",
+    "Los machos pesan de 47 a 409 kg y las hembras de 39 a 236 kg."
+   ],
+   "role": [
+    "Come sobre todo plantas, con algunos insectos y carroña.",
+    "Camadas de 1 a 5 oseznos, por lo general 2 o 3, que se quedan en la guarida con su madre durante el invierno.",
+    "En Carolina del Norte los osos son comunes en la costa y en las montañas, escasos en el Piedmont, y viven en cerca del 60% de las tierras del estado.",
+    "En Nueva York cerca de la mitad de los osos vive en los Adirondacks y cerca de un tercio en los Catskills."
+   ],
+   "move": "Entra en letargo (pasa el invierno en la guarida)",
+   "share": [
+    "Nunca dé de comer a un oso, y guarde la comida, la basura y el alpiste donde los osos no puedan alcanzarlos.",
+    "Mantenga la distancia y nunca se acerque a un oso, sobre todo a una madre con oseznos."
+   ],
+   "eat": [
+    "La carne de oso puede portar trichinella. Cocínela por completo y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Un oso que nunca encuentra comida cerca de la gente sigue silvestre y sigue vivo."
+   ],
+   "calGap": "Los meses de entrada y salida de la guarida para cada región del Noreste aún no se han añadido.",
+   "labelNote": "Coseche con cuidado: los osos se recuperaron desde números muy bajos y se cazan en North Carolina, Massachusetts, Vermont y New York. En Massachusetts hay más de 4,500 y siguen aumentando; los de Vermont están en su nivel más alto en unos 200 años. En Florida, vea la página del oso negro de Florida.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De junio a mediados de julio",
+     "En toda su área"
+    ],
+    [
+     "Nacen los oseznos en la guarida",
+     "Principalmente enero y febrero, mientras la madre está en la guarida",
+     "En toda su área"
+    ],
+    [
+     "En la guarida en North Carolina",
+     "Los osos entran en las guaridas de noviembre a enero y salen en marzo o principios de abril",
+     "En toda North Carolina"
+    ],
+    [
+     "Reproducción en Vermont",
+     "Junio y julio",
+     "Vermont"
+    ],
+    [
+     "En la guarida en Massachusetts",
+     "Entran de mediados de noviembre a principios de diciembre; salen de principios de marzo a mediados de abril",
+     "Massachusetts"
+    ],
+    [
+     "Nacen los oseznos en Massachusetts",
+     "De mediados a fines de enero, por lo general dos o tres, en la guarida",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "snowshoe-hare": {
+   "n": "Liebre de patas blancas (liebre americana)",
+   "intro": "Una liebre que se vuelve blanca en invierno y camina sobre la nieve con sus patas traseras enormes.",
+   "range": "El extremo norte de Estados Unidos, con una extensión hacia el sur por los Apalaches.",
+   "hab": "Pantanos, matorrales ribereños, turberas de cedro y tierras bajas de coníferas, además de campos abiertos y cercas con vegetación.",
+   "ident": [
+    "Café rojizo o grisáceo en verano y casi toda blanca en invierno, con las puntas de las orejas negras.",
+    "Patas traseras grandes con pelos tiesos."
+   ],
+   "role": [
+    "Come hierbas verdes en verano y brotes, ramitas, corteza y coníferas en invierno.",
+    "Hasta cuatro camadas al año, de dos a cuatro crías.",
+    "Su número cambia mucho de un año a otro.",
+    "En Vermont vive en todo el estado, más en las montañas que en los valles y las tierras de cultivo."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "A una liebre que parece enferma hay que dejarla en paz."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Las coníferas jóvenes y densas son su refugio."
+   ],
+   "calGap": "Nuestra fuente no da los meses en que cambia su pelaje.",
+   "labelNote": "El estado de su población en cada estado del Noreste aún no se ha comprobado, así que no se da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Reproducción",
+     "De mediados de marzo a agosto",
+     "En toda su área"
+    ],
+    [
+     "Reproducción en Vermont",
+     "De marzo a julio; de una a cuatro camadas al año",
+     "Vermont"
+    ]
+   ]
+  },
+  "north-american-porcupine": {
+   "n": "Puercoespín norteamericano",
+   "intro": "Un roedor lento y trepador, acorazado con unas 30,000 púas.",
+   "range": "En todo el oeste y el noreste de Estados Unidos, con estudios en Nueva York y Massachusetts.",
+   "hab": "Bosque. En Nueva York vive sobre todo en los árboles.",
+   "ident": [
+    "Robusto y lento, de café oscuro a negro, con púas de punta blanca; 60 a 90 cm de largo.",
+    "Una banda negra baja por la parte inferior del lomo y la cola."
+   ],
+   "role": [
+    "Come corteza, ramitas y agujas de coníferas en invierno; en el Este, la corteza interior del tsuga.",
+    "Por lo general una cría, que nace unos 210 días después del apareamiento.",
+    "En invierno se refugia en grietas de roca o en árboles, a veces varios juntos."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Las púas tienen barbas y se sueltan al contacto. Lleve a los perros con correa, y acuda a un veterinario si a uno se le clavan."
+   ],
+   "kind": [
+    "Deje sin molestar los árboles con guaridas y las guaridas de roca."
+   ],
+   "calGap": "Nuestra fuente no da los meses de nacimiento.",
+   "labelNote": "Calificado como de preocupación menor. Un animal lento para disfrutar desde lejos.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Octubre y noviembre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "fisher": {
+   "n": "Marta pescadora (fisher)",
+   "intro": "Un miembro oscuro y trepador de la familia de las comadrejas, y uno de los pocos cazadores de puercoespines.",
+   "range": "Solo en Norteamérica, desde la Sierra Nevada de California hasta los Apalaches de Virginia y Virginia Occidental. Se está recuperando en Nueva York y Nueva Inglaterra.",
+   "hab": "Bosque de coníferas y mixto con mucha cubierta arriba y árboles huecos para sus madrigueras.",
+   "ident": [
+    "De café medio a oscuro, con la cabeza y los hombros plateados y las patas y la cola negras.",
+    "Los machos son más grandes que las hembras."
+   ],
+   "role": [
+    "Come puercoespines, ardillas, liebres de patas blancas, aves y ratones, y algo de fruta.",
+    "Las camadas tienen en promedio 3 crías, que nacen casi un año después del apareamiento.",
+    "Las martas pescadoras habían desaparecido de Massachusetts para los años 1800, cuando las granjas talaron el bosque, y casi habían desaparecido de Nueva York fuera de los Adirondacks. Nueva York las trajo de vuelta a los Catskills en los años 1970, y hoy son comunes en el norte del estado."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca toque ni dé de comer a un mamífero silvestre, aunque parezca manso o enfermo. Este animal puede portar la rabia. Si le muerde o le araña, lave la herida y vea a un médico el mismo día."
+   ],
+   "kind": [
+    "La captura por su piel redujo mucho sus números en el pasado; esa presión ha disminuido. Los bosques grandes con árboles viejos y huecos son lo que necesita."
+   ],
+   "labelNote": "Recuperado en Massachusetts y New York, donde se atrapa por su piel, no como alimento, así que este atlas no le da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De marzo a mayo",
+     "En toda su área"
+    ],
+    [
+     "Reproducción en Massachusetts",
+     "De febrero a marzo",
+     "Massachusetts"
+    ],
+    [
+     "Nacen las crías en New York",
+     "Marzo o abril, por lo general 2 o 3",
+     "New York"
+    ]
+   ]
+  },
+  "common-loon": {
+   "n": "Colimbo grande (common loon)",
+   "intro": "El ave buceadora cuyo canto recorre los lagos del norte.",
+   "range": "Anida en Canadá y el norte de Estados Unidos; pasa el invierno a lo largo de ambas costas. En Vermont anida en lagos y charcas profundas, y algunos pasan el invierno en el lago Champlain si el agua no se congela (Vermont Fish & Wildlife).",
+   "hab": "Lagos y charcas grandes en verano; mar costero poco profundo en invierno.",
+   "ident": [
+    "Los adultos en época de cría tienen la cabeza y el pico negros, un collar con barras y el lomo a cuadros.",
+    "En invierno son grises arriba y blancos abajo."
+   ],
+   "role": [
+    "Come peces, cangrejos de río y otros animales acuáticos.",
+    "Pone de 1 a 3 huevos, por lo general 2, en una isla o sobre plantas flotantes."
+   ],
+   "move": "Migrante de temporada",
+   "share": [
+    "Manténgase al menos a 300 pies de las zonas de anidación de mayo a agosto, y respete las señales de nidos (Vermont Fish & Wildlife).",
+    "Si un colimbo le llama, usted está demasiado cerca: retroceda."
+   ],
+   "kind": [
+    "Las plomadas y los señuelos de plomo envenenan a los colimbos que los tragan, y el hilo de pescar los enreda. Pesque sin plomo y llévese su hilo a casa.",
+    "Sus otras amenazas son los cambios en el nivel del agua, la construcción en la orilla, las molestias, el mercurio, la lluvia ácida, los derrames de petróleo y las redes de pesca."
+   ],
+   "labelNote": "Déjelo en paz: es fácil hacerlo abandonar su nido. Vermont tiene poco más de 100 parejas reproductoras y de 300 a 500 colimbos adultos en verano, y sacó al colimbo de su lista de especies en peligro en 2005 (Vermont Fish & Wildlife). Observe desde muy lejos.",
+   "calx": [
+    [
+     "Anidación",
+     "Primavera y verano, poco después de que se va el hielo",
+     "En toda su área"
+    ],
+    [
+     "Partida hacia la costa",
+     "Comienza en septiembre",
+     "En toda su área"
+    ],
+    [
+     "Temporada de reproducción en Vermont",
+     "De mayo a agosto; uno o dos huevos",
+     "Vermont"
+    ]
+   ]
+  },
+  "ruffed-grouse": {
+   "n": "Grévol engolado (ruffed grouse)",
+   "intro": "Un urogallo de bosque conocido por el tamborileo del macho.",
+   "range": "Canadá y 38 estados; en el este llega hacia el sur hasta el norte de Georgia.",
+   "hab": "Bosque en terreno áspero y frío, matorrales y pantanos resguardados. Evita los campos abiertos.",
+   "ident": [
+    "Unas 18 pulgadas de largo, café rojizo, con el lomo manchado y una cola ancha de 18 plumas.",
+    "Amarillento abajo, con barras oscuras."
+   ],
+   "role": [
+    "Más de una cuarta parte de su alimento es fruta, como arándanos y fresas, además de los brotes de abedul, álamo y sauce. Los pollos comen sobre todo insectos.",
+    "Anida en el suelo y pone unos 11 huevos.",
+    "El macho tamborilea para llamar a las hembras y desafiar a otros machos.",
+    "En Vermont es un ave bastante común todo el año en bosque mixto y de frondosas."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Anida en el suelo. Lleve a los perros con correa en el bosque en primavera."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Se caza. Vea la página actual de la agencia de vida silvestre de su estado antes de cazar."
+   ],
+   "calGap": "Nuestra fuente no da los meses de tamborileo ni de anidación.",
+   "labelNote": "El estado de su población en cada estado del Noreste aún no se ha comprobado, así que no se da etiqueta de cosecha.",
+   "calx": [
+    [
+     "Tamborileo en Vermont",
+     "Abril, en la temporada de reproducción",
+     "Vermont"
+    ],
+    [
+     "Nacen los polluelos en Vermont",
+     "Fines de mayo o principios de junio",
+     "Vermont"
+    ]
+   ]
+  },
+  "wood-turtle": {
+   "n": "Tortuga de bosque",
+   "intro": "Una tortuga de orillas de arroyos, de caparazón esculpido, que golpea el suelo con las patas para hacer salir a las lombrices.",
+   "range": "El norte de Nueva Inglaterra, Pensilvania, el norte de Nueva Jersey y el norte de Virginia, y hacia el oeste hasta los estados del alto de los Grandes Lagos.",
+   "hab": "Arroyos y ríos con lechos de arena o grava, y los bosques y praderas junto a ellos.",
+   "ident": [
+    "Caparazón café de 16 a 25 cm de largo, con cada placa surcada por anillos de crecimiento.",
+    "Cabeza negra, con la garganta rojo anaranjada o amarilla."
+   ],
+   "role": [
+    "Golpea el suelo con las patas delanteras para hacer salir las lombrices a la superficie.",
+    "Pone de 3 a 18 huevos."
+   ],
+   "move": "Entra en letargo (pasa el invierno bajo el agua del arroyo)",
+   "share": [
+    "Deje las tortugas de bosque donde las encuentre, y nunca se lleve una a casa.",
+    "Lávese las manos después de tocar cualquier tortuga."
+   ],
+   "kind": [
+    "Sus amenazas son la recolección como mascota, las muertes en carretera, la pérdida de hábitat y la maquinaria agrícola. Los arroyos exactos nunca se muestran aquí."
+   ],
+   "calGap": "Nuestra fuente no da los meses de hibernación en el Noreste (de octubre a abril en el norte de Michigan).",
+   "labelNote": "Vulnerable. Sacar aunque sea una de la naturaleza daña a una población que crece muy lentamente.",
+   "calx": [
+    [
+     "Anidación",
+     "Mayo o junio, en orillas arenosas y soleadas",
+     "En toda su área"
+    ]
+   ]
+  },
+  "gila-monster": {
+   "n": "Monstruo de Gila",
+   "intro": "Un lagarto pesado, lento y de piel como cuentas, del desierto, y uno de los únicos dos lagartos venenosos del mundo.",
+   "range": "Arizona, el suroeste de Nuevo México, el sur de Nevada, el suroeste de Utah y el condado de San Bernardino, California.",
+   "hab": "Terreno seco con cactus, arbustos y mezquite dispersos; laderas rocosas y fondos de cañones.",
+   "ident": [
+    "Robusto, de hasta 56 cm de largo, con una cola corta y gruesa.",
+    "Escamas como cuentas, amarillas, rosadas y negras."
+   ],
+   "role": [
+    "Come conejos y roedores jóvenes, aves, lagartijas y huevos, y puede ingerir cerca de un tercio de su peso en una sola comida.",
+    "Pone de 1 a 12 huevos."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Su mordedura es venenosa, y la usa para defenderse. Nunca lo toque ni lo recoja. Si le muerde, llame al 911 y al centro de control de envenenamientos al 1-800-222-1222."
+   ],
+   "kind": [
+    "Se le mata por miedo y se le saca para el comercio de mascotas. Déjelo donde está y lo dejará en paz a usted."
+   ],
+   "labelNote": "Casi amenazado. Uno de solo dos lagartos venenosos, y lo que más lo daña es la gente que lo mata o lo recoge.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Por lo general mayo",
+     "En toda su área"
+    ],
+    [
+     "Puesta de huevos",
+     "Julio o agosto, bajo tierra",
+     "En toda su área"
+    ],
+    [
+     "Salen las crías",
+     "El mayo siguiente, unos diez meses después",
+     "En toda su área"
+    ]
+   ]
+  },
+  "javelina": {
+   "n": "Jabalina (pecarí de collar)",
+   "intro": "Un animal de manada del desierto que parece un cerdo silvestre pequeño, pero no lo es.",
+   "range": "El sur de Arizona, Nuevo México y Texas.",
+   "hab": "Desierto semiárido, pastizal, cañones rocosos y cuevas.",
+   "ident": [
+    "Pelaje de gris a negro con un collar blanquecino alrededor del cuello.",
+    "Colmillos cortos que apuntan hacia abajo desde la mandíbula inferior."
+   ],
+   "role": [
+    "Come sobre todo plantas. En un estudio de Texas, el nopal y otros cactus fueron la mayor parte de su alimento y de su agua.",
+    "Vive en manadas de unos 5 a 15. Por lo general dos crías.",
+    "En Texas su bastión son las South Texas Plains y el Trans-Pecos, con manadas más pequeñas en el Edwards Plateau y las Rolling Plains, donde se está extendiendo hacia el norte. A menudo se confunde con un cerdo asilvestrado; busque el collar pálido de pelo alrededor del cuello."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Cerca de los pueblos, las javelinas pueden actuar con agresividad hacia personas y mascotas. Lleve a los perros con correa y nunca las alimente.",
+    "Portan parásitos y enfermedades que pueden pasar a personas y animales. No toque ninguno."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Déjelos sin alimentar y silvestres."
+   ],
+   "labelNote": "Un animal nativo de caza mayor, tomado para alimento en temporada. Texas lo admite en condados fijados. Arizona lo ha manejado como caza mayor desde 1929 y tiene unos 60,000; New Mexico ha hecho lo mismo desde 1937. Los números de New Mexico aún están por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "Todo el año, con pico en la temporada de lluvias",
+     "En toda su área"
+    ],
+    [
+     "Reproducción",
+     "El único animal silvestre con pezuñas de las Américas que se reproduce todo el año; por lo general dos crías",
+     "Texas"
+    ]
+   ]
+  },
+  "pronghorn": {
+   "n": "Berrendo",
+   "intro": "El animal terrestre más rápido de Norteamérica, hecho para el terreno abierto.",
+   "range": "Las llanuras, cuencas y desiertos del oeste de Estados Unidos.",
+   "hab": "Pastizal, artemisa, chaparral y desierto.",
+   "ident": [
+    "Lomo café rojizo, parte de abajo crema y una mancha blanca en la grupa.",
+    "Los machos tienen una mancha negra en la mejilla y cuernos con una punta hacia adelante."
+   ],
+   "role": [
+    "Corre a hasta 86 km/h y puede mantener de 59 a 65 km/h.",
+    "Come artemisa, flores silvestres, pastos y algo de cactus.",
+    "Por lo general una cría el primer año y mellizos después. Las manadas de invierno pueden viajar hasta 160 km para salir de la nieve profunda.",
+    "Los berrendos habían desaparecido de Washington para los años 1800. Tres intentos de traerlos de vuelta, de fines de los años 1930 a 1968, no prosperaron.",
+    "En Oregón los berrendos viven en gran parte del este, en amplios llanos de artemisa con lagos de temporada."
+   ],
+   "move": "Migrante de temporada (las manadas se mueven para salir de la nieve profunda)",
+   "share": [
+    "Observe desde lejos y no siga a una manada."
+   ],
+   "kind": [
+    "El berrendo Sonoran del desierto del Suroeste está en peligro."
+   ],
+   "calGap": "Nuestra fuente no da los meses exactos de nacimiento de cervatillos.",
+   "labelNote": "Coseche con cuidado. Wyoming Game and Fish estimó unos 388,500 berrendos después de la temporada 2020, más que la mayoría de los demás estados juntos, pero sus conteos de 2023 mostraron que algunas manadas pueden haber perdido más de la mitad de sus animales en 18 meses. New Mexico Game and Fish cuenta unos 64,000 berrendos, con la mayoría de las manadas estables o en ligera disminución. Arizona tiene unos 9,000 a 10,000, y los números varían mucho de un año a otro. El berrendo Sonoran del suroeste de Arizona cayó a solo 21 animales en 2002 y era de unos 211 en el conteo de diciembre de 2022: déjelo en paz y mantenga su distancia.",
+   "calx": [
+    [
+     "Reproducción",
+     "De julio a octubre en el sur; de mediados de septiembre a octubre en el norte",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cervatillos",
+     "Primavera",
+     "En toda su área"
+    ]
+   ]
+  },
+  "bighorn-sheep": {
+   "n": "Borrego cimarrón",
+   "intro": "La oveja silvestre de riscos y cañones, desde las Rocosas hasta las sierras del desierto.",
+   "range": "Las Montañas Rocosas hacia el sur hasta Colorado; el borrego cimarrón del desierto va desde Nevada y California hasta el oeste de Texas.",
+   "hab": "Laderas con pasto y praderas cerca de riscos rocosos.",
+   "ident": [
+    "Los carneros llevan cuernos enormes y enroscados; las hembras los tienen pequeños y apenas curvos.",
+    "Los borregos cimarrones del desierto son más pequeños, con cuernos más planos y abiertos."
+   ],
+   "role": [
+    "Come pastos y otras plantas bajas, con arbustos en invierno.",
+    "Pasa el verano en lo alto, a unos 6,000 a 8,500 pies, y el invierno más abajo, en valles resguardados.",
+    "La neumonía contagiada por ovejas domésticas ayudó a eliminarlos de Washington y sigue siendo una amenaza a largo plazo."
+   ],
+   "move": "Sube y baja por las laderas",
+   "share": [
+    "Manténgase bien lejos de los borregos en los riscos y junto al agua."
+   ],
+   "kind": [
+    "La neumonía contraída de las ovejas domésticas está entre sus peores amenazas. Mantenga las ovejas y cabras domésticas lejos de las tierras del borrego cimarrón."
+   ],
+   "labelNote": "Coseche con cuidado: los borregos cimarrones habían desaparecido de Washington a mediados de los 1920s y se han traído de vuelta hasta formar 17 manadas allí; solo se toman unos pocos cada año. Quedan menos de 70,000 en Norteamérica, frente a un estimado de 1.5 a 2 millones a principios de los 1800s. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Celo, borrego del desierto",
+     "De julio a diciembre",
+     "En toda su área"
+    ],
+    [
+     "Celo, manadas de montaña",
+     "Del otoño a principios del invierno",
+     "En toda su área"
+    ],
+    [
+     "Nacen los corderos",
+     "Primavera",
+     "En toda su área"
+    ],
+    [
+     "Celo en Washington",
+     "De octubre a enero",
+     "Washington"
+    ],
+    [
+     "Nacen los corderos en Washington",
+     "De principios de abril a junio, por lo general una",
+     "Washington"
+    ]
+   ]
+  },
+  "desert-tortoise": {
+   "n": "Tortuga del desierto",
+   "intro": "Una tortuga que pasa casi toda su larga vida bajo tierra.",
+   "range": "Los desiertos de Mojave y Sonora en California, Nevada, Utah y Arizona.",
+   "hab": "Valles desérticos en el Mojave; laderas rocosas y matorral desértico en el de Sonora.",
+   "ident": [
+    "Caparazón de café opaco a amarillo, de 15 a 36 cm de largo.",
+    "Los machos son más grandes, con la cola más larga."
+   ],
+   "role": [
+    "Pasa cerca del 98 por ciento de su vida en madrigueras o refugios.",
+    "Come hojas, tallos, flores y fruta.",
+    "Pone de 1 a 14 huevos, por lo general de 3 a 5."
+   ],
+   "move": "Entra en letargo (en invierno, en madrigueras)",
+   "share": [
+    "Deje las tortugas donde las encuentre y nunca se lleve una a casa."
+   ],
+   "kind": [
+    "Sus amenazas son la pérdida de hábitat, las carreteras, la recolección, el ganado, los depredadores y las enfermedades."
+   ],
+   "labelNote": "Vulnerable y amenazada. Puede vivir de 50 a 80 años, y cada una que se pierde importa.",
+   "calx": [
+    [
+     "Anidación",
+     "Primavera",
+     "En toda su área"
+    ],
+    [
+     "Eclosión",
+     "De septiembre a octubre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "greater-roadrunner": {
+   "n": "Correcaminos norteño",
+   "intro": "Un cuco de tierra que alcanza a su presa corriendo a hasta 17 millas por hora.",
+   "range": "California, Arizona, Nevada, Utah, Colorado, Nuevo México y Texas, y hacia el este hasta Kansas, Oklahoma, Arkansas y Luisiana.",
+   "hab": "Desierto seco y matorral con pastizal abierto.",
+   "ident": [
+    "Rayado de café oscuro y negro arriba, pecho blanco, una cresta negra levantada y una cola larga.",
+    "Ojos amarillo brillante y patas azules."
+   ],
+   "role": [
+    "Come insectos, escorpiones, lagartijas, serpientes y ratones; cascabeles solo rara vez.",
+    "Pone de 2 a 8 huevos."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Observe desde unos pasos atrás y nunca lo alimente."
+   ],
+   "kind": [
+    "Matorral y terreno abierto juntos son lo que necesita."
+   ],
+   "labelNote": "Calificado como de preocupación menor. Un ave para disfrutar a pie.",
+   "calx": [
+    [
+     "Anidación",
+     "De mayo a septiembre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "mule-deer": {
+   "n": "Venado bura",
+   "intro": "El venado de orejas grandes del oeste.",
+   "range": "La mayor parte del oeste de Norteamérica, al oeste del meridiano 100; su borde este pasa por las Dakotas, Nebraska, Kansas y el oeste de Texas.",
+   "hab": "Desiertos, pastizales, chaparral, bosques y montañas.",
+   "ident": [
+    "Una mancha blanca en la grupa, una mancha blanca en la garganta y una V oscura entre los ojos, más marcada en los machos."
+   ],
+   "role": [
+    "Ramonea hojas y ramitas, con bellotas, semillas y bayas.",
+    "Los mellizos son lo más común.",
+    "Se mueve de las tierras altas de verano a las más bajas de invierno para salir del frío y de la nieve profunda."
+   ],
+   "move": "Sube y baja por las laderas",
+   "share": [
+    "Reduzca la velocidad al amanecer y al anochecer, sobre todo en el celo de fines de otoño.",
+    "Nunca dé de comer a los ciervos."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "Dé espacio a los venados en su área de invierno; el frío y la nieve profunda ya son duros para ellos."
+   ],
+   "labelNote": "Población sana, cazada para alimento en temporada. Arizona Game and Fish dice que el venado bura de las Rocky Mountain es el venado más abundante del estado. New Mexico Game and Fish informa que sus manadas de venados están estables, la mayoría en aumento, y que se toman unos 11,000 venados cada año. En Idaho, Fish and Game informa que el 83% de los cervatillos de venado bura con collar sobrevivieron al invierno 2025–26, frente a un 57% habitual, después de que un invierno muy duro redujera las manadas del este de Idaho. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Celo (reproducción)",
+     "Pico de fines de noviembre a mediados de diciembre",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cervatillos",
+     "Sobre todo junio; pico del 16 de junio al 6 de julio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "black-tailed-jackrabbit": {
+   "n": "Liebre de cola negra",
+   "intro": "Una liebre de orejas largas del terreno abierto, que escapa del peligro corriendo en zigzag.",
+   "range": "Los estados del suroeste, hacia el este hasta Misuri, hacia el norte hasta Washington, Idaho y Nebraska, y hacia el oeste hasta California.",
+   "hab": "Desiertos, praderas, tierras de cultivo, dunas y matorral, desde el nivel del mar hasta unos 3,800 m.",
+   "ident": [
+    "Una raya negra en el lomo, una mancha negra en la grupa y la parte de arriba de la cola negra.",
+    "Orejas y patas muy largas."
+   ],
+   "role": [
+    "Alcanza de 30 a 35 millas por hora en una carrera en zigzag.",
+    "Come sobre todo pastos y plantas tiernas.",
+    "Tres o cuatro camadas al año, de 3 o 4 crías.",
+    "En Oregón vive en todo el país de artemisa al este de las Cascadas; al oeste, solo en los valles de Rogue, Umpqua y Willamette."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "A una liebre que parece enferma hay que dejarla en paz."
+   ],
+   "eat": [
+    "Cocine por completo toda la carne de caza y use un termómetro de alimentos."
+   ],
+   "kind": [
+    "El desierto abierto y la pradera son su hogar."
+   ],
+   "labelNote": "El estado de su población en cada estado del Suroeste aún no se ha comprobado, así que no se da etiqueta de cosecha. También se revisaron Arizona y New Mexico, pero no se encontró ningún conteo estatal de sus números.",
+   "calx": [
+    [
+     "Reproducción",
+     "De diciembre a septiembre en Arizona",
+     "Arizona"
+    ]
+   ]
+  },
+  "western-diamondback-rattlesnake": {
+   "n": "Cascabel diamante del oeste",
+   "intro": "La cascabel grande del suroeste desértico.",
+   "range": "Texas, Nuevo México, Arizona y el sur de California.",
+   "hab": "Desierto seco, rocoso y con arbustos, pastizal y chaparral.",
+   "ident": [
+    "Rombos oscuros con bordes pálidos en el lomo, y una cola blanca con anillos negros que termina en un cascabel.",
+    "Cuerpo rollizo y cabeza ancha y triangular."
+   ],
+   "role": [
+    "Come mamíferos pequeños y aves.",
+    "Pare de 10 a 20 crías vivas.",
+    "Pasa el invierno en grietas de roca o, en lugares más fríos, en madrigueras de perritos de la pradera, a menudo varias juntas."
+   ],
+   "move": "Entra en letargo (guaridas de invierno)",
+   "share": [
+    "Dé espacio a toda serpiente y nunca recoja una, ni siquiera muerta.",
+    "Si alguien es mordido, llame al 911 y al centro de control de envenenamientos al 1-800-222-1222.",
+    "Su mordedura puede matar, y causa más muertes que cualquier otra serpiente en Estados Unidos. Fíjese dónde pone las manos y los pies."
+   ],
+   "kind": [
+    "Mantiene a raya a los roedores. Rodéela y déjela en paz."
+   ],
+   "calGap": "Nuestra fuente no da los meses de nacimiento ni los de guarida.",
+   "labelNote": "Una serpiente venenosa que conviene conocer y dejar en paz.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Primavera, después de dejar la guarida de invierno",
+     "En toda su área"
+    ]
+   ]
+  },
+  "california-condor": {
+   "n": "Cóndor de California",
+   "intro": "El ave voladora más grande de Norteamérica, con alas de casi diez pies de punta a punta.",
+   "range": "El centro del sur de California. Nuestra fuente no cubre otras zonas de liberación.",
+   "hab": "Terreno de desierto y chaparral con riscos rocosos para anidar.",
+   "ident": [
+    "Negro, con grandes manchas blancas bajo las alas y la cabeza y el cuello pelados, rojo anaranjados.",
+    "Envergadura de hasta 9.8 pies."
+   ],
+   "role": [
+    "Come carroña, sobre todo de animales grandes como venados y ganado.",
+    "Anida en cuevas de acantilado. El último cóndor silvestre fue llevado a un programa de cría en 1987."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca se acerque a un cóndor ni lo alimente."
+   ],
+   "kind": [
+    "El plomo de las balas que queda en los cuerpos de animales envenena a los cóndores. Los cazadores pueden ayudar usando munición que no sea de plomo.",
+    "Nuestra fuente cuenta más de 120 vivos, la mayoría en programas de cría, sin fecha; aún falta añadir un conteo actual."
+   ],
+   "calGap": "Un conteo actual de cóndores silvestres y dónde vuelan hoy aún no se han añadido.",
+   "labelNote": "En peligro crítico. Menos de 25 estaban vivos a fines de los 1970s.",
+   "calx": [
+    [
+     "Puesta del huevo",
+     "De febrero a abril; un huevo cada dos años",
+     "En toda su área"
+    ]
+   ]
+  },
+  "kit-fox": {
+   "n": "Zorra del desierto (kit fox)",
+   "intro": "El perro silvestre más pequeño de Norteamérica, con orejas enormes para el desierto.",
+   "range": "Desde el interior seco de Oregón hasta el suroeste de Colorado: Nevada, Utah, el sureste de California, Arizona, Nuevo México y el oeste de Texas.",
+   "hab": "Desierto, matorral desértico, chaparral y pastizal; también tierras de cultivo y orillas de pueblos.",
+   "ident": [
+    "Orejas muy grandes y juntas, y pelaje de amarillento a gris con el lomo oscuro.",
+    "Marcas oscuras en la nariz y en la punta de la cola."
+   ],
+   "role": [
+    "Come sobre todo roedores y conejos.",
+    "Las camadas tienen en promedio 4 cachorros.",
+    "Descansa de día en guaridas, a menudo cavadas por perritos de la pradera o tejones, y se mueve entre varias."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca toque ni dé de comer a un mamífero silvestre, aunque parezca manso o enfermo. Este animal puede portar la rabia. Si le muerde o le araña, lave la herida y vea a un médico el mismo día."
+   ],
+   "kind": [
+    "El zorro kit de San Joaquin ha perdido su hábitat por las tierras de cultivo. Deje las madrigueras en paz."
+   ],
+   "labelNote": "Calificado como de preocupación menor en general, pero el zorro kit de San Joaquin está en peligro.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De diciembre a febrero",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cachorros",
+     "De febrero a mediados de marzo",
+     "En toda su área"
+    ]
+   ]
+  },
+  "ringtail": {
+   "n": "Cacomixtle norteño",
+   "intro": "Un pariente del mapache del tamaño de un gato, con una larga cola de anillos blancos y negros, que sale solo de noche.",
+   "range": "Desde el suroeste de Oregón y el este de Kansas hacia el sur por California, Nevada, Utah, Colorado, Arizona, Nuevo México, Oklahoma y Texas.",
+   "hab": "Afloramientos rocosos, cañones y laderas de piedra suelta en terreno seco, chaparral, bosque y orillas de arroyos.",
+   "ident": [
+    "Una cola espesa con anillos blancos y negros, cara como de zorro y orejas grandes y ovaladas.",
+    "Anillos oscuros alrededor de los ojos, dentro de manchas pálidas."
+   ],
+   "role": [
+    "Come sobre todo roedores, conejos e insectos, además de aves, reptiles, bellotas y fruta.",
+    "Camadas de 1 a 4."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Nunca toque ni dé de comer a un mamífero silvestre, aunque parezca manso o enfermo. Este animal puede portar la rabia. Si le muerde o le araña, lave la herida y vea a un médico el mismo día."
+   ],
+   "kind": [
+    "Deje sin molestar las guaridas de roca y los edificios viejos que usa."
+   ],
+   "labelNote": "Calificado como de preocupación menor. Un animal nocturno que rara vez se ve.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De febrero a mayo",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "Mayo o junio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "grizzly-bear": {
+   "n": "Oso grizzly (oso pardo)",
+   "intro": "El gran oso de las Rocosas del norte, desaparecido de la mayor parte del oeste que antes recorría.",
+   "range": "Quedan menos de 1,000 en los 48 estados contiguos; los osos de la Sierra Nevada y de las Rocosas del sur han desaparecido. Nuestra fuente nombra el Parque Nacional Yellowstone.",
+   "hab": "Terreno abierto, como praderas alpinas y costas, con vegetación densa para descansar de día.",
+   "ident": [
+    "Más grande que un oso negro. Los grizzlies de las Montañas Rocosas tienen el pelaje de los hombros y el lomo como escarchado de blanco."
+   ],
+   "role": [
+    "Come plantas, insectos, peces, carroña y mamíferos pequeños; algunos cazan grandes animales de pezuña.",
+    "Por lo general 2 o 3 oseznos."
+   ],
+   "move": "Entra en letargo (pasa el invierno en la guarida)",
+   "share": [
+    "Los osos suelen evitar a las personas, salvo cuando se asustan, tienen crías o cuidan comida. No sorprenda a ninguno y nunca se ponga entre una madre y sus crías.",
+    "Nunca alimente a un oso y guarde toda la comida donde los osos no puedan alcanzarla."
+   ],
+   "kind": [
+    "Un oso que nunca recibe comida de la gente sigue silvestre."
+   ],
+   "labelNote": "Quedan menos de 1,000 en los 48 estados contiguos. Dele distancia y nunca lo alimente.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De mayo a julio",
+     "En toda su área"
+    ],
+    [
+     "Nacen los oseznos en la guarida",
+     "De enero a marzo",
+     "En toda su área"
+    ],
+    [
+     "En la guarida",
+     "Se aquieta aproximadamente de octubre a diciembre; sale de marzo a mayo",
+     "En toda su área"
+    ]
+   ]
+  },
+  "mountain-goat": {
+   "n": "Cabra de las Rocosas (cabra blanca)",
+   "intro": "Una trepadora blanca de los riscos más altos.",
+   "range": "Nativa de las Rocosas del norte, desde el sureste de Alaska por Washington, el oeste de Montana y el centro de Idaho. Ha sido llevada a partes de Colorado, Dakota del Sur y Washington donde antes no vivía.",
+   "hab": "Riscos empinados y rocosos en las zonas alpina y subalpina.",
+   "ident": [
+    "Pelaje blanco, y cuernos negros y delgados en ambos sexos.",
+    "Los machos son más grandes, con cuernos que se curvan más hacia atrás."
+   ],
+   "role": [
+    "Come pastos, plantas leñosas, musgos y líquenes, y obtiene la mayor parte de su agua del alimento y de los bancos de nieve.",
+    "Viaja muchos kilómetros en primavera para llegar a los lamederos de minerales.",
+    "Por lo general una cría."
+   ],
+   "move": "Sube y baja por las laderas",
+   "share": [
+    "Manténgase bien lejos y apártese si uno camina hacia usted."
+   ],
+   "look": [
+    "Manténgase al menos a 50 yardas y nunca alimente a una cabra.",
+    "Las cabras buscan sal: no orine a menos de 50 yardas de un sendero.",
+    "Deje las mascotas en casa. No acorrale ni persiga a las cabras; si una viene hacia usted, grite o agite los brazos.",
+    "Evite caminar solo donde las cabras están acostumbradas a la gente."
+   ],
+   "kind": [
+    "Obsérvelo desde lejos en sus riscos."
+   ],
+   "labelNote": "Déjela en paz: probablemente viven menos de 3,000 en Washington, frente a más de 10,000 en 1961, y las manadas de North Cascades han estado bajando desde alrededor de 2016. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Celo (reproducción)",
+     "De fines de noviembre a principios de enero",
+     "En toda su área"
+    ],
+    [
+     "Nacen los cabritos",
+     "De mayo a junio",
+     "En toda su área"
+    ],
+    [
+     "Reproducción en Washington",
+     "De mediados de noviembre a principios de diciembre",
+     "Washington"
+    ],
+    [
+     "Nacen los cabritos en Washington",
+     "Fines de mayo o principios de junio",
+     "Washington"
+    ]
+   ]
+  },
+  "american-bison": {
+   "n": "Bisonte americano",
+   "intro": "El búfalo de las Llanuras, recuperado a partir de menos de mil animales.",
+   "range": "Antes, desde Alaska hasta el norte de México. Hoy, en tierras resguardadas y privadas del oeste de Estados Unidos y Canadá; la principal manada de Estados Unidos que nombra nuestra fuente está en el Parque Nacional Yellowstone.",
+   "hab": "Pastizales.",
+   "ident": [
+    "Una joroba en los hombros, una cabeza enorme, pelaje café y cuernos negros que se curvan hacia arriba.",
+    "Los machos pesan de 318 a 900 kg."
+   ],
+   "role": [
+    "Come sobre todo pastos, y artemisa cuando falta el alimento.",
+    "El bisonte puede portar brucelosis, que puede pasar al ganado."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Manténgase muy lejos de los bisontes y quédese en su auto cuando estén en el camino."
+   ],
+   "kind": [
+    "El conocimiento ancestral del búfalo pertenece a muchas naciones de las Plains y se añadirá solo a partir de las fuentes publicadas por cada nación."
+   ],
+   "labelNote": "Casi amenazado. Unos 60 millones vivieron aquí alguna vez; quedaban menos de 1,000 en 1890.",
+   "calx": [
+    [
+     "Nacen las crías",
+     "De mediados de abril a mayo",
+     "En toda su área"
+    ],
+    [
+     "Celo (reproducción)",
+     "De fines de junio a septiembre",
+     "En toda su área"
+    ]
+   ]
+  },
+  "wolverine": {
+   "n": "Glotón (carcayú)",
+   "intro": "Un miembro fuerte y andariego de la familia de las comadrejas, que vive donde la nieve dura.",
+   "range": "En los 48 estados contiguos, las montañas a lo largo de la costa del Pacífico, hacia el sur hasta la Sierra Nevada de California. Antes llegaba mucho más al sur y al este.",
+   "hab": "Bosque alpino y tundra en climas fríos. Las hembras hacen sus madrigueras en la nieve.",
+   "ident": [
+    "Robusto, de café a casi negro, con una raya amarilla o dorada a lo largo de cada costado que se junta en la grupa.",
+    "Cabeza grande y orejas pequeñas y redondeadas."
+   ],
+   "role": [
+    "Caza y come carroña: grandes animales de pezuña, mamíferos pequeños, huevos y carroña.",
+    "Un macho recorre de 600 a 1,000 kilómetros cuadrados. Unas 3 crías por camada."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Rara vez se ve. Si ve uno, considérese afortunado y avise a la agencia de vida silvestre de su estado."
+   ],
+   "kind": [
+    "La nieve que dura toda la primavera es lo que una madre glotón necesita para su guarida."
+   ],
+   "labelNote": "Raro en los 48 estados contiguos. Necesita nieve profunda que dure hasta la primavera.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De mayo a agosto",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "De enero a abril",
+     "En toda su área"
+    ]
+   ]
+  },
+  "american-pika": {
+   "n": "Pica americana",
+   "intro": "Un pariente pequeño y de orejas redondas del conejo, que hace heno en los derrumbes de roca de la montaña.",
+   "range": "Las montañas del oeste de Norteamérica, desde Nuevo México y California hacia el norte hasta Columbia Británica y hacia el este hasta Colorado.",
+   "hab": "Derrumbes de roca (talud) junto a praderas alpinas, casi siempre por encima del límite de los árboles.",
+   "ident": [
+    "Pequeña y sin cola, con orejas redondas y pelaje café grisáceo.",
+    "Da llamadas de alarma cortas y repetidas."
+   ],
+   "role": [
+    "Corta y seca plantas en 'pilas de heno' en verano y vive de ellas durante el invierno, despierta bajo la nieve.",
+    "Por lo general dos camadas al año, de unas tres crías.",
+    "Puede morir en una hora cuando el aire está a más de 75 °F."
+   ],
+   "move": "Se queda todo el año (activa bajo la nieve)",
+   "share": [
+    "Permanezca en el sendero al cruzar los derrumbes de roca."
+   ],
+   "kind": [
+    "Las laderas frescas de montaña son su único hogar. Observe y escuche, y deje su heno donde está."
+   ],
+   "labelNote": "Calificada como de preocupación menor en general, pero siete clases son vulnerables. No soporta el calor.",
+   "calx": [
+    [
+     "Nacen las crías",
+     "De marzo a junio; la reproducción empieza alrededor de un mes antes del deshielo",
+     "En toda su área"
+    ]
+   ]
+  },
+  "spotted-owl": {
+   "n": "Búho manchado",
+   "intro": "Un búho de ojos oscuros de los bosques viejos y sombreados del oeste.",
+   "range": "Desde el suroeste de Columbia Británica por Washington, Oregón y California, y en las montañas de Utah, Colorado, Arizona, Nuevo México y el oeste de Texas.",
+   "hab": "Bosque húmedo mixto de coníferas, barrancos arbolados y cañones.",
+   "ident": [
+    "Mediano y café oscuro, con cabeza redonda, ojos grandes y oscuros y manchas blancas en la cabeza, el cuello y el pecho."
+   ],
+   "role": [
+    "Come pequeños mamíferos que viven en los árboles, aves, murciélagos e insectos grandes.",
+    "Anida en cavidades de árboles, en repisas de acantilados o en nidos viejos de gavilanes y cuervos, y pone 2 o 3 huevos."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Manténgase lejos de cualquier nido."
+   ],
+   "kind": [
+    "La tala de bosques viejos es su principal amenaza."
+   ],
+   "calGap": "Nuestra fuente no da los meses de anidación.",
+   "labelNote": "Casi amenazado. Depende del bosque viejo."
+  },
+  "greater-sage-grouse": {
+   "n": "Urogallo de las artemisas",
+   "intro": "El urogallo más grande de Norteamérica, que no puede vivir sin la artemisa.",
+   "range": "Desde el norte de California hacia el este hasta las Dakotas; estable en Montana, Wyoming e Idaho; desaparecido de Arizona, Nuevo México, Nebraska y Oklahoma.",
+   "hab": "Terreno de artemisa, con praderas húmedas donde las hembras crían a sus polluelos.",
+   "ident": [
+    "El macho tiene un collar blanco de plumas, una mancha negra en el vientre y una cola larga con barras; la hembra es moteada de gris y café."
+   ],
+   "role": [
+    "Las hojas de artemisa son del 60 al 80 por ciento de su alimento en verano y casi todo en invierno. Los pollos empiezan con insectos.",
+    "Pone 7 u 8 huevos cerca del terreno de danza."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Manténgase bien lejos de un terreno de danza de marzo a mayo y observe desde su auto."
+   ],
+   "kind": [
+    "La pérdida de la artemisa y de la pradera nativa es su amenaza. Deje la artemisa en pie."
+   ],
+   "calGap": "Nuestra fuente no da los meses de anidación.",
+   "labelNote": "Casi amenazado. Desaparecido de cuatro estados, y perdiendo su artemisa.",
+   "calx": [
+    [
+     "Terrenos de danza (leks)",
+     "De marzo a mayo, al amanecer y al anochecer",
+     "En toda su área"
+    ]
+   ]
+  },
+  "rough-skinned-newt": {
+   "n": "Tritón de piel rugosa",
+   "intro": "Un tritón oscuro con el vientre anaranjado brillante y un veneno en la piel lo bastante fuerte para matar a una persona.",
+   "range": "La costa del Pacífico desde el condado de Santa Cruz, California, hacia el norte hasta Juneau, Alaska, con grupos aislados en Idaho y Montana.",
+   "hab": "Bosque, a menudo bajo madera podrida; vuelve a charcas, lagos y arroyos lentos para reproducirse.",
+   "ident": [
+    "Piel oscura y granulosa arriba y vientre de anaranjado a amarillo anaranjado.",
+    "Cuando se siente amenazado arquea la cabeza hacia atrás y enrosca la cola para mostrar el vientre brillante."
+   ],
+   "role": [
+    "Come sobre todo insectos, además de caracoles.",
+    "Pone sus huevos de uno en uno sobre plantas acuáticas; eclosionan en 3 a 4 semanas."
+   ],
+   "move": "Se mueve entre la tierra y el agua donde cría",
+   "share": [
+    "Su piel contiene tetrodotoxina, suficiente para matar a varias personas si se traga. Nunca acerque uno a la boca, manténgalo lejos de niños y mascotas, y lávese las manos después de cualquier contacto."
+   ],
+   "kind": [
+    "Déjela donde está. Estanques y troncos viejos son lo que necesita."
+   ],
+   "labelNote": "Calificado como de preocupación menor. Mortal si se come: mire y no lo toque.",
+   "calx": [
+    [
+     "Reproducción",
+     "De enero a mayo en elevaciones bajas; de fines del verano a principios del otoño en las alturas",
+     "En toda su área"
+    ]
+   ]
+  },
+  "canada-lynx": {
+   "n": "Lince canadiense",
+   "intro": "Un felino de bosque con mechones negros en las orejas y patas grandes y peludas.",
+   "range": "En los 48 estados contiguos: el oeste de Montana, Idaho y Washington, con grupos pequeños en Nueva Inglaterra y Utah.",
+   "hab": "Bosque maduro con sotobosque espeso.",
+   "ident": [
+    "Orejas con mechones negros, patas grandes y peludas y una cola corta con la punta negra."
+   ],
+   "role": [
+    "Las liebres de patas blancas son su presa principal, y el número de linces sigue el ciclo de las liebres, de unos diez años.",
+    "Por lo general 2 o 3 cachorros."
+   ],
+   "move": "Se queda todo el año",
+   "share": [
+    "Evita a las personas. Dele espacio y déjelo irse."
+   ],
+   "kind": [
+    "Bosque de nieve profunda con muchas liebres es lo que necesita."
+   ],
+   "calGap": "Nuestra fuente no da los meses de nacimiento.",
+   "labelNote": "Raro en los 48 estados contiguos. Sus números suben y bajan con la liebre americana.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Febrero y marzo",
+     "En toda su área"
+    ]
+   ]
+  },
+  "trumpeter-swan": {
+   "n": "Cisne trompetero",
+   "intro": "Un cisne muy grande con un canto como el de una corneta grave.",
+   "range": "Alaska, Canadá y el norte de Estados Unidos. Los migrantes paran en Yellowstone, y muchos pasan el invierno en la costa de Washington.",
+   "hab": "Humedales con agua abierta, ríos y arroyos.",
+   "ident": [
+    "La frente forma una V angulosa donde se une con el pico. La del cisne de tundra es curva o recta, y su pico a menudo muestra una lágrima amarilla.",
+    "Hasta 13.5 kg, con alas que abarcan de 2.0 a 2.4 m."
+   ],
+   "role": [
+    "Pone de 4 a 6 huevos. Construir el nido lleva de 2 a 5 semanas."
+   ],
+   "move": "Migrante de temporada",
+   "share": [
+    "Manténgase bien lejos de los cisnes que anidan."
+   ],
+   "kind": [
+    "El plomo envenena a los cisnes. Pescar y cazar con aparejos y perdigones que no sean de plomo los ayuda.",
+    "La pérdida de humedales es probablemente su mayor amenaza."
+   ],
+   "labelNote": "Calificado como de preocupación menor después de que la caza excesiva redujera mucho sus números en el pasado.",
+   "calx": [
+    [
+     "Anidación",
+     "De marzo a mayo",
+     "En toda su área"
+    ]
+   ]
+  },
+  "white-nosed-coati": {
+   "n": "Coatí de nariz blanca",
+   "intro": "Un pariente del mapache, de hocico y cola largos, que anda en grupos; en Estados Unidos llega solo al sureste de Arizona.",
+   "range": "En Estados Unidos, el sureste de Arizona; hacia el sur por México y Centroamérica.",
+   "hab": "Desde tierras bajas tropicales hasta bosque seco de montaña.",
+   "ident": [
+    "Un animal café con un hocico largo y respingado y una cola larga que a menudo lleva levantada."
+   ],
+   "role": [
+    "Come sobre todo insectos, con fruta y a veces animales pequeños."
+   ],
+   "move": "Se queda todo el año",
+   "kind": [
+    "Nunca alimente a los coatíes; obsérvelos desde lejos."
+   ],
+   "labelNote": "De preocupación menor en general. Su estado en Arizona aún no se ha comprobado.",
+   "calx": [
+    [
+     "Reproducción",
+     "Febrero o marzo",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "Unos 77 días después, de dos a siete",
+     "En toda su área"
+    ]
+   ]
+  },
+  "mountain-beaver": {
+   "n": "Castor de montaña",
+   "intro": "Ni castor ni animal de agua: un roedor robusto y excavador de los bosques húmedos del noroeste del Pacífico.",
+   "range": "Desde el sur de Columbia Británica por Washington y Oregón hasta el centro de California, entre la costa y las Cascades y la Sierra Nevada.",
+   "hab": "Bosques húmedos de segundo crecimiento y bosques del norte con plantas densas, mucha lluvia, suelo profundo y húmedo y laderas que miran al norte.",
+   "ident": [
+    "Un roedor robusto, de cola corta, del tamaño de un conejo pequeño."
+   ],
+   "role": [
+    "Come sobre todo helechos, y también coníferas, pastos y arbustos, y guarda alimento en sus madrigueras."
+   ],
+   "move": "Se queda todo el año",
+   "kind": [
+    "Sus madrigueras perforan las laderas húmedas; permanezca en los senderos."
+   ],
+   "labelNote": "De preocupación menor en general; una subespecie de California está en peligro.",
+   "calx": [
+    [
+     "Reproducción",
+     "De febrero a mayo; de dos a seis crías al año",
+     "En toda su área"
+    ]
+   ]
+  },
+  "northern-flying-squirrel": {
+   "n": "Ardilla voladora del norte",
+   "intro": "Una ardilla de los bosques de coníferas que planea de noche, deslizándose entre los árboles con pliegues de piel.",
+   "range": "En todo el norte de Norteamérica; en el oeste, hacia el sur hasta el norte de California y Colorado, con núcleos de alta montaña en la Sierra Nevada y las Black Hills.",
+   "hab": "Sobre todo bosque de coníferas, también de hoja ancha y mixto; anida a entre 3 y 60 pies de altura en coníferas.",
+   "ident": [
+    "Una ardilla suave, café grisácea, con ojos grandes y oscuros y una cola plana."
+   ],
+   "role": [
+    "Come nueces, semillas, hongos y líquenes."
+   ],
+   "move": "Se queda todo el año",
+   "kind": [
+    "Deje en pie los árboles muertos con huecos; son sus sitios de anidación."
+   ],
+   "labelNote": "De preocupación menor en general; la subespecie Appalachian está en peligro.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De marzo a mayo; una camada al año de dos a cuatro",
+     "En toda su área"
+    ]
+   ]
+  },
+  "harlequin-duck": {
+   "n": "Pato arlequín",
+   "intro": "Un pato pequeño, de dibujo llamativo, que anida en arroyos de montaña rápidos y rocosos y pasa el invierno entre las rompientes.",
+   "range": "Se reproduce desde Alaska y el Yukón hacia el sur hasta Wyoming y California; pasa el invierno en las costas del Pacífico.",
+   "hab": "Arroyos y ríos rápidos y rocosos en verano; costas rocosas en invierno.",
+   "ident": [
+    "El macho es azul pizarra con manchas blancas y costados castaños; la hembra es café con manchas blancas en la cara."
+   ],
+   "role": [
+    "Come sobre todo insectos, crustáceos y moluscos, y algunos peces pequeños."
+   ],
+   "move": "Cría en arroyos de montaña; pasa el invierno en la costa",
+   "kind": [
+    "Dé espacio a los patos que anidan en los arroyos de montaña en mayo y junio."
+   ],
+   "labelNote": "De preocupación menor en general. Su estado en cada estado aún no se ha comprobado.",
+   "calx": [
+    [
+     "Reproducción",
+     "Mayo y junio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "american-marten": {
+   "n": "Marta americana",
+   "intro": "Una comadreja ágil y trepadora de los bosques viejos del norte.",
+   "range": "Desde Alaska hacia el sur hasta las Montañas Rocosas y California; dispersa en el norte del noreste y los Grandes Lagos.",
+   "hab": "Bosque del norte, maduro y complejo, de pícea, pino contorta, abeto de Douglas y árboles de hoja ancha mezclados.",
+   "ident": [
+    "Una comadreja del tamaño de un gato, con pelaje café intenso y una mancha pálida en la garganta."
+   ],
+   "role": [
+    "Caza sobre todo ardillas y otros mamíferos pequeños, y come aves, fruta, nueces e insectos."
+   ],
+   "move": "Se queda todo el año",
+   "kind": [
+    "El bosque viejo con troncos caídos es su hogar; déjelo en pie."
+   ],
+   "labelNote": "De preocupación menor en general, aunque la captura por su piel ha bajado los números en partes de su área.",
+   "calx": [
+    [
+     "Reproducción",
+     "De junio a agosto; el óvulo espera hasta febrero para crecer",
+     "En toda su área"
+    ],
+    [
+     "Nacen las crías",
+     "Fines de marzo o principios de abril, unas dos o tres",
+     "En toda su área"
+    ]
+   ]
+  },
+  "snapping-turtle": {
+   "n": "Tortuga mordedora común",
+   "intro": "Una tortuga grande y longeva de casi todo tipo de humedal, tranquila en el agua y rápida para morder en tierra.",
+   "range": "Se encuentra en todo Massachusetts, en los 14 condados. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Casi cualquier humedal, desde ríos salobres con marea hasta charcas altas de castor; sobre todo ríos y lagos fangosos y con plantas, pero también arroyos de truchas, pantanos, charcas pequeñas y charcas primaverales.",
+   "role": [
+    "Come plantas acuáticas, pequeños animales sin columna vertebral, peces, animales muertos y aves acuáticas.",
+    "Puede vivir 50 años o más.",
+    "Las hembras a menudo anidan en jardines, céspedes y terrenos abiertos arenosos, como estacionamientos y bordes de camino."
+   ],
+   "move": "Las hembras viajan por tierra para anidar",
+   "look": [
+    "Las tortugas mordedoras muerden con fuerza cuando están en tierra o se las saca del agua. En el agua suelen estar tranquilas y normalmente no son un peligro para los nadadores (MassWildlife). No levante ninguna."
+   ],
+   "kind": [
+    "Esté atento a las hembras que anidan en caminos y céspedes a fines de mayo y en junio."
+   ],
+   "calGap": "No se dan los meses de eclosión: los huevos tardan unos 90 días, y las crías pueden quedarse en el nido durante el invierno y salir la primavera siguiente.",
+   "labelNote": "Por confirmar: MassWildlife dice que las tortugas mordedoras se cosechan comúnmente por su carne, pero no da ninguna cifra sobre cómo van sus números. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Anidación",
+     "De fines de mayo a junio; a menudo de 20 a 40 huevos en suelo suelto",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "osprey": {
+   "n": "Águila pescadora",
+   "intro": "El halcón pescador: una rapaz grande de costas y aguas que vuelve cada primavera al mismo nido.",
+   "range": "Vive en Massachusetts en primavera y verano; pasa el invierno desde Florida hasta Sudamérica. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Cerca del agua, sobre todo a lo largo de la costa. Anida al descubierto, en copas de árboles o riscos, y a menudo sobre casas, postes de servicios, torres de telefonía, botes, muelles y plataformas.",
+   "role": [
+    "Come sobre todo peces.",
+    "Los nidos son montones de ramas y ramitas que crecen cada año, a veces de 3 a 6 pies de ancho."
+   ],
+   "move": "Migrante de temporada",
+   "look": [
+    "Los nidos en postes de servicios pueden electrocutar a las aves y provocar incendios. Si ve uno, llame a la compañía de servicios (MassWildlife)."
+   ],
+   "calGap": "Nuestra fuente no da los meses en que los polluelos dejan el nido.",
+   "labelNote": "Déjelo en paz: MassWildlife pide a quien tenga un nido en su propiedad que primero revise si hay huevos o polluelos y que deje en paz un nido activo a menos que intervenga una agencia de vida silvestre; recomienda con firmeza colocar en su lugar una plataforma de anidación. Nuestra fuente no da cifras de población. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Construcción del nido",
+     "Abril; por lo general de vuelta al mismo nido",
+     "Massachusetts"
+    ],
+    [
+     "Los huevos eclosionan",
+     "Fines de mayo o principios de junio; de uno a cuatro huevos",
+     "Massachusetts"
+    ],
+    [
+     "Parte hacia el sur",
+     "Empieza a fines de agosto",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "blue-spotted-salamander": {
+   "n": "Salamandra de manchas azules",
+   "intro": "Una salamandra oscura salpicada de manchas azul cielo, que vive bajo tierra en el bosque y sale en las noches lluviosas de primavera para reproducirse.",
+   "range": "En Massachusetts, sobre todo en los condados de Essex, Middlesex y el este de Worcester, con grupos dispersos en otros lugares. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Bosque maduro de hoja ancha o mixto con suelo suelto, hojarasca, madera caída y madrigueras; se reproduce en charcas primaverales, marismas y pantanos de agua oscura y sin peces depredadores.",
+   "ident": [
+    "Mediana, de gris oscuro a negra, con manchas, borrones y motas azul cielo al azar."
+   ],
+   "role": [
+    "Los huevos eclosionan en 3 a 4 semanas.",
+    "Forma parte de un grupo de salamandras topo que incluye a la salamandra de Jefferson y a formas híbridas compuestas solo de hembras."
+   ],
+   "move": "Camina a las charcas de cría en primavera",
+   "share": [
+    "Conduzca menos por los bosques en noches lluviosas a principios de primavera y de mediados a fines de verano.",
+    "Mantenga a los perros fuera de los humedales en primavera y verano, y nunca tire desechos de jardín ni basura en un humedal.",
+    "Ponga protectores en los pozos de ventana y en las piscinas enterradas, y deje huecos en los muros de piedra y las cercas bajas para que las salamandras puedan pasar (MassWildlife)."
+   ],
+   "kind": [
+    "Deje la hojarasca y las ramas caídas donde están, y evite fertilizantes y pesticidas cerca de los humedales."
+   ],
+   "labelNote": "Déjela en paz: MassWildlife la nombra especie de mayor necesidad de conservación. Sus principales amenazas son el bosque perdido y fragmentado, las muertes en carretera, la contaminación y la escorrentía, el vertido de desechos, el secado de los humedales y las enfermedades. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Caminan a las charcas de cría",
+     "De fines de febrero a principios de abril, en noches lluviosas por encima de unos 40°F, sobre todo desde una hora después del atardecer hasta la medianoche",
+     "Massachusetts"
+    ],
+    [
+     "Las crías dejan el agua",
+     "Julio o agosto, después de 2 a 3 meses como larvas",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "marbled-salamander": {
+   "n": "Salamandra marmórea",
+   "intro": "Una salamandra negra y robusta con bandas blanquecinas marcadas, poco común porque pone sus huevos en tierra seca en otoño y espera a que la charca se llene.",
+   "range": "En Massachusetts, sobre todo en partes de los condados de Bristol, Franklin, Hampden, Hampshire, Norfolk y Worcester, con unos pocos grupos en Middlesex y Plymouth y un grupo aparte en Berkshire. De 2000 a 2024 se registraron unos 95 grupos locales en 61 pueblos. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Bosque maduro de hoja ancha o mixto, bajo hojarasca, troncos o en túneles de roedores; se reproduce en pantanos sin peces, charcas temporales y estanques dentro o al lado del bosque que tienen agua al menos de enero a mayo.",
+   "ident": [
+    "Robusta y mediana, de 3 a 5 pulgadas de largo, con patas cortas y un hocico ancho y redondeado.",
+    "Lomo negro con bandas cruzadas marcadas, de grisáceas a blanquecinas; los machos suelen tener las bandas más blancas."
+   ],
+   "role": [
+    "Si la charca sigue seca, los huevos suelen quedar abandonados para mediados o fines de octubre.",
+    "Las larvas tienen pigmento oscuro en el mentón, lo que las distingue de las demás larvas de salamandras topo de Massachusetts."
+   ],
+   "move": "Camina a los lechos secos de las charcas a fines del verano",
+   "share": [
+    "Conduzca menos por el bosque en las noches lluviosas de primavera y verano, cuando las salamandras cruzan los caminos.",
+    "Nunca rellene un humedal, ni le abra zanjas, ni tire en él desechos de jardín, y mantenga a los perros fuera de las charcas en primavera.",
+    "Ponga protectores verticales en los pozos de ventana y las piscinas; informe a MassWildlife de avistamientos y de muertes masivas de anfibios."
+   ],
+   "kind": [
+    "Conserve la hojarasca y la madera caída, evite fertilizantes y pesticidas, y limpie las botas y el equipo entre un humedal y otro para frenar las enfermedades."
+   ],
+   "labelNote": "Déjelo en paz. Amenazado en Massachusetts (MassWildlife). MassWildlife lo nombra especie de mayor necesidad de conservación. Massachusetts está cerca del borde norte de su área, la mayoría de los grupos allí son pequeños, y los censos sugieren que 10 o más grupos locales han desaparecido en las últimas décadas. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Caminan a los sitios de cría",
+     "Fines de agosto o principios de septiembre, según la lluvia y la humedad",
+     "Massachusetts"
+    ],
+    [
+     "Puesta de huevos",
+     "Pico a mediados de septiembre; unos 50 a 150 huevos por hembra. Los huevos eclosionan entre unas horas y un par de días después de que la charca se inunda",
+     "Massachusetts"
+    ],
+    [
+     "Las larvas pasan el invierno en la charca",
+     "Las larvas pasan el invierno en el humedal donde nacieron",
+     "Massachusetts"
+    ],
+    [
+     "Las crías dejan el agua",
+     "Pico de fines de mayo a principios de junio",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "blandings-turtle": {
+   "n": "Tortuga de Blanding",
+   "intro": "Una tortuga de tamaño mediano, de caparazón liso y muy abombado y garganta amarilla brillante, a gusto en charcas y marismas fangosas y con muchas plantas.",
+   "range": "En Massachusetts, sobre todo en los condados de Essex, Middlesex, el norte de Worcester y Norfolk, en un arco que va más o menos de Worcester a Merrimac, con unos pocos grupos al sur y al este de la I-90. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Charcas de fondo blando y fangoso, con plantas acuáticas espesas y troncos para asolearse: hoyas glaciares, charcas primaverales, marismas profundas, pantanos de arbustos, orillas de estanques y llanuras de inundación de ríos lentos. Anida en terreno soleado, arenoso o con grava; pasa el invierno en humedales permanentes o pozas profundas.",
+   "ident": [
+    "Caparazón de 6 a 9 pulgadas de largo, liso y abombado, gris oscuro con manchas o marcas como gusanitos.",
+    "Garganta amarillo brillante, de un solo color. Las tortugas moteadas son mucho más pequeñas; las jicoteas (sliders) tienen rayas en la cara y el borde trasero del caparazón aserrado."
+   ],
+   "role": [
+    "Las crías recién nacidas miden solo unas 1.5 pulgadas de largo.",
+    "Los mapaches, zorrillos y ardillas listadas, que prosperan cerca de la gente, saquean los nidos y se comen a las tortugas jóvenes."
+   ],
+   "move": "Las hembras cruzan tierra para anidar a principios del verano",
+   "share": [
+    "Reduzca la velocidad en los caminos cercanos a humedales de fines de mayo a principios de julio, cuando las hembras cruzan para anidar.",
+    "Observe y fotografíe desde lejos, con un lente largo, a las tortugas que toman el sol; nunca se lleve una a casa como mascota.",
+    "Informe a MassWildlife, con fotos, de avistamientos y de tortugas atropelladas."
+   ],
+   "kind": [
+    "Deje claros soleados de arena o grava cerca de los humedales para la anidación, y arranque plantas invasoras donde pueda."
+   ],
+   "labelNote": "Déjela en paz. Amenazada en Massachusetts (MassWildlife). MassWildlife la nombra especie de mayor necesidad de conservación. Las hembras tardan de 14 a 20 años en madurar y pocos nidos y crías sobreviven, así que cada adulto perdido en una carretera importa. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Apareamiento",
+     "De abril a agosto",
+     "Massachusetts"
+    ],
+    [
+     "Anidación",
+     "De fines de mayo a principios de julio, en terreno alto abierto; las hembras a menudo cruzan caminos para llegar a los sitios de anidación",
+     "Massachusetts"
+    ],
+    [
+     "Salen las crías",
+     "Fines de agosto y septiembre",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "eastern-spadefoot": {
+   "n": "Sapo de espuelas del este",
+   "intro": "Un excavador parecido a un sapo, con una \"pala\" dura en cada pata trasera y pupilas como de gato, que puede quedarse bajo tierra por largos periodos y reproducirse en una sola noche de lluvia.",
+   "range": "En Massachusetts, 20 de los 33 grupos registrados de 2000 a 2024 estaban en Cape Cod; unos 11 más están en los condados de Bristol, Dukes, Hampden, Hampshire y el sur de Franklin, uno en Plum Island (el borde norte de su área) y uno en Wayland. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Suelos arenosos y bien drenados con poca cubierta vegetal: dunas costeras, arenales y arenas glaciares. Se reproduce en charcas de lluvia abiertas y sin peces que tienen agua menos de dos meses seguidos.",
+   "ident": [
+    "1.7 a 3.2 pulgadas de largo, de oliva a café negruzco con marcas amarillas, a menudo en forma de lira o reloj de arena en el lomo, más claras cuando está mojado.",
+    "Las pupilas son rendijas verticales cuando se cierran; cada pata trasera tiene una pala en forma de hoz para excavar."
+   ],
+   "role": [
+    "No es una rana ni un sapo verdadero: pertenece a la familia de los sapos de espuelas.",
+    "Las crías se quedan cerca de la charca de varios días a un par de semanas antes de dispersarse."
+   ],
+   "move": "Sale de sus madrigueras para criar después de lluvias fuertes",
+   "share": [
+    "Conduzca menos de noche durante y después de las lluvias fuertes de primavera y verano, cuando los sapos de espuela cruzan los caminos.",
+    "Nunca rellene las charcas de lluvia y nunca suelte anfibios de mascota al aire libre.",
+    "Informe a MassWildlife de avistamientos y de muertes masivas de anfibios."
+   ],
+   "kind": [
+    "En patios arenosos, no use pesticidas ni fertilizantes, mantenga algo de suelo abierto, use solo una capa fina de mantillo fino y evite barreras que impidan el paso."
+   ],
+   "labelNote": "Déjela en paz. Amenazada en Massachusetts (MassWildlife). MassWildlife la nombra especie de mayor necesidad de conservación. La mayoría de los grupos fuera de Cape Cod son pequeños, están aislados y dependen de una sola charca de cría, y ha desaparecido de Boston, Cambridge y Salem. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "Típicamente de abril a agosto, tras lluvias fuertes o largas con el aire por encima de unos 50°F; la mayor parte de la reproducción ocurre en una noche",
+     "Massachusetts"
+    ],
+    [
+     "Los renacuajos se vuelven sapos jóvenes",
+     "Unas 5 a 6 semanas para los renacuajos de abril y mayo, unas 4 semanas a fines de primavera y menos de 3 semanas en verano; los huevos eclosionan en menos de 48 horas en los meses cálidos",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "spotted-turtle": {
+   "n": "Tortuga moteada",
+   "intro": "Una de las tortugas más pequeñas de Norteamérica: un caparazón negro y liso salpicado de puntos amarillos brillantes.",
+   "range": "Se encuentra en los 14 condados de Massachusetts, con grupos más pequeños en los valles de los ríos Housatonic y Connecticut; registrada en más de 200 pueblos. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Humedales poco profundos de fondo blando y con plantas acuáticas: praderas pantanosas, turberas, charcas pequeñas, arroyos, zanjas y charcas temporales en primavera y a principios del verano. A fines del verano descansa en lugares frescos y húmedos, como fango, madrigueras de rata almizclera o montículos de musgo esfagno; pasa el invierno en grupos, muy dentro del fango o bajo raíces sumergidas.",
+   "ident": [
+    "Caparazón de 3 a 5 pulgadas, liso, negro, con manchas amarillas redondas cuyo número varía.",
+    "Las tortugas de Blanding jóvenes son más grandes y tienen líneas en vez de manchas redondas."
+   ],
+   "role": [
+    "Las crías recién nacidas miden unas 1.1 pulgadas de largo.",
+    "Los mapaches, zorrillos y tlacuaches se llevan muchos nidos y tortugas jóvenes."
+   ],
+   "move": "Se mueve entre humedales a lo largo del año",
+   "share": [
+    "Nunca se lleve una a casa: las tortugas moteadas están entre las tortugas que más se sacan de la naturaleza para el comercio de mascotas.",
+    "Reduzca la velocidad en los caminos que cruzan humedales.",
+    "Informe a MassWildlife de los avistamientos."
+   ],
+   "kind": [
+    "Mantenga los humedales y la tierra entre ellos conectados y sin construir donde pueda."
+   ],
+   "labelNote": "Déjela en paz: MassWildlife la nombra especie de mayor necesidad de conservación. Los grupos de Massachusetts suelen tener menos de 100 tortugas, muchos menos de 12, y los estudios a largo plazo informan de una caída de casi 50% en 25 a 30 años. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Cortejo y apareamiento",
+     "De marzo a mayo, por lo general en el agua; de nuevo en otoño",
+     "Massachusetts"
+    ],
+    [
+     "Anidación",
+     "Principalmente junio, por lo general al final de la tarde o al anochecer; los huevos tardan de 10 a 12 semanas",
+     "Massachusetts"
+    ],
+    [
+     "Salen las crías",
+     "Agosto o septiembre; algunas se quedan en el nido durante el invierno",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "piping-plover": {
+   "n": "Chorlo chiflador",
+   "intro": "Un ave playera pequeña, color arena, de patas anaranjadas y una banda negra en el cuello, que anida en una depresión poco profunda en playas abiertas.",
+   "range": "Anida a lo largo de la costa de Massachusetts, incluidas las orillas de ciudades. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Playas planas y arenosas con pocas plantas; anida entre la línea de marea alta y el pie de las dunas, en huecos de las dunas abiertos por el viento y sobre arena de dragado, a veces entre charranes mínimos.",
+   "ident": [
+    "Unas 7 pulgadas de largo; lomo color arena pálido, blanco por debajo, una banda negra en la frente y una banda negra en el pecho que puede estar interrumpida.",
+    "Patas anaranjadas; en verano, pico anaranjado con la punta negra. Los chorlos tildíos (killdeer) son más grandes, con dos bandas en el pecho."
+   ],
+   "role": [
+    "Los coyotes, los cuervos y las gaviotas son sus principales depredadores, por lo que muchas parejas tienen que anidar de nuevo."
+   ],
+   "move": "Migra; anida en las playas de Massachusetts en primavera y verano",
+   "share": [
+    "Quédese fuera de las zonas de anidación cercadas y señalizadas.",
+    "Mantenga a los perros lejos de las zonas de anidación: los perros pueden matar huevos y polluelos.",
+    "Mantenga los vehículos de playa lejos de los nidos, llévese su basura a casa y participe en las limpiezas de playa."
+   ],
+   "kind": [
+    "Reduzca los plásticos de un solo uso: los chorlitos pueden comer plástico o enredarse en él."
+   ],
+   "calGap": "Los meses de polluelos son la lectura de Claude de las fechas de anidación; la fuente no da meses de salida del nido.",
+   "labelNote": "Déjelo en paz. Amenazado a lo largo de la costa atlántica (MassWildlife). MassWildlife lo nombra especie de mayor necesidad de conservación. En 2024, 1,193 parejas anidaron en unos 220 sitios de Massachusetts, el mayor grupo reproductor de la costa atlántica y casi diez veces el número de 1985. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Llegada",
+     "Fines de marzo o abril, cuando los machos establecen territorios",
+     "Massachusetts"
+    ],
+    [
+     "Anidación",
+     "De mediados de abril a principios de agosto, la mayoría de los huevos puestos en las primeras semanas de mayo; por lo general 4 huevos, empollados de 26 a 28 días",
+     "Massachusetts"
+    ],
+    [
+     "Polluelos",
+     "Los polluelos vuelan de 4 a 5 semanas después de nacer",
+     "Massachusetts"
+    ],
+    [
+     "Partida",
+     "Empieza entre fines de julio y principios de septiembre; unos pocos se quedan hasta fines de octubre",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "spring-salamander": {
+   "n": "Salamandra de manantial",
+   "intro": "La salamandra sin pulmones más grande de Nueva Inglaterra, de color rosa salmón a granate pardusco, que vive en arroyos fríos y claros de los cerros.",
+   "range": "En Massachusetts, los cinco condados del oeste (Berkshire, Franklin, Hampden, Hampshire y Worcester), sobre todo en el noroeste; registrada en 48 pueblos desde 2000. Su área más amplia va del oeste de Maine hacia el sur hasta Alabama, lejos de la llanura costera.",
+   "hab": "Arroyos claros, fríos y bien oxigenados en cerros con bosque, y manantiales y rezumaderos, con muchas piedras planas grandes y poco sedimento. Los arroyos de cabecera sin trucha de arroyo son los que más tienen.",
+   "ident": [
+    "4.3 a 8.3 pulgadas de largo; de joven, color salmón o anaranjado rosado; de mayor, de anaranjado oscuro a granate parduzco con un dibujo como de red.",
+    "Una línea clara desde cada ojo hasta la punta del hocico, que ninguna otra salamandra de Massachusetts tiene."
+   ],
+   "role": [
+    "Las larvas tienen branquias externas plumosas y crecen hasta 3.9 a 5.5 pulgadas antes de transformarse."
+   ],
+   "move": "Se queda en arroyos y manantiales fríos",
+   "share": [
+    "No voltee piedras para buscarlas: la búsqueda daña a las salamandras y sus hogares en los arroyos.",
+    "Informe a MassWildlife de cualquiera que llegue a ver."
+   ],
+   "kind": [
+    "Conserve el bosque sombreado a lo largo de los arroyos y evite que el lodo y el sedimento de caminos y senderos lleguen al agua. A los propietarios con antiguas casetas de manantial en Worcester County y hacia el oeste se les pide que las conserven."
+   ],
+   "calGap": "Los meses de apareamiento no se conocen bien en el Norte. Los meses de invierno son la lectura de Claude de 'winter'.",
+   "labelNote": "Déjela en paz: MassWildlife la nombra especie de mayor necesidad de conservación. Un censo de 2019 a 2020 no logró encontrarla en algunos sitios donde había vivido antes. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Puesta de huevos",
+     "Ya en mayo, pero el verano es más típico; las hembras pueden cuidar los huevos hasta que eclosionan a fines del verano o principios del otoño",
+     "Massachusetts"
+    ],
+    [
+     "Las crías dejan el agua",
+     "Por lo general a fines de primavera o en verano, tras una etapa larval de varios años, casi siempre 4",
+     "Massachusetts"
+    ],
+    [
+     "Invierno bajo tierra",
+     "Bajo el lecho del arroyo, en grietas con agua subterránea",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "bald-eagle": {
+   "n": "Águila calva",
+   "intro": "La gran águila pescadora de cabeza blanca. Florida tiene una de las poblaciones más densas del país, donde las águilas anidan durante el invierno, y ha vuelto al noreste después de desaparecer como ave reproductora durante la mayor parte del siglo XX (los años 1900).",
+   "range": "Sureste: en toda Florida cerca del agua, uno de los lugares de Estados Unidos donde más se concentran las águilas calvas; para otras regiones del sureste aún hace falta una fuente. Noreste: nuestra fuente cubre solo Massachusetts.",
+   "hab": "Árboles altos cerca de lagos, ríos, costas y estuarios, con orillas largas y arboladas para anidar y una vista despejada desde la percha.",
+   "ident": [
+    "Los adultos tienen la cabeza y la cola blancas y el cuerpo café oscuro."
+   ],
+   "role": [
+    "La mayoría de las águilas que crían en Florida se queda en el estado todo el año.",
+    "Florida tenía menos de 200 territorios de anidación en su punto más bajo. Para 2007 había 1,218.",
+    "El pescado, de agua dulce y salada, es su alimento principal; un aguilucho puede comer hasta dos libras de pescado al día.",
+    "En 1982 se soltaron 41 águilas jóvenes de Michigan y Canadá sobre el embalse Quabbin. Desde entonces más de 750 pollos han dejado el nido en Massachusetts."
+   ],
+   "move": "Se queda cerca de grandes aguas; la mayoría de las que crían en Florida se queda todo el año",
+   "share": [
+    "Observe los nidos desde muy lejos y nunca trepe hacia uno."
+   ],
+   "kind": [
+    "Dé mucho espacio a los nidos de diciembre al verano, cuando los adultos construyen, empollan y alimentan a los polluelos."
+   ],
+   "calGap": "Los meses se dan solo para Florida y para Massachusetts; los meses de salida del nido en Massachusetts son nuestra lectura de 'ten weeks after hatching'. Nuestras fuentes no dan una distancia que mantener de los nidos; eso aún está por añadirse.",
+   "labelNote": "Déjela en paz: se recuperó de una casi pérdida y todavía necesita espacio en el nido. Florida bajó a menos de 200 territorios de anidación y tenía 1,218 en 2007 (FWC). Las águilas reproductoras desaparecieron de Massachusetts a principios de los 1900s, por la matanza, la pérdida de hábitat y contaminantes como el DDT; se trajeron águilas jóvenes desde 1982, la anidación comenzó de nuevo en 1989, y para 2023 había más de 80 parejas anidando (MassWildlife). Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Temporada de anidación",
+     "Del 1 de octubre al 15 de mayo. Las parejas empiezan a reunir material para el nido a fines de septiembre o principios de octubre.",
+     "En toda Florida"
+    ],
+    [
+     "Construcción del nido",
+     "De diciembre a febrero",
+     "Massachusetts"
+    ],
+    [
+     "Puesta de huevos",
+     "Por lo general de principios de marzo a principios de abril, de uno a tres huevos",
+     "Massachusetts"
+    ],
+    [
+     "Las crías dejan el nido",
+     "Vuelos cortos unas diez semanas después de nacer; se han ido para fines del otoño",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "northern-red-bellied-cooter": {
+   "n": "Tortuga de vientre rojo del norte",
+   "intro": "Una tortuga grande que se asolea, superada en tamaño solo por la tortuga mordedora entre las tortugas de agua dulce de Massachusetts, recuperada a partir de menos de 300 animales.",
+   "range": "En Massachusetts, sobre todo en los condados de Plymouth y Bristol, con grupos más pequeños en los condados de Norfolk y Barnstable. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Charcas y ríos con plantas acuáticas, sitios para asolearse y refugio bajo el agua, con terreno arenoso para anidar cerca.",
+   "ident": [
+    "Caparazón de 10 a 13.5 pulgadas de largo, de café a negro con barras rojizas; las hembras tienen la parte de abajo rosada."
+   ],
+   "role": [
+    "Desde 1984 MassWildlife cría a las tortugas recién nacidas durante un año antes de soltarlas: más de 5,000 tortugas liberadas en más de 30 sitios.",
+    "Las tortugas de orejas rojas, tortugas mascota que la gente suelta, compiten con ella."
+   ],
+   "move": "Las hembras salen del agua para anidar en junio",
+   "share": [
+    "Reduzca la velocidad en los caminos cercanos a estanques en junio, cuando las hembras cruzan para anidar.",
+    "Vaya despacio en bote por los estanques de tortugas: los golpes de los botes matan a los adultos.",
+    "Nunca suelte una tortuga de mascota en un estanque."
+   ],
+   "kind": [
+    "Mantenga abierto el suelo arenoso y soleado cerca de los estanques para la anidación, e informe a MassWildlife de los avistamientos."
+   ],
+   "labelNote": "Déjelo en paz. En peligro en Massachusetts (MassWildlife). Quedaban menos de 300 en 1980; la población es ahora al menos diez veces mayor, en más de 43 sistemas de estanques y ríos, tras décadas de criar crías para liberarlas. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Anidación",
+     "Junio",
+     "Massachusetts"
+    ],
+    [
+     "Salen las crías",
+     "De fines de agosto a octubre",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "short-eared-owl": {
+   "n": "Búho campestre",
+   "intro": "Un búho del tamaño de un cuervo, de pastizales abiertos, que caza volando bajo sobre el suelo y que ya no anida en Massachusetts.",
+   "range": "En Massachusetts antes anidaba en los condados de Barnstable, Dukes y Nantucket. En invierno se ven pocos por todo el estado, donde hay terreno abierto. Nuestra fuente cubre solo Massachusetts.",
+   "hab": "Pastizales y brezales costeros grandes y sin construir.",
+   "ident": [
+    "13 a 17 pulgadas de largo, color amarillento, con la cara blanca, manchas oscuras alrededor de los ojos amarillos y alas largas y redondeadas con bandas oscuras. Las hembras son más grandes y oscuras."
+   ],
+   "role": [
+    "La depredación por zorrillos es una de sus principales amenazas."
+   ],
+   "move": "Visitante de invierno; llega a fines del otoño",
+   "share": [
+    "Manténgase bien lejos de los búhos en sus dormideros de invierno y nunca los espante para tomar una foto.",
+    "Evite los venenos para ratas y ratones: envenenan a los búhos que se comen a los roedores."
+   ],
+   "kind": [
+    "Apoye que los grandes pastizales costeros sigan abiertos y sin construir."
+   ],
+   "calGap": "Los meses de invierno son la lectura de Claude de 'late fall through winter'. Los meses de anidación describen una población anidadora que quizá ya no exista en Massachusetts.",
+   "labelNote": "Déjelo en paz. En peligro en Massachusetts (MassWildlife). No se sabe que queden parejas anidando en el estado; el último nido conocido estuvo en Tuckernuck Island en 2010. Todavía llegan pequeños números para el invierno. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Visitantes de invierno presentes",
+     "De fines del otoño a todo el invierno",
+     "Massachusetts"
+    ],
+    [
+     "Cortejo",
+     "Comienza en marzo",
+     "Massachusetts"
+    ],
+    [
+     "Huevos y eclosión",
+     "Huevos a fines de abril; eclosión en mayo o principios de junio",
+     "Massachusetts"
+    ]
+   ]
+  },
+  "bog-turtle": {
+   "n": "Tortuga de pantano (bog turtle)",
+   "intro": "La tortuga más pequeña de Nueva York, de unas 4.5 pulgadas de largo, con una mancha amarilla o anaranjada brillante a cada lado de la cabeza.",
+   "range": "Colonias dispersas en Nueva York. La página del DEC no nombra condados, así que las regiones marcadas aquí son la lectura de Claude y aún necesitan una fuente.",
+   "hab": "Praderas húmedas, abiertas y soleadas y terreno pantanoso cubierto de juncias o musgo esfagno.",
+   "ident": [
+    "Caparazón oscuro y abombado de unas 4.5 pulgadas de largo; una mancha amarilla o anaranjada brillante a cada lado de la cabeza y el cuello."
+   ],
+   "role": [
+    "Sus humedales abiertos desaparecen cuando crecen árboles y arbustos, cuando se construye en el terreno y cuando las plantas invasoras se apoderan de ellos."
+   ],
+   "move": "Se queda en su humedal; pasa allí el invierno",
+   "share": [
+    "Nunca saque una de la naturaleza: la recolección para el comercio de mascotas es una de las razones por las que está desapareciendo.",
+    "Mantenga los pesticidas lejos de los prados húmedos."
+   ],
+   "kind": [
+    "Los propietarios pueden unirse a programas que restauran prados húmedos abiertos para las tortugas de pantano (NY DEC)."
+   ],
+   "labelNote": "Déjelo en paz. En peligro en New York (NY DEC). Solo alrededor del 61% de más de 180 sitios conocidos todavía tienen tortugas, y la mayoría de los grupos se han reducido. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Sale",
+     "Para mediados de abril, una vez que el aire y el agua pasan de 50°F",
+     "New York"
+    ],
+    [
+     "Puesta de huevos",
+     "De principios a mediados de junio, en matas de juncia sin sombra",
+     "New York"
+    ],
+    [
+     "Eclosión",
+     "Hacia mediados de septiembre",
+     "New York"
+    ],
+    [
+     "De vuelta a los sitios de invierno",
+     "Más tarde en octubre, en vegetación densa cerca de raíces de árboles, arroyos o manantiales",
+     "New York"
+    ]
+   ]
+  },
+  "peregrine-falcon": {
+   "n": "Halcón peregrino",
+   "intro": "Un halcón del tamaño de un cuervo que puede alcanzar unas 180 millas por hora en picada, de vuelta en los riscos y puentes de Nueva York después de desaparecer del este.",
+   "range": "En Nueva York, las parejas anidan en puentes del río Hudson, de Albany a la ciudad de Nueva York, y en riscos de los Adirondacks. Nuestra fuente cubre solo Nueva York.",
+   "hab": "Terreno abierto, costas y montañas; anida en una depresión desnuda sobre una cornisa a entre 50 y 200 pies de altura, en riscos, puentes y edificios altos.",
+   "ident": [
+    "Gris pizarra arriba, pálido abajo con barras oscuras finas, y una marca oscura como \"bigote\" bajo el ojo. Las aves jóvenes son cafés y rayadas."
+   ],
+   "role": [
+    "En 1998, 36 de las 38 parejas de Nueva York criaron y sacaron adelante 69 pollos.",
+    "Los plaguicidas todavía alcanzan a los halcones peregrinos y a sus presas fuera del estado."
+   ],
+   "move": "Anida en acantilados y puentes",
+   "share": [
+    "Manténgase lejos de las cornisas con nidos y nunca trepe hacia una."
+   ],
+   "kind": [
+    "Las liberaciones de aves jóvenes, más de 2,000 en Estados Unidos y Canadá, y el fin del uso del DDT lo trajeron de vuelta."
+   ],
+   "calGap": "La fuente no da meses. Los huevos se empollan de 29 a 32 días, y las crías vuelan de 35 a 42 días después de nacer.",
+   "labelNote": "Déjelo en paz. En peligro en New York (NY DEC). Unas 350 parejas anidaban antes en el este de Estados Unidos, 40 a 50 de ellas en New York; todas habían desaparecido para 1965, en gran parte porque el pesticida DDT adelgazó las cáscaras de sus huevos. Las aves jóvenes liberadas desde mediados de los 1970s trajeron de vuelta la anidación: había 38 parejas en New York en 1998. Otros estados aún están por comprobarse."
+  },
+  "spruce-grouse": {
+   "n": "Gallo de las píceas (spruce grouse)",
+   "intro": "Un primo más pequeño y oscuro del grévol engolado, tan poco temeroso de la gente que lo apodan \"fool hen\" (gallina tonta).",
+   "range": "En Nueva York, concentrado donde se encuentran los condados de Franklin y St. Lawrence, en las estribaciones de los Adirondacks. A fines del siglo XIX (los años 1800) era común en los condados de Herkimer, Hamilton y Franklin. Nuestra fuente cubre solo Nueva York.",
+   "hab": "Bosque de coníferas joven o de edad media, de pícea, alerce americano y abeto balsámico, sobre todo en terreno bajo y húmedo con sotobosque del tipo del arándano. Los rodales ocupados tienen en promedio unos 44 a 49 años.",
+   "ident": [
+    "15 a 17 pulgadas de largo. El macho es negro en la garganta y la parte alta del pecho, con una cresta carmesí sobre cada ojo. La hembra es café con barras negras."
+   ],
+   "role": [
+    "Vive de agujas y brotes de coníferas, sobre todo en invierno, con bayas, semillas, hongos, hojas e insectos.",
+    "Que su bosque envejezca y quede partido en pedazos son las mayores amenazas; un clima más cálido puede cambiar su hogar en tierras bajas."
+   ],
+   "move": "Se queda en su bosque de coníferas todo el año",
+   "share": [
+    "Deja que la gente se acerque a pocos pies. Disfrute de verlo y retroceda; no lo toque ni lo persiga."
+   ],
+   "look": [
+    "Grévol engolado: más grande y más pálido. En tierras del gallo de las píceas, esté seguro del ave antes de disparar: las hembras abatidas por error son una pérdida real para grupos tan pequeños (NY DEC)."
+   ],
+   "kind": [
+    "La hembra anida en el suelo bajo ramas bajas o junto a un árbol caído.",
+    "El plan de recuperación de New York pide que los cazadores y el público conozcan su estado y cómo distinguirlo del grévol engolado (NY DEC)."
+   ],
+   "calGap": "La fuente no da meses. La hembra pone de 4 a 7 huevos y los empolla de 17 a 24 días.",
+   "labelNote": "Déjelo en paz. En peligro en New York (NY DEC). Una estimación de SUNY-ESF sitúa las aves reproductoras del estado entre 175 y 315, en grupos dispersos y fragmentados. En agosto de 2025 el DEC trasladó 50 adultos desde Ontario. Otros estados aún están por comprobarse."
+  },
+  "eastern-massasauga": {
+   "n": "Massasauga del este (cascabel)",
+   "intro": "La más pequeña de las tres serpientes venenosas de Nueva York: una cascabel pequeña y robusta de humedales pantanosos, que hoy queda en solo dos lugares conocidos del estado.",
+   "range": "Centro de Nueva York. La página del DEC no nombra condados ni sitios, así que la región marcada aquí es la lectura de Claude y aún necesita una fuente. Nuestra fuente cubre solo Nueva York.",
+   "hab": "Humedales pantanosos con bosque. En verano suele salir a bosques y campos más secos de tierras altas; pasa el invierno en terreno bajo y húmedo, a menudo bajo montículos de musgo esfagno, donde también tiene a sus crías.",
+   "ident": [
+    "18 a 40 pulgadas de largo, 27.5 en promedio, con cuerpo robusto y cabeza ancha. Una hilera de marcas grandes, negras o café oscuro, en forma de reloj de arena baja por un lomo gris o gris parduzco; algunas son totalmente negras. Nueve escamas grandes en la coronilla, y un cascabel en la punta de la cola."
+   ],
+   "role": [
+    "Come sobre todo roedores pequeños, con otras serpientes, musarañas y de vez en cuando ranas o aves que anidan.",
+    "Sus dos sitios en Nueva York están a salvo de la construcción, pero los árboles y arbustos que se van cerrando los hacen menos adecuados con el tiempo."
+   ],
+   "move": "Se mueve entre terreno húmedo de invierno y terreno más seco de verano",
+   "share": [
+    "Es venenosa. La página del DEC sobre la massasauga no da consejos sobre mordeduras; este es el consejo del DEC para las serpientes de cascabel de New York, tomado de su página sobre la cascabel de bosque: manténgase al menos a 6 pies y deje que la serpiente siga su camino, y después de cualquier mordedura busque atención médica de inmediato o llame al 911.",
+    "Nunca mate una por miedo. Que la gente lo haga es una de las razones por las que casi ha desaparecido."
+   ],
+   "kind": [
+    "Nunca recoja una. La recolección contribuyó a su caída."
+   ],
+   "labelNote": "Déjela en paz. En peligro en New York (NY DEC), donde solo quedan dos poblaciones conocidas, ambas en humedales pantanosos y boscosos. La pérdida de sus humedales por la construcción y la agricultura, la caza, la recolección y la gente que la mata por miedo la hicieron disminuir. Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Apareamiento",
+     "Principalmente mayo y junio; puede ocurrir de fines de abril a septiembre",
+     "New York"
+    ],
+    [
+     "Nacen las crías",
+     "De mediados de agosto a septiembre: nacen vivas, de 3 a 19 por camada, por lo general de 7 a 10, cada 2 a 3 años",
+     "New York"
+    ],
+    [
+     "Sueño de invierno",
+     "De fines de octubre a fines de abril, en terreno bajo y húmedo; no se reúne en guaridas compartidas",
+     "New York"
+    ]
+   ]
+  },
+  "new-england-cottontail": {
+   "n": "Conejo de Nueva Inglaterra",
+   "intro": "El conejo de cola de algodón propio de Nueva Inglaterra, un conejo de matorral espeso muy difícil de distinguir del conejo del este, que es más grande.",
+   "range": "Sureste de Nuevo Hampshire. Nuestra fuente cubre solo Nuevo Hampshire; la región marcada aquí es la lectura que hace Claude de \"sureste\".",
+   "hab": "Vegetación joven y con matorral, matorrales y humedales de arbustos.",
+   "ident": [
+    "15 a 17 pulgadas de largo, con un pelaje café y gris que no cambia en todo el año. Una mancha negra entre las orejas y una línea negra en el borde delantero de cada oreja pueden ayudar, pero no siempre están."
+   ],
+   "role": [
+    "En verano come pastos y otras plantas tiernas; en invierno, la corteza, las ramitas y los brotes de arbustos y árboles jóvenes."
+   ],
+   "move": "Se queda todo el año",
+   "look": [
+    "Conejo de cola de algodón oriental: más grande, sin esas marcas en la cabeza y las orejas. Los dos se parecen tanto que la prueba de ADN suele ser la forma preferida de distinguirlos (New Hampshire Fish and Game). Si no puede estar seguro, trate a un conejo de cola de algodón del sureste de New Hampshire como si fuera este y déjelo en paz."
+   ],
+   "kind": [
+    "No atrape, retenga, persiga ni dañe a ninguno. Nuestra fuente no describe sus amenazas ni lo que pueden hacer los propietarios; eso aún está por añadirse."
+   ],
+   "labelNote": "Déjelo en paz. En peligro en New Hampshire (New Hampshire Fish and Game). Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "Reproducción",
+     "Durante toda la primavera y el verano, a veces hasta el otoño: de 3 a 8 crías por camada, de 2 a 3 camadas al año",
+     "New Hampshire"
+    ]
+   ]
+  },
+  "common-nighthawk": {
+   "n": "Chotacabras zumbón (añapero)",
+   "intro": "Un ave del tamaño de una paloma, del cielo del atardecer, que atrapa insectos al vuelo y pone sus huevos sobre el suelo desnudo o la grava, sin hacer nido.",
+   "range": "En todo Nuevo Hampshire. Nuestra fuente cubre solo Nuevo Hampshire.",
+   "hab": "Pinares sobre arena, claros en bosques de roble y pino, crestas rocosas y pueblos. Los huevos quedan al descubierto sobre tierra desnuda, grava mezclada, gravilla o mantillo de corteza.",
+   "ident": [
+    "Unas 9 pulgadas de largo, con una envergadura de 21 a 22 pulgadas, moteado de café, negro y gris. Busque la mancha blanca ancha bajo la parte exterior de cada ala y las alas largas, puntiagudas y dobladas en vuelo."
+   ],
+   "role": [
+    "Come insectos voladores, sobre todo escarabajos, hormigas y polillas.",
+    "Si la primera nidada fracasa, la pareja suele intentarlo de nuevo si la temporada no está muy avanzada."
+   ],
+   "move": "Visitante de verano; nuestra fuente no dice dónde pasa el invierno",
+   "kind": [
+    "Los huevos y los polluelos están al descubierto sobre grava y suelo desnudo. Si los encuentra, retroceda y mantenga a personas y mascotas fuera del lugar.",
+    "Nuestra fuente no da sus amenazas; allí se nombran, para saber más, la hoja informativa del Wildlife Action Plan de New Hampshire y el Project Nighthawk de NH Audubon."
+   ],
+   "labelNote": "Déjelo en paz. En peligro en New Hampshire (New Hampshire Fish and Game). Otros estados aún están por comprobarse.",
+   "calx": [
+    [
+     "En New Hampshire",
+     "Por lo general regresa a fines de mayo; la anidación va de fines de mayo a principios de agosto",
+     "New Hampshire"
+    ],
+    [
+     "Huevos",
+     "Por lo general dos, puestos entre fines de mayo y mediados de julio y empollados unos 16 a 20 días",
+     "New Hampshire"
+    ],
+    [
+     "Crías",
+     "Dejan el lugar del nido poco después de nacer, vuelan por primera vez a los 18 a 23 días y vuelan bien a los 25 a 30 días",
+     "New Hampshire"
+    ]
+   ]
+  }
+ }
+}

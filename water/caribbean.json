@@ -1,0 +1,1560 @@
+{
+ "about": "The water above and below the ground on Puerto Rico and the U.S. Virgin Islands: limestone aquifers, mountain reservoirs, and islands that live on rain caught from the roof.",
+ "pilot": "Seven entries, including household cisterns and salt ponds. Rivers, reservoirs, drinking-water systems by town and cleanup sites come next.",
+ "foot": "For learning, not testing. This atlas never says water is safe to drink or swim in. Check with your water utility, health department or a certified lab. No flag here does not mean no problem.",
+ "live": [
+  [
+   "USGS real-time water: Puerto Rico and the Virgin Islands",
+   "https://www.usgs.gov/centers/cfwsc/science/real-time-data-links"
+  ],
+  [
+   "Drought updates: Puerto Rico and the U.S. Virgin Islands",
+   "https://drought.gov/drought-status-updates/drought-update-puerto-rico-and-us-virgin-islands-2024-06-07"
+  ],
+  [
+   "National Weather Service San Juan",
+   "https://www.weather.gov/sju/"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "pr-water",
+   "n": "Puerto Rico's water at a glance",
+   "local": "El agua de Puerto Rico",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Water supply",
+   "pill": [
+    "Mostly from reservoirs",
+    "c"
+   ],
+   "intro": "Most people in Puerto Rico drink water stored in mountain reservoirs. Two big aquifers, one under each coast, supply much of the rest.",
+   "facts": [
+    [
+     "Where the water comes from",
+     "Most of the population gets its supply from surface-water reservoirs",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The main aquifers",
+     "The North Coast Limestone aquifer system and the South Coastal Alluvial Plain aquifer are the most extensive and most heavily used",
+     "USGS 2014"
+    ],
+    [
+     "Watching it",
+     "USGS runs about 929 real-time water sites across Florida, Puerto Rico and the U.S. Virgin Islands",
+     "USGS"
+    ]
+   ],
+   "warn": [
+    "After a hurricane or flood, follow your water utility's and health department's notices before drinking tap or well water.",
+    "Do not drink untreated river or spring water, however clear it looks."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas HA 730-N: Puerto Rico and the U.S. Virgin Islands",
+     "https://pubs.usgs.gov/ha/ha730/ch_n/N-PR_VItext1.html"
+    ],
+    [
+     "USGS: Hydrogeology of Puerto Rico and Vieques, Culebra and Mona (2014)",
+     "https://www.usgs.gov/maps/hydrogeology-puerto-rico-and-outlying-islands-vieques-culebra-and-mona"
+    ],
+    [
+     "USGS Caribbean-Florida Water Science Center: real-time data",
+     "https://www.usgs.gov/centers/cfwsc/science/real-time-data-links"
+    ]
+   ],
+   "rg": []
+  },
+  {
+   "id": "north-coast-limestone-aquifer",
+   "n": "North Coast Limestone aquifer system",
+   "local": "Acuífero del Norte",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Aquifer",
+   "pill": [
+    "Solvents found",
+    "y"
+   ],
+   "intro": "Water moving through the caves and channels of Puerto Rico's northern karst. The same openness that makes it rich in water lets spills travel far.",
+   "facts": [
+    [
+     "How much it supplies",
+     "Karst groundwater gave 8 percent of Puerto Rico's water production in 2005",
+     "Yu et al."
+    ],
+    [
+     "What has been found",
+     "Industrial solvents (chlorinated compounds such as TCE and PCE) were detected at 471 of 615 sampled sites (76 percent) between 1982 and 2013",
+     "Yu et al. · old data, may be out of date"
+    ],
+    [
+     "Above the health limit",
+     "319 of the 615 sites (52 percent) had at least one reading above the drinking-water health limit in that period",
+     "Yu et al. · old data, may be out of date"
+    ],
+    [
+     "Where",
+     "Two clusters stand out, near the Upjohn cleanup site and the Vega Alta public supply wells; levels have been falling",
+     "Yu et al."
+    ],
+    [
+     "Why it lasts",
+     "Karst stores contamination and lets it out slowly for a long time",
+     "Sinkhole Conference 2015"
+    ],
+    [
+     "In tap and well water",
+     "A later study found mixtures of nitrate, phthalates and solvents in both groundwater and tap water samples in the region",
+     "UPR Mayagüez"
+    ]
+   ],
+   "warn": [
+    "If you use a private well in the northern karst, have it tested by a certified lab; no one else tests it for you.",
+    "If you are pregnant or have a baby at home, ask your water utility for its latest water quality report."
+   ],
+   "src": [
+    [
+     "Yu et al.: Chlorinated solvents in northern Puerto Rico karst groundwater, 1982–2013",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330126"
+    ],
+    [
+     "Scite summary of the same study (site counts)",
+     "https://scite.ai/authors/celys-irizarry-PD6w92"
+    ],
+    [
+     "Sinkhole Conference 2015: karst stores and slowly releases contamination",
+     "https://digitalcommons.usf.edu/sinkhole_2015/ProceedingswithProgram/Contamination/4"
+    ],
+    [
+     "UPR Mayagüez: contaminant mixtures in karst groundwater and tap water",
+     "https://scholar.uprm.edu/entities/publication/6a576b21-4c02-411d-aceb-d120e5fd605f"
+    ],
+    [
+     "USGS: Hydrogeology of Puerto Rico and Vieques, Culebra and Mona (2014)",
+     "https://www.usgs.gov/maps/hydrogeology-puerto-rico-and-outlying-islands-vieques-culebra-and-mona"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst",
+    "pr-north-coast"
+   ]
+  },
+  {
+   "id": "south-coast-aquifer",
+   "n": "South Coast aquifer",
+   "local": "Acuífero del Sur",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Aquifer",
+   "pill": [
+    "Under strain",
+    "y"
+   ],
+   "intro": "Sand and gravel under the dry southern plain, pumped for farms and towns.",
+   "facts": [
+    [
+     "Drawn down",
+     "A 2014 survey of 55 wells found a bowl of lowered water levels near Santa Isabel, with a smaller, deeper one to the west",
+     "USGS 2014 · old data, may be out of date"
+    ],
+    [
+     "How much towns rely on it",
+     "It gave about half of the south coast's public water supply",
+     "USGS 1987 · old data, may be out of date"
+    ],
+    [
+     "Today's levels",
+     "USGS posts depth to water for South Coast observation wells",
+     "USGS"
+    ]
+   ],
+   "warn": [
+    "Near the coast, heavy pumping can pull salt water into wells. If well water turns salty, stop drinking it and have it tested."
+   ],
+   "src": [
+    [
+     "USGS: South Coast aquifer near Santa Isabel, 2014",
+     "https://www.usgs.gov/maps/potentiometric-surface-and-hydrologic-conditions-south-coast-aquifer-santa-isabel-area-puerto"
+    ],
+    [
+     "USGS Open-File 87-0749: Puerto Rico groundwater quality",
+     "https://pubs.usgs.gov/of/1987/0749/report.pdf"
+    ],
+    [
+     "USGS: Groundwater levels at South Coast observation wells",
+     "https://pr.water.usgs.gov/drought/hydro_conditions_selected_wells.html"
+    ]
+   ],
+   "rg": [
+    "pr-south-coast"
+   ]
+  },
+  {
+   "id": "vi-water",
+   "n": "Water in the Virgin Islands",
+   "local": "Cisterns, wells and the sea",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Water supply",
+   "pill": [
+    "Always scarce",
+    "y"
+   ],
+   "intro": "The Virgin Islands have almost no rivers. People live on rain caught from roofs into cisterns, on desalinated seawater, and on a little groundwater.",
+   "facts": [
+    [
+     "Three sources",
+     "Rain catchments, groundwater and desalination together meet the islands' needs",
+     "USGS 1988"
+    ],
+    [
+     "Groundwater's share",
+     "Wells supplied 18 percent of the water used",
+     "USGS 1988 · old data, may be out of date"
+    ],
+    [
+     "St. John",
+     "Water has always been in short supply on St. John",
+     "USGS 1972"
+    ],
+    [
+     "Quality",
+     "Much of the groundwater is too salty or mineral-rich to meet drinking-water health standards without treatment",
+     "USGS 1987"
+    ]
+   ],
+   "warn": [
+    "Cistern water is rain off your roof. Ask the Virgin Islands Department of Health how to keep a cistern clean and how to treat the water before drinking.",
+    "After a storm, check the cistern for salt spray, debris and dead animals before using the water."
+   ],
+   "src": [
+    [
+     "USGS Open-File 88-163: Groundwater studies in the U.S. Virgin Islands",
+     "https://pubs.usgs.gov/of/1988/0163/report.pdf"
+    ],
+    [
+     "USGS Open-File 87-0756: U.S. Virgin Islands groundwater quality",
+     "https://pubs.usgs.gov/of/1987/0756/report.pdf"
+    ],
+    [
+     "USGS Open-File 72-78: Water in St. John",
+     "https://pubs.usgs.gov/of/1972/0078/report.pdf"
+    ],
+    [
+     "USGS Ground Water Atlas HA 730-N: Puerto Rico and the U.S. Virgin Islands",
+     "https://pubs.usgs.gov/ha/ha730/ch_n/N-PR_VItext1.html"
+    ]
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ]
+  },
+  {
+   "id": "kingshill-aquifer",
+   "n": "Kingshill aquifer",
+   "local": "Kingshill aquifer · St. Croix",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Aquifer",
+   "pill": [
+    "Small and brackish",
+    "y"
+   ],
+   "intro": "Soft limestone under central and southwestern St. Croix, and the only aquifer of real size in the U.S. Virgin Islands.",
+   "facts": [
+    [
+     "What it gives",
+     "Small amounts of water of marginal quality, yet a large share of public and industrial supply on St. Croix",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Brackish reserve",
+     "With desalination, its brackish water became a possible source (estimated at 35 billion recoverable gallons)",
+     "USGS 1975 · old data, may be out of date"
+    ]
+   ],
+   "warn": [
+    "Do not drink well water on St. Croix untreated or untested."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas: Kingshill aquifer",
+     "https://pubs.usgs.gov/ha/ha730/ch_n/N-PR_VItext5.html"
+    ],
+    [
+     "USGS: Water resources of St. Croix (1975)",
+     "https://www.usgs.gov/publications/a-survey-water-resources-st-croix-virgin-islands"
+    ],
+    [
+     "USGS: Kingshill aquifer framework data (2024)",
+     "https://www.usgs.gov/data/aquifer-framework-datasets-used-represent-kingshill-aquifer-island-st-croix"
+    ]
+   ],
+   "rg": [
+    "vi-st-croix"
+   ]
+  },
+  {
+   "id": "vi-cisterns",
+   "n": "Household cisterns",
+   "local": "Cisterns",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Water supply",
+   "pill": [
+    "Treat before drinking",
+    "y"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "Most Virgin Islands homes drink rain caught on the roof and stored in a cistern under or beside the house. That water is not treated unless you treat it.",
+   "status": "About 90 percent of homes rely on cisterns. In a 2019 study of 400 homes, about four in five cisterns had E. coli.",
+   "facts": [
+    [
+     "How many homes",
+     "About 90 percent of homes in the U.S. Virgin Islands rely on rainwater cisterns as their main water supply",
+     "V.I. Department of Health: 2019 Cistern Study; DPNR: Your Health and Cisterns, a USVI Comprehensive Guide (2024)"
+    ],
+    [
+     "What the 2019 study found",
+     "About 80 percent of cisterns, and 58 percent of kitchen-tap samples from cisterns, tested positive for E. coli",
+     "St. Croix Source: Department of Health shares cistern water evaluation results (2020)"
+    ],
+    [
+     "Germs found",
+     "In 47 homes tested more closely: Cryptosporidium in 36 percent, Salmonella in 32 percent, Naegleria in 30 percent, sewage or septic contamination in 9 percent and Leptospira in 6 percent",
+     "St. Croix Source: Department of Health shares cistern water evaluation results (2020)"
+    ],
+    [
+     "Drinking it straight",
+     "Earlier Health Department studies found about 18 percent of households drink their cistern water untreated",
+     "V.I. Department of Health: 2019 Cistern Study"
+    ],
+    [
+     "After storms",
+     "Floods and hurricanes can wash germs or chemicals into cisterns",
+     "CDC: Cistern Safety and Disasters"
+    ]
+   ],
+   "warn": [
+    "Don't use untreated cistern water for drinking, washing produce, brushing teeth, rinsing sinuses, washing open wounds or bathing. Treat it or use bottled water.",
+    "To treat small amounts: boil for one minute, or add 8 drops (1/8 teaspoon) of plain household bleach per gallon of clear water (16 drops if cloudy), stir and wait 30 minutes. Treat a gallon or less at a time.",
+    "Ordinary sediment, fridge, faucet and pitcher filters do not remove these germs. A well-kept UV system works; a chlorination system kills most germs but not Cryptosporidium.",
+    "After a hurricane or flood, the water may not be safe even if it looks clear; clean and disinfect the cistern before using it again."
+   ],
+   "kindly": [
+    "Keep gutters, the inlet filter and the first-flush diverter clean; remove debris every 7 days or whenever you see it.",
+    "Before a storm, fill the cistern and close it off from storm water.",
+    "For help, call DPNR at 340-773-1082."
+   ],
+   "src": [
+    [
+     "V.I. Department of Health: 2019 Cistern Study",
+     "https://doh.vi.gov/sites/default/files/2019%20Cistern%20Study%20Completed-1-1.pdf"
+    ],
+    [
+     "St. Croix Source: Department of Health shares cistern water evaluation results (2020)",
+     "https://stcroixsource.com/?p=258629"
+    ],
+    [
+     "DPNR: Your Health and Cisterns, a USVI Comprehensive Guide (2024)",
+     "https://dpnr.vi.gov/wp-content/uploads/2025/01/USVI-Rainwater-Catchment-Systems-Comprehensive-Guide_Aug-23-2024.pdf"
+    ],
+    [
+     "DPNR: Cistern Care and Clean Water flyer (2025)",
+     "https://dpnr.vi.gov/wp-content/uploads/2025/05/Cistern-Care-flyer_MARCH2025_English.pdf"
+    ],
+    [
+     "CDC: Cistern Safety and Disasters",
+     "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    ],
+    [
+     "FEMA: Important information for U.S. Virgin Islands hurricane survivors",
+     "https://www.fema.gov/press-release/20250121/protect-yourself-and-your-family-important-information-us-virgin-island"
+    ]
+   ]
+  },
+  {
+   "id": "vi-salt-ponds",
+   "n": "Salt ponds",
+   "local": "Salt ponds",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Salt pond",
+   "pill": [
+    "Saltier than the sea",
+    "c"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "Shallow ponds behind the beach, cut off from the bay by a bar of reef rubble and storm sand, ringed with mangroves. They catch the mud that washes down the hills before it reaches the reef.",
+   "status": "Many are threatened by building, filling and erosion from construction uphill.",
+   "facts": [
+    [
+     "How they form",
+     "A bay is slowly closed off by a berm of reef rubble; storm sand builds on it and mangroves grow over it. The pond then meets the sea mainly by seepage underground",
+     "Wikipedia: Tropical salt pond ecosystem"
+    ],
+    [
+     "What's in the water",
+     "Ponds on St. John are mostly evaporated seawater; British Virgin Islands ponds were mostly saltier than the sea (over 50 parts per thousand) and swung widely with rain and dry spells",
+     "Bossi & Rose, MIT: Hydrologic and chemical analysis of salt ponds on St. John; Jarecki & Walkey 2006: salt ponds of the British Virgin Islands"
+    ],
+    [
+     "Reef guards",
+     "They trap sediment, nitrates and phosphates before they reach the sea, protecting coral reefs",
+     "Wikipedia: Tropical salt pond ecosystem"
+    ],
+    [
+     "Life",
+     "Mangroves, brine flies, snails, crabs, mullet, bats, and birds such as yellowlegs, black-necked stilts, Wilson's plovers and white-cheeked pintails",
+     "Wikipedia: Tropical salt pond ecosystem"
+    ],
+    [
+     "Storm buffers",
+     "Ponds and mangroves soften hurricane storm surge",
+     "Wikipedia: Tropical salt pond ecosystem"
+    ],
+    [
+     "Development",
+     "On St. John, bays and reefs below developed hillsides got more sediment than those below undeveloped ones",
+     "Wikipedia: Tropical salt pond ecosystem"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Don't fill, drain or dump in a salt pond.",
+    "When building uphill, stop soil from washing down; mud fills ponds and smothers reefs.",
+    "Watch birds from the edge; nesting stilts and plovers use the shore."
+   ],
+   "src": [
+    [
+     "Wikipedia: Tropical salt pond ecosystem",
+     "https://en.wikipedia.org/wiki/Tropical_salt_pond_ecosystem"
+    ],
+    [
+     "Bossi & Rose, MIT: Hydrologic and chemical analysis of salt ponds on St. John",
+     "https://dspace.mit.edu/handle/1721.1/29328"
+    ],
+    [
+     "Jarecki & Walkey 2006: salt ponds of the British Virgin Islands",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1413541"
+    ]
+   ]
+  },
+  {
+   "id": "pr-san-juan-reservoirs",
+   "n": "San Juan's reservoirs",
+   "local": "Lago Loíza (Carraízo) · Lago La Plata",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Reservoir",
+   "pill": [
+    "Filling with mud",
+    "y"
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-cordillera-central"
+   ],
+   "intro": "Two dammed lakes in the hills south of San Juan that give the metro area its household water.",
+   "status": "Both are domestic supply for the metro area. Mud washing down from the hills keeps shrinking how much they hold.",
+   "facts": [
+    [
+     "Lago Loíza (Carraízo)",
+     "Built in 1953 by the Aqueduct and Sewer Authority in Trujillo Alto; it serves the metro area",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Lago La Plata",
+     "Built in 1974 in Comerío; about 7 miles long and up to 100 feet deep; it also serves the metro area",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Where Lago Loíza's water comes from",
+     "The Río Grande de Loíza and the Río Gurabo bring about 89 percent of the water flowing in",
+     "USGS: Sedimentation survey of Lago Loíza, 2009"
+    ],
+    [
+     "Losing space to mud",
+     "By 1994 Lago Loíza held 53 percent of what it held in 1953, losing about 1.1 percent a year",
+     "USGS WRI 97-4108: Sedimentation history of Lago Loíza, 1953–94"
+    ],
+    [
+     "Dredged",
+     "Sediment was dredged in 1997; a 2004 survey found more room than in 1994",
+     "U"
+    ],
+    [
+     "Across the island",
+     "Fourteen reservoirs studied by USGS have lost 12 to 81 percent of their original space",
+     "USGS: Sedimentation surveys in Puerto Rico"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep soil on the hills: cover bare ground and replant after clearing, so less mud washes into the rivers and reservoirs.",
+    "Save water in dry spells, when reservoir levels fall."
+   ],
+   "src": [
+    [
+     "PRASA: Reservoir levels and facts",
+     "https://www.acueductos.pr.gov/en-us/infraestructura/niveles-de-los-embalses"
+    ],
+    [
+     "USGS: Sedimentation survey of Lago Loíza, 2009",
+     "https://www.usgs.gov/maps/sedimentation-survey-lago-loiza-trujillo-alto-puerto-rico-july-2009"
+    ],
+    [
+     "USGS WRI 97-4108: Sedimentation history of Lago Loíza, 1953–94",
+     "https://pubs.usgs.gov/wri/1997/4108/report.pdf"
+    ],
+    [
+     "USGS: Lago Loíza storage capacity and 1997 dredging",
+     "https://www.usgs.gov/media/images/storage-capacity-long-term-sedimentation-rates-lago-loiza-puerto-r"
+    ],
+    [
+     "USGS SIR 2005-5239: Sedimentation survey of Lago Loíza, 2004",
+     "https://pubs.usgs.gov/sir/2005/5239"
+    ],
+    [
+     "USGS: Sedimentation surveys in Puerto Rico",
+     "https://www.usgs.gov/centers/cfwsc/science/sedimentation-surveys-puerto-rico"
+    ]
+   ]
+  },
+  {
+   "id": "pr-supply-reservoirs",
+   "n": "Puerto Rico's other main reservoirs",
+   "local": "Dos Bocas · Caonillas · Guajataca · Cidra · Toa Vaca · Cerrillos",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Reservoir",
+   "pill": [
+    "Filling with mud",
+    "y"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-northern-karst",
+    "pr-south-coast"
+   ],
+   "intro": "The island's other main water-supply lakes, from the northwest hills to the south coast.",
+   "status": "USGS names eight major water-supply reservoirs, which give nearly 45 percent of the public water supply. Mud is filling them.",
+   "facts": [
+    [
+     "How much they supply",
+     "Nearly 45 percent of public water supply comes from the eight major reservoirs",
+     "USGS: Reservoirs in Puerto Rico"
+    ],
+    [
+     "Guajataca",
+     "Built 1919–1928 in Isabela; it serves almost all of northwestern Puerto Rico and an irrigation system",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Caonillas and Dos Bocas",
+     "Caonillas (1948, Utuado) makes electricity, then its water flows on to Lago Dos Bocas",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Toa Vaca",
+     "Completed in 1972 in Villalba; about 4 miles long and up to 150 feet deep",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Cerrillos",
+     "In Ponce, begun in 1983 by the U.S. Army Corps of Engineers for household water and flood control",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Cidra",
+     "About 3 miles long; it serves the metropolitan population",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Filling faster than planned",
+     "Lago Dos Bocas, like Lago Loíza, is filling with sediment faster than projected when it was built",
+     "USGS: Reservoirs in Puerto Rico (sedimentation note)"
+    ],
+    [
+     "Hurricanes",
+     "Hurricanes Hortense and Georges sharply cut the storage of Caonillas and Dos Bocas",
+     "USGS, Soler-López: Sedimentation of Puerto Rico's principal water-supply reservoirs"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep soil on the hills: cover bare ground and replant after clearing, so less mud washes into the rivers and reservoirs.",
+    "Save water in dry spells, when reservoir levels fall."
+   ],
+   "src": [
+    [
+     "USGS: Reservoirs in Puerto Rico",
+     "https://webarchive.library.unt.edu/web/20080921174021/http://vi.water.usgs.gov/public/rt/pr_lakes"
+    ],
+    [
+     "PRASA: Reservoir levels and facts",
+     "https://www.acueductos.pr.gov/en-us/infraestructura/niveles-de-los-embalses"
+    ],
+    [
+     "USGS: Reservoirs in Puerto Rico (sedimentation note)",
+     "https://webarchive.library.unt.edu/web/20090509154725/http://vi.water.usgs.gov/public/rt/pr_lakes"
+    ],
+    [
+     "USGS, Soler-López: Sedimentation of Puerto Rico's principal water-supply reservoirs",
+     "https://webharvest.gov/peth04/20041014214730/http://pr.water.usgs.gov/public/reports/soler.html"
+    ]
+   ]
+  },
+  {
+   "id": "rio-de-la-plata",
+   "n": "Río de la Plata",
+   "local": "Río La Plata",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "River",
+   "pill": [
+    "Floods fast",
+    "y"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-north-coast"
+   ],
+   "intro": "Puerto Rico's longest river. It rises in the Sierra de Cayey and runs north to the sea at Dorado.",
+   "status": "It fills Lago Carite and Lago La Plata on the way. Towns along it, Comerío above all, flood in heavy rain.",
+   "facts": [
+    [
+     "Longest",
+     "The longest river in Puerto Rico, flowing through Cayey, Comerío, Naranjito, Toa Alta, Toa Baja and Dorado, among others",
+     "USGS SIR 2025-5094: Flood maps for Río de la Plata near Comerío"
+    ],
+    [
+     "Where it starts",
+     "On the western slope of Mount Santa in the Sierra de Cayey",
+     "Britannica: La Plata River"
+    ],
+    [
+     "Reservoirs",
+     "Its upper part feeds Lago Carite; downstream it forms Lago La Plata",
+     "PRASA: Reservoir levels and facts"
+    ],
+    [
+     "Floods",
+     "One storm dropped 17.5 inches of rain on Comerío, mostly in about 24 hours, causing floods and mudslides along the river",
+     "USGS SIR 2025-5094: Flood maps for Río de la Plata near Comerío"
+    ],
+    [
+     "Old bridge",
+     "The Arenas Bridge in Cayey, a steel bridge from 1894, is still in use",
+     "Wikipedia: Río de la Plata (Puerto Rico)"
+    ]
+   ],
+   "warn": [
+    "Rivers here rise fast and without warning when it rains in the mountains, even under a clear sky. Get out of the water at the first sign of rising, muddy or debris-filled water, and never cross a flooded road or ford.",
+    "River and stream water can carry leptospirosis, a germ spread in animal urine; the risk is highest after heavy rain and floods. Cover cuts, don't swallow river water or put your head under, and see a doctor if fever, aches or red eyes follow."
+   ],
+   "kindly": [
+    "Leave trees and brush on the riverbanks; their roots hold the soil.",
+    "Don't dump trash in rivers, creeks or ditches; it ends up in the reservoirs and the sea."
+   ],
+   "src": [
+    [
+     "USGS SIR 2025-5094: Flood maps for Río de la Plata near Comerío",
+     "https://pubs.usgs.gov/publication/sir20255094/full"
+    ],
+    [
+     "Britannica: La Plata River",
+     "https://www.britannica.com/EBchecked/topic/326466/La-Plata-River"
+    ],
+    [
+     "PRASA: Reservoir levels and facts",
+     "https://www.acueductos.pr.gov/en-us/infraestructura/niveles-de-los-embalses"
+    ],
+    [
+     "Wikipedia: Río de la Plata (Puerto Rico)",
+     "https://en.wikipedia.org/wiki/R%C3%ADo_de_la_Plata_(Puerto_Rico)"
+    ],
+    [
+     "CDC Yellow Book: Leptospirosis",
+     "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+    ],
+    [
+     "CDC MMWR 2024: Leptospirosis outbreak after Hurricane Fiona, Puerto Rico",
+     "https://pubmed.ncbi.nlm.nih.gov/39236025/"
+    ]
+   ]
+  },
+  {
+   "id": "rio-grande-de-loiza",
+   "n": "Río Grande de Loíza",
+   "local": "Río Loíza",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "River",
+   "pill": [
+    "Largest by volume",
+    "c"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-north-coast"
+   ],
+   "intro": "Puerto Rico's biggest river by volume. It rises in the Sierra de Cayey above San Lorenzo and meets the sea at Loíza.",
+   "status": "It fills Lago Loíza, the San Juan area's main reservoir, and floods in Caguas in heavy rain.",
+   "facts": [
+    [
+     "Biggest by volume",
+     "The largest river in Puerto Rico by volume",
+     "USGS SIR 2025-5112: Flood maps for Río Grande de Loíza in Caguas"
+    ],
+    [
+     "Largest basin",
+     "Its basin, about 751 square kilometers, is the island's largest",
+     "Wikipedia: Río Grande de Loíza"
+    ],
+    [
+     "Its course",
+     "About 64 km through San Lorenzo, Caguas, Gurabo, Trujillo Alto, Carolina, Canóvanas and Loíza",
+     "Wikipedia: Río Grande de Loíza"
+    ],
+    [
+     "San Juan's water",
+     "With the Río Gurabo, it brings about 89 percent of the water flowing into Lago Loíza",
+     "USGS: Sedimentation survey of Lago Loíza, 2009"
+    ],
+    [
+     "Flood maps",
+     "USGS has mapped flooding along 2.7 miles of the river in Caguas",
+     "USGS SIR 2025-5112: Flood maps for Río Grande de Loíza in Caguas"
+    ]
+   ],
+   "warn": [
+    "Rivers here rise fast and without warning when it rains in the mountains, even under a clear sky. Get out of the water at the first sign of rising, muddy or debris-filled water, and never cross a flooded road or ford.",
+    "River and stream water can carry leptospirosis, a germ spread in animal urine; the risk is highest after heavy rain and floods. Cover cuts, don't swallow river water or put your head under, and see a doctor if fever, aches or red eyes follow."
+   ],
+   "kindly": [
+    "Leave trees and brush on the riverbanks; their roots hold the soil.",
+    "Don't dump trash in rivers, creeks or ditches; it ends up in the reservoirs and the sea."
+   ],
+   "src": [
+    [
+     "USGS SIR 2025-5112: Flood maps for Río Grande de Loíza in Caguas",
+     "https://pubs.usgs.gov/publication/sir20255112/full"
+    ],
+    [
+     "Wikipedia: Río Grande de Loíza",
+     "https://en.wikipedia.org/wiki/R%C3%ADo_Grande_de_Lo%C3%ADza"
+    ],
+    [
+     "USGS: Sedimentation survey of Lago Loíza, 2009",
+     "https://www.usgs.gov/maps/sedimentation-survey-lago-loiza-trujillo-alto-puerto-rico-july-2009"
+    ],
+    [
+     "CDC Yellow Book: Leptospirosis",
+     "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+    ],
+    [
+     "CDC MMWR 2024: Leptospirosis outbreak after Hurricane Fiona, Puerto Rico",
+     "https://pubmed.ncbi.nlm.nih.gov/39236025/"
+    ]
+   ]
+  },
+  {
+   "id": "rio-grande-de-arecibo",
+   "n": "Río Grande de Arecibo",
+   "local": "Río Arecibo",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "River",
+   "pill": [
+    "Dammed upstream",
+    "y"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-northern-karst"
+   ],
+   "intro": "A river from the central mountains that cuts a deep gorge through the northern karst to reach the sea at Arecibo.",
+   "status": "Dams at Caonillas and Dos Bocas hold back its water. Cetí still run in from the sea at its mouth.",
+   "facts": [
+    [
+     "Size",
+     "Second in flow after the Loíza, and fourth longest in Puerto Rico",
+     "Wikipedia: Río Grande de Arecibo"
+    ],
+    [
+     "The gorge",
+     "It passes through a gorge about 200 m deep and 800 to 1,200 m wide",
+     "Wikipedia: Río Grande de Arecibo"
+    ],
+    [
+     "Dams",
+     "The Dos Bocas dam and reservoir (1943) is linked to the larger Caonillas reservoir upstream",
+     "Britannica: Arecibo River"
+    ],
+    [
+     "Cetí run",
+     "One run of young fish at its mouth was estimated at 7.3 to 9.4 million",
+     "USGS: Big runs of little fish (Engman, Kwak & Fischer 2021)"
+    ]
+   ],
+   "warn": [
+    "Rivers here rise fast and without warning when it rains in the mountains, even under a clear sky. Get out of the water at the first sign of rising, muddy or debris-filled water, and never cross a flooded road or ford.",
+    "River and stream water can carry leptospirosis, a germ spread in animal urine; the risk is highest after heavy rain and floods. Cover cuts, don't swallow river water or put your head under, and see a doctor if fever, aches or red eyes follow."
+   ],
+   "kindly": [
+    "Leave trees and brush on the riverbanks; their roots hold the soil.",
+    "Don't dump trash in rivers, creeks or ditches; it ends up in the reservoirs and the sea."
+   ],
+   "src": [
+    [
+     "Wikipedia: Río Grande de Arecibo",
+     "https://en.wikipedia.org/wiki/R%C3%ADo_Grande_de_Arecibo"
+    ],
+    [
+     "Britannica: Arecibo River",
+     "https://britannica.com/print/article/33418"
+    ],
+    [
+     "USGS: Big runs of little fish (Engman, Kwak & Fischer 2021)",
+     "https://www.usgs.gov/publications/big-runs-little-fish-first-estimates-run-size-and-exploitation-amphidromous-postlarvae"
+    ],
+    [
+     "CDC Yellow Book: Leptospirosis",
+     "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+    ],
+    [
+     "CDC MMWR 2024: Leptospirosis outbreak after Hurricane Fiona, Puerto Rico",
+     "https://pubmed.ncbi.nlm.nih.gov/39236025/"
+    ]
+   ]
+  },
+  {
+   "id": "rio-grande-de-anasco",
+   "n": "Río Grande de Añasco",
+   "local": "Río Añasco",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "River",
+   "pill": [
+    "Floods fast",
+    "y"
+   ],
+   "rg": [
+    "pr-west"
+   ],
+   "intro": "A western river that starts in the Cordillera Central west of Adjuntas and meets the Mona Passage north of Mayagüez.",
+   "status": "Its water often falls short of water-quality standards, and the coastal plain floods in big storms.",
+   "facts": [
+    [
+     "Its course",
+     "About 40 miles (64 km) west to the Mona Passage, 4 miles north of Mayagüez",
+     "Wikipedia: Río Grande de Añasco"
+    ],
+    [
+     "Towns",
+     "It flows through Las Marías, San Sebastián, Añasco and Mayagüez",
+     "Wikipedia: Río Grande de Añasco"
+    ],
+    [
+     "Its watershed",
+     "Drains about 468 square kilometers of mostly farms, pasture and forest",
+     "UPR Mayagüez, Feliciano 2016: Río Grande de Añasco watershed"
+    ],
+    [
+     "Water quality",
+     "A university study reports the river does not meet water-quality standards",
+     "UPR Mayagüez, Feliciano 2016: Río Grande de Añasco watershed"
+    ],
+    [
+     "Taíno name",
+     "The Taíno called it Río Guaorabo",
+     "Wikipedia: Río Grande de Añasco"
+    ]
+   ],
+   "warn": [
+    "Rivers here rise fast and without warning when it rains in the mountains, even under a clear sky. Get out of the water at the first sign of rising, muddy or debris-filled water, and never cross a flooded road or ford.",
+    "River and stream water can carry leptospirosis, a germ spread in animal urine; the risk is highest after heavy rain and floods. Cover cuts, don't swallow river water or put your head under, and see a doctor if fever, aches or red eyes follow."
+   ],
+   "kindly": [
+    "Leave trees and brush on the riverbanks; their roots hold the soil.",
+    "Don't dump trash in rivers, creeks or ditches; it ends up in the reservoirs and the sea."
+   ],
+   "src": [
+    [
+     "Wikipedia: Río Grande de Añasco",
+     "https://en.wikipedia.org/wiki/R%C3%ADo_Grande_de_A%C3%B1asco"
+    ],
+    [
+     "UPR Mayagüez, Feliciano 2016: Río Grande de Añasco watershed",
+     "https://www.uprm.edu/gerslab/wp-content/uploads/sites/214/2025/01/Feliciano_2016.pdf"
+    ],
+    [
+     "CDC Yellow Book: Leptospirosis",
+     "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+    ],
+    [
+     "CDC MMWR 2024: Leptospirosis outbreak after Hurricane Fiona, Puerto Rico",
+     "https://pubmed.ncbi.nlm.nih.gov/39236025/"
+    ]
+   ]
+  },
+  {
+   "id": "laguna-tortuguero",
+   "n": "Laguna Tortuguero",
+   "local": "Laguna Tortuguero",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lagoon",
+   "pill": [
+    "Freshwater lagoon",
+    "c"
+   ],
+   "rg": [
+    "pr-north-coast"
+   ],
+   "intro": "A shallow lagoon behind the north-coast dunes between Vega Baja and Manatí, and the largest natural freshwater lagoon on the island.",
+   "status": "A nature reserve since 1979. A USGS check published in 2006 found its water met Puerto Rico's quality standards.",
+   "facts": [
+    [
+     "Size",
+     "About 220 hectares, about 1.2 m deep on average; slightly salty to fresh",
+     "USGS: Water-quality reconnaissance of Laguna Tortuguero (2006)"
+    ],
+    [
+     "Rare",
+     "One of only two natural freshwater lagoons in Puerto Rico",
+     "Wikipedia: Tortuguero Lagoon"
+    ],
+    [
+     "How much water",
+     "About 708 million gallons",
+     "Wikipedia: Tortuguero Lagoon"
+    ],
+    [
+     "Reserve",
+     "Set aside in 1979 through Puerto Rico's coastal zone program",
+     "Wikipedia: Tortuguero Lagoon"
+    ],
+    [
+     "Who uses it",
+     "Recreational fishing is one of the main activities",
+     "NOAA Coral Reef SocMon: Tortuguero Lagoon users (2009)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Take your trash home.",
+    "Fish for the table, and take only what you need."
+   ],
+   "src": [
+    [
+     "USGS: Water-quality reconnaissance of Laguna Tortuguero (2006)",
+     "https://www.usgs.gov/publications/water-quality-reconnaissance-laguna-tortuguero-vega-baja-puerto-rico-march-1999-may"
+    ],
+    [
+     "Wikipedia: Tortuguero Lagoon",
+     "https://en.wikipedia.org/wiki/Tortuguero_Lagoon"
+    ],
+    [
+     "NOAA Coral Reef SocMon: Tortuguero Lagoon users (2009)",
+     "https://coralreef.gov/assets/meeting22/socmon/tortuguero_sanjuan_2009.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "cano-tiburones",
+   "n": "Caño Tiburones",
+   "local": "Caño Tiburones",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Wetland",
+   "pill": [
+    "Flood buffer",
+    "c"
+   ],
+   "rg": [
+    "pr-northern-karst",
+    "pr-north-coast"
+   ],
+   "intro": "A huge marsh on the north coast between the Río Grande de Arecibo and the Río Grande de Manatí, fed by the karst.",
+   "status": "Part of it is a nature reserve. After Hurricane María it took in floodwater from both rivers, softening floods in nearby coastal towns.",
+   "facts": [
+    [
+     "Size",
+     "About 7,000 cuerdas, one of Puerto Rico's largest estuarine wetlands",
+     "DRNA: Reserva Natural Caño Tiburones"
+    ],
+    [
+     "Freshwater",
+     "Home to the largest freshwater wetland in Puerto Rico",
+     "Primera Hora: Judge orders protection of Caño Tiburones"
+    ],
+    [
+     "Reserve",
+     "3,805 cuerdas were made a nature reserve on 16 October 1998",
+     "DRNA: Reserva Natural Caño Tiburones"
+    ],
+    [
+     "After María",
+     "It received much of the water of the Manatí and Arecibo rivers, cushioning floods in towns including Barceloneta",
+     "Diálogo UPR: Caño Tiburones after Hurricane María"
+    ],
+    [
+     "Newcomers",
+     "Introduced spectacled caimans and reticulated pythons now live there",
+     "Wikipedia: Caño Tiburones"
+    ]
+   ],
+   "warn": [
+    "Caimans live in these waters. Keep children and pets back from the water's edge, and don't feed or approach them."
+   ],
+   "kindly": [
+    "Watch birds from paths and the edge; don't drive or walk into the marsh.",
+    "Don't dump trash in rivers, creeks or ditches; it ends up in the reservoirs and the sea."
+   ],
+   "src": [
+    [
+     "DRNA: Reserva Natural Caño Tiburones",
+     "https://www.drna.pr.gov/wp-content/uploads/2015/04/Reserva-Natural-Ca%C3%B1o-Tiburones.pdf"
+    ],
+    [
+     "Primera Hora: Judge orders protection of Caño Tiburones",
+     "https://www.primerahora.com/noticias/policia-tribunales/notas/juez-ordena-la-proteccion-del-cano-tiburones/"
+    ],
+    [
+     "Diálogo UPR: Caño Tiburones after Hurricane María",
+     "https://dialogo.upr.edu/gobierno-debera-proteger-todo-el-cano-tiburones-como-reserva-natural"
+    ],
+    [
+     "Wikipedia: Caño Tiburones",
+     "https://en.wikipedia.org/wiki/Ca%C3%B1o_Tiburones"
+    ]
+   ]
+  },
+  {
+   "id": "vega-alta-wells",
+   "n": "Vega Alta public wells",
+   "local": "Vega Alta",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cleanup site",
+   "pill": [
+    "Water treated",
+    "y"
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ],
+   "intro": "The well field that supplies Vega Alta. In 1983 all its wells were found to hold industrial solvents.",
+   "status": "On EPA's national cleanup list since 1984. Groundwater is pumped and treated while cleanup goes on.",
+   "facts": [
+    [
+     "What was found",
+     "In 1983 all five wells serving 28,500 people held chlorinated solvents; the Ponderosa well was closed that January",
+     "EPA: Vega Alta Public Supply Wells, conditions at listing"
+    ],
+    [
+     "The well field",
+     "About 15 active and 6 inactive wells on 50 acres, supplying about 11 million gallons a day",
+     "EPA: Vega Alta Public Supply Wells site summary (2006)"
+    ],
+    [
+     "Treatment",
+     "About 20 million gallons are treated each month",
+     "EPA: Vega Alta Public Supply Wells site summary (2006)"
+    ],
+    [
+     "Still watched",
+     "EPA began its fifth five-year review of the site in October 2018",
+     "EPA: Fifth five-year review, Vega Alta Public Supply Wells"
+    ]
+   ],
+   "warn": [
+    "If you use a private well near Vega Alta, have it tested before drinking from it."
+   ],
+   "kindly": [],
+   "src": [
+    [
+     "EPA: Vega Alta Public Supply Wells, conditions at listing",
+     "https://semspub.epa.gov/src/document/02/363608"
+    ],
+    [
+     "EPA: Vega Alta Public Supply Wells site summary (2006)",
+     "https://webarchive.library.unt.edu/eot2008/20081108125038/http://www.epa.gov/region02/superfund/npl/0202558c.pdf"
+    ],
+    [
+     "EPA: Fifth five-year review, Vega Alta Public Supply Wells",
+     "https://semspub.epa.gov/src/document/02/565605"
+    ]
+   ]
+  },
+  {
+   "id": "barceloneta-landfill",
+   "n": "Barceloneta landfill",
+   "local": "Vertedero de Barceloneta",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cleanup site",
+   "pill": [
+    "Capped",
+    "y"
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ],
+   "intro": "A closed landfill in Florida Afuera, Barceloneta, where hazardous waste ended up in sinkholes in the karst.",
+   "status": "Waste was dug out, the landfill was capped and groundwater is still checked, since nearby homes drink public groundwater.",
+   "facts": [
+    [
+     "What is there",
+     "About 300 tons of hazardous waste lie in three unlined sinkholes",
+     "EPA: Superfund sites in reuse in Puerto Rico"
+    ],
+    [
+     "Where it came from",
+     "It took town waste plus industrial and pharmaceutical waste, which polluted soil and groundwater",
+     "EPA 1998: Agreement on Barceloneta Landfill cleanup"
+    ],
+    [
+     "Cleanup",
+     "Waste removal, groundwater monitoring and a landfill cap; on EPA's national cleanup list since 1983",
+     "EPA: Superfund sites in reuse in Puerto Rico"
+    ],
+    [
+     "Neighbors",
+     "Homes nearby get public water drawn from groundwater",
+     "EPA: Fifth five-year review, Barceloneta Landfill"
+    ],
+    [
+     "Future use",
+     "EPA has studied a 4.1-megawatt solar project on the site",
+     "EPA 2024: Barceloneta Landfill reuse fact sheet"
+    ]
+   ],
+   "warn": [],
+   "kindly": [],
+   "src": [
+    [
+     "EPA: Superfund sites in reuse in Puerto Rico",
+     "https://epa.gov/superfund-redevelopment/superfund-sites-reuse-puerto-rico"
+    ],
+    [
+     "EPA 1998: Agreement on Barceloneta Landfill cleanup",
+     "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/fe77e8fbf023a5d785257266006f5f03.html"
+    ],
+    [
+     "EPA: Fifth five-year review, Barceloneta Landfill",
+     "https://semspub.epa.gov/src/document/02/746885"
+    ],
+    [
+     "EPA 2024: Barceloneta Landfill reuse fact sheet",
+     "https://semspub.epa.gov/work/HQ/100003503.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "cabo-rojo-groundwater",
+   "n": "Cabo Rojo groundwater",
+   "local": "Cabo Rojo",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cleanup site",
+   "pill": [
+    "Under cleanup",
+    "y"
+   ],
+   "rg": [
+    "pr-west"
+   ],
+   "intro": "Dry-cleaning and printing solvents reached public wells in Cabo Rojo.",
+   "status": "EPA says the well water now sent to homes meets drinking-water standards. Work on the source areas is under way.",
+   "facts": [
+    [
+     "What was found",
+     "Water-utility tests from 2002 to 2006 found the solvents PCE and TCE in public wells, especially the Ana María well",
+     "EPA: Cabo Rojo Ground Water Contamination site summary (2011)"
+    ],
+    [
+     "Who it serves",
+     "The Cabo Rojo Urbano system's six wells served about 48,500 people",
+     "EPA 2010: Two Puerto Rico sites proposed for cleanup list"
+    ],
+    [
+     "Likely sources",
+     "Solvents were found at two dry cleaners and a print shop",
+     "EPA: Cabo Rojo Ground Water Contamination site summary (2011)"
+    ],
+    [
+     "Cleanup plan",
+     "Chosen in 2019; field work at the former dry cleaner and print shop began in 2023",
+     "E"
+    ],
+    [
+     "Health review",
+     "ATSDR reported low levels of these chemicals in municipal supply wells (2012)",
+     "ATSDR 2012: Cabo Rojo public health assessment"
+    ]
+   ],
+   "warn": [],
+   "kindly": [],
+   "src": [
+    [
+     "EPA: Cabo Rojo Ground Water Contamination site summary (2011)",
+     "https://semspub.epa.gov/src/document/02/363179"
+    ],
+    [
+     "EPA 2010: Two Puerto Rico sites proposed for cleanup list",
+     "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/0f693f0baa3a8616852577c10066c80b.html"
+    ],
+    [
+     "EPA 2019: Cleanup plan finalized for Cabo Rojo groundwater",
+     "https://19january2021snapshot.epa.gov/newsreleases/epa-finalizes-cleanup-plan-cabo-rojo-groundwater-contamination-superfund-site-puerto_.html"
+    ],
+    [
+     "EPA: Cabo Rojo groundwater site fact sheet (2023)",
+     "https://semspub.epa.gov/src/document/02/692940"
+    ],
+    [
+     "ATSDR 2012: Cabo Rojo public health assessment",
+     "https://www.atsdr.cdc.gov/HAC/pha/CaboRojoGWContamination/CaboRojoGWContaminationPHAFinal09272012.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vega-baja-waste-site",
+   "n": "Vega Baja old dump",
+   "local": "Río Abajo, Vega Baja",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cleanup site",
+   "pill": [
+    "Lead in soil",
+    "y"
+   ],
+   "rg": [
+    "pr-north-coast"
+   ],
+   "intro": "Homes stand on and around an old dump in the Río Abajo ward of Vega Baja. Lead in the soil is the main worry.",
+   "status": "In 2025 EPA sampled 41 home properties and found 8 that need lead removed; that work is planned.",
+   "facts": [
+    [
+     "Listed",
+     "Added to EPA's final national cleanup list in 1999",
+     "EPA 1999: Vega Baja Solid Waste Disposal site added to cleanup list"
+    ],
+    [
+     "Earlier work",
+     "Soil above 450 ppm lead from 25 home properties and trash mounds was moved to a non-residential area",
+     "EPA Caribbean Division, May 2026: Vega Baja Solid Waste Disposal site update"
+    ],
+    [
+     "Tighter limit",
+     "In January 2024 EPA lowered its lead screening level to 200 ppm",
+     "EPA Caribbean Division, May 2026: Vega Baja Solid Waste Disposal site update"
+    ],
+    [
+     "2025 check",
+     "41 home properties sampled; 8 need cleanup",
+     "EPA Caribbean Division, May 2026: Vega Baja Solid Waste Disposal site update"
+    ]
+   ],
+   "warn": [
+    "Lead in soil harms young children most. Keep children from playing in bare dirt, wash hands and toys often, and leave shoes at the door."
+   ],
+   "kindly": [],
+   "src": [
+    [
+     "EPA 1999: Vega Baja Solid Waste Disposal site added to cleanup list",
+     "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/05162b5472c29ede852572480071847a.html"
+    ],
+    [
+     "EPA Caribbean Division, May 2026: Vega Baja Solid Waste Disposal site update",
+     "https://r2data.response.epa.gov/CRRT/Documents/Meeting_Presentations/2026/EPA%20OSC%20CEPD%20CRRT%20May%202026.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vieques-navy-range",
+   "n": "Vieques former Navy range",
+   "local": "Vieques",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cleanup site",
+   "pill": [
+    "Unexploded munitions",
+    "y"
+   ],
+   "rg": [
+    "pr-vieques-culebra"
+   ],
+   "intro": "For decades the U.S. Navy used eastern and western Vieques, mainly for bombing and target practice.",
+   "status": "The former Navy areas are on EPA's national cleanup list. Much of the land is now a wildlife refuge, and unexploded munitions remain.",
+   "facts": [
+    [
+     "What it was",
+     "Since World War II, parts of Vieques were used by the U.S. Navy",
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative"
+    ],
+    [
+     "Munitions",
+     "Unexploded and exploded munitions are widespread in the range areas and the waters around them",
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative"
+    ],
+    [
+     "Chemicals",
+     "May include mercury, lead, perchlorate, TNT, napalm and depleted uranium",
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative"
+    ],
+    [
+     "Waters",
+     "Waters off eastern Vieques, ship anchorages to the north and waters near Mosquito Pier are of concern",
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative"
+    ],
+    [
+     "People and wildlife",
+     "About 9,300 people live on Vieques; much of the affected land is a refuge with at least 25 endangered species",
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative"
+    ],
+    [
+     "Culebra",
+     "Former training areas on Culebra were handled separately",
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative"
+    ]
+   ],
+   "warn": [
+    "Unexploded munitions remain on land and in the water. Stay out of fenced and signed areas, and never touch, move or keep metal objects; leave them where they are and tell local authorities."
+   ],
+   "kindly": [],
+   "src": [
+    [
+     "EPA: Atlantic Fleet Weapons Training Area – Vieques, site narrative",
+     "https://semspub.epa.gov/work/02/363533.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "pr-tap-water",
+   "n": "Puerto Rico's tap water",
+   "local": "AAA / PRASA",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Water supply",
+   "pill": [
+    "Watch for notices",
+    "y"
+   ],
+   "rg": [],
+   "intro": "Most homes in Puerto Rico get tap water from the Aqueduct and Sewer Authority (AAA, or PRASA in English).",
+   "status": "Reports have found frequent problems with testing and treatment. Follow boil-water notices, especially after storms.",
+   "facts": [
+    [
+     "Health limits",
+     "In 2015, 69.4 percent of residents got water from systems with contaminants above federal health limits, such as solvents, coliform bacteria and disinfection byproducts",
+     "N"
+    ],
+    [
+     "Testing",
+     "Most of the problems were failures to test the water or report results",
+     "AP via Fox 5: Puerto Rico drinking water report"
+    ],
+    [
+     "Lead",
+     "Before Hurricane María, 97.2 percent of people were served by systems with problems under the federal lead rule",
+     "NRDC 2018: Lead rule analysis"
+    ],
+    [
+     "After María",
+     "More than a third of sewage plants could not run, and raw sewage reached waters people used for drinking and bathing",
+     "PBS / Kaiser Health News: Water quality in Puerto Rico after Hurricane María"
+    ],
+    [
+     "Treatment plants",
+     "PRASA runs 114 drinking-water treatment plants",
+     "PBS / Kaiser Health News: Water quality in Puerto Rico after Hurricane María"
+    ]
+   ],
+   "warn": [
+    "During a boil-water notice, after a hurricane, or when service returns after an outage, boil tap water for one minute or use bottled water for drinking, cooking and brushing teeth."
+   ],
+   "kindly": [
+    "Report leaks and broken pipes to AAA."
+   ],
+   "src": [
+    [
+     "NRDC 2017: Threats on Tap, drinking water in Puerto Rico",
+     "https://www.nrdc.org/resources/threats-tap-drinking-water-violations-puerto-rico"
+    ],
+    [
+     "Phys.org / AFP 2017: Puerto Rico drinking water report",
+     "https://phys.org/news/2017-05-puerto-rico-worst.amp"
+    ],
+    [
+     "AP via Fox 5: Puerto Rico drinking water report",
+     "https://www.fox5ny.com/news/puerto-rico-has-worst-drinking-water-violation-rate"
+    ],
+    [
+     "NRDC 2018: Lead rule analysis",
+     "https://www.nrdc.org/experts/kristi-pullen-fedinick/whats-your-water-updated-analysis"
+    ],
+    [
+     "PBS / Kaiser Health News: Water quality in Puerto Rico after Hurricane María",
+     "https://www.pbs.org/newshour/health/water-quality-in-puerto-rico-remains-unclear-months-after-hurricane-maria"
+    ],
+    [
+     "CDC: Hurricanes, floods and leptospirosis fact sheet",
+     "https://www.cdc.gov/leptospirosis/pdf/hurricanes-lepto-fact-sheet-H.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vi-desalination",
+   "n": "Virgin Islands desalinated water",
+   "local": "WAPA water",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Water supply",
+   "pill": [
+    "Made from seawater",
+    "c"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "Public tap water on St. Thomas and St. Croix is seawater made fresh by reverse osmosis.",
+   "status": "Seven Seas Water runs the plants for WAPA under long-term contracts. Many homes rely on their own cisterns instead.",
+   "facts": [
+    [
+     "Who gets it",
+     "About 7,100 WAPA water accounts on St. Croix and 6,900 on St. Thomas and St. John",
+     "WAPA testimony to the V.I. Legislature, July 2025"
+    ],
+    [
+     "How much",
+     "St. Croix's plant can make 3.7 million gallons a day (peak use about 2.7); St. Thomas's 3.3 million (peak about 2.9)",
+     "WAPA testimony to the V.I. Legislature, July 2025"
+    ],
+    [
+     "From the sea",
+     "Every 100 gallons of seawater give about 40 gallons of drinking water; the rest goes back to sea as brine",
+     "WAPA testimony to the V.I. Legislature, July 2025"
+    ],
+    [
+     "Since 2013",
+     "St. Croix's reverse osmosis plant replaced thermal desalination that had run for 30 years",
+     "St. Thomas Source 2013: Reverse osmosis plant opens on St. Croix"
+    ],
+    [
+     "Seaweed",
+     "Sargassum can block the plants' intake screens and clog strainers and filters",
+     "V.I. Consortium: WAPA on sargassum and water production"
+    ],
+    [
+     "Delivery",
+     "Water reaches customers through water lines and standpipes",
+     "WAPA water projects presentation (U.S. Department of the Interior, 2022)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Save water when WAPA asks; the plants run close to peak demand.",
+    "See Household cisterns for treating rainwater at home."
+   ],
+   "src": [
+    [
+     "WAPA testimony to the V.I. Legislature, July 2025",
+     "https://legvi.org/committeemeetings/Health,%20Hospitals%20and%20Human%20Services/Meeting/07-07-2025/Wastewater%20Update/WAPA%20Testimony%20-%20Committe%20on%20Health,%20Hospitals%20&%20Human%20Services%207.3.2025.pdf"
+    ],
+    [
+     "St. Thomas Source 2013: Reverse osmosis plant opens on St. Croix",
+     "https://stthomassource.com/content/2013/11/21/reverse-osmosis-plant-opens-st-croix/"
+    ],
+    [
+     "V.I. Consortium: WAPA on sargassum and water production",
+     "https://viconsortium.com/news/download-as-pdf/7507"
+    ],
+    [
+     "WAPA water projects presentation (U.S. Department of the Interior, 2022)",
+     "https://edit.doi.gov/sites/doi.gov/files/2.d-vi-wapa-water-projects-presentation-3-27-22.pdf"
+    ]
+   ]
+  }
+ ],
+ "kindTitle": "How to help",
+ "anc": [
+  [
+   "The word hurricane comes through Spanish huracán from the Taíno language.",
+   "Mental Floss · Wikipedia",
+   [
+    "Mental Floss: English words from the Taíno language",
+    "https://www.mentalfloss.com/article/62013/12-english-words-derived-extinct-caribbean-language"
+   ]
+  ]
+ ],
+ "ancSrc": [
+  [
+   "Mental Floss: English words from the Taíno language",
+   "https://www.mentalfloss.com/article/62013/12-english-words-derived-extinct-caribbean-language"
+  ],
+  [
+   "Wikipedia: Spanish words of Indigenous American origin",
+   "https://en.wikipedia.org/wiki/List_of_Spanish_words_of_Indigenous_American_Indian_origin"
+  ]
+ ]
+}

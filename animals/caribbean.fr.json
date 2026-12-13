@@ -1,0 +1,2573 @@
+{
+ "meta": {
+  "seasonsText": "Les îles n'ont ni printemps, ni été, ni automne, ni hiver. Les mois les plus secs vont en général de décembre à mars, les pluies sont plus régulières d'avril à novembre et la saison des ouragans va du 1er juin au 30 novembre. À El Yunque, il pleut toute l'année.",
+  "ancList": "Rien n'a encore été ajouté au-delà des noms en usage. Les savoirs taïnos et des autres peuples caribéens viendront uniquement de sources publiées et nommées, attribuées au peuple concerné.",
+  "ancEntry": "Rien n'a encore été ajouté.",
+  "checked": "Vérifié le 24 novembre 2026.",
+  "warnNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "ancNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "firstSet": "Première série.",
+  "contentNote": "Seuls les textes d'introduction sont traduits ; les faits détaillés sont encore en anglais.",
+  "about": "Les animaux terrestres indigènes de Porto Rico et des Îles Vierges des États-Unis. Pas de cerfs, d'ours ni d'écureuils indigènes ici : les seuls mammifères terrestres indigènes sont les chauves-souris, et les vedettes sont des grenouilles, des oiseaux et des reptiles qui n'existent nulle part ailleurs.",
+  "pilot": "Soixante-sept fiches : cinquante oiseaux, sept lézards, trois tortues marines, trois fiches de chauves-souris, deux serpents, le coquí et le crapaud à crête. Calendriers mois par mois et photos à venir. Aucun de ces animaux n'est chassé pour être mangé.",
+  "kindTitle": "Comment aider",
+  "foot": "À titre éducatif seulement. Observez les animaux sauvages de loin et ne les touchez ni ne les nourrissez jamais. Les nids, dortoirs et tanières exacts des animaux rares ne sont jamais montrés."
+ },
+ "entries": {
+  "common-coqui": {
+   "intro": "La minuscule rainette dont le chant nocturne à deux notes est le son de Porto Rico. « Soy de aquí, como el coquí. »",
+   "status": "Commun dans tout Porto Rico. Certaines espèces sœurs sont rares et ne vivent qu'en un seul petit endroit. Écoutez-les ; laissez-les où elles sont.",
+   "kind": "Grenouille",
+   "facts": [
+    [
+     "Combien d'espèces",
+     "17 espèces de coquís indigènes vivent à Porto Rico ; 13 à El Yunque, dont 11 ne vivent nulle part ailleurs sur Terre"
+    ],
+    [
+     "Qui chante co-quí",
+     "Seules deux espèces, le coquí commun et le coquí de montagne, font le célèbre chant"
+    ],
+    [
+     "Quand",
+     "Les mâles chantent du crépuscule à l'aube"
+    ],
+    [
+     "Une seule forêt",
+     "Le coquí duende ne vit que dans la forêt de nuages d'El Yunque"
+    ]
+   ],
+   "kindly": [
+    "N'emportez pas de coquís vers d'autres îles ou d'autres pays ; loin de chez eux, ils évincent la faune locale."
+   ]
+  },
+  "puerto-rican-parrot": {
+   "intro": "Iguaca est son nom taïno. Un perroquet vert vif qui ne vit qu'à Porto Rico, l'un des oiseaux les plus rares du monde.",
+   "status": "En danger. Environ 250 vivaient à l'état sauvage en 2022, dans trois forêts, et environ 469 de plus dans les volières d'élevage.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "El Yunque, la forêt de Río Abajo et la forêt de Maricao"
+    ],
+    [
+     "Ouragan María, 2017",
+     "Toute la volée sauvage d'El Yunque a disparu et Río Abajo a perdu 40 pour cent de ses oiseaux sauvages ; les deux ont été reconstituées avec des oiseaux relâchés"
+    ],
+    [
+     "Nidification",
+     "Il niche dans des cavités de grands vieux arbres, et des gardes surveillent chaque nid actif pendant la saison de reproduction"
+    ],
+    [
+     "Mois de nidification",
+     "Pas encore ajoutés à partir d'une source nommée"
+    ]
+   ],
+   "kindly": [
+    "Si vous avez la chance d'en voir un, restez silencieux et à distance, surtout près d'un nid.",
+    "Protéger la vieille forêt aux arbres creux, c'est ce qui fait revenir cet oiseau."
+   ],
+   "anc": [
+    "Iguaca est le nom que les Taíno donnaient à ce perroquet ; il imite le cri rauque de l'oiseau. La volière d'élevage de Río Abajo porte aujourd'hui le nom Iguaca."
+   ]
+  },
+  "puerto-rican-boa": {
+   "intro": "Le plus grand serpent de Porto Rico, sans danger pour l'homme, célèbre pour se suspendre à l'entrée des grottes au crépuscule et attraper des chauves-souris en vol.",
+   "status": "Ne vit qu'à Porto Rico et décrit comme en danger dans les études utilisées ici. Laissez-le tranquille.",
+   "kind": "Serpent",
+   "facts": [
+    [
+     "Taille et venin",
+     "Environ 1 à 2 mètres de long, sans venin"
+    ],
+    [
+     "La chasse aux chauves-souris",
+     "Les boas prennent place à l'entrée de la grotte vers 17 h 30 et attrapent la plupart de leurs chauves-souris entre 19 h et minuit"
+    ],
+    [
+     "Ensemble aux grottes",
+     "D'habitude solitaires, mais des dizaines peuvent se réunir à une même grotte"
+    ],
+    [
+     "Après les ouragans",
+     "Les tempêtes ont arraché les lianes où pendent les boas ; des lianes artificielles ajoutées à une grotte ont amené environ trois serpents de plus par nuit"
+    ]
+   ],
+   "kindly": [
+    "Protéger une grotte à chauves-souris et la forêt qui l'entoure protège aussi les boas."
+   ],
+   "warn": [
+    "Il n'est pas venimeux. Ne tuez pas un grand serpent par peur ; reculez et laissez-le partir."
+   ]
+  },
+  "puerto-rican-crested-toad": {
+   "intro": "Le seul crapaud indigène de Porto Rico, au museau retroussé. Il passe les mois secs caché dans des trous du calcaire et ne sort se reproduire qu'après de très fortes pluies.",
+   "status": "En danger. Sa seule grande population sauvage vit dans la forêt sèche de Guánica.",
+   "kind": "Crapaud",
+   "facts": [
+    [
+     "Quand il se reproduit",
+     "À Guánica, seulement après des pluies de plus de quatre pouces qui remplissent les mares de reproduction"
+    ],
+    [
+     "Il peut attendre des années",
+     "Deux ans ont passé après l'ouragan María avant qu'on revoie une reproduction, après la tempête tropicale Karen en 2019"
+    ],
+    [
+     "Les mâles en saison",
+     "Les mâles jaunissent sur les flancs pendant la reproduction"
+    ]
+   ],
+   "kindly": [
+    "Le crapaud buffle, envahissant, lui ressemble et est partout. Si vous ne savez pas quel crapaud c'est, laissez-le tranquille.",
+    "Ne drainez ni ne remblayez jamais les mares saisonnières de la forêt sèche."
+   ]
+  },
+  "puerto-rico-bats": {
+   "intro": "Les seuls mammifères terrestres indigènes encore vivants à Porto Rico. Treize espèces, qui mangent insectes, fruits, nectar et même poissons.",
+   "status": "Plusieurs espèces se rassemblent en très grand nombre dans quelques grottes chaudes : abîmer une grotte touche énormément de chauves-souris.",
+   "kind": "Chauves-souris",
+   "facts": [
+    [
+     "Ce qu'elles mangent",
+     "Sept espèces mangent des insectes, quatre des fruits, une boit du nectar et une attrape des poissons"
+    ],
+    [
+     "Grottes chaudes",
+     "Certaines grottes abritent des dizaines ou des centaines de milliers de chauves-souris de plusieurs espèces ensemble"
+    ],
+    [
+     "Les compter",
+     "Avant une étude de 2023 sur neuf grottes chaudes, seules deux grottes de l'île avaient jamais été comptées"
+    ],
+    [
+     "Une menace à l'entrée",
+     "Les chats en liberté attrapent les chauves-souris à l'entrée des grottes"
+    ]
+   ],
+   "kindly": [
+    "N'entrez pas dans les grottes à chauves-souris ; la chaleur et l'air des grottes chaudes sont aussi durs pour les gens.",
+    "Gardez les chats à l'intérieur, surtout près des grottes."
+   ],
+   "warn": [
+    "Ne manipulez jamais une chauve-souris. Si l'une vous mord ou vous griffe, lavez la plaie et voyez un médecin le jour même."
+   ],
+   "anc": [
+    "Les chauves-souris ont une place dans la vie sacrée Taíno. Comme toute chose sacrée dans ces atlas, c'est nommé ici et non décrit."
+   ]
+  },
+  "virgin-islands-tree-boa": {
+   "intro": "Un serpent nocturne mince et inoffensif qui chasse les lézards endormis dans la forêt sèche côtière.",
+   "status": "En danger. Seules quatre petites populations naturelles sont connues : l'est de Saint-Thomas, Culebra et deux petits endroits de Porto Rico.",
+   "kind": "Serpent",
+   "facts": [
+    [
+     "Taille",
+     "Souvent un à deux pieds de long et pas plus épais qu'un doigt à Saint-Thomas ; jusqu'à 3 à 4 pieds"
+    ],
+    [
+     "Le jour",
+     "Il se repose sous des débris, dans de vieux nids de termites, des trous de rocher et des cimes enchevêtrées"
+    ],
+    [
+     "Pourquoi il est rare",
+     "Forêt défrichée, chats, rats et gens qui tuent les serpents"
+    ]
+   ],
+   "cal": [
+    [
+     "Accouplement",
+     "De février à mai",
+     "Publié pour l'espèce"
+    ],
+    [
+     "Naissances",
+     "Petits nés vivants en août et septembre",
+     "Publié pour l'espèce"
+    ]
+   ],
+   "kindly": [
+    "Gardez un peu de forêt sèche et d'arbres enchevêtrés debout quand on défriche un terrain."
+   ],
+   "warn": [
+    "Il n'a pas de venin. Si vous en trouvez un, laissez-le ou appelez la Division of Fish and Wildlife ; ne le tuez pas."
+   ]
+  },
+  "st-croix-ground-lizard": {
+   "intro": "Un petit lézard rayé qui n'existe que dans les eaux de Sainte-Croix, et qui a disparu de Sainte-Croix même depuis plus d'un siècle.",
+   "status": "En danger. Il ne survit que sur quatre petits îlots au large de Sainte-Croix.",
+   "kind": "Lézard",
+   "facts": [
+    [
+     "Ce qui s'est passé",
+     "Après l'arrivée de la mangouste à Sainte-Croix en 1884 et le défrichement pour les cultures, le lézard a disparu de 99.97 pour cent de son territoire"
+    ],
+    [
+     "Le retour",
+     "Un habitat a été restauré à Sainte-Croix en 2025, une étape pour le ramener sur l'île principale"
+    ],
+    [
+     "Un auxiliaire",
+     "En creusant, il ameublit et aère le sol"
+    ]
+   ],
+   "kindly": [
+    "Sur les petites îles où il vit, restez sur les sentiers et n'amenez jamais d'animaux de compagnie.",
+    "Les rats détruisent la litière de feuilles où il vit ; garder les rats loin des cayes garde le lézard en vie."
+   ]
+  },
+  "puerto-rican-tody": {
+   "intro": "Un minuscule oiseau vert à gorge rouge qui reste immobile, le bec relevé, à guetter les insectes. On ne le trouve que sur l'île principale de Porto Rico.",
+   "status": "Commun dans les forêts de toute l'île.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Le nid",
+     "Le couple creuse dans un talus de terre un tunnel étroit et coudé de 25 à 35 cm, avec le nid au bout ; le creusement prend environ huit semaines"
+    ],
+    [
+     "Où",
+     "Toute forêt avec des fourrés et des lianes, pourvu qu'il y ait des talus ou des tranchées de route à creuser"
+    ],
+    [
+     "Partage",
+     "Les coquís s'installent souvent dans les terriers abandonnés"
+    ]
+   ],
+   "cal": [
+    [
+     "Creusement des terriers",
+     "En général de février à mai ; chaque couple creuse un nouveau terrier chaque année",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Au printemps, laissez tranquilles les talus et tranchées de route percés de petits trous ronds ; ce sont peut-être des nids."
+   ]
+  },
+  "puerto-rican-spindalis": {
+   "intro": "Le mâle est vert, avec le cou et la poitrine orange et la tête noire rayée. Souvent appelé l'oiseau national de Porto Rico.",
+   "status": "Commun et répandu sur toute l'île principale.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "Sur toute l'île principale, partout où il y a des fruits mûrs ; rarement au-dessus de 1,000 m"
+    ],
+    [
+     "Il plante la forêt",
+     "Il voyage loin pour trouver des fruits mûrs et répand les graines des plantes de la forêt"
+    ],
+    [
+     "Pas sur les petites îles",
+     "Aucune mention sur les îles périphériques de Porto Rico"
+    ]
+   ],
+   "cal": [
+    [
+     "Reproduction",
+     "De janvier à juin",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Des arbres et arbustes fruitiers indigènes dans un jardin nourrissent les reinas moras et les aident à répandre la forêt."
+   ]
+  },
+  "elfin-woods-warbler": {
+   "intro": "Une petite paruline noire et blanche des hautes forêts de Porto Rico, décrite seulement dans les années 1970.",
+   "status": "Menacée. Elle ne vit plus qu'à El Yunque et dans la forêt de Maricao et ses environs ; elle était autrefois plus répandue sur l'île.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Combien",
+     "Environ 2,000 dans la forêt de Maricao et environ 700 à El Yunque, selon des estimations fondées sur l'habitat"
+    ],
+    [
+     "El Yunque",
+     "On pense qu'elle y a décliné ; trouvée vers 600 à 900 m et toujours dépendante de la forêt de palo colorado"
+    ],
+    [
+     "Maricao",
+     "La population autour de Maricao semble stable"
+    ],
+    [
+     "Plantations de café",
+     "Le café cultivé sous ombrage d'arbres indigènes est un bon habitat pour elle"
+    ]
+   ],
+   "kindly": [
+    "Le café d'ombre des montagnes de l'ouest de Porto Rico aide à garder debout la forêt de cet oiseau."
+   ]
+  },
+  "puerto-rican-nightjar": {
+   "intro": "Un oiseau de nuit des forêts sèches du sud-ouest, camouflé comme des feuilles mortes, qui attrape papillons de nuit et coléoptères dans l'obscurité.",
+   "status": "En danger. On le croyait éteint jusqu'à la découverte d'un individu dans la forêt de Guánica en 1961.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "Forêts sèches du sud-ouest : Guánica, Susúa et les collines de Guayanilla ; trouvé nichant pour la première fois dans la forêt de Maricao en 2005"
+    ],
+    [
+     "Combien peu",
+     "En 1962, on estimait moins de 100 couples reproducteurs"
+    ],
+    [
+     "Habitat",
+     "Surtout forêt sèche fermée sur calcaire, avec une épaisse litière de feuilles"
+    ],
+    [
+     "Nourriture",
+     "S'envole d'un perchoir pour attraper de gros insectes, surtout des papillons de nuit et des coléoptères"
+    ],
+    [
+     "Pourquoi il est fragile",
+     "Il reste au même endroit et niche au sol, il dépend donc d'une forêt sèche mature"
+    ]
+   ],
+   "kindly": [
+    "Dans la forêt sèche, restez sur les sentiers : les guabairos nichent au sol dans la litière.",
+    "Garder debout la forêt sèche mature, sur les terres publiques et privées, est ce dont cet oiseau a le plus besoin."
+   ]
+  },
+  "yellow-shouldered-blackbird": {
+   "intro": "Un oiseau noir et brillant avec une tache jaune vif sur chaque aile, qui ne vit qu'à Porto Rico et sur Mona et Monito.",
+   "status": "En danger. On en estimait environ 600 à 700 dans tout Porto Rico en 2023.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "Sud-ouest de Porto Rico, Ceiba à l'est, et les îles de Mona et Monito"
+    ],
+    [
+     "La menace principale",
+     "Le vacher luisant, arrivé à Porto Rico vers 1955, pond ses œufs dans les nids de mariquita ; en 1976, presque tous les nids de l'île principale contenaient des œufs de vacher"
+    ],
+    [
+     "Pilleurs de nids",
+     "Rats, mangoustes et chats, tous amenés par l'homme, mangent ses œufs"
+    ],
+    [
+     "Aide",
+     "Des structures de nidification artificielles ont été installées là où il niche"
+    ],
+    [
+     "Où le voir",
+     "Les refuges de faune de Cabo Rojo et de Laguna Cartagena"
+    ]
+   ],
+   "kindly": [
+    "Gardez les chats à l'intérieur et les restes de nourriture loin de la côte, où se rassemblent rats et mangoustes.",
+    "Observez de loin et laissez tranquilles les nichoirs et les structures."
+   ]
+  },
+  "puerto-rican-woodpecker": {
+   "intro": "Noir dessus, avec la gorge et la poitrine rouge vif et le front blanc. Le seul pic qui vive toute l'année à Porto Rico.",
+   "status": "Commun dans les forêts et les bosquets de toute l'île principale ; présent aussi à Vieques.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Nourriture",
+     "Mange animaux et fruits : insectes, araignées, vers, même des coquís, ainsi que des figues et d'autres fruits"
+    ],
+    [
+     "Là où il se plaît",
+     "Plus abondant dans les cafés d'ombre que dans la forêt indigène, et plus commun dans la forêt sèche de Guánica qu'à El Yunque"
+    ],
+    [
+     "Nids",
+     "Creuse des trous à 3.5 à 6 m de haut dans des arbres et palmiers vivants ou morts, parfois dans des poteaux électriques"
+    ],
+    [
+     "Logement pour d'autres",
+     "D'autres oiseaux s'installent dans ses anciens trous de nid"
+    ],
+    [
+     "Autrefois à Sainte-Croix",
+     "Il vivait autrefois à Sainte-Croix et aux Îles Vierges, mais on ne l'y trouve plus"
+    ]
+   ],
+   "cal": [
+    [
+     "Creusement des nids",
+     "Commence le plus souvent en janvier ou février",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Là où c'est sans danger, laissez debout les arbres morts et les troncs de palmiers ; les pics et les oiseaux qui les suivent y nichent."
+   ]
+  },
+  "puerto-rican-broad-winged-hawk": {
+   "intro": "La forme la plus sombre de la petite buse, à la queue barrée de noir et blanc et à la poitrine rousse, qui ne vit que dans les forêts de montagne de Porto Rico.",
+   "status": "En danger. On en estimait environ 125 sur toute l'île en 1994.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "Forêts de montagne de la Cordillera Central, de la Sierra de Cayey et de la Sierra de Luquillo, et forêt humide du karst autour de Río Abajo"
+    ],
+    [
+     "Bastions",
+     "Essentiellement trois forêts : Río Abajo, Carite et El Yunque ; les plus grands nombres des études récentes étaient à Río Abajo"
+    ],
+    [
+     "Types de forêt",
+     "Forêt naine, forêt de palmiers de sierra et de tabonuco, café d'ombre et forêt secondaire mature"
+    ],
+    [
+     "Domaine vital",
+     "Des adultes suivis par radio à Río Abajo utilisaient en moyenne environ 213 hectares sur un an"
+    ]
+   ],
+   "kindly": [
+    "Gardez debout la forêt de montagne mature et restez à distance de toute buse qui tourne et crie au-dessus de vous ; elle garde peut-être un nid."
+   ]
+  },
+  "puerto-rican-lizard-cuckoo": {
+   "intro": "Un coucou gris et fauve à longue queue et à cercle oculaire rouge, qui se faufile dans les lianes pour chasser les lézards. On l'entend plus qu'on ne le voit.",
+   "status": "Présent dans toute l'île, surtout au-dessous de 900 m.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Nourriture",
+     "Les lézards, surtout des anolis, forment peut-être les trois quarts de son régime ; il mange aussi de grosses araignées et des insectes"
+    ],
+    [
+     "Oiseau de pluie",
+     "Appelé pájaro de lluvia ou pájaro de agua, car on croit que son chant annonce la pluie"
+    ],
+    [
+     "Habitat",
+     "Fourrés, forêts et cafés d'ombre, y compris la forêt sèche de Guánica"
+    ],
+    [
+     "Nidification",
+     "Une plate-forme lâche de brindilles dans un arbre ou un buisson, avec deux ou trois œufs ; on ne sait presque rien de sa période de reproduction"
+    ]
+   ],
+   "kindly": [
+    "Lianes, fourrés et lézards sont tout son monde ; laissez un peu de végétation enchevêtrée quand vous défrichez."
+   ]
+  },
+  "bananaquit": {
+   "intro": "Un petit oiseau sombre à poitrine jaune vif et sourcil blanc, qui butine dans tous les jardins. L'oiseau officiel des Îles Vierges des États-Unis.",
+   "status": "Commun dans toutes les Antilles.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Oiseau du territoire",
+     "Nommé oiseau officiel des Îles Vierges des États-Unis en 1970"
+    ],
+    [
+     "Pourquoi ce choix",
+     "Parce qu'il est partout, pour sa nature familière, et pour son vieux lien avec l'économie du sucre : autrefois, ils entraient par centaines dans les sucreries pour manger le sucre"
+    ],
+    [
+     "Où",
+     "Arbustes, lisières de forêt, espaces ouverts et jardins"
+    ],
+    [
+     "Formes des îles",
+     "Porto Rico et les Îles Vierges ont chacun leur propre forme nommée de l'espèce"
+    ]
+   ],
+   "kindly": [
+    "Les arbustes indigènes en fleurs nourrissent mieux les sucriers que le sucre ; sucriers et mangeoires les attirent mais ne sont pas une bonne nourriture."
+   ]
+  },
+  "bridled-quail-dove": {
+   "intro": "Une colombe timide qui marche au sol dans la forêt sombre et mature, avec une bande blanche sous l'œil ; on entend plus souvent son roucoulement grave qu'on ne la voit.",
+   "status": "Peu commune à Saint-John et disparue de certaines îles. À Porto Rico, elle est classée première priorité de conservation du territoire.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Habitat",
+     "Forêt de montagne avec un sous-bois dense et une épaisse litière de feuilles"
+    ],
+    [
+     "Saint-John",
+     "Associée à la forêt mature dans les études du parc national des Îles Vierges"
+    ],
+    [
+     "Nid",
+     "Une plate-forme de brindilles dans des lianes, des buissons ou des arbres, avec un ou deux œufs"
+    ],
+    [
+     "Indigène",
+     "Signalée comme indigène et présente dans le parc national des Îles Vierges"
+    ]
+   ],
+   "kindly": [
+    "Elle se nourrit au sol de la forêt : tenez les chiens en laisse et gardez les chats à la maison sur les sentiers forestiers."
+   ]
+  },
+  "green-throated-carib": {
+   "intro": "Le plus grand des deux colibris résidents des Îles Vierges, à gorge verte avec un reflet bleu sur la poitrine.",
+   "status": "Commun à Saint-John et dans les Îles Vierges ; présent aussi à Porto Rico et dans les Petites Antilles.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Pollinisateur",
+     "Un pollinisateur important des plantes à fleurs"
+    ],
+    [
+     "Son petit cousin",
+     "Le colibri huppé est le plus petit colibri des Îles Vierges et l'un des rares à porter une huppe"
+    ]
+   ],
+   "kindly": [
+    "Plantez des arbustes et arbres indigènes à fleurs ; les colibris portent le pollen de fleur en fleur en se nourrissant."
+   ]
+  },
+  "puerto-rican-owl": {
+   "intro": "Un petit hibou brun ou roux aux pattes nues, caché le jour dans le feuillage épais et trillant doucement la nuit. Le seul hibou arboricole indigène de Porto Rico.",
+   "status": "Commun et répandu sur l'île principale ; on pense que ses effectifs baissent. Il vivait autrefois à Vieques, à Culebra et aux Îles Vierges, où on ne le trouve plus malgré des années de recherches.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "Forêts, côtes et villes de toute l'île ; il lui faut des arbres feuillus avec des cavités pour nicher et un feuillage épais pour se cacher le jour"
+    ],
+    [
+     "Nourriture",
+     "Surtout de gros insectes comme les cafards et les sauterelles"
+    ],
+    [
+     "Tendance",
+     "On pense que la population diminue ; les effectifs totaux sont inconnus"
+    ],
+    [
+     "La forme des Îles Vierges",
+     "Une forme des Îles Vierges, appelée là-bas cuckoo bird, n'y est plus trouvée"
+    ]
+   ],
+   "cal": [
+    [
+     "Nidification",
+     "D'avril à juin, dans des cavités naturelles d'arbres, en général un ou deux œufs",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Laissez debout les vieux arbres creux ; les hiboux n'ont nulle part ailleurs où nicher."
+   ],
+   "anc": [
+    "Múcaro vient du mot Taíno múcuru, rendu par « aigle de la nuit »."
+   ]
+  },
+  "puerto-rican-sharp-shinned-hawk": {
+   "intro": "Un petit épervier rapide des plus hautes montagnes de Porto Rico, qui chasse les petits oiseaux entre les arbres.",
+   "status": "En danger et près de disparaître. L'ouragan María en 2017 a fortement réduit ses effectifs ; l'élevage des poussins à la main fait désormais partie des efforts pour le sauver.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Où",
+     "Forêt de montagne mature et forêt secondaire âgée, et cafés d'ombre"
+    ],
+    [
+     "Forêts de montagne",
+     "Des oiseaux nicheurs ont été trouvés dans les forêts de Maricao, Toro Negro, Guilarte et Carite et à El Yunque"
+    ],
+    [
+     "Ce qui tue les poussins",
+     "Des larves de mouches parasites s'enfoncent dans les oisillons et peuvent les tuer"
+    ],
+    [
+     "Élevage à la main",
+     "La première année d'élevage en captivité, six jeunes ont été élevés et relâchés, tandis que les couples sauvages en ont élevé deux"
+    ],
+    [
+     "Nourriture",
+     "De petits oiseaux, de la taille d'un tangara jusqu'aux colibris"
+    ]
+   ],
+   "kindly": [
+    "Restez bien en retrait de tout épervier qui crie vivement près de vous en montagne ; le dérangement au nid coûte des poussins."
+   ]
+  },
+  "puerto-rican-bullfinch": {
+   "intro": "Un oiseau noir et trapu avec de l'orange au-dessus des yeux, à la gorge et sous la queue, qui vit en forêt dense.",
+   "status": "Commun dans la forêt dense de tout Porto Rico, sauf à l'extrême pointe est de l'île.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Nourriture",
+     "Graines, fruits, insectes et araignées"
+    ],
+    [
+     "Nid",
+     "Une boule de matière végétale avec une entrée sur le côté ; en général trois œufs vert pâle"
+    ],
+    [
+     "Taille",
+     "17 à 19 cm de long"
+    ]
+   ],
+   "cal": [
+    [
+     "Reproduction",
+     "On pense surtout de mars à juin",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Il a besoin de forêt dense ; garder les parcelles de forêt reliées lui permet de passer de l'une à l'autre."
+   ]
+  },
+  "puerto-rican-vireo": {
+   "intro": "Un petit passereau chanteur à tête grise et ventre jaune, nommé d'après son chant : « bien-te-veo », je te vois bien.",
+   "status": "A régulièrement décliné dans la forêt de Guánica de 1973 à 1996, et peut-être ailleurs.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Le chant",
+     "Chanté en plusieurs versions toute la journée, le plus souvent tôt le matin"
+    ],
+    [
+     "Pourquoi il a décliné",
+     "Les pilleurs de nids et le vacher luisant, qui pond ses œufs dans les nids de viréo"
+    ],
+    [
+     "Pas le tyran quiquivi",
+     "Sans lien avec le tyran quiquivi, qu'on appelle aussi bien-te-veo dans d'autres pays"
+    ]
+   ],
+   "kindly": [
+    "Gardez les chats à l'intérieur ; les pilleurs de nids expliquent en partie pourquoi cet oiseau recule."
+   ]
+  },
+  "puerto-rican-emerald": {
+   "intro": "Le petit colibri vert propre à Porto Rico, plus commun dans l'ouest de l'île.",
+   "status": "Le petit colibri habituel sur la plus grande partie de Porto Rico.",
+   "kind": "Oiseau",
+   "facts": [
+    [
+     "Là où il n'est pas",
+     "Sur la côte nord-est, à Culebra et à Vieques, le colibri huppé prend sa place"
+    ],
+    [
+     "Alimentation",
+     "Butine le nectar de nombreuses plantes et arbres à fleurs, surtout aux étages bas et moyens de la forêt"
+    ]
+   ],
+   "cal": [
+    [
+     "Reproduction",
+     "Toute l'année, mais surtout de février à mai, avant les fortes pluies",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Les arbustes et arbres indigènes à fleurs nourrissent les colibris toute l'année."
+   ]
+  },
+  "mona-iguana": {
+   "intro": "Un iguane de roche gris, massif et cornu, jusqu'à environ 1,2 m de long, qui ne vit que sur l'île de Mona. Le plus grand lézard terrestre indigène de Porto Rico.",
+   "status": "En danger. On en estime 4 000 à 5 000 ; très peu de jeunes atteignent l'âge adulte.",
+   "kind": "Lézard",
+   "facts": [
+    [
+     "Nourriture",
+     "Surtout des plantes : fruits (en particulier de figuier de Barbarie), feuilles et fleurs, avec quelques chenilles"
+    ],
+    [
+     "La marche vers le nid",
+     "Les femelles parcourent 0.3 à 12.8 km pour trouver un site de ponte ; les œufs sont pondus environ un mois après l'accouplement"
+    ],
+    [
+     "Ce qui le menace",
+     "Chats, rats, chèvres et cochons amenés par l'homme ; les cochons retournent les zones de ponte et peuvent manger tous les œufs. Les inondations touchent aussi les nids"
+    ],
+    [
+     "Le jardinier de Mona",
+     "Plus grand herbivore de l'île, il répand les graines partout sur Mona"
+    ],
+    [
+     "Aider les jeunes",
+     "Des jeunes iguanes ont été élevés à l'abri puis relâchés"
+    ]
+   ],
+   "cal": [
+    [
+     "Accouplement",
+     "Juin",
+     "Île de Mona"
+    ]
+   ],
+   "kindly": [
+    "À Mona, gardez la nourriture fermée et n'amenez jamais d'animaux : rats, chats et cochons sont ce qui rend cet iguane rare.",
+    "Observez de loin ; ne nourrissez pas les iguanes."
+   ]
+  },
+  "puerto-rican-giant-anole": {
+   "intro": "Un grand lézard vert des arbres qui ne vit qu'à Porto Rico, en général haut dans les arbres.",
+   "status": "Ne vit qu'à Porto Rico ; commun dans la forêt de Toro Negro.",
+   "kind": "Lézard",
+   "facts": [
+    [
+     "Noms",
+     "Lagarto verde ou lagarto chipojo en espagnol ; giant anole ou Cuvier's anole en anglais"
+    ],
+    [
+     "Où le voir",
+     "Commun dans la forêt d'État de Toro Negro"
+    ],
+    [
+     "Nourriture",
+     "Mange des insectes comme les coléoptères"
+    ]
+   ],
+   "kindly": [
+    "Les grands vieux arbres sont sa maison ; laissez-les debout."
+   ]
+  },
+  "crested-anole": {
+   "intro": "Le lézard brun qui hoche la tête et déploie son fanon sur chaque mur et chaque tronc.",
+   "status": "Extrêmement commun à Porto Rico et aux Îles Vierges.",
+   "kind": "Lézard",
+   "facts": [
+    [
+     "Où",
+     "Presque tous les milieux, des champs ouverts à la forêt tropicale, sauf une partie de la haute forêt naine"
+    ],
+    [
+     "Aire d'origine",
+     "Porto Rico avec Vieques et Culebra, et les Îles Vierges dont Saint-John et Saint-Thomas"
+    ],
+    [
+     "En ville",
+     "Plus souvent sur les murs, clôtures et bâtiments que les autres anolis des villes"
+    ],
+    [
+     "Œufs",
+     "Les femelles pondent un ou deux œufs sous les troncs et les pierres environ toutes les deux semaines, moins pendant les mois frais et secs"
+    ]
+   ],
+   "kindly": [
+    "Les lézards mangent les insectes du jardin ; évitez l'insecticide quand vous le pouvez."
+   ]
+  },
+  "greater-bulldog-bat": {
+   "intro": "Une grande chauve-souris qui frôle de nuit les mares, les rivières et la mer et harponne les poissons avec ses énormes pattes griffues.",
+   "status": "Commune dans toutes les Antilles ; probablement disparue de l'île de Mona, où on la connaît par des fossiles.",
+   "kind": "Chauve-souris",
+   "facts": [
+    [
+     "Matériel de pêche",
+     "Pattes arrière très longues et pieds très grands aux griffes en crochet"
+    ],
+    [
+     "Un régime surprenant",
+     "Dans des grottes du nord-ouest de Porto Rico (Amador à Camuy ; Ventana et Matos à Arecibo), elle mange aussi d'autres chauves-souris, en plus des poissons et des insectes"
+    ],
+    [
+     "Dortoirs",
+     "Grottes, fissures de rocher et arbres creux ; des dortoirs de plusieurs centaines ont été signalés"
+    ],
+    [
+     "Îles Vierges",
+     "Signalée à Saint-Thomas et Saint-John"
+    ]
+   ],
+   "kindly": [
+    "La nuit, éteignez si possible les lumières au-dessus des mares et des rivages ; les chauves-souris pêcheuses chassent dans le noir."
+   ],
+   "warn": [
+    "Ne manipulez jamais une chauve-souris. Si l'une vous mord ou vous griffe, lavez la plaie et voyez un médecin le jour même."
+   ]
+  },
+  "virgin-islands-bats": {
+   "intro": "Les seuls mammifères terrestres indigènes des Îles Vierges : trois mangeurs de fruits, un mangeur d'insectes et un pêcheur.",
+   "status": "Peu étudiées. La chauve-souris des grottes antillaise inquiète le plus les biologistes du territoire, car les grottes sont rares ; la chauve-souris rousse mangeuse de figues n'a plus été vue à Saint-John depuis 2016.",
+   "kind": "Chauves-souris",
+   "facts": [
+    [
+     "Cinq espèces",
+     "Trois mangeuses de fruits, une mangeuse d'insectes et une mangeuse de poissons"
+    ],
+    [
+     "Chauves-souris des grottes",
+     "Les chauves-souris des grottes antillaises dorment dans les grottes et les fissures de rocher et sont parmi les plus bruyantes ; un vacarme aigu au crépuscule, c'est probablement elles"
+    ],
+    [
+     "Peu de grottes",
+     "Saint-John a peu de grottes ; les chauves-souris dorment surtout ailleurs, beaucoup sur la rive sud"
+    ],
+    [
+     "Vieux bâtiments",
+     "La plus grande colonie connue de Sainte-Croix vit dans une ancienne rhumerie ; une autre vit dans une vieille tour de puits gardée pour elles"
+    ],
+    [
+     "Après les ouragans",
+     "Certaines grottes se sont vidées après les tempêtes de 2017 puis se sont à nouveau remplies"
+    ]
+   ],
+   "kindly": [
+    "Si des chauves-souris vivent dans votre toit, demandez à la Division of Fish and Wildlife comment les faire sortir sans mal, en dehors de la saison des naissances.",
+    "Laissez debout les vieilles ruines et tours qui abritent des chauves-souris."
+   ],
+   "warn": [
+    "Ne manipulez jamais une chauve-souris. Si l'une vous mord ou vous griffe, lavez la plaie et voyez un médecin le jour même."
+   ]
+  },
+  "puerto-rican-flycatcher": {
+   "intro": "Un tyran discret brun olive, à huppe sombre et poitrine grise, qui appelle depuis la cime des forêts sèches, des mangroves et des cafés.",
+   "status": "Commun à Porto Rico ; peu commun à Saint-John et rare à Saint-Thomas. On pense que ses effectifs baissent, sans qu'il existe de comptage.",
+   "cal": [
+    [
+     "Reproduction",
+     "De février à juillet",
+     "Porto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Taille",
+     "16 à 18 cm de long"
+    ],
+    [
+     "Où",
+     "Forêt sèche et de pins, mangroves, cafés et broussailles sèches, du niveau de la mer à 800 m ; dans tout Porto Rico, Vieques et Culebra"
+    ],
+    [
+     "Nourriture",
+     "Surtout des insectes, des fruits et des graines, parfois des escargots et des lézards, pris haut dans les arbres"
+    ],
+    [
+     "Nid",
+     "Dans des cavités d'arbres ou des nichoirs, garnis de plantes douces, de poils et de plumes ; trois à six œufs crème tachés de gris violet"
+    ],
+    [
+     "Porteur de nouvelles",
+     "Dans la tradition portoricaine, on dit que le juí apporte des nouvelles, bonnes ou mauvaises"
+    ]
+   ],
+   "kindly": [
+    "Il niche dans les cavités d'arbres et les nichoirs ; laissez debout les vieux arbres creux, ou installez un nichoir."
+   ],
+   "kind": "Oiseau"
+  },
+  "puerto-rican-tanager": {
+   "intro": "Un oiseau de montagne brun olive à gorge blanche, avec une tache blanche sur chaque aile. Son nom, llorosa, veut dire « la pleureuse ».",
+   "status": "Ne vit qu'à Porto Rico et classée vulnérable (UICN). Le défrichement l'a morcelée : elle vivait autrefois sur toute la Cordillera Central et se limite aujourd'hui aux réserves forestières et aux hauts sommets.",
+   "cal": [
+    [
+     "Reproduction",
+     "De janvier à fin juillet ; certaines se reproduisent à d'autres moments",
+     "Porto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Taille",
+     "18 à 20 cm de long"
+    ],
+    [
+     "Où",
+     "Forêt de montagne de 300 à 1,350 m, mature ou en repousse ; surtout l'est et l'ouest de la Cordillera Central, El Yunque et la forêt de Maricao"
+    ],
+    [
+     "Nourriture",
+     "Araignées, insectes, mille-pattes et escargots, fruits (surtout Cecropia et Clusia), et coquís"
+    ],
+    [
+     "Meneuse de bande",
+     "Elle forme souvent le cœur des bandes mixtes d'oiseaux qui se nourrissent ensemble, surtout en hiver"
+    ],
+    [
+     "Nid",
+     "Une coupe à 2 à 10 m de haut, avec deux ou trois œufs blancs tachés de brun roux"
+    ],
+    [
+     "Ses prédateurs",
+     "Dormir en groupe en fait une proie facile pour le hibou de Porto Rico et l'épervier de Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Elle a besoin d'une forêt de montagne continue ; relier les parcelles de forêt lui permet de se répandre à nouveau."
+   ],
+   "kind": "Oiseau"
+  },
+  "puerto-rican-oriole": {
+   "intro": "Un oriole noir avec du jaune à l'épaule et au bas du ventre, qui tisse un nid suspendu sous une feuille de palmier.",
+   "status": "Ne vit qu'à Porto Rico. Classé préoccupation mineure (UICN), mais le vacher luisant pond ses œufs dans les nids de calandria, surtout sur la côte.",
+   "cal": [
+    [
+     "Reproduction",
+     "Surtout de février à juillet",
+     "Porto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Où",
+     "Forêt tropicale, mangroves et plantations ; la source ne nomme pas de régions précises"
+    ],
+    [
+     "Nourriture",
+     "Fruits, insectes, lézards, noix et graines, trouvés dans le feuillage dense"
+    ],
+    [
+     "Nid",
+     "Un panier tissé de fibres de palmier, suspendu sous une feuille de palmier ; environ trois œufs blancs bleutés et mouchetés"
+    ],
+    [
+     "Les jeunes",
+     "Les jeunes sont fauves avec le croupion olive ; le noir et le jaune viennent avec l'âge"
+    ]
+   ],
+   "kindly": [
+    "Les palmiers sont ses arbres de nidification ; laissez-les debout là où vivent les calandrias."
+   ],
+   "kind": "Oiseau"
+  },
+  "green-mango": {
+   "intro": "Un grand colibri vert émeraude à queue bleu-noir, qui ne vit que sur l'île principale de Porto Rico, surtout en montagne.",
+   "status": "Commun en montagne, et il se plaît dans les cafés ; rare sur la côte. Taille et tendance de la population inconnues.",
+   "cal": [
+    [
+     "Nidification",
+     "D'octobre à mai",
+     "Porto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Taille",
+     "11 à 14 cm de long, environ 7 g"
+    ],
+    [
+     "Où",
+     "Forêts et plantations des montagnes du centre et de l'ouest, plus commun entre 800 et 1,200 m ; il monte et descend selon la floraison des arbres"
+    ],
+    [
+     "Nourriture",
+     "Nectar de nombreux arbres, arbustes et lianes, plus des insectes pris en vol et des araignées ; les mâles défendent les arbres en fleur"
+    ],
+    [
+     "Nid",
+     "Une coupe douce couverte de lichens sur une branche verticale, en général à 8 m ou plus ; deux œufs"
+    ],
+    [
+     "Distinguer les mangos",
+     "La queue du mango vert est bleue ; celle du mango de Porto Rico est violette"
+    ]
+   ],
+   "kindly": [
+    "Le café d'ombre et les arbres indigènes en fleurs des montagnes nourrissent ce colibri."
+   ],
+   "kind": "Oiseau"
+  },
+  "puerto-rican-mango": {
+   "intro": "Le grand colibri vert bronze des jardins et lisières des basses terres. Autrefois réuni avec un oiseau d'Hispaniola sous le nom de « mango antillais » ; reconnu comme espèce à part entière en 2022.",
+   "status": "Généralement commun sur la côte. Classé préoccupation mineure (UICN), mais on pense qu'il décline, et il a disparu de Vieques et de quelques petites îles.",
+   "facts": [
+    [
+     "Taille",
+     "11 à 12 cm de long"
+    ],
+    [
+     "Où",
+     "Porto Rico, Culebra et les Îles Vierges, presque toujours au-dessous de 250 m ; jardins et lisières de forêt"
+    ],
+    [
+     "Noms",
+     "Zumbador dorado ou colibrí dorado, « colibri doré »"
+    ],
+    [
+     "Nourriture",
+     "Nectar de nombreuses fleurs, plus des insectes pris en vol et des araignées sur les feuilles et les écorces"
+    ],
+    [
+     "Nid",
+     "Une coupe de fibres végétales et de soie d'araignée couverte de lichens et d'écorce ; deux œufs. À Porto Rico, on a même trouvé des nids sur des lignes électriques, des antennes et des clôtures"
+    ],
+    [
+     "Quand il niche",
+     "Pas étudié ; on pense qu'il niche à tout moment de l'année, peut-être deux fois par an à Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Des arbustes indigènes en fleurs dans un jardin nourrissent le zumbador dorado ; évitez l'insecticide pour qu'il puisse aussi attraper des insectes."
+   ],
+   "kind": "Oiseau"
+  },
+  "adelaides-warbler": {
+   "intro": "Une petite paruline grise et jaune, avec un trait jaune au-dessus de l'œil et un croissant blanc dessous, qui chante dans les forêts sèches du sud.",
+   "status": "Ne vit que sur l'île principale de Porto Rico et à Vieques. Classée préoccupation mineure (UICN).",
+   "facts": [
+    [
+     "Taille",
+     "Environ 12 cm et 7 g"
+    ],
+    [
+     "Où",
+     "Surtout les forêts sèches du sud, comme Guánica ; quelques observations en forêt humide du nord et dans la Cordillera Central"
+    ],
+    [
+     "Nourriture",
+     "Surtout des insectes cueillis au milieu et en haut de la forêt ; parfois des araignées et de petits coquís. Voyage souvent en bandes mixtes"
+    ],
+    [
+     "Nid",
+     "À 1 à 7 m de haut ; deux à quatre œufs blancs à petites taches brunes"
+    ],
+    [
+     "Quand elle niche",
+     "Pas encore ajouté à partir d'une source nommée"
+    ]
+   ],
+   "kindly": [
+    "Garder debout la forêt sèche du sud garde cette paruline ; restez sur les sentiers à Guánica."
+   ],
+   "kind": "Oiseau"
+  },
+  "puerto-rican-euphonia": {
+   "intro": "Un minuscule bijou : le mâle a la calotte bleu ciel, la tête violet foncé et le ventre jaune vif. Il vit presque uniquement de baies de gui.",
+   "status": "Ne vit qu'à Porto Rico ; nommé dix-neuvième oiseau endémique de l'île en 2023, quand il a été séparé de l'organiste des Antilles. Classé préoccupation mineure (UICN) et jugé stable, mais l'étalement urbain et le morcellement de la forêt lui prennent son habitat.",
+   "cal": [
+    [
+     "Reproduction",
+     "Toute l'année, surtout de mars à juin",
+     "Porto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Taille",
+     "10 à 12 cm de long"
+    ],
+    [
+     "Où",
+     "Intérieur et lisières des forêts, du niveau de la mer à environ 1,300 m, là où le gui abonde ; commun à El Yunque"
+    ],
+    [
+     "Zones importantes pour les oiseaux",
+     "Cité pour El Yunque, Carite, la Cordillera Central, Maricao et Susúa, le karst du nord et du sud, Caño Tiburones, Humacao, la baie de Jobos et Laguna Cartagena, entre autres"
+    ],
+    [
+     "Nourriture",
+     "Surtout des fruits de gui, plus d'autres petits fruits et de minuscules insectes, haut dans les arbres"
+    ],
+    [
+     "Nid",
+     "Une boule à entrée latérale, de lichens, mousse, écorce et toile d'araignée, cachée dans la mousse ou les plantes épiphytes à 3 à 20 m de haut ; deux à quatre œufs"
+    ],
+    [
+     "Ce qui lui nuit",
+     "L'étalement urbain et la forêt morcelée"
+    ]
+   ],
+   "kindly": [
+    "Le gui sur un arbre est sa nourriture ; laissez-le là où se nourrissent les jilgueros."
+   ],
+   "kind": "Oiseau"
+  },
+  "american-kestrel": {
+   "intro": "Le plus petit faucon d'Amérique du Nord, qui fait du surplace au-dessus des collines broussailleuses avant de fondre sur les lézards. Aux Îles Vierges, on le nomme d'après son cri aigu.",
+   "status": "Résident commun toute l'année ; les oiseaux des Îles Vierges ne migrent pas.",
+   "cal": [
+    [
+     "Reproduction",
+     "De février à mai",
+     "Sainte-Croix (ancienne mention)"
+    ]
+   ],
+   "facts": [
+    [
+     "Nourriture",
+     "Insectes, petits rongeurs et lézards"
+    ],
+    [
+     "Chasseur de lézards",
+     "Aux Îles Vierges, il mange souvent des anolis, en commençant par la tête ; les mâles offrent des lézards à leur femelle pendant la parade"
+    ],
+    [
+     "Forme des îles",
+     "L'une des trois formes caribéennes ; celle-ci vit à Porto Rico, aux Îles Vierges et dans les Petites Antilles jusqu'à la Grenade"
+    ],
+    [
+     "Nid",
+     "Dans des cavités d'arbres"
+    ]
+   ],
+   "kindly": [
+    "Il niche dans les cavités d'arbres ; laissez debout les vieux arbres creux."
+   ],
+   "kind": "Oiseau"
+  },
+  "zenaida-dove": {
+   "intro": "Une colombe brune au cou reflet violet, avec des taches blanches sur les ailes repliées, présente presque partout, jardins compris.",
+   "status": "Résidente permanente commune des Îles Vierges.",
+   "cal": [
+    [
+     "Reproduction",
+     "De mai à août",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Pas la tourterelle triste",
+     "La tourterelle triste ne vit pas ici ; la colombe à queue noire est celle des îles"
+    ],
+    [
+     "Au fil de l'année",
+     "Ses effectifs montent au printemps avant la nidification et baissent quand les jeunes s'envolent"
+    ],
+    [
+     "Sur les cayes",
+     "Les nids sont souvent plus serrés sur les petites cayes que sur les grandes îles ; les crabes terrestres étaient les principaux pilleurs de nids sur des cayes au large de Saint-Thomas"
+    ]
+   ],
+   "kindly": [
+    "Les chats attrapent les colombes qui se nourrissent au sol ; gardez les chats à l'intérieur."
+   ],
+   "kind": "Oiseau"
+  },
+  "scaly-naped-pigeon": {
+   "intro": "Un grand pigeon gris-bleu au cou rouge violacé, avec un cercle autour de l'œil. Son chant ressemble à « who-are-you? ».",
+   "status": "Résident permanent dans toute la Caraïbe ; commun à Saint-John.",
+   "facts": [
+    [
+     "Chant",
+     "Ressemble à « who-are-you? » (« qui es-tu ? »)"
+    ],
+    [
+     "Sur les cayes",
+     "Sa nidification a été étudiée sur quatre cayes au large de Sainte-Croix, dont deux avaient des rats"
+    ]
+   ],
+   "kindly": [
+    "Tenir les rats loin des petites cayes protège les nids de pigeons et de colombes."
+   ],
+   "kind": "Oiseau"
+  },
+  "common-ground-dove": {
+   "intro": "Une toute petite colombe brun sable, aux taches sombres sur les ailes et au bec rose-rouge, qui marche le long des chemins et dans les jardins.",
+   "status": "Commune à Saint-John. La forme d'ici ne vit qu'à Porto Rico et aux Îles Vierges.",
+   "facts": [
+    [
+     "Allure",
+     "Les mâles ont un lavis rosé sur la tête et la poitrine et la calotte bleutée ; les deux sexes ont le bec rose-rouge à pointe sombre"
+    ],
+    [
+     "Une forme à elle",
+     "Une sous-espèce qui ne vit qu'à Porto Rico et aux Îles Vierges"
+    ]
+   ],
+   "kindly": [
+    "Elle se nourrit au sol ; gardez les chats à l'intérieur."
+   ],
+   "kind": "Oiseau"
+  },
+  "pearly-eyed-thrasher": {
+   "intro": "Un cousin hardi et brun du moqueur, aux yeux clairs, qui chante toute la nuit quand la lune est pleine.",
+   "status": "Vit à Porto Rico, aux Îles Vierges et dans quelques îles des Petites Antilles.",
+   "facts": [
+    [
+     "Hardi",
+     "Il menace les autres animaux qui approchent de son nid, y compris le personnel du parc"
+    ],
+    [
+     "Chanteur de nuit",
+     "Très bavard ; chante toute la nuit à la pleine lune"
+    ],
+    [
+     "Nom",
+     "À Saint-John, on l'appelle thrusie"
+    ]
+   ],
+   "kindly": [
+    "Laissez de la place aux thrusies qui nichent ; ils vous diront quand vous êtes trop près."
+   ],
+   "kind": "Oiseau"
+  },
+  "brown-pelican": {
+   "intro": "Le grand oiseau marin brun de presque toutes les plages, qui plonge bec ouvert dans les bancs de petits poissons.",
+   "status": "La plupart de ses populations se sont rétablies, mais les couples nicheurs des Îles Vierges des États-Unis sont passés d'environ 300 à 350 en 2000 à 105 en 2018.",
+   "facts": [
+    [
+     "Comment il mange",
+     "Il frappe l'eau bec ouvert, ramasse eau et poissons, laisse s'écouler l'eau puis avale les poissons"
+    ],
+    [
+     "Couples nicheurs",
+     "Îles Vierges des États-Unis : 300 à 350 (2000), 158 (2016), 147 (2017), 105 (2018)"
+    ],
+    [
+     "Cayes de nidification",
+     "Parmi les oiseaux nicheurs des cayes du Nord-Ouest, au large de Saint-Thomas"
+    ],
+    [
+     "Nid",
+     "Un à trois œufs dans un nid de brindilles dans les arbres ou la végétation basse ; il peut nicher n'importe quel mois"
+    ]
+   ],
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "kind": "Oiseau",
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "brown-booby": {
+   "intro": "Un oiseau marin élancé, presque tout brun, qui rase les vagues ou profite de l'air derrière les bateaux, puis plonge pour un seul poisson.",
+   "status": "En déclin. Les couples nicheurs des Îles Vierges des États-Unis sont passés de 670 en 2000 à 160 en 2018.",
+   "facts": [
+    [
+     "Le fou le plus commun",
+     "Le fou le plus commun des Îles Vierges"
+    ],
+    [
+     "Couples nicheurs",
+     "Îles Vierges des États-Unis : 670 (2000), 242 (2013), 109 (2016), 173 (2017), 160 (2018)"
+    ],
+    [
+     "Ses cousins",
+     "Le fou masqué est près de disparaître (17 couples en 2018) et le fou à pieds rouges ne niche plus ici"
+    ],
+    [
+     "Cayes de nidification",
+     "Les cayes du Nord-Ouest, au large de Saint-Thomas ; sur Cockroach Cay, les laîches qui envahissent la zone de nidification doivent être arrachées à la main"
+    ],
+    [
+     "Nourriture",
+     "Poissons et calmars"
+    ]
+   ],
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "kind": "Oiseau",
+   "cal": [
+    [
+     "Nidification",
+     "Surtout l'automne et l'hiver",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "magnificent-frigatebird": {
+   "intro": "Un grand oiseau marin à queue en ciseaux, porté par l'air chaud haut au-dessus des îles.",
+   "status": "On le voit planer le long des côtes ; les sources utilisées ici ne donnent pas le nombre de couples nicheurs aux Îles Vierges des États-Unis.",
+   "facts": [
+    [
+     "Il ne flotte pas",
+     "Il n'a pas l'imperméabilité des autres oiseaux marins et ne peut donc pas se poser sur l'eau"
+    ],
+    [
+     "Nourriture",
+     "Il saisit sa nourriture à la surface avec son bec crochu, ou la vole à d'autres oiseaux"
+    ],
+    [
+     "Le nom",
+     "Man-of-war bird (oiseau de guerre), pour son habitude de pirate de voler les autres oiseaux"
+    ],
+    [
+     "Vol",
+     "Parcourt de grandes distances porté par l'air chaud sous les cumulus"
+    ],
+    [
+     "Cayes de nidification",
+     "Un œuf dans un nid de brindilles sur des arbustes, à Congo, Whistling et Dutchcap Cays, Mary's Point à Saint-John et Buck Island au large de Sainte-Croix ; petites colonies à Hans Lollick, Inner Brass et Thatch Cay"
+    ],
+    [
+     "Ligne de pêche",
+     "Souvent pris à l'hameçon en attrapant du poisson jeté par les pêcheurs"
+    ]
+   ],
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "kind": "Oiseau",
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "red-billed-tropicbird": {
+   "intro": "Un oiseau du large qui ne vient à terre que pour nicher sur des cayes isolées ; ses longues plumes de queue se dressent raides sur le nid.",
+   "status": "Ses cayes du parc national des Îles Vierges abritaient autrefois des colonies florissantes ; des rats, qui mangent œufs et poussins, sont présents sur la plupart des petites îles du parc.",
+   "cal": [
+    [
+     "Pic de nidification",
+     "De décembre à mars ; certains couples nichent presque n'importe quel mois",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "La plus grande colonie",
+     "Cockroach Cay, au large de Saint-Thomas, abrite la plus grande colonie de nidification des Îles Vierges"
+    ],
+    [
+     "Quand il niche",
+     "Surtout de décembre à mars, mais un couple peut nicher presque à tout moment selon la température de la mer et les poissons"
+    ],
+    [
+     "Rats",
+     "Des rats noirs vivent sur la plupart des petites îles du parc national"
+    ],
+    [
+     "Des efforts en cours",
+     "Des travaux sont en cours pour restaurer les cayes de nidification du parc national"
+    ],
+    [
+     "Nid",
+     "Un œuf brun violacé dans une fissure de rocher ou sous une végétation dense, sur Cockroach, Dutchcap, Kalkun, Inner Brass, Hans Lollick, Congo, Mingo, Grass, Carval Rock et d'autres petites cayes"
+    ]
+   ],
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins.",
+    "N'apportez jamais de nourriture ni rien qui puisse transporter des rats sur une petite caye."
+   ],
+   "kind": "Oiseau",
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "roseate-tern": {
+   "intro": "Un oiseau marin d'été qui arrive d'Amérique du Sud et d'Amérique centrale pour nicher sur de petites cayes rocheuses.",
+   "status": "En déclin. Les couples nicheurs des Îles Vierges des États-Unis sont passés de 1,143 en 2016 à 472 en 2019.",
+   "cal": [
+    [
+     "Saison de nidification sur les cayes",
+     "D'avril à mi-novembre, quand les cayes sont laissées aux oiseaux",
+     "Îles Vierges des États-Unis"
+    ],
+    [
+     "Reproduction",
+     "De mai à juillet",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Couples nicheurs",
+     "Îles Vierges des États-Unis : 1,143 (2016), 750 (2017), 836 (2018), 472 (2019)"
+    ],
+    [
+     "Où elle niche",
+     "Petites cayes rocheuses à végétation clairsemée"
+    ],
+    [
+     "Rats",
+     "Les rats ont provoqué l'échec total des nids dans de petites colonies"
+    ],
+    [
+     "Autres sternes d'été",
+     "La sterne royale et la sterne caugek nichent aussi ici, et toutes deux ont décliné"
+    ],
+    [
+     "Noms locaux",
+     "Pilinki bird et bonito bird"
+    ],
+    [
+     "Cayes de nidification",
+     "Shark, Kalkun, Flanagan, Leduck, Saba, Flat, Pelican, Rata et Two Brothers"
+    ]
+   ],
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "kind": "Oiseau",
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "audubons-shearwater": {
+   "intro": "Un petit oiseau marin, brun foncé dessus et blanc dessous, qui vit au large et ne visite ses nids cachés que la nuit.",
+   "status": "Ses nids sont difficiles à trouver, donc ses effectifs sont inconnus. Le dérangement peut faire partir des colonies entières.",
+   "cal": [
+    [
+     "Nidification",
+     "De décembre à juin, la nuit",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Cayes de nidification",
+     "Saba, Frenchcap, Flat, Cockroach et d'autres cayes"
+    ],
+    [
+     "Poussins",
+     "Ils ressemblent à des boules de duvet gris"
+    ],
+    [
+     "En mer",
+     "Les adultes restent au large quand ils ne sont pas au nid"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "masked-booby": {
+   "intro": "Un fou blanc aux plumes de vol et à la queue sombres et au bec jaune, qui ne niche que sur deux cayes.",
+   "status": "Près de disparaître. Les couples nicheurs des Îles Vierges des États-Unis sont passés de 105 en 2000 à 17 en 2018.",
+   "cal": [
+    [
+     "Nidification",
+     "Surtout l'hiver et le printemps",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Seule colonie",
+     "Cockroach Cay et Sula Cay, au large de Saint-Thomas, sont les seuls lieux de nidification du fou masqué aux Îles Vierges"
+    ],
+    [
+     "Couples nicheurs",
+     "105 (2000), 19 (2013), 14 (2016), 17 (2017), 17 (2018)"
+    ],
+    [
+     "Allure",
+     "Mâles et femelles se ressemblent"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "white-tailed-tropicbird": {
+   "intro": "Un oiseau marin blanc aux très longs brins de queue, aux ailes rayées de noir et au bec jaune orangé, qui niche dans les fissures des falaises.",
+   "status": "Niche sur peu de falaises et de cayes ; les sources utilisées ici ne donnent pas le nombre de couples.",
+   "cal": [
+    [
+     "Nidification",
+     "Surtout de mars à août",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Où il niche",
+     "Fissures de falaises isolées et cayes éloignées : surtout Water Island, Congo et Hans Lollick, et quelques couples sur les falaises du sud de Sainte-Croix"
+    ],
+    [
+     "Nourriture",
+     "Calmars et poissons"
+    ],
+    [
+     "Parade",
+     "Les couples paradent en vol"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "royal-tern": {
+   "intro": "Une grande sterne blanche au bec orange et à la queue courte et fourchue, qui niche en colonies serrées avec la sterne caugek.",
+   "status": "En déclin. Environ 116 à 124 couples ont niché aux Îles Vierges des États-Unis de 2016 à 2018 ; elle ne niche plus aux Îles Vierges britanniques.",
+   "cal": [
+    [
+     "Nidification",
+     "D'avril à juillet",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Cayes de nidification",
+     "Dog, Turtledove et Pelican Cays, parfois Flat Cay et Little Hans Lollick"
+    ],
+    [
+     "Œuf",
+     "Un gros œuf tacheté pondu dans l'herbe basse ou le sable"
+    ],
+    [
+     "Poussins",
+     "Les poussins se regroupent, comme une crèche"
+    ],
+    [
+     "Couples nicheurs",
+     "124 (2016), 116 (2017), 118 (2018)"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "sandwich-tern": {
+   "intro": "Une sterne pâle aux pattes noires, au bec noir à pointe jaune et à la huppe noire ébouriffée quand elle niche.",
+   "status": "En déclin modéré. Les couples nicheurs des Îles Vierges des États-Unis étaient 455 en 2016 et 342 en 2018.",
+   "facts": [
+    [
+     "Cayes de nidification",
+     "Colonies denses sur Dog, Turtledove et Pelican Cays, parfois Flat Cay et Little Hans Lollick"
+    ],
+    [
+     "Œuf",
+     "Un œuf tacheté"
+    ],
+    [
+     "Poussins",
+     "Les poussins se serrent en groupes"
+    ],
+    [
+     "Couples nicheurs",
+     "455 (2016), 299 (2017), 342 (2018)"
+    ],
+    [
+     "Quand elle niche",
+     "Non indiqué dans les sources utilisées ici"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "laughing-gull": {
+   "intro": "La seule mouette qui niche aux Îles Vierges : tête sombre, ailes grises et bec rouge foncé en saison de nidification. Elle arrive au printemps et repart à l'automne.",
+   "status": "Résidente d'été qui niche sur de nombreuses cayes ; les sources utilisées ici ne donnent pas le nombre de couples.",
+   "cal": [
+    [
+     "Présente",
+     "D'avril à septembre",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Cayes de nidification",
+     "Grandes colonies sur Saba, Turtledove, Flat, Dog, Flanagan, Little Hans Lollick et Buck Island (Saint-Thomas), et de plus petites sur beaucoup d'autres cayes"
+    ],
+    [
+     "Nourriture",
+     "Se nourrit à la surface de l'eau, souvent à côté des pélicans"
+    ],
+    [
+     "Quémandeuse",
+     "Elle quémande aussi de la nourriture aux gens, ce qui est mauvais pour elle"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins.",
+    "Ne nourrissez pas les mouettes ; la nourriture humaine est mauvaise pour elles."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "sooty-tern": {
+   "intro": "Une sterne à calotte noire avec un V blanc sur le front, qui niche sur les plages et les salines de Sainte-Croix. On l'appelle là-bas booby bird, bien que ce ne soit pas un fou.",
+   "status": "Niche en quelques endroits de Sainte-Croix ; les sources utilisées ici ne donnent pas le nombre de couples.",
+   "cal": [
+    [
+     "Nidification",
+     "D'avril à juillet",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Où elle niche",
+     "Ruth Cay, Buck Island (Sainte-Croix) et plus de 14 sites sur Sainte-Croix même : plages, salines, et parfois terre, gravier et terrains industriels"
+    ],
+    [
+     "Nom",
+     "Appelée booby bird sur place ; beaucoup de pêcheurs confondent sternes, noddis et fous"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins.",
+    "Les plages et les salines de Sainte-Croix peuvent abriter des nids de sternes d'avril à juillet ; contournez les oiseaux qui nichent."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "brown-noddy": {
+   "intro": "Une sterne brun foncé à calotte blanc argenté, qui pond son œuf au bord des falaises et sous les rochers.",
+   "status": "Niche sur plusieurs cayes ; les sources utilisées ici ne donnent pas le nombre de couples.",
+   "cal": [
+    [
+     "Nidification",
+     "De mai à août",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Cayes de nidification",
+     "Surtout Saba, Turtledove, Flat, Frenchcap, Kalkun, Cricket et Carval Rock"
+    ],
+    [
+     "Œuf",
+     "Un œuf légèrement tacheté au bord d'une falaise ou sous des rochers"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "bridled-tern": {
+   "intro": "Une sterne brun foncé dessus et blanche dessous, à la queue fourchue bordée de blanc, qui garde un seul œuf caché sous les plantes ou les rochers.",
+   "status": "Niche sur quelques cayes ; les sources utilisées ici ne donnent pas le nombre de couples.",
+   "cal": [
+    [
+     "Nidification",
+     "D'avril à août",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Cayes de nidification",
+     "Saba, Turtledove, Flat et Frenchcap"
+    ],
+    [
+     "Œuf",
+     "Un œuf au sol sous les plantes"
+    ]
+   ],
+   "kind": "Oiseau",
+   "kindly": [
+    "Le DPNR demande de ne pas débarquer sur les cayes du territoire d'avril à mi-novembre, pendant la nidification des oiseaux marins. Les oiseaux effrayés qui fuient leur nid peuvent écraser œufs et poussins."
+   ],
+   "warn": [
+    "Si vous accrochez un oiseau de mer, ne coupez pas la ligne. Ralentissez ou arrêtez le bateau et ramenez l'oiseau doucement. Soutenez son corps et ne lui fermez jamais le bec, il pourrait étouffer. Poussez l'ardillon à travers la peau, coupez-le, retirez l'hameçon à reculons et enlevez toute la ligne. Protégez vos yeux : les oiseaux de mer sont forts et leur bec est tranchant. Apportez un oiseau blessé à un vétérinaire ou appelez la Division of Fish and Wildlife : 340-775-6762 (St. Thomas) ou 340-772-1955 (St. Croix)."
+   ]
+  },
+  "smooth-billed-ani": {
+   "intro": "Un coucou tout noir à longue queue et gros bec de perroquet, qui plane de buisson en buisson en bandes bruyantes.",
+   "status": "Vu dans le parc national des Îles Vierges ; les sources utilisées ici ne donnent pas d'effectifs.",
+   "facts": [
+    [
+     "Bandes",
+     "Souvent en bandes de 5 à 12 oiseaux qui planent l'un après l'autre"
+    ],
+    [
+     "Cri",
+     "Un « wei-ik » fort et criard"
+    ],
+    [
+     "Famille",
+     "Membre de la famille des coucous"
+    ]
+   ],
+   "kindly": [
+    "Laissez les lisières broussailleuses où les bandes se nourrissent."
+   ],
+   "kind": "Oiseau"
+  },
+  "lesser-antillean-bullfinch": {
+   "intro": "Un petit pinson noir au menton et à la gorge rouges, avec une touche de rouge devant les yeux.",
+   "status": "Commun dans toutes les Petites Antilles et aux Îles Vierges.",
+   "facts": [
+    [
+     "Allure",
+     "Petit et noir, menton et gorge roussâtres"
+    ],
+    [
+     "Aire",
+     "Les Petites Antilles et les Îles Vierges"
+    ]
+   ],
+   "kindly": [
+    "Les arbustes indigènes à graines et à fruits nourrissent le sporophile ; gardez les chats à l'intérieur."
+   ],
+   "kind": "Oiseau"
+  },
+  "antillean-crested-hummingbird": {
+   "intro": "Le plus petit colibri des Îles Vierges, et l'un des rares colibris au monde à porter une huppe.",
+   "status": "Vit dans les Petites Antilles, aux Îles Vierges et à Porto Rico.",
+   "facts": [
+    [
+     "Huppe",
+     "Les mâles ont une huppe ; celle de la femelle est bien plus petite"
+    ],
+    [
+     "Le plus petit",
+     "Le plus petit des colibris des Îles Vierges"
+    ],
+    [
+     "À Porto Rico",
+     "Il remplace l'émeraude de Porto Rico sur la côte nord-est, à Culebra et à Vieques"
+    ]
+   ],
+   "kindly": [
+    "Plantez des arbustes indigènes en fleurs ; les colibris portent le pollen de fleur en fleur."
+   ],
+   "kind": "Oiseau"
+  },
+  "mangrove-cuckoo": {
+   "intro": "Un coucou discret à tache noire sur la joue, ventre chamois et longue queue, qu'on entend plus qu'on ne le voit.",
+   "status": "Vit dans le parc national des Îles Vierges ; les sources utilisées ici ne donnent pas d'effectifs.",
+   "facts": [
+    [
+     "Où",
+     "Malgré son nom, plus commun en forêt sèche que dans les mangroves"
+    ],
+    [
+     "Nourriture",
+     "Phasmes, cicadelles et chenilles, repérés grâce à sa vue perçante"
+    ],
+    [
+     "Cri",
+     "Un « gah-gah-gah » épais et rauque"
+    ],
+    [
+     "À Porto Rico",
+     "On l'appelle pájaro bobo menor ; assez commun mais difficile à voir, il niche sur l'île"
+    ]
+   ],
+   "kindly": [
+    "Garder la forêt sèche debout garde ce coucou."
+   ],
+   "kind": "Oiseau"
+  },
+  "gray-kingbird": {
+   "intro": "Un tyran gris au masque sombre, qui lance « pipiri pipiri » depuis la cime des arbres.",
+   "status": "Dans les arbres et les buissons de tout Saint-John ; l'un des oiseaux les plus vus à Sainte-Croix et à Buck Island.",
+   "facts": [
+    [
+     "Allure",
+     "Gris dessus, blanchâtre dessous, ailes et queue brunâtres, une raie jaune cachée sur la calotte et un masque sombre"
+    ],
+    [
+     "Nourriture",
+     "Un chasseur d'insectes très actif"
+    ],
+    [
+     "Cri",
+     "Un long « pipiri pipiri » roulé"
+    ],
+    [
+     "À Porto Rico",
+     "On l'appelle pitirre ; l'un des oiseaux les plus communs de Porto Rico, et un dicton dit « cada guaraguao tiene su pitirre » (chaque buse a son tyran)"
+    ]
+   ],
+   "kindly": [
+    "Évitez l'insecticide ; le pipiri attrape des insectes en vol toute la journée."
+   ],
+   "kind": "Oiseau"
+  },
+  "yellow-warbler": {
+   "intro": "Un petit passereau jaune, et la seule paruline qui vit toute l'année à Saint-John.",
+   "status": "Résidente permanente à Saint-John.",
+   "facts": [
+    [
+     "Toute l'année",
+     "La seule paruline qui vit toute l'année à Saint-John"
+    ],
+    [
+     "Vaste aire",
+     "L'une des parulines les plus répandues"
+    ],
+    [
+     "Sainte-Croix",
+     "Observée au refuge national de faune de Sandy Point"
+    ]
+   ],
+   "kindly": [
+    "Laissez debout les arbres et arbustes indigènes où chante la paruline jaune."
+   ],
+   "kind": "Oiseau"
+  },
+  "least-tern": {
+   "intro": "Une petite sterne pâle qui niche à même les plages de sable ouvertes, avec des œufs faciles à écraser.",
+   "status": "Classée menacée dans son aire. Sur les plages ouvertes, le dérangement humain peut faire abandonner œufs ou poussins aux adultes.",
+   "cal": [
+    [
+     "Nidification",
+     "De mai à août",
+     "Buck Island et Sainte-Croix"
+    ]
+   ],
+   "facts": [
+    [
+     "Où elle niche",
+     "Plages de sable ouvertes, dont Buck Island et Sandy Point"
+    ],
+    [
+     "Pourquoi le dérangement compte",
+     "Les œufs et poussins laissés seuls surchauffent au soleil et sont pris par les prédateurs"
+    ]
+   ],
+   "kindly": [
+    "De mai à août, contournez les colonies sur le sable ouvert ; si les adultes tournent et crient au-dessus de vous, vous êtes trop près."
+   ],
+   "kind": "Oiseau"
+  },
+  "st-croix-anole": {
+   "intro": "Un lézard des arbres beige à olive, au fanon jaune orangé, qu'on ne trouve qu'à Sainte-Croix et sur ses petites cayes.",
+   "status": "Ne vit qu'à Sainte-Croix, Buck Island, Protestant Cay et Green Cay.",
+   "facts": [
+    [
+     "Où",
+     "Sainte-Croix et les cayes Buck Island, Protestant Cay et Green Cay"
+    ],
+    [
+     "Buck Island",
+     "Buck Island est un habitat très important pour lui"
+    ],
+    [
+     "Taille",
+     "Mâles d'environ 67 mm et femelles d'environ 49 mm du museau au cloaque"
+    ],
+    [
+     "Une nouvelle menace",
+     "Le lézard terrestre de Porto Rico, arrivé à Sainte-Croix avec des marchandises, mange ses œufs"
+    ]
+   ],
+   "kindly": [
+    "Vérifiez plantes et marchandises venues d'autres îles pour qu'aucun lézard clandestin n'arrive à Sainte-Croix."
+   ],
+   "kind": "Lézard"
+  },
+  "cotton-ginner": {
+   "intro": "Un gecko nain d'environ un pouce qui vit dans la litière du sol forestier, et l'un des animaux terrestres les plus denses au monde.",
+   "status": "Indigène des Îles Vierges et de Culebra ; commun dans la litière.",
+   "facts": [
+    [
+     "Densité",
+     "21,367 par acre mesurés, le vertébré terrestre le plus dense connu"
+    ],
+    [
+     "Où",
+     "La litière du sol forestier ; décrit pour la première fois à Sainte-Croix en 1859"
+    ],
+    [
+     "Noms",
+     "Cotton ginner ; certains l'appellent wood slave"
+    ],
+    [
+     "Indigène",
+     "Un lézard indigène ; beaucoup d'autres geckos sont arrivés ici sur des voiliers"
+    ]
+   ],
+   "kindly": [
+    "Laissez la litière sous les arbres ; c'est là que vivent les geckos nains."
+   ],
+   "kind": "Lézard"
+  },
+  "puerto-rican-ground-lizard": {
+   "intro": "Un grand lézard terrestre rapide au corps de serpent, qui traverse jardins et sentiers. Souvent appelé skink aux Îles Vierges, bien qu'il n'en soit pas un.",
+   "status": "Indigène de Porto Rico, du nord des Îles Vierges des États-Unis et des Îles Vierges britanniques. À Sainte-Croix, c'est un nouveau venu qui nuit aux lézards indigènes.",
+   "facts": [
+    [
+     "Allure",
+     "Plus grand et plus lourd que les anolis, au corps de serpent"
+    ],
+    [
+     "Nourriture",
+     "Mange de petits animaux et des insectes"
+    ],
+    [
+     "À Sainte-Croix",
+     "Trouvé là pour la première fois en 2006, arrivé avec des marchandises ; il mange des geckos nains et les œufs de l'anolis de Sainte-Croix et peut concurrencer le lézard terrestre de Sainte-Croix"
+    ]
+   ],
+   "kindly": [
+    "Ne transportez pas de lézards d'une île à l'autre, même par accident dans des plantes ou du fret."
+   ],
+   "kind": "Lézard"
+  },
+  "leatherback-sea-turtle": {
+   "intro": "La plus grande tortue marine : pas de carapace dure, une peau noire comme du cuir à sept crêtes, jusqu'à 6 pieds et 2,000 livres.",
+   "status": "En danger. Sandy Point, à Sainte-Croix, est la principale plage de ponte de la tortue luth dans le nord de la Caraïbe ; 18 à 55 femelles y ont pondu chaque année.",
+   "cal": [
+    [
+     "Pic de ponte",
+     "De mai à juillet",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Nourriture",
+     "Surtout des méduses et d'autres animaux à corps mou"
+    ],
+    [
+     "Nid",
+     "Au milieu de la plage, sur du sable large et en pente douce ; 60 à 110 œufs par nid, 4 à 11 nids par saison"
+    ],
+    [
+     "Sauver les nids",
+     "Déplacer les nids du sable qui s'érode a réduit les pertes à Sandy Point à moins de 5 pour cent par an"
+    ],
+    [
+     "Signe",
+     "Chacune a sa propre tache rose sur le front"
+    ]
+   ],
+   "kind": "Tortue marine",
+   "kindly": [
+    "Laissez de l'espace et du calme aux tortues qui pondent et aux bébés tortues. Une femelle dérangée en arrivant sur la plage peut repartir en mer sans pondre.",
+    "Sandy Point, à Sainte-Croix, est fermé aux visiteurs du 1er avril au 1er septembre pour protéger les tortues qui pondent."
+   ]
+  },
+  "hawksbill-sea-turtle": {
+   "intro": "Une tortue de récif au bec de faucon et aux écailles chevauchantes brunes, dorées et acajou, qui pond dans la forêt de plage au-dessus du sable.",
+   "status": "En danger. Buck Island et les plages de l'est de Sainte-Croix abritent deux groupes restants de 20 à 40 femelles pondeuses par saison ; moins pondent à Saint-John et Saint-Thomas.",
+   "cal": [
+    [
+     "Pic de ponte",
+     "De juillet à novembre",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Nourriture",
+     "Racle les éponges et d'autres animaux des récifs"
+    ],
+    [
+     "Nid",
+     "Dans la forêt de plage derrière la berme ; 120 à 160 œufs par nid, 1 à 5 nids par saison"
+    ],
+    [
+     "Retour",
+     "Les femelles reviennent pondre tous les 2 à 4 ans"
+    ],
+    [
+     "Taille",
+     "Jusqu'à 3 pieds et 200 livres"
+    ]
+   ],
+   "kind": "Tortue marine",
+   "kindly": [
+    "Laissez de l'espace et du calme aux tortues qui pondent et aux bébés tortues. Une femelle dérangée en arrivant sur la plage peut repartir en mer sans pondre.",
+    "Les tortues imbriquées pondent dans les buissons au-dessus de la plage ; ne défrichez pas la forêt de plage."
+   ]
+  },
+  "green-sea-turtle": {
+   "intro": "Une tortue en forme de cœur qui broute les herbiers à l'âge adulte ; la tortue la plus commune dans les eaux des Îles Vierges.",
+   "status": "Menacée. Les Îles Vierges comptent surtout comme lieu d'alimentation des jeunes tortues vertes ; Sainte-Croix est la seule île où la ponte est régulière.",
+   "cal": [
+    [
+     "Pic de ponte",
+     "D'août à octobre",
+     "Îles Vierges des États-Unis"
+    ]
+   ],
+   "facts": [
+    [
+     "Nourriture",
+     "Les jeunes mangent des œufs de poisson et de petits animaux ; les adultes surtout des herbiers"
+    ],
+    [
+     "Nid",
+     "Au milieu de la plage sur le sable ; 100 à 140 œufs par nid, 2 à 6 nids par saison"
+    ],
+    [
+     "Saint-John",
+     "Le pillage des nids et le ramassage des œufs ont mis fin aux pontes à Saint-John pendant des années ; le premier nid documenté récemment y a été trouvé en 2017"
+    ],
+    [
+     "Sainte-Croix",
+     "Environ 100 nids par an à Sainte-Croix (1980 à 1990) ; 8 à 10 par an à Buck Island"
+    ]
+   ],
+   "kind": "Tortue marine",
+   "kindly": [
+    "Laissez de l'espace et du calme aux tortues qui pondent et aux bébés tortues. Une femelle dérangée en arrivant sur la plage peut repartir en mer sans pondre."
+   ]
+  },
+  "rare-coquis": {
+   "n": "Coquís rares de Porto Rico",
+   "intro": "La plupart des coquís de Porto Rico vivent sur des aires minuscules. Certains comptent parmi les grenouilles les plus rares du monde.",
+   "status": "Le coquí llanero vit dans un seul marais, le guajón dans quelques collines du sud-est, et le coquí doré n'a plus été vu depuis 1981.",
+   "facts": [
+    [
+     "Coquí llanero",
+     "Le plus petit coquí, de la largeur d'une pièce de dix cents ; il ne vit que dans le marais d'eau douce de Sabana Seca, à Toa Baja"
+    ],
+    [
+     "Œufs du llanero",
+     "Il ne pond qu'un à cinq œufs à la base des feuilles d'une sagittaire ; les petites grenouilles éclosent environ trois semaines plus tard"
+    ],
+    [
+     "Coquí guajón",
+     "Il vit dans les grottes et fissures rocheuses (guajonales) du sud-est, de San Lorenzo et Juncos à Maunabo et Patillas"
+    ],
+    [
+     "Pères guajón",
+     "Les mâles gardent les œufs, les tiennent humides et les protègent ; leur chant grave et mélodieux ressemble presque à un écho"
+    ],
+    [
+     "Coquí doré",
+     "Or olive, il vivait dans les broméliacées en altitude dans la Sierra de Cayey et était le seul coquí connu à donner naissance à des petits vivants ; vu pour la dernière fois en 1981"
+    ],
+    [
+     "Coquís de montagne",
+     "Treize espèces de coquí vivent à El Yunque ; l'ouragan María a dévasté 53 % de sa forêt en 2017"
+    ],
+    [
+     "Menaces",
+     "Perte d'habitat, espèces envahissantes, réchauffement et champignon chytride"
+    ]
+   ],
+   "kindly": [
+    "Ne drainez pas, ne comblez pas les marais et n'y jetez rien.",
+    "Laissez broméliacées, rochers et fissures tels que vous les trouvez.",
+    "Observez-le, photographiez-le et laissez-le vivre ; ne l'attrapez pas et n'en faites pas un animal de compagnie."
+   ],
+   "kind": "Grenouille"
+  },
+  "barred-anole": {
+   "n": "Anole tacheté",
+   "intro": "Un petit lézard gris des arbres, avec des taches claires en sablier sur le dos, commun du tronc à la cime.",
+   "status": "Commun et répandu à Porto Rico et aux îles Vierges, sauf à St. Croix.",
+   "facts": [
+    [
+     "Noms",
+     "Lagartijo manchado en espagnol ; barred, spotted ou saddled anole en anglais"
+    ],
+    [
+     "Taille",
+     "Mâles d'environ 4 à 4,4 cm du museau au cloaque"
+    ],
+    [
+     "Où",
+     "Troncs et canopée ; à El Yunque il vit entre 10 et 20 m de haut ; du niveau de la mer à environ 945 m"
+    ],
+    [
+     "Îles",
+     "Porto Rico, Vieques, Culebra, St. Thomas, St. John, Water Island et de nombreux îlots, mais pas St. Croix"
+    ],
+    [
+     "Nourriture",
+     "Surtout des fourmis, et aussi des coléoptères, des mouches, des escargots et des araignées"
+    ]
+   ],
+   "kindly": [
+    "Les grands arbres et les lisières sont sa maison ; laissez-les debout."
+   ],
+   "kind": "Lézard"
+  },
+  "grass-anole": {
+   "n": "Anole des herbes",
+   "intro": "Un lézard fin, brun-jaune, des herbes et des buissons ; les mâles déploient un fanon violet et cramoisi.",
+   "status": "L'un des lézards les plus communs de Porto Rico.",
+   "facts": [
+    [
+     "Noms",
+     "Puerto Rican anole, bush anole ou snake anole en anglais"
+    ],
+    [
+     "Taille",
+     "Environ 3,5 à 4,3 cm du museau au cloaque"
+    ],
+    [
+     "Où",
+     "Buissons et herbes"
+    ],
+    [
+     "Îles",
+     "Porto Rico, Vieques, Culebra et les îles Vierges sauf St. Croix"
+    ]
+   ],
+   "kindly": [
+    "Laissez un peu d'herbe haute et de buissons sans tonte ; c'est là qu'il vit."
+   ],
+   "kind": "Lézard"
+  },
+  "emerald-anole": {
+   "n": "Anole émeraude",
+   "intro": "Un lézard arboricole vert émeraude des forêts humides de montagne de Porto Rico, au fanon jaune.",
+   "status": "Ne vit qu'à Porto Rico, dans les montagnes de Luquillo et la Cordillera Central.",
+   "facts": [
+    [
+     "Aspect",
+     "Vert vif ; il devient brun foncé quand il est excité ; les deux sexes ont un fanon jaune"
+    ],
+    [
+     "Taille",
+     "Mâles jusqu'à environ 7 cm du museau au cloaque, femelles environ 4,5 cm"
+    ],
+    [
+     "Où",
+     "Forêts humides, sur les arbres, rochers et bambous, et dans les caféières près de la forêt, dont El Yunque"
+    ],
+    [
+     "Nourriture",
+     "Surtout de petits insectes ; on l'a aussi vu boire le nectar des fleurs"
+    ],
+    [
+     "Œufs",
+     "Les femelles se reproduisent surtout d'avril à septembre et cachent leurs œufs"
+    ]
+   ],
+   "kindly": [
+    "Les grands arbres et les lisières sont sa maison ; laissez-les debout."
+   ],
+   "kind": "Lézard"
+  },
+  "yellow-chinned-anole": {
+   "n": "Anole à menton jaune",
+   "intro": "Un lézard brun aux yeux bleus, du sol ombragé et du bas des troncs de la forêt pluviale de Luquillo.",
+   "status": "Ne vit qu'à Porto Rico, au cœur de la forêt pluviale de la Sierra de Luquillo.",
+   "facts": [
+    [
+     "Aspect",
+     "Brun ou brun olive tacheté, yeux bleus et fanon brun-jaune ; les mâles ont une crête sur la queue"
+    ],
+    [
+     "Taille",
+     "Mâles en moyenne 6,8 cm du museau au cloaque, femelles 4,5 cm"
+    ],
+    [
+     "Où",
+     "Forêt pluviale de montagne ombragée, de 244 à 1 158 m ; il monte rarement à plus de 5 m sur un tronc"
+    ],
+    [
+     "Nourriture",
+     "Insectes et autres petits animaux, même d'autres anoles et de petites grenouilles"
+    ],
+    [
+     "La nuit",
+     "Il retourne chaque nuit dormir sur la même feuille"
+    ]
+   ],
+   "kindly": [
+    "Les grands arbres et les lisières sont sa maison ; laissez-les debout."
+   ],
+   "kind": "Lézard"
+  },
+  "krugs-anole": {
+   "n": "Anole de Krug",
+   "intro": "Un anole forestier élancé dont la queue fait plus du double de la longueur du corps.",
+   "status": "Ne vit qu'à Porto Rico, du niveau de la mer à 1 200 m.",
+   "facts": [
+    [
+     "Noms",
+     "Krug's anole, olive bush anole ou orange dewlap anole en anglais"
+    ],
+    [
+     "Taille",
+     "Environ 17 cm de long avec la queue"
+    ],
+    [
+     "Où",
+     "Forêt, du niveau de la mer à 1 200 m"
+    ],
+    [
+     "Nourriture",
+     "Petits invertébrés"
+    ]
+   ],
+   "kindly": [
+    "Les grands arbres et les lisières sont sa maison ; laissez-les debout."
+   ],
+   "kind": "Lézard"
+  },
+  "twig-anole": {
+   "n": "Anole des brindilles",
+   "intro": "Le plus petit anole de Porto Rico, un lézard gris marbré qui se cache sur les brindilles et lianes de la canopée.",
+   "status": "Ne vit qu'à Porto Rico, surtout dans la Cordillera Central, de la Sierra de Cayey à Maricao.",
+   "facts": [
+    [
+     "Taille",
+     "3,4 à 4,2 cm du museau au cloaque ; le plus petit anole de Porto Rico"
+    ],
+    [
+     "Où",
+     "Brindilles et lianes près des trouées de la canopée, d'environ 65 à 1 326 m"
+    ],
+    [
+     "Nourriture",
+     "Petits insectes, et nectar des boutons floraux"
+    ],
+    [
+     "Sommeil",
+     "Il dort sur de fines brindilles, la queue enroulée autour ; les couples dorment souvent côte à côte"
+    ],
+    [
+     "Décrit",
+     "Nommé par Williams et Rivero en 1965"
+    ]
+   ],
+   "kindly": [
+    "Les grands arbres et les lisières sont sa maison ; laissez-les debout."
+   ],
+   "kind": "Lézard"
+  },
+  "cooks-anole": {
+   "n": "Anole de Cook",
+   "intro": "Un anole pâle des basses terres de la côte sèche du sud-ouest de Porto Rico.",
+   "status": "En danger ; ne vit que dans le sud-ouest de Porto Rico, y compris l'île de Caja de Muertos.",
+   "facts": [
+    [
+     "Statut",
+     "En danger sur la Liste rouge de l'UICN (2021)"
+    ],
+    [
+     "Où",
+     "Forêt du niveau de la mer à 100 m dans le sud-ouest, dont Caja de Muertos"
+    ],
+    [
+     "Taille",
+     "Mâles d'environ 7 cm du museau au cloaque, femelles d'environ 6 cm"
+    ],
+    [
+     "Nom",
+     "Nommé d'après le botaniste Melville Thurston Cook"
+    ]
+   ],
+   "kindly": [
+    "Gardez debout la forêt sèche côtière ; il ne vit nulle part ailleurs.",
+    "Observez-le, photographiez-le et laissez-le vivre ; ne l'attrapez pas et n'en faites pas un animal de compagnie."
+   ],
+   "kind": "Lézard"
+  },
+  "puerto-rican-racer": {
+   "n": "Couleuvre coureuse de Porto Rico",
+   "intro": "Un serpent brun et fin qui chasse les lézards de jour. Dérangé, il déploie une étroite collerette, comme un petit cobra.",
+   "status": "Préoccupation mineure ; vit à Porto Rico et aux îles Vierges.",
+   "facts": [
+    [
+     "Noms",
+     "Culebra corredora en espagnol ; Puerto Rican racer en anglais"
+    ],
+    [
+     "Le nom",
+     "Son genre, Borikenophis, vient de Borikén, le nom taïno de Porto Rico"
+    ],
+    [
+     "Taille et aspect",
+     "Jusqu'à environ 3 pieds ; brun uni, chaque écaille bordée de plus foncé"
+    ],
+    [
+     "Où",
+     "Forêts comme Toro Negro et El Yunque"
+    ],
+    [
+     "Nourriture",
+     "Chasseur diurne qui peut vivre uniquement de lézards"
+    ]
+   ],
+   "kindly": [
+    "Observez-le, photographiez-le et laissez-le vivre ; ne l'attrapez pas et n'en faites pas un animal de compagnie."
+   ],
+   "kind": "Serpent",
+   "warn": [
+    "Sa morsure est légèrement venimeuse : elle peut causer un gonflement et un engourdissement sévère pendant jusqu'à un mois, mais aucun décès n'est signalé. Ne le prenez pas et ne l'acculez pas ; reculez et laissez-le partir."
+   ]
+  },
+  "mona-reptiles": {
+   "n": "Reptiles de Mona",
+   "intro": "L'île de Mona, entre Porto Rico et Hispaniola, a ses propres serpents et lézards à côté de l'iguane de Mona.",
+   "status": "Plusieurs ne vivent nulle part ailleurs. La couleuvre coureuse de Mona est quasi menacée.",
+   "facts": [
+    [
+     "Couleuvre de Mona",
+     "Ne vit qu'à Mona ; quasi menacée"
+    ],
+    [
+     "Anole de Mona",
+     "Vit à Mona ; préoccupation mineure"
+    ],
+    [
+     "Améive de Mona",
+     "Un lézard terrestre qui ne vit qu'à Mona"
+    ],
+    [
+     "Boa de Mona",
+     "Vit à Mona et à Cayo Diablo ; des boas constricteurs envahissants peuvent s'en nourrir"
+    ],
+    [
+     "Coquí de Mona",
+     "Mona a aussi son propre coquí, Eleutherodactylus monensis"
+    ]
+   ],
+   "kindly": [
+    "À Mona, laissez les animaux où vous les trouvez et n'emportez rien.",
+    "Ne relâchez jamais de serpents ou lézards de compagnie ; les boas envahissants menacent déjà les espèces indigènes."
+   ],
+   "kind": "Reptiles"
+  },
+  "worm-lizards": {
+   "n": "Amphisbène de Porto Rico",
+   "intro": "Un fouisseur sans pattes, brun rosé, qui ressemble à un gros ver de terre. C'est un lézard, pas un serpent.",
+   "status": "Répandu dans les montagnes centrales de Porto Rico ; présent aussi à Vieques, Culebra et aux îles Vierges.",
+   "facts": [
+    [
+     "Nom",
+     "Culebra de dos cabezas, « serpent à deux têtes », car sa tête et sa queue se ressemblent"
+    ],
+    [
+     "Taille",
+     "Jusqu'à environ 25 cm"
+    ],
+    [
+     "Aspect",
+     "Annelé comme un ver de terre, avec 214 à 237 anneaux et des yeux minuscules"
+    ],
+    [
+     "Où",
+     "Sous les bûches, pierres et souches, dans le sol et dans les nids de termites et de fourmis, jusqu'à environ 670 m"
+    ],
+    [
+     "Parents",
+     "Porto Rico compte un autre grand amphisbène, Amphisbaena bakeri"
+    ]
+   ],
+   "kindly": [
+    "Il est inoffensif ; si vous en déterrez un, recouvrez-le de terre."
+   ],
+   "kind": "Lézard"
+  },
+  "plain-pigeon": {
+   "n": "Pigeon simple de Porto Rico",
+   "intro": "Un grand pigeon gris-bleu lavé de lie-de-vin, aux yeux pâles et au bord d'aile blanc, des collines du centre-est de Porto Rico.",
+   "status": "En danger depuis 1970. Les experts estiment qu'il n'en reste que 55 à 200 à l'état sauvage.",
+   "facts": [
+    [
+     "Nom",
+     "Paloma sabanera"
+    ],
+    [
+     "Menaces",
+     "Perte d'habitat et chasse"
+    ],
+    [
+     "Sauvé de justesse",
+     "On le croyait presque éteint dans les années 1930 ; 52 oiseaux ont été retrouvés à Cidra en 1963"
+    ],
+    [
+     "Où",
+     "Surtout autour de Cidra et à Comerío, Caguas, Cayey, Aibonito et San Lorenzo"
+    ],
+    [
+     "Combien",
+     "Les experts estiment 55 à 200 oiseaux à l'état sauvage"
+    ],
+    [
+     "Aspect",
+     "38 à 41 cm ; gris-bleu pâle lavé de lie-de-vin, bord d'aile blanc et œil jaune pâle"
+    ]
+   ],
+   "kindly": [
+    "Gardez debout les grands arbres et les bosquets des collines de Cidra et Cayey.",
+    "Ne chassez pas les pigeons dans son aire ; la chasse est l'une des menaces pour cette espèce."
+   ],
+   "kind": "Oiseau"
+  },
+  "west-indian-whistling-duck": {
+   "n": "Dendrocygne des Antilles",
+   "intro": "Un grand canard sombre à longues pattes qui siffle son propre nom espagnol. Il dort dans les mangroves le jour et se nourrit la nuit.",
+   "status": "Quasi menacé. Des comptages récents suggèrent qu'il est plus nombreux à Porto Rico qu'on ne le pensait.",
+   "facts": [
+    [
+     "Nom",
+     "Chiriría ; son sifflement ressemble au nom"
+    ],
+    [
+     "Où à Porto Rico",
+     "Zones humides comme la réserve de Humacao, la Laguna Cartagena et la Laguna Kiani à Vieques"
+    ],
+    [
+     "Service de nuit",
+     "Ils dorment le jour dans les mangroves de Boquerón et vont se nourrir la nuit à la Laguna Cartagena ; les comptages y ont atteint environ 132 en moyenne"
+    ],
+    [
+     "Nourriture",
+     "Des plantes, dont les fruits du palmier royal"
+    ],
+    [
+     "Menaces",
+     "La chasse, le prélèvement des œufs et la perte des zones humides et des mangroves"
+    ]
+   ],
+   "kindly": [
+    "Gardez debout les mangroves et les bords des zones humides.",
+    "Laissez les canards et leurs œufs tranquilles."
+   ],
+   "kind": "Oiseau"
+  },
+  "white-cheeked-pintail": {
+   "n": "Canard des Bahamas",
+   "intro": "Un canard brun aux joues blanches éclatantes et au bec à base rouge, qui barbote dans les mares salées et les lagunes à mangrove.",
+   "status": "Préoccupation mineure ; vit dans les salines de Vieques et les mares salées des îles Vierges.",
+   "facts": [
+    [
+     "Où",
+     "Dans les salines de Vieques"
+    ],
+    [
+     "Îles Vierges",
+     "L'un des oiseaux des mares salées des îles Vierges"
+    ],
+    [
+     "Habitat",
+     "Lacs saumâtres, estuaires et mangroves, ainsi que des mares d'eau douce"
+    ],
+    [
+     "Nourriture",
+     "Plantes aquatiques, graines, algues et petits animaux aquatiques"
+    ],
+    [
+     "Nid",
+     "Au sol, sous la végétation, près de l'eau"
+    ]
+   ],
+   "kindly": [
+    "Tenez les chiens loin des rives des mares où les canards nichent au sol."
+   ],
+   "kind": "Oiseau"
+  },
+  "red-legged-thrush": {
+   "n": "Merle à pattes rouges oriental",
+   "intro": "Un merle gris ardoise aux pattes, bec et cercle oculaire rouge orangé vif.",
+   "status": "Reconnu comme espèce à part en 2025 ; vit à Hispaniola, Porto Rico et la Dominique.",
+   "facts": [
+    [
+     "Nom",
+     "Zorzal de patas coloradas à Porto Rico"
+    ],
+    [
+     "Espèce à part",
+     "Séparé du merle à pattes rouges en 2025"
+    ],
+    [
+     "Aire",
+     "Hispaniola, Porto Rico et la Dominique"
+    ],
+    [
+     "Nourriture",
+     "Surtout des fruits ; environ un tiers d'insectes, et parfois un escargot, une grenouille ou un lézard"
+    ],
+    [
+     "Où",
+     "Forêts sèches et humides, des basses terres à la montagne, et même terres très déboisées"
+    ]
+   ],
+   "kindly": [
+    "Plantez des arbres fruitiers indigènes ; les merles en dispersent les graines."
+   ],
+   "kind": "Oiseau"
+  },
+  "black-necked-stilt": {
+   "n": "Échasse d'Amérique",
+   "intro": "Un limicole noir et blanc perché sur de très longues pattes roses, qui marche dans les mares salées et les zones humides peu profondes.",
+   "status": "Préoccupation mineure ; présente dans toutes les Antilles.",
+   "facts": [
+    [
+     "Taille",
+     "35 à 39 cm, avec de longues pattes roses et un bec noir fin"
+    ],
+    [
+     "Où",
+     "Mares salées, estuaires et zones humides saumâtres peu profondes"
+    ],
+    [
+     "Nourriture",
+     "Crevettes et autres petits animaux aquatiques, petits poissons et têtards"
+    ],
+    [
+     "Nids",
+     "En colonies lâches sur les vasières ; les voisins défendent la colonie ensemble, et les poussins nagent deux heures après l'éclosion"
+    ],
+    [
+     "Ici",
+     "Inscrite sur la liste des oiseaux de Porto Rico et vue dans les mares salées des îles Vierges"
+    ]
+   ],
+   "kindly": [
+    "Tenez les chiens en laisse sur les rives des mares."
+   ],
+   "kind": "Oiseau",
+   "warn": [
+    "Si les échasses tournent et crient fort au-dessus de vous, vous êtes près de leurs nids ou de leurs petits ; reculez prudemment et regardez où vous marchez."
+   ]
+  },
+  "caribbean-elaenia": {
+   "n": "Élénie siffleuse",
+   "intro": "Un gobemouche olive tout simple à huppe touffue, qui mange insectes et fruits dans les fourrés, jardins et mangroves.",
+   "status": "Préoccupation mineure ; commune dans la plupart des milieux de basse altitude.",
+   "facts": [
+    [
+     "Ici",
+     "La sous-espèce riisii vit à Porto Rico, ses îles voisines et les îles Vierges"
+    ],
+    [
+     "Taille",
+     "14 à 18 cm"
+    ],
+    [
+     "Chant",
+     "Un « jui-up, wit-churr » répété"
+    ],
+    [
+     "Nourriture",
+     "Insectes et fruits, pris perché ou en vol stationnaire"
+    ],
+    [
+     "Où",
+     "Lisières, bois secs, fourrés, parcs, jardins et mangroves côtières"
+    ]
+   ],
+   "kindly": [
+    "Plantez des arbustes fruitiers indigènes et évitez les insecticides."
+   ],
+   "kind": "Oiseau"
+  },
+  "antillean-nighthawk": {
+   "n": "Engoulevent piramidig",
+   "intro": "Un oiseau du crépuscule aux longues ailes qui lance « pikadik » en chassant les insectes au-dessus des terrains ouverts.",
+   "status": "Il élève ses petits dans les îles, puis repart ; on ne sait pas où il passe l'hiver.",
+   "facts": [
+    [
+     "Nom",
+     "Querequequé à Porto Rico, un nom d'origine taïno qui imite son cri"
+    ],
+    [
+     "Cri",
+     "Un bref « pikadik », le plus souvent entendu au-dessus de soi"
+    ],
+    [
+     "Sans nid",
+     "Deux œufs pondus à même le sol nu, ou parfois sur des toits de gravier ; les jeunes volent vers 20 jours"
+    ],
+    [
+     "Où",
+     "Terrains ouverts : terres défrichées, aérodromes, champs de canne et pâturages"
+    ],
+    [
+     "Hiver",
+     "Il repart après la reproduction ; on ne sait pas où"
+    ]
+   ],
+   "kindly": [
+    "Marchez prudemment dans les terrains ouverts ; les œufs reposent à même le sol."
+   ],
+   "kind": "Oiseau"
+  }
+ }
+}

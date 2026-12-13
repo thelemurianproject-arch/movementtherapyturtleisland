@@ -1,0 +1,744 @@
+{
+ "meta": {
+  "seasonsText": "Zile yo pa gen prentan, ete, otòn ak ivè. Mwa ki pi sèk yo se anjeneral desanm rive mas, lapli tonbe pi regilyèman soti avril rive novanm, epi sezon siklòn lan ale soti 1ye jen rive 30 novanm. Nan El Yunque, lapli tonbe tout ane a.",
+  "ancList": "Poko gen anyen ki ajoute pase non moun itilize yo. Konesans Tayino ak lòt pèp Karayib yo ap soti sèlman nan sous ki pibliye epi ki gen non, epi n ap bay pèp la kredi.",
+  "ancEntry": "Poko gen anyen ki ajoute.",
+  "checked": "Verifye 24 novanm 2026.",
+  "warnNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "ancNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "firstSet": "Premye gwoup.",
+  "contentNote": "Se sèlman tèks prezantasyon yo ki tradui; detay yo toujou an anglè.",
+  "about": "Dlo sou tè ak anba tè nan Pòtoriko ak Zile Vyèj Etazini yo: akifè kalkè, rezèvwa nan mòn, ak zile ki viv sou dlo lapli ki tonbe sou do kay.",
+  "pilot": "Sèt fich, ladan yo sitèn kay ak etan sale. Apre sa ap vini larivyè, rezèvwa, sistèm dlo potab pa komin ak kote y ap netwaye.",
+  "kindTitle": "Kijan pou ede",
+  "foot": "Pou aprann, pa pou fè tès. Atlas sa a pa janm di dlo a san danje pou bwè oswa pou naje. Tcheke ak konpayi dlo ou, depatman lasante oswa yon laboratwa sètifye. Si pa gen siy isit la, sa pa vle di pa gen pwoblèm.",
+  "anc": [
+   "Mo hurricane la soti nan lang Taíno, li pase nan panyòl huracán."
+  ]
+ },
+ "entries": {
+  "pr-water": {
+   "intro": "Pi fò moun nan Pòtoriko bwè dlo ki estoke nan rezèvwa nan mòn. De gwo akifè, youn anba chak kòt, bay anpil nan rès la.",
+   "kind": "Rezèv dlo",
+   "pill": "Sitou nan rezèvwa",
+   "facts": [
+    [
+     "Ki kote dlo a soti",
+     "Pi fò moun jwenn dlo nan rezèvwa dlo sifas"
+    ],
+    [
+     "Gwo akifè yo",
+     "Sistèm akifè kalkè kòt nò a ak akifè plèn alivyal kòt sid la se sa ki pi gran e sa moun itilize plis"
+    ],
+    [
+     "Siveyans",
+     "USGS jere anviwon 929 estasyon dlo an tan reyèl nan Florid, Pòtoriko ak Zile Vyèj Etazini yo"
+    ]
+   ],
+   "warn": [
+    "Apre yon siklòn oswa yon inondasyon, swiv avi konpayi dlo ou ak depatman lasante a anvan ou bwè dlo tiyo oswa dlo pi.",
+    "Pa bwè dlo larivyè oswa dlo sous ki pa trete, kèlkeswa jan li sanble klè."
+   ],
+   "n": "Dlo Puerto Rico an kout je"
+  },
+  "north-coast-limestone-aquifer": {
+   "intro": "Dlo k ap pase nan gwòt ak kanal kast nò Pòtoriko. Menm ouvèti ki fè l rich an dlo a kite polisyon vwayaje lwen.",
+   "kind": "Akifè",
+   "pill": "Yo jwenn solvan",
+   "facts": [
+    [
+     "Konbyen li bay",
+     "Dlo anba tè kast la te bay 8 pousan pwodiksyon dlo Pòtoriko an 2005"
+    ],
+    [
+     "Sa yo jwenn",
+     "Yo detekte solvan endistriyèl (konpoze klore tankou TCE ak PCE) nan 471 sou 615 kote yo pran echantiyon (76 pousan) ant 1982 ak 2013"
+    ],
+    [
+     "Pi wo pase limit sante",
+     "319 sou 615 kote yo (52 pousan) te gen omwen yon mezi pi wo pase limit sante dlo pou bwè nan peryòd sa a"
+    ],
+    [
+     "Ki kote",
+     "De zòn parèt, toupre kote netwayaj Upjohn ak pi dlo piblik Vega Alta; nivo yo ap bese"
+    ],
+    [
+     "Poukisa sa dire",
+     "Kast la estoke polisyon epi lage l dousman pandan lontan"
+    ],
+    [
+     "Nan dlo tiyo ak pi",
+     "Yon etid apre sa jwenn melanj nitrat, ftalat ak solvan ni nan dlo anba tè ni nan dlo tiyo nan zòn nan"
+    ]
+   ],
+   "warn": [
+    "Si w ap sèvi ak yon pi prive nan zòn kalkè nan nò a, fè yon laboratwa sètifye teste l; pèsonn lòt p ap teste l pou ou.",
+    "Si ou ansent oswa ou gen yon tibebe lakay ou, mande konpayi dlo ou dènye rapò sou kalite dlo a."
+   ],
+   "n": "Sistèm akwifè kalkè Kòt Nò"
+  },
+  "south-coast-aquifer": {
+   "intro": "Sab ak gravye anba plèn sèk sid la, yo ponpe pou fèm ak vil.",
+   "kind": "Akifè",
+   "pill": "Anba presyon",
+   "facts": [
+    [
+     "Nivo ki bese",
+     "Yon etid sou 55 pi an 2014 jwenn yon kivèt nivo dlo ki bese toupre Santa Isabel, ak yon lòt pi piti e pi fon nan lwès"
+    ],
+    [
+     "Kijan vil yo depann de li",
+     "Li te bay anviwon mwatye dlo piblik kòt sid la"
+    ],
+    [
+     "Nivo jodi a",
+     "USGS pibliye pwofondè dlo nan pi obsèvasyon kòt sid yo"
+    ]
+   ],
+   "warn": [
+    "Toupre kòt la, ponpe anpil ka fè dlo sale antre nan pi yo. Si dlo pi a vin sale, sispann bwè l epi fè teste l."
+   ],
+   "n": "Akwifè Kòt Sid"
+  },
+  "vi-water": {
+   "intro": "Zile Vyèj yo prèske pa gen larivyè. Moun viv sou dlo lapli yo ranmase sou do kay nan sitèn, sou dlo lanmè yo retire sèl ladan l, ak yon ti dlo anba tè.",
+   "kind": "Rezèv dlo",
+   "pill": "Toujou ra",
+   "facts": [
+    [
+     "Twa sous",
+     "Dlo lapli yo ranmase, dlo anba tè ak dlo lanmè yo retire sèl ansanm satisfè bezwen zile yo"
+    ],
+    [
+     "Pati dlo anba tè",
+     "Pi yo te bay 18 pousan dlo yo itilize"
+    ],
+    [
+     "Sen Jan",
+     "Dlo toujou te manke sou Sen Jan"
+    ],
+    [
+     "Kalite",
+     "Anpil nan dlo anba tè a twò sale oswa twò chaje ak mineral pou l reponn nòm sante dlo pou bwè san tretman"
+    ]
+   ],
+   "warn": [
+    "Dlo sitèn se lapli ki soti sou do kay ou. Mande Department of Health Il Vyèj yo kijan pou kenbe yon sitèn pwòp ak kijan pou trete dlo a anvan ou bwè l.",
+    "Apre yon tanpèt, tcheke sitèn nan pou sèl lanmè, fatra ak bèt ki mouri anvan ou sèvi ak dlo a."
+   ],
+   "n": "Dlo nan Zile Vyèj yo",
+   "local": "Sitèn, pi ak lanmè a"
+  },
+  "kingshill-aquifer": {
+   "intro": "Kalkè mou anba sant ak sidwès Sentkwa, sèl akifè ki gen yon vrè gwosè nan Zile Vyèj Etazini yo.",
+   "kind": "Akifè",
+   "pill": "Piti ak saumat",
+   "facts": [
+    [
+     "Sa li bay",
+     "Ti kantite dlo ki pa twò bon, men yon gwo pati nan dlo piblik ak endistriyèl Sentkwa"
+    ],
+    [
+     "Rezèv saumat",
+     "Avèk retire sèl, dlo saumat li vin yon sous posib (estime a 35 milya galon ki ka rekipere)"
+    ]
+   ],
+   "warn": [
+    "Pa bwè dlo pi nan St. Croix ki pa trete oswa ki pa teste."
+   ],
+   "n": "Akwifè Kingshill"
+  },
+  "vi-cisterns": {
+   "intro": "Pi fò kay nan Zile Vyèj yo bwè dlo lapli yo ranmase sou do kay epi mete nan yon sitèn anba oswa bò kay la. Dlo sa a pa trete sof si ou trete l.",
+   "status": "Anviwon 90 pousan kay depann de sitèn. Nan yon etid sou 400 kay an 2019, anviwon kat sitèn sou senk te gen E. coli.",
+   "facts": [
+    [
+     "Konbyen kay",
+     "Anviwon 90 pousan kay nan Zile Vyèj Etazini depann de sitèn dlo lapli kòm prensipal sous dlo yo"
+    ],
+    [
+     "Sa etid 2019 la jwenn",
+     "Anviwon 80 pousan sitèn yo, ak 58 pousan echantiyon tiyo kizin ki konekte ak sitèn, te pozitif pou E. coli"
+    ],
+    [
+     "Mikwòb yo jwenn",
+     "Nan 47 kay yo teste plis: Cryptosporidium nan 36 pousan, Salmonella nan 32, Naegleria nan 30, kontaminasyon twalèt oswa fòs septik nan 9 ak Leptospira nan 6"
+    ],
+    [
+     "Bwè l san trete",
+     "Ansyen etid Depatman Sante jwenn anviwon 18 pousan fanmi bwè dlo sitèn yo san trete"
+    ],
+    [
+     "Apre tanpèt",
+     "Inondasyon ak siklòn ka pote mikwòb oswa pwodui chimik nan sitèn"
+    ]
+   ],
+   "kindly": [
+    "Kenbe goutyè, filt antre a ak dekoupe premye dlo a pwòp; retire fatra chak 7 jou oswa chak fwa ou wè l.",
+    "Anvan yon tanpèt, ranpli sitèn nan e fèmen l pou dlo tanpèt pa antre.",
+    "Pou èd, rele DPNR nan 340-773-1082."
+   ],
+   "kind": "Rezèv dlo",
+   "pill": "Trete anvan ou bwè",
+   "warn": [
+    "Pa sèvi ak dlo sitèn ki pa trete pou bwè, lave fwi ak legim, bwose dan, rense nen, lave blesi ki louvri oswa benyen. Trete l oswa sèvi ak dlo nan boutèy.",
+    "Pou trete ti kantite: bouyi l pandan yon minit, oswa mete 8 gout (1/8 ti kiyè) klowòks òdinè pou chak galon dlo klè (16 gout si li twoub), brase epi tann 30 minit. Trete yon galon oswa mwens chak fwa.",
+    "Filt òdinè pou sediman, frijidè, tiyo ak krich pa retire mikwòb sa yo. Yon sistèm UV yo byen kenbe mache; yon sistèm klò touye pi fò mikwòb men pa Cryptosporidium.",
+    "Apre yon siklòn oswa yon inondasyon, dlo a ka pa bon menm si li sanble klè; netwaye epi dezenfekte sitèn nan anvan ou sèvi avè l ankò."
+   ],
+   "n": "Sitèn lakay",
+   "local": "Sitèn"
+  },
+  "vi-salt-ponds": {
+   "intro": "Etan ki pa fon dèyè plaj la, separe ak bè a pa yon bit debri resif ak sab tanpèt, ak mangwòv toutotou. Yo kenbe labou k ap desann mòn yo anvan l rive sou resif la.",
+   "status": "Anpil ladan yo menase pa konstriksyon, ranplisaj ak ewozyon travay anwo mòn.",
+   "facts": [
+    [
+     "Kijan yo fòme",
+     "Yon bè fèmen dousman ak yon bit debri resif; sab tanpèt monte sou li e mangwòv pouse sou li. Apre sa etan an rankontre lanmè sitou pa dlo k ap filtre anba tè"
+    ],
+    [
+     "Sa ki nan dlo a",
+     "Etan Sen Jan yo se sitou dlo lanmè ki evapore; pi fò etan Zile Vyèj Britanik yo te pi sale pase lanmè (plis pase 50 pa mil) e yo te chanje anpil ak lapli ak sechrès"
+    ],
+    [
+     "Gad resif",
+     "Yo kenbe labou, nitrat ak fosfat anvan yo rive nan lanmè, sa ki pwoteje resif koray"
+    ],
+    [
+     "Lavi",
+     "Mangwòv, mouch sèl, kalmason, krab, milè, chovsourit ak zwazo tankou pye jòn, echas, plivye Wilson ak kanna Bahamas"
+    ],
+    [
+     "Pare tanpèt",
+     "Etan ak mangwòv diminye vag siklòn"
+    ],
+    [
+     "Konstriksyon",
+     "Sou Sen Jan, bè ak resif anba mòn ki gen konstriksyon te resevwa plis labou pase sa ki anba mòn ki pa gen konstriksyon"
+    ]
+   ],
+   "kindly": [
+    "Pa ranpli, pa seche, pa jete fatra nan yon etan sale.",
+    "Lè w ap bati anwo mòn, anpeche tè a desann; labou ranpli etan e toufe resif.",
+    "Gade zwazo yo depi bò a; echas ak plivye fè nich sou rivaj la."
+   ],
+   "kind": "Etan sale",
+   "pill": "Pi sale pase lanmè",
+   "n": "Ma dlo sale",
+   "local": "Ma dlo sale"
+  },
+  "pr-san-juan-reservoirs": {
+   "n": "Rezèvwa San Juan yo",
+   "intro": "De lak ak baraj nan mòn yo nan sid San Juan ki bay dlo kay yo nan zòn metwopoliten an.",
+   "status": "Toude se pou dlo kay nan zòn metwopoliten an. Labou k ap desann soti nan mòn yo ap toujou diminye kantite dlo yo ka kenbe.",
+   "facts": [
+    [
+     "Lago Loíza (Carraízo)",
+     "Otorite Akeduk ak Egou te bati l an 1953 nan Trujillo Alto; li sèvi zòn metwopoliten an"
+    ],
+    [
+     "Lago La Plata",
+     "Bati an 1974 nan Comerío; anviwon 7 mil long epi jiska 100 pye fon; li sèvi zòn metwopoliten an tou"
+    ],
+    [
+     "Kote dlo Lago Loíza soti",
+     "Río Grande de Loíza ak Río Gurabo pote anviwon 89 pousan dlo ki antre"
+    ],
+    [
+     "Labou ap pran plas",
+     "An 1994 Lago Loíza te kenbe 53 pousan sa l te kenbe an 1953; li pèdi anviwon 1.1 pousan chak ane"
+    ],
+    [
+     "Yo te kure l",
+     "Yo te retire labou an 1997; yon etid an 2004 jwenn plis plas pase an 1994"
+    ],
+    [
+     "Nan tout zile a",
+     "Katòz rezèvwa USGS etidye pèdi ant 12 ak 81 pousan plas yo te genyen okòmansman"
+    ]
+   ],
+   "kindly": [
+    "Kenbe tè a sou mòn yo: kouvri tè ki toutouni epi replante apre ou fin netwaye, pou mwens labou desann nan larivyè ak rezèvwa yo.",
+    "Ekonomize dlo lè sechrès, lè rezèvwa yo bese."
+   ],
+   "kind": "Rezèvwa",
+   "pill": "Labou ap plen l"
+  },
+  "pr-supply-reservoirs": {
+   "n": "Lòt gwo rezèvwa Pòtoriko yo",
+   "intro": "Lòt gwo lak dlo pou bwè sou zile a, soti nan mòn nòdwès yo rive sou kòt sid la.",
+   "status": "USGS nonmen uit gwo rezèvwa dlo pou bwè, ki bay prèske 45 pousan dlo piblik la. Labou ap plen yo.",
+   "facts": [
+    [
+     "Konbyen yo bay",
+     "Prèske 45 pousan dlo piblik soti nan uit gwo rezèvwa yo"
+    ],
+    [
+     "Guajataca",
+     "Bati ant 1919 ak 1928 nan Isabela; li sèvi prèske tout nòdwès Pòtoriko ak yon sistèm irigasyon"
+    ],
+    [
+     "Caonillas ak Dos Bocas",
+     "Caonillas (1948, Utuado) fè kouran, apre sa dlo l ale nan Lago Dos Bocas"
+    ],
+    [
+     "Toa Vaca",
+     "Fini an 1972 nan Villalba; anviwon 4 mil long epi jiska 150 pye fon"
+    ],
+    [
+     "Cerrillos",
+     "Nan Ponce, Kò Enjenyè Lame Ameriken an te kòmanse l an 1983 pou dlo kay ak pou kontwole inondasyon"
+    ],
+    [
+     "Cidra",
+     "Anviwon 3 mil long; li sèvi popilasyon metwopoliten an"
+    ],
+    [
+     "Ap plen pi vit pase yo te prevwa",
+     "Lago Dos Bocas, menm jan ak Lago Loíza, ap plen ak labou pi vit pase yo te kalkile lè yo te bati l"
+    ],
+    [
+     "Siklòn",
+     "Siklòn Hortense ak Georges te diminye anpil plas Caonillas ak Dos Bocas"
+    ]
+   ],
+   "kindly": [
+    "Kenbe tè a sou mòn yo: kouvri tè ki toutouni epi replante apre ou fin netwaye, pou mwens labou desann nan larivyè ak rezèvwa yo.",
+    "Ekonomize dlo lè sechrès, lè rezèvwa yo bese."
+   ],
+   "kind": "Rezèvwa",
+   "pill": "Labou ap plen l"
+  },
+  "rio-de-la-plata": {
+   "intro": "Larivyè ki pi long nan Pòtoriko. Li soti nan Sierra de Cayey epi li kouri nan nò rive nan lanmè bò Dorado.",
+   "status": "Sou wout li, li plen Lago Carite ak Lago La Plata. Vil ki bò kote l yo, sitou Comerío, inonde lè gwo lapli tonbe.",
+   "facts": [
+    [
+     "Pi long lan",
+     "Larivyè ki pi long nan Pòtoriko; li pase nan Cayey, Comerío, Naranjito, Toa Alta, Toa Baja ak Dorado, pami lòt"
+    ],
+    [
+     "Kote li kòmanse",
+     "Sou pant lwès Mòn Santa, nan Sierra de Cayey"
+    ],
+    [
+     "Rezèvwa",
+     "Pati anwo l bay Lago Carite dlo; pi ba li fòme Lago La Plata"
+    ],
+    [
+     "Inondasyon",
+     "Yon tanpèt te lage 17.5 pous lapli sou Comerío, prèske tout nan anviwon 24 èdtan, ak inondasyon ak glisman tè sou bò larivyè a"
+    ],
+    [
+     "Vye pon",
+     "Pon Arenas nan Cayey, yon pon fè ki soti an 1894, toujou ap sèvi"
+    ]
+   ],
+   "kindly": [
+    "Kite pyebwa ak raje sou bò larivyè yo; rasin yo kenbe tè a.",
+    "Pa jete fatra nan larivyè, ravin oswa kanal; li fini nan rezèvwa yo ak nan lanmè."
+   ],
+   "kind": "Larivyè",
+   "pill": "Desann vit",
+   "warn": [
+    "Larivyè isit yo monte vit san avètisman lè lapli tonbe nan mòn yo, menm lè syèl la klè. Soti nan dlo a depi premye siy dlo k ap monte, ki vin labou oswa ki pote fatra, epi pa janm travèse yon wout oswa yon pasaj ki inonde.",
+    "Dlo larivyè ak ti kouran dlo ka pote leptospiwoz, yon mikwòb pipi bèt gaye; risk la pi wo apre gwo lapli ak inondasyon. Kouvri koupi yo, pa vale dlo larivyè ni mete tèt ou anba dlo, epi al wè yon doktè si ou gen lafyèv, doulè oswa je wouj apre."
+   ]
+  },
+  "rio-grande-de-loiza": {
+   "intro": "Larivyè ki gen plis dlo nan Pòtoriko. Li soti nan Sierra de Cayey anwo San Lorenzo epi li rive nan lanmè bò Loíza.",
+   "status": "Li plen Lago Loíza, gwo rezèvwa zòn San Juan an, epi li debòde nan Caguas lè gwo lapli tonbe.",
+   "facts": [
+    [
+     "Pi gwo debi",
+     "Larivyè ki gen pi gwo volim dlo nan Pòtoriko"
+    ],
+    [
+     "Pi gwo basen",
+     "Basen li, anviwon 751 kilomèt kare, se pi gwo sou zile a"
+    ],
+    [
+     "Wout li",
+     "Anviwon 64 km atravè San Lorenzo, Caguas, Gurabo, Trujillo Alto, Carolina, Canóvanas ak Loíza"
+    ],
+    [
+     "Dlo San Juan",
+     "Ansanm ak Río Gurabo, li pote anviwon 89 pousan dlo ki antre nan Lago Loíza"
+    ],
+    [
+     "Kat inondasyon",
+     "USGS fè kat inondasyon pou 2.7 mil larivyè a nan Caguas"
+    ]
+   ],
+   "kindly": [
+    "Kite pyebwa ak raje sou bò larivyè yo; rasin yo kenbe tè a.",
+    "Pa jete fatra nan larivyè, ravin oswa kanal; li fini nan rezèvwa yo ak nan lanmè."
+   ],
+   "kind": "Larivyè",
+   "pill": "Pi gwo debi",
+   "warn": [
+    "Larivyè isit yo monte vit san avètisman lè lapli tonbe nan mòn yo, menm lè syèl la klè. Soti nan dlo a depi premye siy dlo k ap monte, ki vin labou oswa ki pote fatra, epi pa janm travèse yon wout oswa yon pasaj ki inonde.",
+    "Dlo larivyè ak ti kouran dlo ka pote leptospiwoz, yon mikwòb pipi bèt gaye; risk la pi wo apre gwo lapli ak inondasyon. Kouvri koupi yo, pa vale dlo larivyè ni mete tèt ou anba dlo, epi al wè yon doktè si ou gen lafyèv, doulè oswa je wouj apre."
+   ]
+  },
+  "rio-grande-de-arecibo": {
+   "intro": "Yon larivyè ki soti nan mòn santral yo epi ki fouye yon gwo kànyon nan kas nò a pou rive nan lanmè bò Arecibo.",
+   "status": "Baraj Caonillas ak Dos Bocas kenbe dlo l. Cetí toujou antre soti nan lanmè nan bouch li.",
+   "facts": [
+    [
+     "Gwosè",
+     "Dezyèm pou debi apre Loíza, epi katriyèm pi long nan Pòtoriko"
+    ],
+    [
+     "Kànyon an",
+     "Li pase nan yon kànyon anviwon 200 m fon ak 800 a 1,200 m lajè"
+    ],
+    [
+     "Baraj",
+     "Baraj ak rezèvwa Dos Bocas (1943) konekte ak rezèvwa Caonillas, ki pi gwo, pi wo sou larivyè a"
+    ],
+    [
+     "Kous cetí",
+     "Yo te estime yon kous jèn pwason nan bouch li a 7.3 a 9.4 milyon"
+    ]
+   ],
+   "kindly": [
+    "Kite pyebwa ak raje sou bò larivyè yo; rasin yo kenbe tè a.",
+    "Pa jete fatra nan larivyè, ravin oswa kanal; li fini nan rezèvwa yo ak nan lanmè."
+   ],
+   "kind": "Larivyè",
+   "pill": "Baraj anwo",
+   "warn": [
+    "Larivyè isit yo monte vit san avètisman lè lapli tonbe nan mòn yo, menm lè syèl la klè. Soti nan dlo a depi premye siy dlo k ap monte, ki vin labou oswa ki pote fatra, epi pa janm travèse yon wout oswa yon pasaj ki inonde.",
+    "Dlo larivyè ak ti kouran dlo ka pote leptospiwoz, yon mikwòb pipi bèt gaye; risk la pi wo apre gwo lapli ak inondasyon. Kouvri koupi yo, pa vale dlo larivyè ni mete tèt ou anba dlo, epi al wè yon doktè si ou gen lafyèv, doulè oswa je wouj apre."
+   ]
+  },
+  "rio-grande-de-anasco": {
+   "intro": "Yon larivyè nan lwès ki soti nan Cordillera Central, nan lwès Adjuntas, epi ki rive nan Pasaj Mona nan nò Mayagüez.",
+   "status": "Dlo li souvan pa rive nan nòm kalite, epi plèn bò lanmè a inonde nan gwo tanpèt.",
+   "facts": [
+    [
+     "Wout li",
+     "Anviwon 40 mil (64 km) nan lwès rive nan Pasaj Mona, 4 mil nan nò Mayagüez"
+    ],
+    [
+     "Vil yo",
+     "Li pase nan Las Marías, San Sebastián, Añasco ak Mayagüez"
+    ],
+    [
+     "Basen li",
+     "Li drene anviwon 468 kilomèt kare, sitou jaden, savann ak forè"
+    ],
+    [
+     "Kalite dlo",
+     "Yon etid inivèsite di larivyè a pa rive nan nòm kalite dlo yo"
+    ],
+    [
+     "Non Tayino",
+     "Tayino yo te rele l Río Guaorabo"
+    ]
+   ],
+   "kindly": [
+    "Kite pyebwa ak raje sou bò larivyè yo; rasin yo kenbe tè a.",
+    "Pa jete fatra nan larivyè, ravin oswa kanal; li fini nan rezèvwa yo ak nan lanmè."
+   ],
+   "kind": "Larivyè",
+   "pill": "Desann vit",
+   "warn": [
+    "Larivyè isit yo monte vit san avètisman lè lapli tonbe nan mòn yo, menm lè syèl la klè. Soti nan dlo a depi premye siy dlo k ap monte, ki vin labou oswa ki pote fatra, epi pa janm travèse yon wout oswa yon pasaj ki inonde.",
+    "Dlo larivyè ak ti kouran dlo ka pote leptospiwoz, yon mikwòb pipi bèt gaye; risk la pi wo apre gwo lapli ak inondasyon. Kouvri koupi yo, pa vale dlo larivyè ni mete tèt ou anba dlo, epi al wè yon doktè si ou gen lafyèv, doulè oswa je wouj apre."
+   ]
+  },
+  "laguna-tortuguero": {
+   "intro": "Yon lagon ki pa fon dèyè dín kòt nò a, ant Vega Baja ak Manatí; se pi gwo lagon natirèl dlo dous sou zile a.",
+   "status": "Rezèv natirèl depi 1979. Yon etid USGS ki pibliye an 2006 jwenn dlo li te respekte nòm kalite Pòtoriko.",
+   "facts": [
+    [
+     "Gwosè",
+     "Anviwon 220 ekta, anviwon 1.2 m fon an mwayèn; soti nan ti kras sale rive nan dous"
+    ],
+    [
+     "Ra",
+     "Youn nan sèlman de lagon natirèl dlo dous nan Pòtoriko"
+    ],
+    [
+     "Konbyen dlo",
+     "Anviwon 708 milyon galon"
+    ],
+    [
+     "Rezèv",
+     "Mete apa an 1979 atravè pwogram zòn kotyè Pòtoriko"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Lapèch pou plezi se youn nan aktivite prensipal yo"
+    ]
+   ],
+   "kindly": [
+    "Pote fatra ou ale lakay.",
+    "Peche pou manje, epi pran sèlman sa ou bezwen."
+   ],
+   "kind": "Lagon",
+   "pill": "Lagon dlo dous"
+  },
+  "cano-tiburones": {
+   "intro": "Yon gwo marekaj sou kòt nò a ant Río Grande de Arecibo ak Río Grande de Manatí, kas la ba l dlo.",
+   "status": "Yon pati se rezèv natirèl. Apre Siklòn María, li te resevwa dlo inondasyon de larivyè yo, sa ki te diminye inondasyon nan vil bò lanmè ki tou pre yo.",
+   "facts": [
+    [
+     "Gwosè",
+     "Anviwon 7,000 kòd; youn nan pi gwo marekaj estyarin Pòtoriko"
+    ],
+    [
+     "Dlo dous",
+     "Li gen pi gwo marekaj dlo dous nan Pòtoriko"
+    ],
+    [
+     "Rezèv",
+     "Yo fè 3,805 kòd tounen rezèv natirèl 16 oktòb 1998"
+    ],
+    [
+     "Apre María",
+     "Li te resevwa anpil dlo larivyè Manatí ak Arecibo, sa ki te diminye inondasyon nan vil tankou Barceloneta"
+    ],
+    [
+     "Nouvo vini",
+     "Kayiman ak piton retikile yo te pote vin viv la kounye a"
+    ]
+   ],
+   "kindly": [
+    "Gade zwazo yo depi chemen yo ak bòdi a; pa antre nan marekaj la apye oswa nan machin.",
+    "Pa jete fatra nan larivyè, ravin oswa kanal; li fini nan rezèvwa yo ak nan lanmè."
+   ],
+   "kind": "Marekaj",
+   "pill": "Pwoteje kont inondasyon",
+   "warn": [
+    "Gen kayiman ki viv nan dlo sa yo. Kenbe timoun ak bèt kay lwen bò dlo a, epi pa ba yo manje ni pwoche yo."
+   ]
+  },
+  "vega-alta-wells": {
+   "n": "Pi piblik Vega Alta",
+   "intro": "Gwoup pi ki bay Vega Alta dlo. An 1983 yo jwenn tout pi yo te gen solvan endistriyèl.",
+   "status": "Sou lis netwayaj nasyonal EPA depi 1984. Yo ponpe dlo anba tè a epi trete l pandan netwayaj la kontinye.",
+   "facts": [
+    [
+     "Sa yo jwenn",
+     "An 1983 tout senk pi ki te sèvi 28,500 moun te gen solvan klore; yo te fèmen pi Ponderosa nan mwa janvye a"
+    ],
+    [
+     "Gwoup pi yo",
+     "Anviwon 15 pi aktif ak 6 inaktif sou 50 kawo, ki bay anviwon 11 milyon galon pa jou"
+    ],
+    [
+     "Tretman",
+     "Yo trete anviwon 20 milyon galon chak mwa"
+    ],
+    [
+     "Toujou anba siveyans",
+     "EPA te kòmanse senkyèm revizyon senk ane li an oktòb 2018"
+    ]
+   ],
+   "kind": "Sit k ap netwaye",
+   "pill": "Dlo trete",
+   "warn": [
+    "Si w ap sèvi ak yon pi prive toupre Vega Alta, fè teste l anvan ou bwè ladan l."
+   ]
+  },
+  "barceloneta-landfill": {
+   "n": "Ansyen pil fatra Barceloneta",
+   "intro": "Yon pil fatra ki fèmen nan Florida Afuera, Barceloneta, kote fatra danjere te fini nan twou kas yo.",
+   "status": "Yo te retire fatra, yo te kouvri pil la epi yo toujou ap siveye dlo anba tè a, paske kay ki tou pre yo bwè dlo piblik ki soti nan pi.",
+   "facts": [
+    [
+     "Sa ki la",
+     "Anviwon 300 tòn fatra danjere nan twa twou ki pa gen pwoteksyon"
+    ],
+    [
+     "Kote l soti",
+     "Li te resevwa fatra vil la ak fatra endistriyèl ak famasetik ki te polye tè a ak dlo anba tè a"
+    ],
+    [
+     "Netwayaj",
+     "Retire fatra, siveye dlo anba tè a ak yon kouvèti; sou lis netwayaj nasyonal EPA depi 1983"
+    ],
+    [
+     "Vwazen yo",
+     "Kay ki tou pre yo resevwa dlo piblik ki soti nan pi"
+    ],
+    [
+     "Sa k ap vini",
+     "EPA etidye yon pwojè solè 4.1 megawat sou sit la"
+    ]
+   ],
+   "kind": "Sit k ap netwaye",
+   "pill": "Kouvri"
+  },
+  "cabo-rojo-groundwater": {
+   "n": "Dlo anba tè Cabo Rojo",
+   "intro": "Solvan dray ak yon enprimri te rive nan pi piblik Cabo Rojo.",
+   "status": "EPA di dlo pi ki rive nan kay yo kounye a respekte nòm dlo pou bwè. Travay sou sous yo ap fèt.",
+   "facts": [
+    [
+     "Sa yo jwenn",
+     "Tès konpayi dlo a ant 2002 ak 2006 jwenn solvan PCE ak TCE nan pi piblik, sitou pi Ana María"
+    ],
+    [
+     "Ki moun li sèvi",
+     "Sis pi sistèm Cabo Rojo Urbano te sèvi anviwon 48,500 moun"
+    ],
+    [
+     "Sous ki posib",
+     "Yo jwenn solvan nan de dray ak yon enprimri"
+    ],
+    [
+     "Plan netwayaj",
+     "Chwazi an 2019; travay sou teren nan ansyen dray la ak enprimri a te kòmanse an 2023"
+    ],
+    [
+     "Revizyon sante",
+     "ATSDR rapòte ti nivo pwodui chimik sa yo nan pi minisipal yo (2012)"
+    ]
+   ],
+   "kind": "Sit k ap netwaye",
+   "pill": "Ap netwaye"
+  },
+  "vega-baja-waste-site": {
+   "n": "Ansyen pil fatra Vega Baja",
+   "intro": "Gen kay sou ak bò yon ansyen pil fatra nan katye Río Abajo nan Vega Baja. Plon nan tè a se pi gwo enkyetid la.",
+   "status": "An 2025 EPA teste 41 pwopriyete kay epi jwenn 8 ki bezwen retire plon; travay sa a planifye.",
+   "facts": [
+    [
+     "Sou lis la",
+     "Ajoute sou lis netwayaj nasyonal final EPA an 1999"
+    ],
+    [
+     "Travay anvan",
+     "Yo te deplase tè ki gen plis pase 450 ppm plon soti nan 25 pwopriyete ak pil fatra nan yon zòn kote moun pa rete"
+    ],
+    [
+     "Limit pi sevè",
+     "An janvye 2024 EPA bese nivo depistaj plon li a 200 ppm"
+    ],
+    [
+     "Tès 2025",
+     "41 pwopriyete teste; 8 bezwen netwaye"
+    ]
+   ],
+   "kind": "Sit k ap netwaye",
+   "pill": "Plon nan tè a",
+   "warn": [
+    "Plon nan tè a fè ti timoun plis mal. Pa kite timoun jwe nan tè ki san zèb, lave men ak jwèt souvan, epi kite soulye nan pòt la."
+   ]
+  },
+  "vieques-navy-range": {
+   "n": "Ansyen teren Marin nan Vieques",
+   "intro": "Pandan plizyè deseni Marin Ameriken an te sèvi ak lès ak lwès Vieques, sitou pou bonbade ak pratike tire.",
+   "status": "Ansyen zòn Marin yo sou lis netwayaj nasyonal EPA. Yon gwo pati tè a se yon refij bèt sovaj kounye a, epi gen bonm ki pa eksploze ki rete.",
+   "facts": [
+    [
+     "Sa l te ye",
+     "Depi Dezyèm Gè Mondyal la, Marin Ameriken an te sèvi ak kèk pati Vieques"
+    ],
+    [
+     "Minisyon",
+     "Gen anpil minisyon ki eksploze ak ki pa eksploze nan zòn tire yo ak nan dlo bò yo"
+    ],
+    [
+     "Pwodui chimik",
+     "Ka gen ladan mèki, plon, pèklorat, TNT, napalm ak iranyòm apovri"
+    ],
+    [
+     "Dlo",
+     "Dlo nan lès Vieques, zòn kote bato ankre nan nò ak dlo bò Waf Mosquito yo enkyete moun"
+    ],
+    [
+     "Moun ak bèt",
+     "Anviwon 9,300 moun rete Vieques; yon gwo pati tè ki afekte a se yon refij ak omwen 25 espès an danje"
+    ],
+    [
+     "Culebra",
+     "Ansyen zòn pratik sou Culebra yo te trete apa"
+    ]
+   ],
+   "kind": "Sit k ap netwaye",
+   "pill": "Bonm ki pa eksploze",
+   "warn": [
+    "Gen minisyon ki poko eksploze ki rete sou tè a ak nan dlo a. Pa antre nan zòn ki gen kloti ak siy, epi pa janm manyen, deplase ni kenbe objè metal; kite yo kote yo ye epi di otorite lokal yo."
+   ]
+  },
+  "pr-tap-water": {
+   "n": "Dlo tiyo Pòtoriko",
+   "intro": "Pifò kay nan Pòtoriko resevwa dlo tiyo nan men Otorite Akeduk ak Egou (AAA).",
+   "status": "Rapò yo jwenn anpil pwoblèm ak tès ak tretman. Swiv avi pou bouyi dlo, sitou apre tanpèt.",
+   "facts": [
+    [
+     "Limit sante",
+     "An 2015, 69.4 pousan moun te resevwa dlo nan sistèm ki gen kontaminan pi wo pase limit sante federal yo, tankou solvan, bakteri kolifòm ak sou-pwodui dezenfeksyon"
+    ],
+    [
+     "Tès",
+     "Pifò pwoblèm yo se paske yo pa t teste dlo a oswa yo pa t rapòte rezilta yo"
+    ],
+    [
+     "Plon",
+     "Anvan Siklòn María, 97.2 pousan moun te resevwa dlo nan sistèm ki gen pwoblèm ak règ federal sou plon"
+    ],
+    [
+     "Apre María",
+     "Plis pase yon tyè izin dlo sal pa t ka mache, epi dlo egou te rive nan dlo moun te sèvi pou bwè ak benyen"
+    ],
+    [
+     "Izin tretman",
+     "AAA fè 114 izin tretman dlo pou bwè mache"
+    ]
+   ],
+   "kindly": [
+    "Rapòte fwit ak tiyo kase bay AAA."
+   ],
+   "kind": "Dlo pou bwè",
+   "pill": "Swiv avi yo",
+   "warn": [
+    "Pandan yon avi pou bouyi dlo, apre yon siklòn, oswa lè sèvis la tounen apre yon koupi, bouyi dlo tiyo a pandan yon minit oswa sèvi ak dlo nan boutèy pou bwè, kwit manje ak bwose dan."
+   ]
+  },
+  "vi-desalination": {
+   "n": "Dlo dessale Zile Vyèj yo",
+   "local": "Dlo WAPA",
+   "intro": "Dlo tiyo piblik sou St. Thomas ak St. Croix se dlo lanmè yo fè vin dous pa osmoz envès.",
+   "status": "Seven Seas Water fè izin yo mache pou WAPA ak kontra alontèm. Anpil kay sèvi ak pwòp sitèn yo pito.",
+   "facts": [
+    [
+     "Ki moun ki resevwa l",
+     "Anviwon 7,100 kont dlo WAPA sou St. Croix ak 6,900 sou St. Thomas ak St. John"
+    ],
+    [
+     "Konbyen",
+     "Izin St. Croix ka fè 3.7 milyon galon pa jou (pi gwo itilizasyon anviwon 2.7); St. Thomas 3.3 milyon (anviwon 2.9)"
+    ],
+    [
+     "Soti nan lanmè",
+     "Chak 100 galon dlo lanmè bay anviwon 40 galon dlo pou bwè; rès la retounen nan lanmè kòm dlo sale fò"
+    ],
+    [
+     "Depi 2013",
+     "Izin osmoz envès St. Croix ranplase dessalman tèmik ki te mache pandan 30 ane"
+    ],
+    [
+     "Sargas",
+     "Sargas ka bouche griyaj kote dlo antre epi bouche filt yo"
+    ],
+    [
+     "Livrezon",
+     "Dlo a rive kay moun nan tiyo ak nan fontèn piblik"
+    ]
+   ],
+   "kindly": [
+    "Ekonomize dlo lè WAPA mande; izin yo ap mache tou pre pi gwo demand lan.",
+    "Gade Sitèn lakay pou trete dlo lapli lakay ou."
+   ],
+   "kind": "Dlo pou bwè",
+   "pill": "Fèt ak dlo lanmè"
+  }
+ }
+}

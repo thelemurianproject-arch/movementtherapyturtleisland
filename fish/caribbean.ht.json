@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "seasonsText": "Zile yo pa gen prentan, ete, otòn ak ivè. Mwa ki pi sèk yo se anjeneral desanm rive mas, lapli tonbe pi regilyèman soti avril rive novanm, epi sezon siklòn lan ale soti 1ye jen rive 30 novanm. Nan El Yunque, lapli tonbe tout ane a.",
+  "ancList": "Poko gen anyen ki ajoute pase non moun itilize yo. Konesans Tayino ak lòt pèp Karayib yo ap soti sèlman nan sous ki pibliye epi ki gen non, epi n ap bay pèp la kredi.",
+  "ancEntry": "Poko gen anyen ki ajoute.",
+  "checked": "Verifye 24 novanm 2026.",
+  "warnNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "ancNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "firstSet": "Premye gwoup.",
+  "contentNote": "Se sèlman tèks prezantasyon yo ki tradui; detay yo toujou an anglè.",
+  "about": "Pwason larivyè natif natal Pòtoriko ak Zile Vyèj Etazini yo. Yo tout bezwen ni larivyè ni lanmè, kidonk yon larivyè ki koupe ak lanmè pèdi pwason li.",
+  "pilot": "Sis pwason ak guts Zile Vyèj yo. Apre sa ap vini dat pwason monte chak larivyè, foto ak enfòmasyon sou nitrisyon.",
+  "healthTitle": "Anvan ou manje pwason larivyè",
+  "foot": "Se pou edikasyon sèlman. Mande depatman lasante lokal la anvan ou manje pwason ki soti nan nenpòt larivyè oswa ravin (gut), epi mande yon doktè sou pwason pandan gwosès oswa pou timoun.",
+  "anc": [
+   "Rakont panyòl yo di Taíno yo te peche ak zen ak liy, nas, filè ak baraj, ki se bariyè ki kenbe pwason yo lè mare a ba."
+  ],
+  "health": [
+   "Nou pa jwenn okenn konsèy kounye a sou manje pwason larivyè, ravin oswa rezèvwa Puerto Rico ni Il Vyèj yo nan ajans lasante oswa anviwònman yo (rechèch 24 novanm 2026). Sa pa vle di pwason yo pwòp. Mande Departamento de Salud Puerto Rico oswa Department of Planning and Natural Resources Il Vyèj yo anvan ou manje pwason ou kenbe.",
+   "Yon etid sou 13 larivyè Puerto Rico te jwenn kouran dlo yo anjeneral pa twò sal, paske inondasyon lave yo souvan. Larivyè ki travèse bouk ak vil yo te gen plis PCB, pestisid ak mèki, epi kèk pwason la te depase gid EPA sou konbyen fwa yo ka manje yo.",
+   "Leptospiwoz, yon maladi pipi bèt gaye nan dlo ak labou, toujou la nan Puerto Rico epi li ogmante apre inondasyon; 156 moun te tonbe malad nan 15 semèn apre siklòn Fiona. Pa bwè, pa naje ni lave nan larivyè ak ti kouran dlo apre gwo lapli oswa inondasyon, epi al wè yon doktè si ou gen lafyèv apre ou te nan dlo larivyè.",
+   "Toupre kòt la: babakouda ak lòt gwo pwason chasè nan resif yo ka gen sigwatera, yon pwazon pwason. St. Thomas ak St. John se pami kote li pi komen. Mande pechè lokal yo ki pwason ak ki kote pou evite."
+  ],
+  "kindTitle": "Peche avèk respè"
+ },
+ "entries": {
+  "sirajo-goby": {
+   "intro": "Yon ti pwason gobi ki gen anpil koulè, ak yon vantouz anba vant li pou l monte dlo ki kouri vit. Pitit yo, yo rele cetí, antre soti lanmè an gwo bann; granmoun yo, yo rele olivo, viv anba wòch larivyè.",
+   "status": "Kote yo mezire l, kous cetí a toujou gwo, epi lapèch pran yon ti pòsyon ladan l sèlman. Baraj ak bouch larivyè ki bouche se pi gwo danje a. Pran ti kras.",
+   "kind": "Lanmè ↔ larivyè",
+   "facts": [
+    [
+     "Ki gwosè kous la",
+     "Nan Río Grande de Arecibo, yo te estime yon kous a 7.3 a 9.4 milyon ti pwason (anviwon 926 a 1,184 kg)"
+    ],
+    [
+     "Konbyen yo peche",
+     "Anviwon 6 a 7 pousan nan kous sa a"
+    ],
+    [
+     "Ki kote moun peche cetí",
+     "Nan bouch larivyè sou kòt lwès ak nò Pòtoriko, chak mwa, ak materyèl senp alamen"
+    ],
+    [
+     "Nan Zile Vyèj yo",
+     "Gobi viv nan basen dlo dous nan guts yo"
+    ],
+    [
+     "Guts Sentomas",
+     "Yo jwenn li nan gut Neltjeberg ak Dorothea, jiska sis nan yon basen; an septanm 2006 yo te wè mal ak koulè repwodiksyon nan Dorothea"
+    ],
+    [
+     "Kat espès",
+     "Sa yo te rele yon sèl gobi, Sicydium plumieri, se yon gwoup espès; yo pwopoze kat pou Pòtoriko, tankou S. gilberti"
+    ]
+   ],
+   "cal": [
+    [
+     "Cetí k ap monte larivyè",
+     "Bann yo antre nan bouch larivyè toupre dènye katye lalin chak sik, soti jen rive janvye",
+     "Etidye nan Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Kous la nouri tout larivyè a: ti pwason yo pote manje lanmè monte anwo. Kite pi fò ladan l.",
+    "Pwason bezwen yon chemen ouvè soti lanmè rive nan mòn. Sipòte retire oswa ouvri vye baraj ak bouch larivyè ki bouche."
+   ],
+   "warn": [
+    "Bouch larivyè yo gen gwo kouran ak inondasyon sibit apre lapli anwo. Kenbe timoun yo toupre epi pa antre lè larivyè a ap monte."
+   ]
+  },
+  "mountain-mullet": {
+   "intro": "Yon pwason ajante ki rapid nan ti larivyè klè nan mòn, pechè larivyè renmen l.",
+   "status": "Nou poko konfime isit la kijan popilasyon l ap mache.",
+   "kind": "Lanmè ↔ larivyè",
+   "facts": [
+    [
+     "Apre siklòn María",
+     "Kantite l te chanje nan yon larivyè yo etidye ane apre siklòn lan"
+    ],
+    [
+     "Pwoblèm ak yon nouvo vini",
+     "Yon siklid ki pa natif, dyab wouj la, chanje kote dajao rete ak jan l aji"
+    ],
+    [
+     "Nan Zile Vyèj yo",
+     "Li viv nan basen dlo dous nan guts yo"
+    ],
+    [
+     "Kontaminan",
+     "Nan yon larivyè lavil, dajao te gen PCB pi wo pase repè EPA pou yon repa pa mwa"
+    ],
+    [
+     "Guts Sentomas",
+     "Yo jwenn li nan gut Neltjeberg ak Turpentine Run, an gwoup jiska sis pa basen; pi gwo yo te mwens pase 12 cm"
+    ]
+   ],
+   "kindly": [
+    "Pa janm lage pwason akwaryòm oswa basen nan yon larivyè oswa yon gut. Pwason ki pa natif te pouse pwason natif soti nan tout moso larivyè."
+   ],
+   "warn": [
+    "Pa manje dajao ki soti nan larivyè ki travèse bouk ak vil: nan yon kote nan vil, yo te gen PCB pi wo pase gid EPA pou yon repa pa mwa. Mande depatman lasante a pou lòt larivyè yo."
+   ]
+  },
+  "bigmouth-sleeper": {
+   "intro": "Yon pwason chasè ak gwo bouch ki repoze nan fon larivyè Pòtoriko.",
+   "status": "Nou poko konfime isit la kijan popilasyon l ap mache.",
+   "kind": "Lanmè ↔ larivyè",
+   "facts": [
+    [
+     "Youn nan nèf",
+     "Pòtoriko gen nèf pwason dlo dous natif, e yo tout bezwen lanmè nan yon moman nan lavi yo"
+    ],
+    [
+     "Pou manje",
+     "Vyann mèg li te gen ti kras kontaminan chimik; chèchè yo di petèt se pi bon pwason larivyè pou manje sou tout zile a"
+    ],
+    [
+     "Mèki",
+     "Nan yon kote lavil, mèki li te pi wo pase repè EPA pou twa repa pa mwa"
+    ]
+   ],
+   "kindly": [
+    "Kenbe larivyè a ouvè sou lanmè."
+   ],
+   "warn": [
+    "Pou larivyè ki nan bouk ak vil, pa manje guavina plis pase twa fwa pa mwa; fanm ansent ak ti timoun ta dwe chwazi pwason ki soti nan larivyè lwen bouk yo."
+   ]
+  },
+  "river-goby": {
+   "intro": "Yon gobi koulè sab nan fon larivyè.",
+   "status": "Nou poko konfime isit la kijan popilasyon l ap mache.",
+   "kind": "Lanmè ↔ larivyè",
+   "facts": [
+    [
+     "Lavi ant larivyè ak lanmè",
+     "Pitit li antre soti lanmè ansanm ak lòt pwason larivyè yo"
+    ]
+   ],
+   "kindly": [
+    "Kenbe larivyè a ouvè sou lanmè."
+   ]
+  },
+  "spinycheek-sleeper": {
+   "intro": "Yon pwason fonse ki trankil nan larivyè plèn ak bouch larivyè.",
+   "status": "Nou poko konfime isit la kijan popilasyon l ap mache.",
+   "kind": "Lanmè ↔ larivyè",
+   "facts": [
+    [
+     "Natif larivyè Pòtoriko",
+     "Youn nan pwason natif zile a ki viv ant lanmè ak larivyè"
+    ]
+   ],
+   "kindly": [
+    "Kenbe larivyè a ouvè sou lanmè."
+   ]
+  },
+  "american-eel": {
+   "intro": "Menm zangi ak sa ki sou kontinan an: li fèt nan lanmè Sagas, li grandi nan larivyè zile a, li tounen nan lanmè pou fè pitit yon sèl fwa.",
+   "status": "L ap bese tout kote li viv, epi se yon priyorite konsèvasyon nan Karayib la. Pran kèk sèlman, oswa pa pran ditou.",
+   "kind": "Larivyè → lanmè pou fè pitit",
+   "facts": [
+    [
+     "Ki kote zangi yo ye nan yon larivyè",
+     "Gen plis zangi toupre bouch larivyè a; sa ki byen lwen anwo yo pi gwo"
+    ],
+    [
+     "Femèl ak mal",
+     "Femèl yo te mezire an mwayèn 463 mm, mal yo 260 mm"
+    ],
+    [
+     "Nan Zile Vyèj yo",
+     "Poko konfime pa yon sous ki gen non"
+    ],
+    [
+     "Kontaminan",
+     "Nan yon larivyè lavil, zangi yo te gen PCB pi wo pase repè EPA pou yon repa pa mwa, ak pestisid dyeldrin pi wo pase repè EPA ki pi wo a"
+    ]
+   ],
+   "kindly": [
+    "Baraj anpeche ti zangi monte ak granmoun desann. Larivyè ouvè fè yo tounen."
+   ],
+   "warn": [
+    "Pa manje zangi ki soti nan larivyè anba bouk ak vil, epi timoun ak fanm ansent pa ta dwe manje yo ditou jiskaske depatman lasante a di lòt bagay: zangi nan vil yo te gen PCB ak pestisid dyeldrin pi wo pase gid EPA yo.",
+    "Kwit zangi a byen kwit nèt."
+   ]
+  },
+  "vi-guts": {
+   "intro": "Nan Zile Vyèj yo, moun rele ti larivyè yo guts: kanal apik ki pote dlo lapli soti nan mòn yo rive nan lanmè. Anpil te konn koule tout ane.",
+   "status": "Dlo ki koule tout ane a bese anpil nan dènye deseni yo.",
+   "kind": "Dlo",
+   "pill": "Ap bese",
+   "facts": [
+    [
+     "Sa ki viv ladan yo",
+     "Yon etid sou 59 kote jwenn 7,336 bèt ak tout pwason ak chevrèt dlo dous natif yo konnen sou zile yo"
+    ],
+    [
+     "Chevrèt",
+     "Senk kalite chevrèt natif viv nan guts Sentomas; pi gwo yo rive gwosè ti woma"
+    ],
+    [
+     "Kote gut rankontre lanmè",
+     "Bouch saumat yo se nasri pou ti milè, bwochè lanmè ak tapon"
+    ],
+    [
+     "Nouvo vini",
+     "Yo lage tilapya ak gipi nan guts yo"
+    ],
+    [
+     "Guts ki pi pwòp, plis natif",
+     "Sou Sentomas, gut ki gen mwens konstriksyon yo etidye a (Neltjeberg) te gen sèt espès natif e pa gen nouvo vini; Turpentine Run, sa ki gen plis konstriksyon, te gen kat natif plis gipi ak tilapya"
+    ],
+    [
+     "Gobi Sentkwa",
+     "Kat espès gobi Sicydium viv nan dlo anndan Sentkwa"
+    ]
+   ],
+   "kindly": [
+    "Tout sa ki antre nan yon gut anwo mòn lan rive nan lanmè. Pa kite fatra, lwil ak savon ladan l.",
+    "Bèt gut yo dwe rive nan lanmè pou fini lavi yo. Kenbe guts yo ouvè, pa ranpli yo ni mete yo nan tiyo."
+   ],
+   "warn": [
+    "Ravin (guts) yo inonde vit apre lapli. Pa antre ladan yo pandan yon tanpèt."
+   ],
+   "n": "Guts Zile Vyèj yo"
+  },
+  "fat-sleeper": {
+   "n": "Dòmilon gra",
+   "intro": "Yon pwason dòmilon ki gen kò gra, tèt plat ak yon tach ble dèyè zòrèy li. Li repoze sou labou mou nan bouch larivyè, lagon ak mangwov.",
+   "status": "Li pa twò menase paske li viv sou yon gwo zòn. Pèt mangwov ak marekaj, ak baryè nan larivyè, se danje yo.",
+   "kind": "Lanmè ↔ larivyè",
+   "pill": "Pa twò menase",
+   "facts": [
+    [
+     "Natif isit",
+     "Youn nan twa pwason dòmilon natif yo nonmen pou Pòtoriko ak Zile Vyèj Ameriken yo"
+    ],
+    [
+     "Jwenn nan Pòtoriko",
+     "Yo ranmase l nan yon ti rivyè dlo dous bò plaj Córcega, sou kòt lwès la"
+    ],
+    [
+     "Gwosè",
+     "Jiska anviwon 15 cm"
+    ],
+    [
+     "Kote li viv",
+     "Soti nan dlo dous rive nan dlo sale: larivyè bò lanmè, ma, mangwov ak kanal, sou labou mou ak nan twou krab"
+    ],
+    [
+     "Lavi li",
+     "Li ponn ze nan bouch larivyè ak lagon; lav yo ale nan lanmè, epi pitit yo tounen monte larivyè a"
+    ],
+    [
+     "Manje",
+     "Li manje plant dlo, labou, ti bèt ak bagay ki mouri"
+    ],
+    [
+     "Kache",
+     "Lè li pè, li antere tèt li nan labou mou"
+    ]
+   ],
+   "kindly": [
+    "Kite mangwov ak bòdi marekaj yo kanpe; se la pitit li grandi.",
+    "Kenbe larivyè a ouvè sou lanmè."
+   ]
+  }
+ }
+}

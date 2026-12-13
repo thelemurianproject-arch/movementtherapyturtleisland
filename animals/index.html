@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Land Animal Atlas · Movement Therapy Turtle Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: same Atlas family, field-guide plain
+   IDEA: what the land animals around you are doing this month
+   PICTURE: the twelve-month strip on every animal
+   COLOUR and TYPE: Site brights on warm paper, Archivo Black + Inter (single theme, as the Plant Atlas)
+   LAYOUT: one mobile column, cards, chips */
+:root{color-scheme:light;--bg:#FFFBF2;--ink:#111;--pink:#FF5FB0;--yellow:#FFD400;--cyan:#00B8F0;--violet:#B9A0FF;--green:#7BD88F;--white:#fff;--disp:'Archivo Black',Inter,sans-serif;--body:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-direction:column;gap:22px}
+h1,h2,.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;margin:0;line-height:1.05}
+h1{font-size:clamp(32px,9.5vw,50px);text-wrap:balance}h2{font-size:20px;margin-top:6px;text-wrap:balance}
+h3{margin:0;font-size:16px}
+p{margin:0}a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,.back{height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;font-family:var(--disp);font-size:13px;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.back{background:var(--white)}
+.card{border:3px solid var(--ink);border-radius:18px;background:var(--white);box-shadow:5px 5px 0 var(--ink);padding:18px}
+.hero{display:flex;flex-direction:column;gap:10px;padding:22px}
+.sci{font-style:italic;font-weight:600}
+.search{display:flex;align-items:center;gap:10px;height:60px;padding:0 18px;border:3px solid var(--ink);border-radius:30px;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.search input{flex:1;height:100%;border:0;outline:0;font:inherit;font-size:17px;background:transparent;color:inherit}
+.search:focus-within{outline:3px solid var(--cyan);outline-offset:2px}
+label.lab,.eyebrow{font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:22px;background:var(--white);font-weight:700;text-decoration:none;font-size:15px;cursor:pointer;font-family:inherit;color:inherit}
+.chip small{font-weight:500;margin-left:6px;opacity:.7}
+.chip.on{background:var(--ink);color:#fff}
+.chip.off{border-style:dashed;opacity:.6;cursor:default}
+.pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);border-radius:12px;background:var(--white);font-size:12px;font-weight:700}
+.y{background:var(--yellow)}.c{background:var(--cyan)}.p{background:var(--pink)}.v{background:var(--violet)}.g{background:var(--green)}
+.list{display:flex;flex-direction:column;gap:14px}
+.item{display:block;text-decoration:none}
+.item .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.item .nm{font-family:var(--disp);font-size:19px;text-transform:uppercase;line-height:1.1;overflow-wrap:anywhere}
+.item p{font-size:15px}
+ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+td{padding:10px 12px;border-top:2px solid var(--ink);vertical-align:top}tr:first-child td{border-top:0}
+td:last-child{text-align:right}
+.tbl{padding:0;overflow:hidden}
+.note{font-size:13px;border:2px dashed var(--ink);border-radius:14px;padding:12px 14px}
+.sec{display:flex;flex-direction:column;gap:10px}
+.warn{background:#FFF1C2}
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.mo{min-height:48px;border:3px solid var(--ink);border-radius:12px;background:var(--white);font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:inherit}
+.mo.now{background:var(--yellow)}.mo.on{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--pink)}
+.mo:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.strip{display:flex;flex-direction:column;gap:12px}
+.crow{display:flex;flex-direction:column;gap:4px}
+.crow .lbl{font-weight:700;font-size:14px}.crow small{display:block;font-weight:500;opacity:.8;font-size:12.5px}
+.bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.bar i{height:22px;border:2px solid var(--ink);border-radius:6px;background:var(--white)}
+.bar span{font-size:11px;font-weight:700;text-align:center}
+.k-breed{background:var(--pink)!important}.k-young{background:var(--yellow)!important}.k-move{background:var(--cyan)!important}.k-dorm{background:var(--violet)!important}.k-season{background:var(--green)!important}
+.key{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px}
+.key b{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:4px}
+.hap{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden}
+.hap a{display:flex;gap:10px;align-items:flex-start;padding:12px 16px;border-top:2px solid var(--ink);text-decoration:none}
+.hap a:first-child{border-top:0}
+.hap b{flex:0 0 14px;height:14px;margin-top:4px;border:2px solid var(--ink);border-radius:4px}
+.count{font-weight:700}
+.srcs{font-size:13px;display:flex;flex-direction:column;gap:6px;padding-left:20px}
+.links{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:8px 18px;border:3px solid var(--ink);border-radius:14px;background:var(--white);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.mo.on{transition:box-shadow .2s}}
+.ph{margin:-22px -22px 4px;border-radius:15px 15px 0 0;overflow:hidden;background:#e9e4d8}
+.ph img{display:block;width:100%;height:clamp(220px,55vw,360px);object-fit:cover}
+.cred{font-size:12px;opacity:.75;margin-top:-4px}
+.thumb{width:88px;height:88px;border-radius:12px;border:2px solid var(--ink);object-fit:cover;background:#e9e4d8}
+.item.has{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:start}
+
+/* button spacing on narrow phones (2026-12-01): months in 4 columns, seasons in 3, words never touch the border */
+.mo{padding:0 4px;line-height:1.15}
+.tab{padding:6px 6px}
+@media(max-width:420px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chip{padding:6px 16px;max-width:100%;flex-wrap:wrap;row-gap:2px}.chip small{margin-inline-start:8px}
+a.card{overflow-wrap:anywhere}a.card *{min-width:0;overflow-wrap:anywhere;hyphens:auto}a.card .nm{max-width:100%;overflow-wrap:anywhere!important}
+</style>
+</head>
+<body>
+<script src="homebar.js"></script><script src="../train/save.js" defer></script><script src="../train/sitemenu.js" defer></script>
+<main id="app"><p>Loading the Atlas…</p></main>
+<script src="i18n.js"></script>
+<script src="cb.js"></script>
+<script>
+{
+const QS=[["se","Southeast",1],["ne","Northeast",0],["sw","Southwest",0],["nw","Northwest",0],["cb","Caribbean",0]];
+const RG=[["nfl","North Florida & Panhandle",1],["app","Appalachian Mountains",0],["pied","Piedmont",0],["acp","Atlantic Coastal Plain",0],["gulf","Gulf Coast",0],["delta","Lower Mississippi Valley",0],["cfl","Central Florida",0],["sfl","South Florida & Keys",0]];
+const GR=[["Mammals","y"],["Birds","c"],["Reptiles","g"],["Amphibians","v"]];
+const LB={game:["Harvested for food","g"],limited:["Harvest with care","y"],protect:["Learn about, don't take","p"],pending:["Harvest status to confirm",""]};
+const KD={breed:"Breeding",young:"Eggs and young",move:"Moving through",dorm:"Dormant or denned",season:"Harvest season"};
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const FULL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const NOWM=new Date().getMonth();
+const S={m:NOWM,grp:"",lab:"",text:"",rg:"",q:"se"};
+const RGS={se:RG,ne:[["nw","North Woods (ME, NH, VT, Adirondacks)"],["nec","New England Coast & Islands"],["sne","Southern New England"],["hud","Hudson Valley & Catskills"],["gl","Great Lakes Plain"],["app","Northern Appalachians & Alleghenies"],["mac","Mid-Atlantic Coastal Plain & Pine Barrens"],["pied","Northern Piedmont"]]};
+RGS.sw=[["son","Sonoran Desert"],["chi","Chihuahuan Desert"],["moj","Mojave Desert"],["cp","Colorado Plateau & canyon country"],["sr","Southern Rockies"],["gb","Great Basin"],["sp","Southern Plains & Texas Hill Country"],["cal","California coast & chaparral"],["sn","Sierra Nevada"]];
+RGS.nw=[["pc","Pacific coast & Coast Ranges"],["cas","Cascades"],["pug","Puget Sound & Willamette Valley"],["col","Columbia Plateau"],["nr","Northern Rockies"],["ngp","Northern Great Plains"],["snk","Snake River Plain & northern Great Basin"]];
+const QN={se:"Southeast",ne:"Northeast",sw:"Southwest",nw:"Northwest"};
+const regs=(x,q)=>{q=q||S.q;return q==="se"?x.r:(x[q]||[])};
+const rgName=(k,q)=>(RGS[q||S.q].find(r=>r[0]===k)||[0,k])[1];
+const inRg=x=>S.rg?regs(x).includes(S.rg):regs(x).length>0;
+let C=[],by={};
+const e=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const gcol=g=>(GR.find(k=>k[0]===g)||[0,"y"])[1];
+const app=document.getElementById("app");
+const top=(back)=>`<div class="top">${back?`<a class="back" href="#home">&larr; Atlas</a>`:``}<a class="logo" href="#home">Animals</a></div>`;
+const foot=`<p class="note">For education only. Watch wild animals from a distance and never handle or feed them. Check your state's wildlife and health agencies before eating wild game. For an injured or orphaned animal, call a licensed wildlife rehabilitator. Exact dens, nests, roosts, burrows and breeding ponds are never shown.</p>`;
+const ul=a=>`<ul>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ul>`;
+const sec=(h,a)=>a&&a.length?`<div class="sec"><h2>${h}</h2>${ul(a)}</div>`:"";
+const lab=x=>{const l=LB[x.label];return `<span class="pill ${l[1]}">${l[0]}</span>`};
+function match(x){
+  if(!inRg(x)) return false;
+  if(S.grp&&x.grp!==S.grp) return false;
+  if(S.lab&&x.label!==S.lab) return false;
+  if(S.text){const n=norm(S.text); if(!norm([x.n,x.sci,x.grp,x.move,x.cal.map(c=>c[0]).join(" ")].join(" ")).includes(n)) return false}
+  return true;
+}
+function card(x){
+  const now=x.cal.filter(c=>c[1].includes(S.m));
+  const extra=now.length?now.map(c=>`<p><strong>${e(c[0])}:</strong> ${e(c[2])}</p>`).join(""):`<p>${e(x.intro)}</p>`;
+  return `<a class="card item" href="#a-${x.id}"><div class="hd"><span class="nm">${e(x.n)}</span><span>${lab(x)}</span></div><p class="sci">${e(x.sci)}</p>${extra}</a>`;
+}
+const chip=(on,label,attr,cls="")=>`<button class="chip ${cls} ${on?"on":""}" aria-pressed="${on}" ${attr}>${label}</button>`;
+function happening(){
+  const rows=[];C.filter(inRg).forEach(x=>x.cal.forEach(c=>{if(c[1].includes(S.m)) rows.push([x,c])}));
+  const ord=["move","breed","young","dorm","season"];rows.sort((a,b)=>ord.indexOf(a[1][3])-ord.indexOf(b[1][3])||a[0].n.localeCompare(b[0].n));
+  return rows.length?`<div class="card hap">${rows.map(([x,c])=>`<a href="#a-${x.id}"><b class="k-${c[3]}"></b><span><strong>${e(x.n)}:</strong> ${e(c[0].toLowerCase())}. <span style="opacity:.8">${e(c[2])}</span></span></a>`).join("")}</div>`:`<p class="note">No verified timing for ${FULL[S.m]} yet.</p>`;
+}
+const key=()=>`<p class="key">${Object.entries(KD).map(([k,l])=>`<span><b class="k-${k}"></b>${l}</span>`).join("")}</p>`;
+function home(){
+  app.innerHTML=top()+`<div class="sec"><h1>Land Animal Atlas</h1><p>Mammals, birds, reptiles and amphibians native to North America: where they live, what they are doing each month, how to share the land with them safely, and which may be hunted.</p><p class="note">${QN[S.q]}: ${C.filter(x=>regs(x).length).length} animals so far. Each animal shows only in the regions their sources place them in. Photos and ancestral knowledge entries come next.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Quarter of America</p><div class="chips">${QS.map(([k,l,live])=>QN[k]?chip(S.q===k,l,`data-q="${k}"`):live?`<span class="chip on">${l}</span>`:`<span class="chip off">${l}<small>soon</small></span>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Region</p><div class="chips">${chip(!S.rg,"All "+QN[S.q],'data-r=""')}${RGS[S.q].map(([k,l])=>chip(S.rg===k,`${e(l)}<small>${C.filter(x=>regs(x).includes(k)).length}</small>`,`data-r="${k}"`)).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">What's happening here in</p><div class="months" role="tablist">${MN.map((m,i)=>`<button role="tab" aria-selected="${S.m===i}" class="mo ${S.m===i?"on":i===NOWM?"now":""}" data-m="${i}">${m}</button>`).join("")}</div><h2>${FULL[S.m]}${S.m===NOWM?" · now":""}</h2>${happening()}${key()}<p style="font-size:13px">Timing is the usual pattern, not a promise. Each animal's page says where its dates come from.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Check live</p><div class="links"><a class="btn" href="https://birdcast.info/">BirdCast: tonight's bird migration<span aria-hidden="true">&rarr;</span></a><a class="btn" href="https://myfwc.com/research/wildlife/health/white-tail-deer/cwd/florida/updates/">Florida deer disease (CWD) updates<span aria-hidden="true">&rarr;</span></a><a class="btn" href="https://myfwc.com/hunting/season-dates/zone-map/">Florida hunting zones and season dates<span aria-hidden="true">&rarr;</span></a></div></div>`
+  +`<div class="sec"><label class="lab" for="q">Search</label><div class="search"><span aria-hidden="true">&#128269;</span><input id="q" type="search" autocomplete="off" placeholder="Try bear, snake, nesting, tortoise" value="${e(S.text)}"></div></div>`
+  +`<div class="sec"><p class="eyebrow">Group</p><div class="chips">${chip(!S.grp,"All",'data-g=""')}${GR.map(([g])=>chip(S.grp===g,`${g}<small>${C.filter(x=>x.grp===g).length}</small>`,`data-g="${g}"`)).join("")}<span class="chip off">Pollinators &amp; insects<small>later</small></span></div><p class="eyebrow" style="margin-top:6px">Harvest label</p><div class="chips">${chip(!S.lab,"All",'data-l=""')}${chip(S.lab==="game","Harvested for food",'data-l="game"')}${chip(S.lab==="limited","Harvest with care",'data-l="limited"')}${chip(S.lab==="protect","Learn about, don't take",'data-l="protect"')}</div></div>`
+  +`<div class="sec"><p class="count" id="cnt"></p><div class="list" id="list"></div></div>`+foot;
+  draw();
+  app.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{S.m=+b.dataset.m;const y=window.scrollY;home();window.scrollTo(0,y)});
+  app.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{S.q=b.dataset.q;S.rg="";const y=window.scrollY;home();window.scrollTo(0,y)});
+  app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{S.rg=b.dataset.r;const y=window.scrollY;home();window.scrollTo(0,y)});
+  app.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{S.grp=b.dataset.g;const y=window.scrollY;home();window.scrollTo(0,y)});
+  app.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{S.lab=b.dataset.l;const y=window.scrollY;home();window.scrollTo(0,y)});
+  const q=document.getElementById("q"); q.oninput=()=>{S.text=q.value.trim();draw()};
+}
+function draw(){
+  const L=C.filter(match);
+  document.getElementById("cnt").textContent=`${L.length} animal${L.length===1?"":"s"} · ${S.rg?rgName(S.rg):"All "+QN[S.q]} · ${FULL[S.m]}`;
+  document.getElementById("list").innerHTML=L.map(card).join("")||`<p class="note">Nothing matches these filters yet. Try another group or clear the search.</p>`;
+}
+function animal(id){
+  const x=by[id]; if(!x) return home();
+  const strip=`<div class="sec"><h2>Through the year</h2><div class="card strip">`
+   +(x.cal.length?`<div class="bar">${MN.map(m=>`<span>${m[0]}</span>`).join("")}</div>`+x.cal.map(c=>`<div class="crow"><span class="lbl">${e(c[0])}<small>${e(c[2])} · <em>${e(c[4])}</em></small></span><div class="bar" role="img" aria-label="${e(c[0])}: ${e(c[2])}">${MN.map((m,i)=>`<i class="${c[1].includes(i)?"k-"+c[3]:""}"></i>`).join("")}</div></div>`).join("")+key():"")
+   +(x.calGap?`<p class="note"><strong>Not yet known here.</strong> ${e(x.calGap)}</p>`:"")
+   +`<p style="font-size:13px">The label in italics says how local each date is. "Studied here" is measured in one of this animal's regions. "Florida-wide" and "Range-wide" are broader patterns and are approximate for any one region.</p></div></div>`;
+  const nut=x.nut?`<div class="sec"><h2>Nutrients</h2><div class="chips" style="gap:6px"><span class="pill g">${e(x.nut.match)}</span></div><p style="font-size:14px">${e(x.nut.per)}</p><div class="card tbl"><table>${x.nut.rows.map(n=>`<tr><td><strong>${e(n[0])}</strong></td><td>${e(n[1])}</td></tr>`).join("")}</table></div>${x.nut.note?`<p style="font-size:14px">${e(x.nut.note)}</p>`:""}<p style="font-size:13px"><span>Source:</span> ${e(x.nut.src)}</p></div>`:x.gap?`<div class="sec"><h2>Nutrients</h2><p class="note"><strong>Data gap.</strong> ${e(x.gap)}</p></div>`:"";
+  app.innerHTML=top(1)
+  +`<div class="card hero ${gcol(x.grp)}"><div class="chips" style="gap:6px">${lab(x)}<span class="pill">${e(x.grp)}</span><span class="pill">${e(x.move)}</span></div><h1 style="overflow-wrap:anywhere">${e(x.n)}</h1><p class="sci">${x._n&&x.n!==x._n?`<span style="font-style:normal">${e(x._n)} · </span>`:""}${e(x.sci)}</p><p>${e(x.intro)}</p></div>`
+  +`<div class="card sec"><h2>${LB[x.label][0]}</h2><p>${e(x.labelNote)}</p></div>`
+  +strip
+  +`<div class="sec"><h2>Where it lives</h2>${["se","ne","sw","nw"].filter(q=>regs(x,q).length).map(q=>`<p class="eyebrow" style="margin:6px 0 4px">${QN[q]}</p><div class="chips">${regs(x,q).map(k=>`<span class="pill">${e(rgName(k,q))}</span>`).join("")}</div>`).join("")}<div class="card"><p><strong>Range:</strong> ${e(x.range)}</p><p style="margin-top:8px"><strong>Habitat:</strong> ${e(x.hab)}</p>${x.expand?`<p style="margin-top:8px"><strong>How they got here:</strong> ${e(x.expand)}</p>`:""}</div></div>`
+  +sec("How to know them",x.ident)
+  +(x.look.length?`<div class="card warn sec"><h2>Don't confuse them with</h2>${ul(x.look)}</div>`:"")
+  +sec("Their place on the land",x.role)
+  +sec("As food",x.food)+nut
+  +(x.eat.length?`<div class="card warn sec"><h2>Before you eat them</h2>${ul(x.eat)}</div>`:"")
+  +(x.share.length?`<div class="card warn sec"><h2>Sharing the land</h2>${ul(x.share)}</div>`:"")
+  +`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet. Entries come only from published, named sources and are credited to the specific nation.</p></div>`
+  +sec("Harvest kindly",x.kind)
+  +((x.label==="game"||x.label==="limited")&&x.r.length===1&&x.r[0]==="nfl"?`<div class="links"><a class="btn" href="https://myfwc.com/hunting/">FWC hunter safety courses<span aria-hidden="true">&rarr;</span></a></div>`:"")
+  +`<div class="sec"><h2>Sources</h2><ul class="srcs">${x.src.map(s=>`<li><a href="${e(s[1])}">${e(s[0])}</a></li>`).join("")}</ul><p style="font-size:13px">Checked ${e(x.chk||"24 November 2026")}.</p></div>`+foot;
+}
+function route(){const h=location.hash.slice(1); if(h.startsWith("a-")) animal(h.slice(2)); else home(); window.scrollTo(0,0)}
+/* Rule 4: ordinary descriptions may be shown in the reader's language from land.<lang>.json. Safety, health, harvest and ancestral text stay English. */
+const TR={},TF={animals:["n","intro","range","hab","move","labelNote","calGap","gap","expand"]},TL={animals:["ident","role","share","kind","look","eat","food"]};
+const lang=()=>{let l="";try{l=localStorage.getItem("nfb-lang")||""}catch(_){}if(!["en","es","ht","fr","he"].includes(l)){l=(navigator.language||"en").slice(0,2).toLowerCase();if(l==="iw")l="he";if(!["es","ht","fr","he"].includes(l))l="en"}return l};
+const overlay=d=>{for(const g in TF)(d[g]||[]).forEach(x=>TF[g].forEach(f=>{if(typeof x[f]!=="string")return;const en=x[f];Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return v||en}})}));for(const g in TL)(d[g]||[]).forEach(x=>TL[g].forEach(f=>{if(!Array.isArray(x[f])||!x[f].length)return;const en=x[f];Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?v:en}})}))};
+Promise.all(["es","ht","fr","he"].map(l=>fetch(`land.${l}.json`).then(r=>r.ok?r.json():null).then(d=>{if(d){TR[l]=d;if(d.notice)(window.NFB_TNOTE=window.NFB_TNOTE||{})[l]=d.notice}}).catch(()=>{}))).then(()=>fetch("animals.json")).then(r=>r.json()).then(a=>{const o=GR.map(g=>g[0]);C=a.sort((p,q)=>o.indexOf(p.grp)-o.indexOf(q.grp)||p.n.localeCompare(q.n));overlay({animals:C});C.forEach(x=>{if(!Array.isArray(x.cal))return;const en=x.cal;Object.defineProperty(x,"_cal",{value:en});Object.defineProperty(x,"cal",{enumerable:true,get(){const t=TR[lang()],tc=t&&t.animals&&t.animals[x.id]&&t.animals[x.id].calx;return Array.isArray(tc)&&tc.length===en.length?en.map((r,i)=>{const v=tc[i];return v?[v[0]||r[0],r[1],v[1]||r[2],r[3],v[2]||r[4]].concat(r.slice(5)):r}):en}})});by=Object.fromEntries(C.map(x=>[x.id,x]));window.addEventListener("hashchange",route);route()}).catch(()=>{app.innerHTML='<p>The Atlas could not load. Please refresh the page.</p>'});
+}
+</script>
+</body>
+</html>

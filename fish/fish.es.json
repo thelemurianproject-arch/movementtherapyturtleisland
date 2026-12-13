@@ -1,0 +1,3310 @@
+{
+ "notice": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+ "fish": {
+  "gulf-sturgeon": {
+   "n": "Esturión del Golfo",
+   "intro": "Un pez antiguo, acorazado y con cola de tiburón. Se alimenta en el Golfo en invierno y pasa los meses cálidos descansando en el río, donde es famoso por saltar por completo fuera del agua.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Amenazado. El Suwannee tiene la mayor corrida de Florida, pero el pez sigue siendo raro en todo el Golfo. Déjelo en el agua.",
+   "status": "Amenazado",
+   "life": [
+    "Algunos esturiones del Suwannee también desovan en otoño; los estudios sugieren que hasta cerca de uno de cada cinco peces nace del desove de otoño.",
+    "Dos grupos genéticamente distintos usan el Suwannee, cada uno fiel a su propia época de desove.",
+    "Pueden vivir décadas; el esturión del Suwannee más viejo marcado y recapturado tenía unos 27–28 años.",
+    "Río Suwannee: los adultos llegan del Golfo sobre todo en marzo y abril, ayunan todo el verano en el río, empiezan a bajar hacia septiembre y se van a fines de octubre o en noviembre, cuando el agua baja de unos 68 °F. Un estudio de 2025 halló aquí dos poblaciones, una que desova en primavera y otra en otoño. Saltan: la FWC pide a quienes navegan que vayan despacio y usen chaleco salvavidas de la primavera al verano.",
+    "Apalachicola–Chattahoochee–Flint: uno de los siete ríos donde todavía desova el esturión del Golfo. Entran desde el Golfo en marzo–mayo y pasan de octubre/noviembre a marzo en las bahías y el Golfo cercano a la costa.",
+    "Río Choctawhatchee: el esturión del Golfo todavía desova en el sistema del Choctawhatchee.",
+    "Cuenca del Mobile: se da por hecho que las poblaciones que desovaban en el sistema del Mobile ya no existen.",
+    "Ríos Pascagoula y Pearl: el esturión del Golfo desova en los sistemas del Pascagoula y del Pearl. En el Pascagoula empiezan a dejar el agua dulce de fines de septiembre a mediados de octubre, cuando el agua se enfría a unos 70–79 °F.",
+    "Ríos Escambia y Yellow–Blackwater: NOAA Fisheries incluye ambos entre los siete sistemas fluviales donde el esturión del Golfo aún se reproduce. Desovan en primavera y otoño; en primavera desovan en los tramos altos a unos 59–68 °F."
+   ],
+   "ident": [
+    "Cuerpo largo con hileras de placas óseas (escudos), cola parecida a la de un tiburón y hocico largo con barbillas delante de una boca succionadora."
+   ],
+   "share": [
+    "Los esturiones que saltan pueden herir gravemente a quienes van en bote, y una niña murió en 2015. No hay aviso: simplemente saltan.",
+    "Vaya despacio, vigile todo alrededor del bote y haga que todos lleven chaleco salvavidas, sobre todo quien vaya sentado en la proa.",
+    "Los saltos son más comunes donde los esturiones se reúnen en pozas profundas, desde la primavera hasta el final del verano.",
+    "Si sufre un choque con un esturión, avise a la FWC para que puedan saber dónde el riesgo es mayor."
+   ],
+   "kind": [
+    "Si se pesca uno por accidente, manténgalo en el agua y suéltelo rápido y con cuidado.",
+    "Toda su vida depende de un río que fluya libre: ninguna presa bloquea el Suwannee, y por eso su migración es la más fuerte de Florida.",
+    "Ayude manteniendo el río y los manantiales limpios y fluyendo, y yendo más despacio en el agua."
+   ],
+   "trig": "Se ha registrado desove a temperaturas del agua de unos 17–23 °C (63–73 °F).",
+   "gap": "No es un pez de consumo en este atlas. Es raro; déjelo en el agua.",
+   "calx": [
+    [
+     "Subiendo el río",
+     "De febrero a abril; el avance río arriba es más rápido en marzo y abril",
+     "Estudiado aquí"
+    ],
+    [
+     "Desove",
+     "Sobre todo en abril, sobre grava en el tramo alto del río, a unos 17–23 °C",
+     "Estudiado aquí"
+    ],
+    [
+     "Descansando en el río",
+     "Los adultos se reúnen en pozas profundas y apenas comen en todo el verano",
+     "Estudiado aquí"
+    ],
+    [
+     "De vuelta al Golfo",
+     "Se van de mediados de septiembre a principios de noviembre; todos están de vuelta en el Golfo a principios de diciembre",
+     "Estudiado aquí"
+    ],
+    [
+     "Los jóvenes llegan a la boca del río",
+     "Los jóvenes del año llegan a la boca del río en enero y febrero",
+     "Estudiado aquí"
+    ]
+   ]
+  },
+  "alabama-shad": {
+   "n": "Sábalo de Alabama",
+   "intro": "Un arenque plateado del Golfo que sube cada primavera por ríos de corriente libre para desovar sobre arena y grava, y luego regresa al mar.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Raro y en disminución en toda su área. El Suwannee es el borde oriental de donde todavía desova. Déjelo en el agua.",
+   "status": "En disminución",
+   "life": [
+    "Vive solo unos pocos años (hasta cerca de 6).",
+    "Las presas de otros ríos del Golfo le cortan el paso a sus zonas de desove; los ríos que corren libres, como el Suwannee, importan para su supervivencia.",
+    "Apalachicola–Chattahoochee–Flint: los adultos entran a fines de febrero y alcanzan su máximo de mediados a fines de abril. Las eclosiones exitosas ocurrieron cuando el agua se calentó entre 49–71 °F con buen caudal. Se han pasado sábalos por la esclusa en marzo–mayo, y ahora los sábalos jóvenes son comunes por encima de la presa.",
+    "Río Choctawhatchee: aquí se muestrearon migraciones de desove en 1999–2000. El sábalo de Alabama remonta los ríos del Golfo en febrero–mayo; los meses son para todo el Golfo.",
+    "Cuenca del Mobile: está entre los peces a los que quieren ayudar las aperturas de esclusas en primavera, junto con el blue sucker, la lubina rayada y el pez espátula. Los meses son para todo el Golfo.",
+    "Ríos Pascagoula y Pearl: hay sábalos de Alabama jóvenes en los tres ríos de la cuenca. Las eclosiones exitosas ocurrieron en agua de 49–71 °F."
+   ],
+   "ident": [
+    "Arenque plateado, de costados planos, por lo general de 12 a 18 pulgadas de largo."
+   ],
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua.",
+    "Ayude apoyando los ríos que fluyen libres y los pasos para peces en los ríos con presas."
+   ],
+   "trig": "Se ha registrado desove a temperaturas del agua de unos 19–23 °C (66–73 °F).",
+   "gap": "No es un pez de consumo en este atlas. Es raro; déjelo en el agua.",
+   "calx": [
+    [
+     "Subiendo el río",
+     "Empieza en febrero y sigue hasta la primavera",
+     "Ríos del Golfo en Florida"
+    ],
+    [
+     "Desove",
+     "Máximo de mediados de marzo a mediados de abril en el Apalachicola, a unos 19–23 °C; aún sin fechas para el Suwannee",
+     "Río Apalachicola"
+    ],
+    [
+     "Los adultos vuelven al mar",
+     "Poco después del desove",
+     "En toda su área"
+    ],
+    [
+     "Los jóvenes van al mar",
+     "Los jóvenes del año parten hacia el agua salada antes de su primer invierno",
+     "Ríos del Golfo en Florida"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a mayo · estudiado en este río",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Punto máximo de la migración",
+     "Abril · estudiado en este río",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Desove",
+     "De marzo a mayo · estudiado en este río",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Migración de desove",
+     "De marzo a mayo · estudiado en este río",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a mayo · ventana regional",
+     "Río Choctawhatchee"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a mayo · ventana regional",
+     "Cuenca del Mobile"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a mayo · estimado para este río o estado",
+     "Ríos Pascagoula y Pearl"
+    ]
+   ],
+   "look": [
+    "El arenque skipjack y el sábalo molleja comparten estos ríos. Distinguirlos exige contar las branquiespinas; si no puede estar seguro, suéltelo."
+   ],
+   "calGap": "Ningún estudio ha medido las fechas de la migración en el propio Suwannee; las fechas vienen de otros ríos del Golfo en Florida."
+  },
+  "american-eel": {
+   "n": "Anguila americana",
+   "intro": "Nace en el mar de los Sargazos, deriva hasta las costas de Norteamérica como una diminuta angula transparente, vive durante años en ríos y manantiales, y luego nada miles de millas de regreso al mar para desovar una sola vez y morir.",
+   "mig": "Río → mar para desovar",
+   "labelNote": "En disminución en toda su área. Tome pocas, o ninguna, y deje pasar a las grandes anguilas plateadas que van hacia el mar.",
+   "status": "En disminución",
+   "life": [
+    "En Florida, los pocos estudios de anguilas tierra adentro se han centrado en las poblaciones de manantiales, entre ellas Peacock Springs, en el condado de Suwannee.",
+    "Las anguilas plateadas maduras tienen el lomo más oscuro, el vientre plateado y los ojos grandes.",
+    "Vive en ríos y estuarios a lo largo de toda la costa atlántica, de Venezuela a Groenlandia e Islandia, y por la costa del Golfo y el Misisipi.",
+    "Las corrientes del océano llevan a las crías hasta un año antes de que lleguen a la costa como angulas de cristal de 2 a 3 pulgadas de largo.",
+    "Las hembras crecen hasta 4 pies; los machos solo cerca de un pie y medio. Una anguila puede vivir de 5 a más de 40 años.",
+    "Nuestras dos fuentes difieren sobre cuándo se van los adultos: una dice de fines del verano al otoño, la otra dice invierno. Se muestran las dos.",
+    "En el Delaware, las anguilas son el principal pez hospedador que los mejillones elliptio del este necesitan para reproducirse, y esos mejillones suman el mayor peso de vida animal del río.",
+    "En Nuevo Hampshire es bastante común en los ríos costeros pero, por las presas, vive solo en una fracción de las aguas que antes usaba. Las anguilas plateadas adultas empiezan a bajar con las primeras lluvias fuertes de pleno verano y siguen hasta fines del otoño (New Hampshire Fish and Game).",
+    "Río St. Johns: las angulas se vigilan cerca de allí en enero–marzo. Las anguilas plateadas van al mar en otoño; aún no se ha medido cuándo dejan el St. Johns.",
+    "Río Merrimack: las anguilas americanas subían antes por el Merrimack en gran número, y son uno de los cuatro peces centrales del plan de 2021 para reabrir el paso por las represas del río."
+   ],
+   "ident": [
+    "Pez con forma de serpiente, con una aleta larga que recorre el lomo, rodea la cola y sigue por el vientre, y pequeñas aletas pectorales detrás de la cabeza.",
+    "De amarillo verdoso a pardo oliva mientras crece; plateada cuando está lista para desovar."
+   ],
+   "eat": [
+    "Cocine la anguila por completo.",
+    "Los peces del sistema del Suwannee tienen avisos por mercurio para varias especies; consulte los consejos del Florida Department of Health para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "El número de anguilas ha bajado en toda América del Norte. Deje en paz a las anguilas plateadas, que van en su único viaje para desovar.",
+    "Su larga vida en agua dulce depende de ríos y manantiales que se mantengan limpios y conectados con el mar."
+   ],
+   "calx": [
+    [
+     "Viviendo en el río y los manantiales",
+     "Las anguilas amarillas viven en ríos, arroyos y manantiales durante años",
+     "Ríos de Florida"
+    ],
+    [
+     "Jóvenes que llegan del mar",
+     "Las angulas se muestrean cada primavera en la costa atlántica de Florida; aún no se han estudiado las fechas en la costa del Golfo",
+     "Costa atlántica de Florida"
+    ],
+    [
+     "Rumbo al mar para desovar",
+     "Las anguilas plateadas se van desde finales del verano y durante el otoño",
+     "En toda su área"
+    ],
+    [
+     "Adultos que parten hacia el mar",
+     "Cada invierno, las anguilas adultas dejan sus ríos y estuarios rumbo al mar de los Sargazos",
+     "En toda su área (U.S. Fish & Wildlife Service)"
+    ],
+    [
+     "Migración de desove",
+     "De enero a marzo · estimado para este río o estado",
+     "Río St. Johns"
+    ],
+    [
+     "Las anguilas plateadas van al mar",
+     "De septiembre a noviembre · ventana regional",
+     "Río St. Johns"
+    ]
+   ],
+   "look": [
+    "Anguilas gusano y serpientes: una anguila tiene aberturas branquiales y aletas; una serpiente tiene escamas y no tiene aletas."
+   ]
+  },
+  "striped-mullet": {
+   "n": "Lisa rayada",
+   "intro": "La lisa saltadora de los ríos y manantiales de Florida. Come algas y restos orgánicos, sube lejos por los ríos en verano y forma cardúmenes cada otoño para una corrida de desove hacia el Golfo.",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "Sana y en recuperación en Florida. Se pesca para comer; deje que las que desovan en otoño hagan su corrida.",
+   "status": "Estable",
+   "life": [
+    "Las crías vuelven a la deriva desde mar adentro a los estuarios cuando miden cerca de una pulgada.",
+    "Las lisas de Florida se pescaron en exceso antes del veto a las redes de 1995 y se han ido recuperando desde entonces.",
+    "Río St. Johns: los adultos salen en cardúmenes a desovar mar adentro, con el máximo en noviembre y diciembre.",
+    "Río Suwannee: en el Golfo, la lisa rayada desova mar adentro de octubre a enero, con el máximo en noviembre y diciembre. Las fechas son para todo el Golfo."
+   ],
+   "ident": [
+    "Cabeza roma, dos aletas muy separadas en el lomo y finas rayas oscuras a lo largo de los costados. Se la ve saltar a menudo.",
+    "La lisa blanca (plateada) es más pequeña, más brillante y no tiene rayas."
+   ],
+   "eat": [
+    "El Florida Department of Health incluye la lisa entre los peces con menos mercurio que conviene elegir en lugar de los de mucho mercurio.",
+    "Aun así, consulte los consejos para el agua exacta donde pesca."
+   ],
+   "kind": [
+    "Deje que los grandes cardúmenes otoñales de lisas con hueva hagan su migración de desove; son los peces del año que viene.",
+    "La FWC fija cada año las temporadas y cantidades de lisa para mantener la recuperación; vea la página actual."
+   ],
+   "calx": [
+    [
+     "Río arriba y por los manantiales",
+     "Sube muchas millas por los ríos durante el verano",
+     "En todo el Golfo"
+    ],
+    [
+     "En cardúmenes en el estuario bajo",
+     "Los peces maduros se reúnen antes de salir mar adentro",
+     "En todo el Golfo"
+    ],
+    [
+     "Desove mar adentro",
+     "De octubre a enero, máximo en noviembre–diciembre, a 40–50 millas mar adentro",
+     "En todo el Golfo"
+    ],
+    [
+     "Salen mar adentro a desovar",
+     "De octubre a enero · ventana regional",
+     "Río St. Johns"
+    ],
+    [
+     "Punto máximo de la salida al mar",
+     "De noviembre a diciembre · ventana regional",
+     "Río St. Johns"
+    ],
+    [
+     "Salen mar adentro a desovar",
+     "De octubre a enero · ventana regional",
+     "Río Suwannee"
+    ],
+    [
+     "Punto máximo de la salida al mar",
+     "De noviembre a diciembre · ventana regional",
+     "Río Suwannee"
+    ]
+   ],
+   "calGap": "Ningún estudio ha medido las fechas del lisa en el propio Suwannee; las fechas son de todo el Golfo."
+  },
+  "atlantic-sturgeon": {
+   "n": "Esturión del Atlántico",
+   "intro": "Un gigante de la costa que puede alcanzar 14 pies, 800 libras y 60 años, y que entra a los ríos para desovar.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Déjelo en el agua. Si se captura uno por accidente, suéltelo con mucho cuidado (Nueva York).",
+   "status": "En peligro de extinción",
+   "life": [
+    "Las crías recién nacidas bajan a la deriva hasta el agua salobre y pueden quedarse allí de 1 a 5 años antes de salir a la costa.",
+    "Las presas bloquean sus zonas de desove en el Cape Fear, el Santee-Cooper y el Savannah. Los golpes de embarcaciones y las redes puestas para otros peces también matan esturiones.",
+    "Vive de Maine a Florida. En el Noreste, las poblaciones de la ensenada de Nueva York y de la bahía de Chesapeake están en peligro y la del golfo de Maine está amenazada.",
+    "La corrida de desove del Hudson se calculó en unos 870 adultos al año (600 machos, 270 hembras); la del Delaware, en menos de 300. Los dos conteos son viejos (cerca de 2012) y pueden estar desactualizados.",
+    "Hace poco se hallaron esturiones del Atlántico jóvenes en el bajo río Connecticut, señal de que quizá vuelva a reproducirse allí.",
+    "Río Cape Fear: Ambas fueron abundantes en el Cape Fear. El sábalo, la lubina rayada y los arenques de río también han disminuido aquí; a los arenques de río se los deja en paz para que se recuperen.",
+    "Santee–Cooper: ambas están en peligro y usan la cuenca del Santee. El SCDNR sigue las migraciones del esturión de nariz corta dentro del Santee River Basin Accord.",
+    "Río Altamaha: los estudios de seguimiento sugieren que el esturión del Atlántico del Altamaha desova solo en otoño. El esturión de nariz corta a veces cae en redes de sábalo y se devuelve al río.",
+    "Río St. Johns: en peligro en el Sureste. Investigadores locales informaron en 2024 que se vuelven a encontrar esturiones en el río.",
+    "Ríos Pee Dee y Edisto: en Carolina del Sur se ha registrado desove en otoño y en primavera en los ríos Pee Dee, Edisto, Combahee y Savannah, y posiblemente en el Waccamaw.",
+    "Bahía de Chesapeake: en los ríos de Georgia a la Chesapeake, los adultos desovan a finales del verano y en otoño, y en algunos de esos ríos un grupo aparte desova en primavera. NOAA menciona el James, el York y el Rappahannock entre los ríos de esturión de la bahía."
+   ],
+   "ident": [
+    "Cinco hileras de placas óseas, cuatro barbillas delante de la boca y cola parecida a la de un tiburón.",
+    "De negro azulado a pardo oliva por arriba, blanco por abajo. Más grande que el esturión hociquicorto, con la boca más pequeña."
+   ],
+   "share": [
+    "Los esturiones saltan fuera del agua y son pesados y acorazados. En los ríos donde saltan, vaya despacio y lleve chaleco salvavidas."
+   ],
+   "kind": [
+    "Si engancha uno por accidente, suéltelo con cuidado y rápido.",
+    "Si encuentra un esturión varado, herido o muerto en el Sureste, llame a NOAA al (844) 788-7491 o escriba a noaa.sturg911@noaa.gov."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; déjelos en el agua.",
+   "calx": [
+    [
+     "Desove",
+     "Finales del verano y otoño, al enfriarse el agua, en ríos desde Georgia hasta la bahía de Chesapeake; algunos ríos también tienen un grupo de primavera",
+     "De Georgia a la bahía de Chesapeake"
+    ],
+    [
+     "Desove en el Hudson",
+     "Los adultos vuelven al Hudson a desovar en mayo y junio, y luego regresan al mar; los jóvenes se quedan en el río de 2 a 6 años",
+     "Río Hudson"
+    ]
+   ],
+   "look": [
+    "El esturión de hocico corto comparte estos ríos. Ambos son raros: suelte cualquiera de los dos de inmediato."
+   ],
+   "calGap": "Fechas del Hudson añadidas a partir de New York. Aún no se han añadido los meses del Delaware y del Connecticut."
+  },
+  "shortnose-sturgeon": {
+   "n": "Esturión hociquicorto",
+   "intro": "El esturión más pequeño de los ríos de la costa este, que pasa la mayor parte de su vida en el estuario del río.",
+   "mig": "Estuario → río arriba para desovar",
+   "labelNote": "En peligro de extinción. Déjelo en el agua.",
+   "status": "En peligro de extinción",
+   "life": [
+    "Nace en agua dulce y pasa la mayor parte del tiempo en el estuario. Tras el desove, los adultos vuelven pronto río abajo.",
+    "Vive unos 30 años en promedio y puede llegar a 67. Crece hasta 4.5 pies y 50 libras.",
+    "Antes llegaba por el sur hasta el río St. Johns de Florida. Hoy vive en al menos 41 bahías y ríos, entre ellos el Cape Fear, el Cooper, el Savannah y el Altamaha.",
+    "Sus amenazas son las presas, la mala calidad del agua, el dragado, las extracciones de agua y las redes puestas para otros peces.",
+    "Su área iba antes del río Saint John, en Nuevo Brunswick, al río St. Johns de Florida.",
+    "En el río Connecticut, las presas bloquean su migración y cambian los caudales que antes daban la señal del desove; los peces que están bajo la presa de Holyoke quedan aislados de las zonas de cría río arriba.",
+    "Esturiones hociquicortos marcados cerca de Albany en los años 1990 se volvieron a capturar allí en abril de 2026, casi 30 años después.",
+    "Río Cape Fear: Ambas fueron abundantes en el Cape Fear. El sábalo, la lubina rayada y los arenques de río también han disminuido aquí; a los arenques de río se los deja en paz para que se recuperen.",
+    "Santee–Cooper: ambas están en peligro y usan la cuenca del Santee. El SCDNR sigue las migraciones del esturión de nariz corta dentro del Santee River Basin Accord.",
+    "Río Savannah: los adultos desovan en invierno y primavera, de enero a abril, y la mayoría deja el agua dulce poco después. Algunos esturiones del Atlántico de los ríos del sur suben en otoño o en ambas estaciones.",
+    "Río Altamaha: los estudios de seguimiento sugieren que el esturión del Atlántico del Altamaha desova solo en otoño. El esturión de nariz corta a veces cae en redes de sábalo y se devuelve al río.",
+    "Río St. Marys: en peligro y presente en el St. Marys. Cualquier avistamiento ayuda a los investigadores de la FWC: infórmelo.",
+    "Río St. Johns: en peligro desde hace décadas. Una guía de 2023 dice que la población del St. Johns puede haber desaparecido o casi.",
+    "Ríos Pee Dee y Edisto: South Carolina DNR menciona posibles poblaciones en los ríos Ashepoo, Combahee y Edisto y en los ríos de la bahía de Winyah (Pee Dee, Waccamaw y Black); se sabe poco de su estado. Parece que rara vez salen del río donde nacieron."
+   ],
+   "ident": [
+    "Más pequeño que el esturión del Atlántico, con la boca más grande y el hocico más corto."
+   ],
+   "kind": [
+    "Si engancha uno por accidente, suéltelo con cuidado y rápido.",
+    "Si encuentra un esturión varado, herido o muerto en el Sureste, llame a NOAA al (844) 788-7491 o escriba a noaa.sturg911@noaa.gov."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; déjelos en el agua.",
+   "calx": [
+    [
+     "Subiendo el río",
+     "De enero a abril en el Sur",
+     "Ríos del sur"
+    ],
+    [
+     "Los adultos bajan de vuelta",
+     "Poco después del desove",
+     "En toda su área"
+    ]
+   ],
+   "look": [
+    "El esturión del Atlántico comparte estos ríos. Ambos son raros: suelte cualquiera de los dos de inmediato."
+   ],
+   "calGap": "Nuestra fuente no da la temperatura del agua para el desove ni las fechas río por río."
+  },
+  "striped-bass": {
+   "n": "Lubina rayada",
+   "intro": "Un pez costero grande y rayado que cada primavera entra a agua dulce o salobre para desovar. El St. Johns es el extremo sur de su área en el Atlántico.",
+   "mig": "Mar o estuario → agua dulce para desovar",
+   "labelNote": "La población del Atlántico está por debajo de su tamaño meta y se está recuperando. Su estado en cada río del sureste aún está por verificarse, así que no se da una etiqueta de pesca.",
+   "status": "En recuperación",
+   "life": [
+    "En la costa este va del río San Lorenzo al río St. Johns, y en el Golfo de Florida a Luisiana.",
+    "Algunos adultos pasan casi toda la vida en ríos y estuarios; otros viven en el océano.",
+    "Las larvas bajan a la deriva a aguas de cría en deltas de ríos, ensenadas y estuarios.",
+    "Puede alcanzar 5 pies y 77 libras, y vivir 30 años. Los adultos comen peces pequeños, cangrejos y calamares.",
+    "Se encuentra en la desembocadura del río Connecticut.",
+    "El Hudson es criadero de las crías recién nacidas.",
+    "Por tercer año seguido (2023–2025), el muestreo de Nueva York halló una cría pobre de lubina rayada en el Hudson; no se sabe la razón.",
+    "Río Roanoke: los peces nacidos aquí empiezan su migración de desove en marzo y entran al río cuando el agua sube a los 60 °F. Los primeros grados de los 60 los atraen a las zonas de desove; el máximo de desove es a 64–68 °F. La NCWRC muestrea Weldon cada semana de principios de abril a mediados de mayo. Después del desove vuelven al Albemarle Sound.",
+    "Río Cape Fear: la lubina rayada del Cape Fear depende de la repoblación. En 2018, el agua más cálida de mediados de abril inició su migración de desove; la recolección de huevos es mayor entre Lock and Dams 2 y 3.",
+    "Río Savannah: los huevos de lubina rayada y de sábalo pasan a la deriva junto al Savannah River Site en abril y mayo.",
+    "Río St. Johns: el desove natural se detuvo a principios de los años 1970; se repuebla cada año desde 1972. En verano se quedan en arroyos frescos de manantial como Blue Spring.",
+    "Bahía de Chesapeake: del 70 al 90 por ciento de la lubina estriada del Atlántico desova en la bahía, de abril a principios de junio, en agua dulce o salobre cerca de la orilla de sus ríos de marea. Después, los adultos bajan a la bahía y algunos siguen hasta el océano."
+   ],
+   "ident": [
+    "Cuerpo robusto con siete u ocho rayas oscuras continuas a lo largo de cada costado.",
+    "Oliva, azul u oscuro por arriba y blanco o plateado por abajo."
+   ],
+   "eat": [
+    "Río Hudson: el Department of Health de Nueva York dice que no se coma lubina rayada pescada entre Troy y Catskill. Algunas se quedan allí mucho después del desove y tienen niveles de PCB a menudo tres o cuatro veces más altos que las lubinas de más al sur.",
+    "Los consejos sobre cuánto es seguro comer difieren según el estado y el agua. Consulte la página del departamento de salud de su estado para el río exacto."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar; las cantidades y tallas se fijan para ayudar a que la población se recupere."
+   ],
+   "gap": "NOAA lo describe como una buena fuente de proteína baja en grasa y de selenio. Faltan por añadir los valores de laboratorio por 100 g.",
+   "calx": [
+    [
+     "Subiendo a desovar",
+     "Primavera",
+     "En toda su área"
+    ],
+    [
+     "Migración de desove en el Hudson",
+     "Los adultos suben del océano cada primavera para desovar; equipos del estado capturan allí peces en desove de abril a junio",
+     "Río Hudson"
+    ],
+    [
+     "Migración de desove",
+     "De marzo a abril · estudiado en este río",
+     "Río Roanoke"
+    ],
+    [
+     "De vuelta al mar",
+     "De mayo a junio · estimado para este río o estado",
+     "Río Roanoke"
+    ],
+    [
+     "Migración de desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Roanoke"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Roanoke"
+    ],
+    [
+     "Migración de desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Cape Fear"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Cape Fear"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estimado para este río o estado",
+     "Río Savannah"
+    ],
+    [
+     "Descansando en arroyos frescos de manantial",
+     "De junio a agosto · estudiado en este río",
+     "Río St. Johns"
+    ],
+    [
+     "Desove",
+     "De abril a principios de junio · estudiado en este río",
+     "Bahía de Chesapeake"
+    ]
+   ],
+   "calGap": "Nuestra fuente solo dice 'primavera'. Aún no se han añadido los meses del St. Johns y otros ríos del Sureste."
+  },
+  "atlantic-salmon": {
+   "n": "Salmón del Atlántico",
+   "intro": "Los últimos salmones del Atlántico silvestres de Estados Unidos suben por unos pocos ríos de Maine.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "En peligro de extinción. Menos de unos 1,000 a 1,200 adultos regresan a los ríos de Estados Unidos en un año. Déjelo en el agua.",
+   "status": "En peligro de extinción",
+   "life": [
+    "Las últimas poblaciones silvestres de Estados Unidos viven en al menos ocho ríos de Maine, entre ellos el Penobscot, el Kennebec y el Androscoggin.",
+    "La mayoría pasa dos inviernos en el mar antes de volver.",
+    "Sus amenazas son las presas, la poca supervivencia en el mar, el hábitat dañado, las enfermedades y la cría de peces en granjas.",
+    "El Penobscot veía volver antes de 75,000 a 100,000 salmones cada año; hoy todavía tiene la mayor corrida que queda en Estados Unidos.",
+    "La supervivencia en el mar es muy baja: de cada 1,000 salmones jóvenes que salen del Penobscot, solo unos 5 vuelven como adultos.",
+    "Desde 1992, más del 80% de los adultos que vuelven a los ríos de Maine vino de salmones jóvenes sembrados en el Penobscot.",
+    "Río Merrimack: el salmón del Atlántico subía antes por el Merrimack en gran número. En cada uno de los cinco años anteriores a 2021 volvieron al río diez o menos."
+   ],
+   "ident": [
+    "Los adultos que vuelven son de un plateado brillante y luego se oscurecen hasta el bronce antes de desovar. Por lo general, de 28 a 30 pulgadas y de 8 a 12 libras.",
+    "Los peces jóvenes tienen barras oscuras verticales y manchas rojas y negras."
+   ],
+   "gap": "No es un pez de consumo en este atlas. El salmón del Atlántico silvestre está en peligro; déjelo en el agua.",
+   "kind": [
+    "Si engancha uno por accidente, suéltelo de inmediato sin sacarlo del agua.",
+    "Ayude apoyando los pasos para peces y la retirada de presas en los ríos salmoneros de Maine."
+   ],
+   "calx": [
+    [
+     "Los jóvenes van al mar",
+     "Primavera",
+     "Golfo de Maine"
+    ],
+    [
+     "Los adultos vuelven a su río natal",
+     "De mayo a octubre, tras 1 a 3 años en el mar; el desove sigue en octubre y noviembre",
+     "Ríos de Maine"
+    ],
+    [
+     "Desove",
+     "Otoño",
+     "Golfo de Maine"
+    ]
+   ],
+   "calGap": "Los meses son para los ríos de Maine en conjunto. Aún no se han añadido las fechas río por río del Kennebec y el Androscoggin."
+  },
+  "american-shad": {
+   "n": "Sábalo americano",
+   "intro": "El más grande de los arenques de río, que sube por los ríos del Atlántico desde Florida hasta Terranova.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "status": "Estado por confirmar",
+   "life": [
+    "Al sur de Carolina del Norte, los adultos desovan una vez y mueren. En los ríos del norte pueden volver al mar y desovar otra vez.",
+    "Una hembra puede poner hasta 600,000 huevos en una temporada.",
+    "El Delaware tuvo antes las mayores corridas de sábalo de todos los ríos de la costa atlántica, probablemente decenas de millones de peces. Sin presa en su cauce principal, el sábalo aún puede nadar 330 millas o más río arriba.",
+    "En el Susquehanna hay cuatro presas en el camino. Cada una tiene un elevador o una escala para peces, y en la presa de Conowingo el sábalo se lleva en camión y se suelta río arriba para que desove.",
+    "Las presas que bloquearon sus zonas de desove acabaron con el sábalo en muchos ríos desde principios de los años 1800.",
+    "En la presa de Holyoke se habían subido 324,172 sábalos al 1 de julio de 2025.",
+    "En Nuevo Hampshire la mayoría de los sábalos sube por los ríos Merrimack y Connecticut, y quedan unas pocas poblaciones en los ríos costeros. El estado lleva adultos en camión por encima de las presas, y se crían sábalos jóvenes en el Nashua National Fish Hatchery (New Hampshire Fish and Game).",
+    "Río Roanoke: el sábalo americano llega a las zonas de desove de Weldon y Gaston en primavera. El desove estaba terminando a mediados de mayo de 2018, y un grupo tardío llegó incluso a fines de mayo en 2013.",
+    "Río Cape Fear: la mayor parte del desove del sábalo americano ocurre debajo de Lock and Dam 1. La pesca con red debajo de ella empezó el 20 de febrero en 2015, señal de que la migración estaba en marcha, y la NCWRC muestrea durante la primavera hasta que el agua se calienta demasiado.",
+    "Santee–Cooper: el sábalo entra en los ríos de Carolina del Sur cuando el agua llega a 55 °F, normalmente de mediados de enero a abril; el máximo de desove suele ser en marzo y abril. El elevador los cuenta al pasar.",
+    "Río Savannah: el sábalo americano desova en el río de enero a abril; los huevos van río abajo y los sábalos jóvenes se van a fines de otoño o a principios de invierno. Unos 158,000–217,000 sábalos llegaron a la esclusa y presa en 2001–2002. En la primavera de agua alta de 2020 lograron pasar hasta los Augusta Shoals.",
+    "Río Altamaha: el Georgia DNR limita la pesca de sábalo a enero–marzo, mientras dura la migración; consulte sus fechas actuales. Un estudio de 2023–2024 muestreó de mediados de enero a fines de mayo para saber dónde desova el sábalo en la parte alta del sistema; los sitios aún no se han publicado.",
+    "Río St. Marys: el sábalo americano, el sábalo hickory y el arenque blueback entran en el St. Marys en invierno y primavera para desovar.",
+    "Río St. Johns: los sábalos de Florida mueren después de desovar. El máximo movimiento llega con el agua más fría del año, unos 57–68 °F.",
+    "Ríos Neuse y Tar: cada primavera el sábalo americano, llamado sábalo blanco en Carolina del Norte, sube por los ríos Roanoke, Chowan, Neuse, Tar y Cape Fear para desovar.",
+    "Río Ogeechee: Georgia DNR muestrea aquí sábalos adultos cada mes de febrero a mayo o junio, y sábalos jóvenes en julio, agosto y septiembre.",
+    "Río Satilla: Georgia DNR incluye el Satilla entre los ríos donde antes se pescaba sábalo, y no da un informe actual de la subida.",
+    "Bahía de Chesapeake: los sábalos vuelven cada primavera a los ríos de la bahía para desovar. En gran parte de la región ya no se pescan para la venta, y las agencias están repoblando los ríos con sábalos criados en criadero. Los jóvenes se quedan en aguas de cría, comiendo zooplancton e insectos.",
+    "Río Merrimack: los sábalos remontan el río cada primavera hasta el elevador de peces de la represa Essex, en Lawrence, Massachusetts, la primera represa del río. En 2006 los primeros sábalos llegaron el 5 de mayo; New Hampshire dice que la subida suele terminar entre principios y mediados de julio. Un plan de 2021 para abrir el paso en siete represas más podría casi duplicar el hábitat de desove de sábalos y arenques de río, de 4,200 a más de 7,200 acres."
+   ],
+   "ident": [
+    "Lomo azul o verde y costados plateados, con una mancha oscura detrás del opérculo seguida de una hilera de manchas más pequeñas.",
+    "Las hembras suelen llegar a unas 24 pulgadas y los machos a unas 20."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el río exacto antes de comer."
+   ],
+   "trig": "El desove alcanza su máximo a unos 65 °F, por lo general entre la puesta del sol y la medianoche.",
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "La migración empieza en Florida",
+     "Ya desde noviembre en Florida",
+     "Florida"
+    ],
+    [
+     "Migración en aguas del norte",
+     "Mayo o junio",
+     "Ríos del norte"
+    ],
+    [
+     "Entrando al Hudson",
+     "En algún momento de abril, cuando florece el guillomo (shadbush)",
+     "Río Hudson"
+    ],
+    [
+     "Abren los elevadores de peces en el Susquehanna",
+     "Desde alrededor del 1 de abril, o cuando el agua llega a 50°F",
+     "Río Susquehanna"
+    ],
+    [
+     "Subiendo el Connecticut",
+     "Entra al río a finales de marzo o en abril y llega al elevador de peces de Holyoke Dam a finales de abril o principios de mayo",
+     "Río Connecticut"
+    ],
+    [
+     "Bajando el Connecticut",
+     "Tras el desove, los adultos nadan de vuelta río abajo, sobre todo de día, en junio y julio; los jóvenes van al mar de septiembre a noviembre",
+     "Río Connecticut"
+    ],
+    [
+     "Migración de desove",
+     "De marzo a mayo · estimado para este río o estado",
+     "Río Roanoke"
+    ],
+    [
+     "Migración de desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Roanoke"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Roanoke"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a abril · estudiado en este río",
+     "Río Cape Fear"
+    ],
+    [
+     "Desove",
+     "De marzo a mayo · estudiado en este río",
+     "Río Cape Fear"
+    ],
+    [
+     "Migración de desove",
+     "De marzo a mayo · estudiado en este río",
+     "Río Cape Fear"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · estimado para este río o estado",
+     "Santee–Cooper"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a abril · contados aquí",
+     "Santee–Cooper"
+    ],
+    [
+     "Desove",
+     "De marzo a abril · estimado para este río o estado",
+     "Santee–Cooper"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · estimado para este río o estado",
+     "Río Savannah"
+    ],
+    [
+     "De vuelta al mar",
+     "De noviembre a diciembre · estimado para este río o estado",
+     "Río Savannah"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · estudiado en este río",
+     "Río Savannah"
+    ],
+    [
+     "Desove",
+     "De enero a abril · estudiado en este río",
+     "Río Savannah"
+    ],
+    [
+     "Desove",
+     "De febrero a abril · estimado para este río o estado",
+     "Río Savannah"
+    ],
+    [
+     "Migración de desove",
+     "De enero a marzo · estimado para este río o estado",
+     "Río Altamaha"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · estimado para este río o estado",
+     "Río Altamaha"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a mayo · estimado para este río o estado",
+     "Río Altamaha"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a abril · ventana regional",
+     "Río St. Marys"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a marzo · estimado para este río o estado",
+     "Río St. Johns"
+    ],
+    [
+     "Punto máximo de la migración",
+     "De diciembre a enero · estimado para este río o estado",
+     "Río St. Johns"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a abril · estimado para este río o estado",
+     "Río St. Johns"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · estudiado en este río",
+     "Río St. Johns"
+    ],
+    [
+     "Desove",
+     "De enero a abril · estudiado en este río",
+     "Río St. Johns"
+    ],
+    [
+     "Migración de desove",
+     "Primavera · ventana regional",
+     "Carolina del Norte"
+    ],
+    [
+     "Adultos muestreados en el río",
+     "De febrero a mayo o junio · estudiado en este río",
+     "Río Ogeechee"
+    ],
+    [
+     "Jóvenes muestreados en el río",
+     "De julio a septiembre · estudiado en este río",
+     "Río Ogeechee"
+    ],
+    [
+     "Migración de desove",
+     "Primavera · ventana regional",
+     "Bahía de Chesapeake"
+    ],
+    [
+     "En el elevador de peces de la represa Essex",
+     "Mayo a principios de julio · contado aquí",
+     "Río Merrimack"
+    ]
+   ],
+   "calGap": "Nuestra fuente no nombra ríos. Aún no se han añadido las fechas de cada río."
+  },
+  "sea-lamprey": {
+   "n": "Lamprea marina",
+   "intro": "Un pez con forma de anguila, nativo del Atlántico, que construye nidos de piedra en los ríos, desova una sola vez y muere.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Un pez nativo de los ríos del Atlántico. Déjelo terminar su corrida.",
+   "status": "Nativa de la costa atlántica",
+   "life": [
+    "Los machos apartan grava y piedras hasta formar un nido en forma de media luna; las hembras a veces ayudan.",
+    "Los adultos se reproducen una vez y mueren.",
+    "Las crías viven enterradas en el limo y la arena del arroyo durante unos 4 a 17 años, filtrando alimento del agua.",
+    "La misma especie llegó a los Grandes Lagos por canales en los años 1800. Allí es una recién llegada; en la costa atlántica es nativa.",
+    "El río Connecticut tiene una de las mayores corridas de lamprea marina conocidas de la costa este.",
+    "Los conteos en la presa de Holyoke, en el Connecticut, ponen los números de hoy en cerca de la mitad de lo que fueron.",
+    "Sus nidos de piedra limpian el lecho del río, y otros peces como los shiners, los fallfish y las truchas usan después los nidos abandonados.",
+    "En Nuevo Hampshire sube por el Connecticut, el Merrimack y los ríos costeros hasta la primera barrera que no puede pasar; las presas la apartan de la mayor parte de sus zonas de desove preferidas (New Hampshire Fish and Game).",
+    "Ríos del Sureste: la página de USFWS da su área nativa solo como la costa atlántica del este de Estados Unidos, así que aún no se ubica aquí ningún río del Sureste (revisado el 28 Nov 2026).",
+    "Río Merrimack: las lampreas marinas subían antes por el Merrimack en gran número, y son uno de los cuatro peces centrales del plan de 2021 para reabrir el paso por las represas del río."
+   ],
+   "ident": [
+    "De 305 a 610 mm de largo, de pardo oscuro a negro, con jaspeado en el lomo.",
+    "Dos aletas dorsales bien separadas y cola en forma de pala."
+   ],
+   "gap": "No es un pez de consumo en este atlas.",
+   "kind": [
+    "No moleste los nidos ni a los peces que desovan."
+   ],
+   "calx": [
+    [
+     "Subiendo el río y desovando",
+     "Entra en los arroyos a principios de la primavera; se ha registrado desove en abril y puede seguir hasta el verano",
+     "En toda su área"
+    ],
+    [
+     "Desove en ríos de Massachusetts",
+     "Mayo y junio, cuando los arroyos llegan a 50 a 59°F; los huevos eclosionan en unas dos semanas",
+     "Ríos Connecticut y Merrimack (Massachusetts)"
+    ]
+   ],
+   "calGap": "Los meses de los ríos Connecticut y Merrimack vienen de Massachusetts. Aún no se han añadido otros ríos del Noreste."
+  },
+  "humpback-chub": {
+   "intro": "Un pez pequeño de la familia de las carpas que vive en los cañones cálidos y rocosos del río Colorado, con una joroba detrás de la cabeza.",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "Raro, y bajo cuidado desde 1973. Solo quedan cinco poblaciones. Déjelo en el agua.",
+   "status": "Raro",
+   "life": [
+    "Quedan cinco poblaciones: cuatro en cañones arriba del lago Powell (Black Rocks, Westwater, Desolation y Gray, y Cataract) y una en el Gran Cañón, con el río Little Colorado y el arroyo Havasu.",
+    "Un pez suele quedarse dentro de un tramo de río de 16 a 32 km.",
+    "Vive de 20 a 40 años.",
+    "Las grandes presas y el fuerte uso del agua han cambiado el caudal del río, y peces traídos de otras partes se comen a las crías."
+   ],
+   "ident": [
+    "Una joroba elevada detrás de la cabeza y un cuerpo esbelto y aplanado.",
+    "Los adultos llegan a cerca de 1.5 pies y 2.6 libras."
+   ],
+   "trig": "Desova cuando el agua llega a 15 a 20 °C (59 a 68 °F).",
+   "gap": "No es un pez de consumo en este atlas. Es raro; déjelo en el agua.",
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Primavera, cuando el agua llega a 59 a 68 °F",
+     "En toda su área"
+    ]
+   ],
+   "calGap": "Nuestra fuente no da los meses exactos en cada cañón."
+  },
+  "razorback-sucker": {
+   "intro": "Un matalote grande y longevo del río Colorado, con una cresta ósea afilada detrás de la cabeza.",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "En peligro de extinción. Puede vivir más de 40 años, pero peces traídos de otros lugares se comen sus huevos y crías. Déjelo en el agua.",
+   "status": "En peligro de extinción",
+   "life": [
+    "Los adultos viajan a barras de canto rodado para poner los huevos y vuelven a las mismas barras cada primavera.",
+    "Las crías recién nacidas derivan hacia remansos y humedales inundados junto al río.",
+    "Vive más de 40 años.",
+    "Las presas han cambiado el caudal del río, su temperatura y sus llanuras de inundación, y peces traídos de otras partes se comen los huevos y las crías."
+   ],
+   "ident": [
+    "Una cresta ósea, como una navaja, detrás de la cabeza.",
+    "Oliva, más oscuro por arriba y más claro por abajo; hasta unos 3 pies y unas 10 libras."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; déjelos en el agua.",
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Durante los caudales altos de primavera, en cualquier momento entre noviembre y junio aproximadamente, según la temperatura del agua",
+     "En toda su área"
+    ]
+   ],
+   "calGap": "Nuestra fuente no da los meses de desove de cada río y lago."
+  },
+  "colorado-pikeminnow": {
+   "intro": "El pez más grande de la familia de las carpas nativo de Norteamérica, que antes llegaba a medir hasta seis pies, y un viajero de largas distancias del río Colorado.",
+   "mig": "Recorre hasta 200 millas dentro del río para desovar",
+   "labelNote": "Raro, y bajo cuidado desde 1973. Déjelo en el agua.",
+   "status": "Raro",
+   "life": [
+    "Los adultos pueden viajar más de 200 millas para llegar a las barras de grava donde desovan.",
+    "Antes crecía hasta 6 pies y 88 libras; el más largo capturado en tiempos recientes medía unos 4 pies.",
+    "Vive más de 50 años.",
+    "Hoy vive en los ríos Colorado, Green y San Juan; los peces del San Juan vienen de criaderos.",
+    "Las grandes presas y el uso del agua han cambiado el caudal del río y han bloqueado sus viajes."
+   ],
+   "ident": [
+    "Blanco plateado con el vientre crema y una mandíbula larga y sin dientes."
+   ],
+   "gap": "No es un pez de consumo en este atlas. Es raro; déjelo en el agua.",
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Yendo a las barras de desove",
+     "Finales de la primavera",
+     "En toda su área"
+    ],
+    [
+     "Desove",
+     "De mediados a finales de junio",
+     "En toda su área"
+    ]
+   ]
+  },
+  "rio-grande-silvery-minnow": {
+   "intro": "Un pez pequeño que antes nadaba por el Río Grande y el Pecos hasta el Golfo y que hoy resiste en un solo tramo de Nuevo México.",
+   "mig": "Los huevos derivan río abajo",
+   "labelNote": "Sobrevive en cerca del 7 por ciento de las aguas donde antes vivía. Déjelo en el agua.",
+   "status": "Vive en el 7% de su antigua área",
+   "life": [
+    "Hoy vive solo en el río Grande, desde la presa de Cochiti hasta el embalse de Elephant Butte.",
+    "Ha desaparecido del río Pecos y de la parte texana del río Grande.",
+    "Suelta sus huevos en el agua abierta, donde derivan justo debajo de la superficie.",
+    "La mayoría vive unos 18 meses; unos pocos llegan a 3 años."
+   ],
+   "ident": [
+    "Hasta unas 4.6 pulgadas de largo."
+   ],
+   "gap": "No es un pez de consumo en este atlas.",
+   "kind": [
+    "Si atrapa uno con la red por accidente, devuélvalo enseguida al río."
+   ],
+   "calGap": "Nuestra fuente no da los meses de desove. El desove dura de uno a dos meses."
+  },
+  "chinook-salmon": {
+   "n": "Salmón chinook",
+   "intro": "El salmón del Pacífico más grande. Sus corridas suben por el Sacramento y el San Joaquin en California y, más al norte, por el Klamath, el Columbia, el Snake, el alto Willamette y los ríos de Puget Sound.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "La corrida de invierno del río Sacramento está en peligro de extinción. Las corridas del río Snake, de Puget Sound, del Valle Central y de la costa de California están amenazadas. Aún está por verificarse qué corridas pueden soportar la pesca.",
+   "status": "En peligro de extinción (corrida de invierno del Sacramento)",
+   "life": [
+    "Los peces jóvenes bajan al océano; los pulsos de agua alta en invierno y primavera los ayudan a cruzar el Delta.",
+    "La mayoría vive de 3 a 4 años.",
+    "Sus amenazas son las presas que bloquean las zonas de desove, el agua que se saca de los ríos, el agua caliente en las sequías y los peces traídos de otras partes.",
+    "En el Noroeste, cada río puede tener más de una corrida, nombrada por la estación en que entran los adultos: el río Snake tiene una corrida de primavera y verano y una de otoño.",
+    "Los Chinook de Puget Sound usan los ríos desde el Elwha hacia el este; el Skykomish, el río White y el Hamma Hamma están entre los nombrados.",
+    "En Washington, las corridas de primavera y verano entran temprano y viajan cientos de millas río arriba; las de otoño desovan más cerca del mar, a menudo en pequeños arroyos costeros. Todas las corridas llegan a sus zonas de desove para el otoño.",
+    "Las crías se quedan en agua dulce de tres meses a un año antes de ir al mar; los Chinook de primavera suelen quedarse un año.",
+    "En el Klamath, cuatro presas quedaron retiradas por completo para el 2 de octubre de 2024, y el salmón puede volver a alcanzar unas 400 millas de hábitat; ese octubre se vio un Chinook de la corrida de otoño en un afluente de Oregón, el primero en volver allí desde 1916 (Estado de California, NOAA Fisheries, Departamento de Pesca y Vida Silvestre de Oregón, vía VOA)."
+   ],
+   "ident": [
+    "Lomo azul verdoso, costados plateados y vientre blanco, con motas negras en la parte alta del cuerpo y en la cola.",
+    "Unos 3 pies de largo y, por lo general, 40 libras."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar: algunas migraciones tienen demasiado pocos peces para pescarlos."
+   ],
+   "calx": [
+    [
+     "Desove de la migración de invierno",
+     "Verano; los huevos necesitan agua fría para vivir",
+     "Río Sacramento"
+    ]
+   ],
+   "calGap": "Nuestras fuentes nombran migraciones de invierno, primavera, verano y otoño, pero no dan meses para cuándo entran los adultos en los ríos del Noroeste, cuándo desovan allí o cuándo llegan las crías al mar. La agencia de Washington describe las migraciones por temporada, pero tampoco da meses."
+  },
+  "steelhead": {
+   "n": "Trucha arcoíris de mar (steelhead)",
+   "intro": "Una trucha arcoíris que va al mar, crece mucho y regresa a su arroyo natal para desovar.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "En peligro de extinción en el sur de California. Amenazada en el resto de la costa de California, en el Valle Central, en la cuenca del río Snake y en Puget Sound.",
+   "status": "En peligro de extinción (sur de California)",
+   "life": [
+    "Las truchas arcoíris que se quedan en agua dulce toda la vida son la misma especie; las steelhead son las que van al océano.",
+    "A diferencia de la mayoría de los salmones del Pacífico, una steelhead puede desovar más de una vez.",
+    "Suele vivir de 5 a 8 años.",
+    "Nuestra fuente nombra el río Carmel, el río Calaveras, el arroyo Alameda y el arroyo Prairie; por ahora solo el Carmel está en el mapa.",
+    "Sus amenazas son las presas, el hábitat dañado y perdido y un clima que cambia.",
+    "En el Noroeste, nuestras fuentes nombran el Columbia (alto, medio y bajo), la cuenca del río Snake, el alto Willamette y Puget Sound, donde se nombran los ríos Elwha, Green y White.",
+    "Las barreras que la detienen van desde alcantarillas de carretera mal puestas hasta grandes presas.",
+    "Washington tiene corridas de verano y de invierno. Los peces de la corrida de verano entran sobre todo en verano a arroyos al este de las Cascadas y llegan a sus zonas de desove la primavera siguiente. Los de la corrida de invierno desovan más cerca del mar y viajan menos.",
+    "En Oregón, las steelhead de la corrida de invierno dominan los arroyos costeros: vuelven al agua dulce entre noviembre y abril y desovan poco después. Los peces de la corrida de verano vuelven entre mayo y octubre (Departamento de Pesca y Vida Silvestre de Oregón)."
+   ],
+   "ident": [
+    "Hasta unas 40 pulgadas y 30 libras."
+   ],
+   "gap": "No es un pez de consumo en este atlas mientras sus migraciones de California estén en peligro o amenazadas.",
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "calGap": "Nuestras fuentes no dan meses para el regreso ni el desove de los adultos, ni en California ni en el Noroeste. La agencia de Washington describe las migraciones por temporada, pero tampoco da meses."
+  },
+  "green-sturgeon": {
+   "n": "Esturión verde",
+   "intro": "Un esturión verde oliva de la costa del Pacífico que puede vivir de 60 a 70 años.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "La población del sur, que desova en el sistema del río Sacramento, está amenazada. Déjelo en el agua.",
+   "status": "Amenazado (población del sur)",
+   "life": [
+    "La población del sur desova en los ríos Sacramento, Feather y Yuba; la del norte, en el Klamath, el Eel y el Rogue.",
+    "Los adultos desovan varias veces en la vida, volviendo a su río de origen cada 3 a 5 años, y no se reproducen hasta cerca de los 15 años.",
+    "Entre sus amenazas están las presas, el agua que se saca de los ríos, la contaminación, los golpes de embarcaciones y las algas dañinas."
+   ],
+   "ident": [
+    "Verde oliva; por lo general de 4.5 a 6.5 pies de largo y hasta 350 libras."
+   ],
+   "gap": "No es un pez de consumo en este atlas. Está amenazado; déjelo en el agua.",
+   "kind": [
+    "Si engancha uno por accidente, suéltelo con cuidado."
+   ],
+   "calx": [
+    [
+     "Entrando en la bahía de San Francisco",
+     "De mediados de febrero a principios de mayo, luego río Sacramento arriba",
+     "Río Sacramento"
+    ]
+   ],
+   "look": [
+    "El esturión blanco comparte estas aguas. Si no puede saber cuál ha enganchado, suéltelo."
+   ]
+  },
+  "sockeye-salmon": {
+   "n": "Salmón rojo (sockeye)",
+   "intro": "El salmón que necesita un lago: las crías crecen en lagos y en sus arroyos antes de ir al mar.",
+   "mig": "Mar → río y lago para desovar",
+   "labelNote": "La corrida del río Snake está en peligro de extinción y la del lago Ozette está amenazada. Deje estos peces en el agua.",
+   "status": "En peligro de extinción (río Snake)",
+   "life": [
+    "Desova y crece en lagos y en los arroyos que los alimentan, y luego va al mar a alimentarse y madurar.",
+    "Suele vivir de 3 a 5 años.",
+    "Sus amenazas son las presas y alcantarillas que cierran el paso a las zonas de desove, el hábitat dañado y perdido, la pesca y un clima que cambia.",
+    "El salmón rojo necesita un lago en su río: las crías viven en él uno o dos años. En Washington están el lago Washington, el lago Baker, el lago Ozette, el lago Quinault y el lago Wenatchee."
+   ],
+   "ident": [
+    "Unas 8 libras en promedio y hasta 3 pies de largo."
+   ],
+   "gap": "No es un pez de consumo en este atlas para estas dos migraciones. Otras migraciones de salmón rojo están por añadirse.",
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "calGap": "Nuestra fuente no da meses para las migraciones ni para el desove."
+  },
+  "coho-salmon": {
+   "n": "Salmón coho",
+   "intro": "Un salmón plateado cuyas crías pasan al menos un verano en arroyos, estuarios y humedales antes de ir al mar.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Amenazado en el bajo río Columbia, en la costa de Oregón y en las costas del sur de Oregón y el norte de California; en peligro de extinción en la costa central de California. Aún está por verificarse qué corridas pueden soportar la pesca.",
+   "status": "Amenazado (bajo Columbia, costa de Oregón)",
+   "life": [
+    "Las crías se quedan en ríos, estuarios y humedales al menos un verano.",
+    "La mayoría vive tres años.",
+    "En la costa central de California, donde el coho está en peligro, la fuente nombra el río Russian y el arroyo Scott; esas aguas aún están por añadirse al Suroeste.",
+    "Sus amenazas son las presas y alcantarillas que cierran el paso a las zonas de desove, el hábitat dañado y perdido, la pesca y un clima que cambia.",
+    "En Washington, los adultos que vuelven se juntan en las bocas de los arroyos y esperan a que la lluvia suba el agua antes de ir río arriba. Desovan en otoño, y las crías van al mar en su segunda primavera, unos 18 meses después.",
+    "Arroyos costeros de salmón de California: el coho iba antes del río Smith, cerca de Oregón, al río San Lorenzo; hoy ha desaparecido de todos los afluentes de la bahía de San Francisco y de muchos arroyos más al sur. Los adultos entran en agua dulce de septiembre a enero y desovan sobre todo de noviembre a enero, a veces hasta febrero o marzo. La mayoría de los jóvenes pasa cerca de un año en agua dulce. El grupo de la costa central de California está en peligro; en el Klamath llegan hasta la represa Iron Gate y el río Shasta."
+   ],
+   "ident": [
+    "Lomo azul metálico oscuro, costados plateados y vientre claro, con manchas negras en la parte alta de la aleta de la cola.",
+    "De 8 a 12 libras y de 2 a 2.5 pies de largo."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar: algunas migraciones tienen demasiado pocos peces para pescarlos."
+   ],
+   "calGap": "Nuestra fuente no da meses para el regreso de los adultos.",
+   "calx": [
+    [
+     "Entrando en agua dulce para desovar",
+     "De septiembre a enero · ventana regional",
+     "California"
+    ],
+    [
+     "Desove",
+     "De noviembre a enero · ventana regional",
+     "California"
+    ]
+   ]
+  },
+  "chum-salmon": {
+   "n": "Salmón chum (keta)",
+   "intro": "Un salmón grande, que pesa en promedio de 8 a 15 libras.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "La corrida del río Columbia y la corrida de verano de Hood Canal están amenazadas. Deje estos peces en el agua.",
+   "status": "Amenazado (río Columbia, corrida de verano de Hood Canal)",
+   "life": [
+    "Desova en ríos; las crías van al agua salada a alimentarse y madurar.",
+    "Suele vivir de 3 a 5 años.",
+    "Sus amenazas son las presas y alcantarillas que cierran el paso a las zonas de desove, el hábitat dañado y perdido, la pesca y un clima que cambia.",
+    "En Washington, el salmón chum desova en pequeños arroyos costeros y en los tramos bajos de ríos más grandes, donde en otoño se pueden ver grandes números. Los alevines pasan solo unos días en agua dulce antes de pasar al estuario.",
+    "La agencia de vida silvestre de Oregón nombra los ríos Kilchis y Miami para el salmón chum; este atlas los coloca en los ríos de la costa de Oregón. Su página no da los meses de la corrida."
+   ],
+   "ident": [
+    "Lomo azul verdoso metálico oscuro con motas negras y vientre pálido.",
+    "Puede alcanzar 45 libras y 3.6 pies."
+   ],
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "gap": "No es un pez de consumo en este atlas para estas dos migraciones. Otras migraciones de salmón chum están por añadirse.",
+   "calGap": "Nuestra fuente no da meses para las migraciones ni para el desove."
+  },
+  "eulachon": {
+   "n": "Eulacón",
+   "intro": "Un eperlano pequeño, también llamado hooligan u oolichan, que sube por los ríos en invierno y primavera y muere después de desovar.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "La población del sur está amenazada. Su número cayó bruscamente desde mediados de la década de 1990.",
+   "status": "Amenazado (población del sur)",
+   "life": [
+    "Va del río Mad, en California, al río Nass, en la Columbia Británica.",
+    "La mayoría de los adultos muere después de desovar.",
+    "Sus números cayeron con fuerza desde mediados de los años 1990 y otra vez de 2016 a 2018; las condiciones del océano han sido mejores desde 2020.",
+    "Sus amenazas son los cambios a largo plazo en el océano, los cambios en los ríos y quedar atrapado por accidente en redes camaroneras.",
+    "Río Cowlitz: Washington señala el Cowlitz como río de desove. Los eulachon vuelven una y otra vez a los mismos ríos para desovar, antes de la crecida de primavera; los huevos eclosionan con los caudales máximos de primavera, que llevan a las crías hasta el mar, donde se alimentan de copépodos."
+   ],
+   "ident": [
+    "Unas 8.5 pulgadas de largo y 2.5 onzas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Los pueblos nativos siguen pescando eulachon a su manera tradicional para alimento y medicina. Su conocimiento se añadirá aquí solo a partir de las fuentes publicadas por cada nación.",
+    "Deje las migraciones a quienes dependen de ellas, y al río."
+   ],
+   "calx": [
+    [
+     "Migraciones de desove",
+     "Por lo general de diciembre a junio",
+     "En toda su área"
+    ]
+   ],
+   "calGap": "Aún no se han añadido las fechas río por río; Washington señala el Cowlitz como río de desove, pero no da meses."
+  },
+  "pacific-lamprey": {
+   "n": "Lamprea del Pacífico",
+   "intro": "Un pez con forma de anguila que regresa del mar para desovar y morir.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Un pez nativo de los ríos del Pacífico. El estado de su población aún está por verificarse; déjelo terminar su corrida.",
+   "status": "Estado por confirmar",
+   "life": [
+    "Las crías viven enterradas en el sedimento del río de dos a siete años y luego pasan hasta cinco años en el mar.",
+    "Los adultos mueren entre 3 y 36 días después de desovar.",
+    "Vive en todo el borde del Pacífico; nuestra fuente nombra entre sus ríos el Columbia, el Klamath-Trinity, el Eel y el Sacramento-San Joaquin.",
+    "Ríos de California: antes llegaban desde los arroyos altos de la Sierra hasta el río Sacramento y subían por los arroyos costeros de salmón y trucha arcoíris marina; hoy han desaparecido de partes del sur de California y de las aguas por encima de represas y otras barreras. Los adultos dejan de comer mientras migran, algunos durante dos a cuatro meses, y desovan una sola vez en un nido de grava antes de morir. En el Klamath algunos esperan cerca de un año en agua dulce y desovan en primavera. California los considera una especie de preocupación especial."
+   ],
+   "ident": [
+    "Los adultos miden de 1.5 a 2.5 pies de largo."
+   ],
+   "kind": [
+    "Varias tribus han tenido a la lamprea como un 'primer pez'. Nuestra fuente no nombra ninguna nación, así que ese conocimiento aún no se expone aquí.",
+    "No moleste a las lampreas que desovan ni a sus nidos."
+   ],
+   "gap": "No es un pez de consumo en este atlas hasta que se añada el relato propio de cada nación sobre él.",
+   "calx": [
+    [
+     "Desove",
+     "De marzo a julio, según el lugar",
+     "En toda su área"
+    ]
+   ]
+  },
+  "bull-trout": {
+   "n": "Trucha toro",
+   "intro": "Un pez nativo de los arroyos fríos del noroeste.",
+   "mig": "Algunos no se mueven; otros pasan entre arroyos, lagos y, rara vez, el mar",
+   "labelNote": "Un pez de agua fría que desaparece cuando los arroyos se calientan. El estado de su población aún está por verificarse; suelte todo el que capture.",
+   "status": "Estado por confirmar",
+   "life": [
+    "Algunas truchas toro viven toda la vida en un solo arroyo; otras pasan a ríos más grandes o a lagos, y unas pocas van al mar.",
+    "Sus amenazas son el hábitat dañado, las presas y los azudes que bloquean sus viajes, y los peces traídos de otras partes.",
+    "Río Tieton: la trucha toro récord de Washington salió del río Tieton, en el condado de Yakima. Las truchas toro son salvelinos, parientes cercanos de la trucha de lago y la trucha de arroyo; como esta, tienen manchas claras sobre fondo oscuro, a diferencia de la trucha arcoíris y la degollada. Algunas pasan de arroyos pequeños a ríos más grandes, lagos o embalses, y luego vuelven al arroyo para desovar. Necesitan agua fría y rara vez se encuentran donde el agua pasa de 59 a 64 °F."
+   ],
+   "ident": [
+    "Sin manchas en la aleta dorsal, y manchas amarillo pálido, anaranjadas o color salmón en el cuerpo.",
+    "Por lo común, 25 pulgadas de largo."
+   ],
+   "trig": "Rara vez se encuentra donde el agua está a más de 59 a 64 °F.",
+   "gap": "No es un pez de consumo en este atlas.",
+   "kind": [
+    "Si pesca uno por accidente, suéltelo de inmediato, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "De agosto a noviembre, a veces hasta diciembre",
+     "En toda su área"
+    ]
+   ],
+   "look": [
+    "La trucha de arroyo tiene marcas oscuras en la aleta dorsal; la trucha toro no. Si no está seguro, suelte el pez."
+   ],
+   "calGap": "Los meses de desove se dan para toda el área; aún no hay fechas río por río."
+  },
+  "white-sturgeon": {
+   "n": "Esturión blanco",
+   "intro": "El gigante de los ríos del noroeste. Puede pasar de 10 pies, pesar cientos de libras y vivir más de cien años.",
+   "mig": "La mayoría se queda en el río; algunos van al mar",
+   "labelNote": "Déjelo en paz por ahora: Washington lo cuenta entre las especies con mayor necesidad de conservación, y no se retiene ninguno pescado en Willapa Bay, Grays Harbor ni Puget Sound. Aún está por verificarse dónde puede soportar la pesca.",
+   "status": "De interés para la conservación (Washington)",
+   "life": [
+    "La mayoría se queda en agua dulce toda la vida; algunos van al mar y se reparten por bahías costeras y estuarios.",
+    "Es lento para reproducirse: madura entre los 15 y los 25 años, y una hembra desova solo cada 4 a 6 años.",
+    "En Washington se lo nombra en los ríos Columbia, Chehalis, Skagit, Stillaguamish y Snohomish, y en Puget Sound.",
+    "Sus amenazas son el agua más caliente, los caudales bajos de primavera y verano que reducen sus zonas de desove, las enfermedades y la falta de alimento en los estuarios."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Un pez que se reproduce tan despacio no puede reponer lo que se saca rápido. Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "gap": "Faltan por añadir una descripción para distinguirlo del esturión verde y los valores de nutrientes.",
+   "calGap": "Nuestra fuente no da los meses de desove."
+  },
+  "pink-salmon": {
+   "n": "Salmón rosado",
+   "intro": "El salmón del Pacífico más pequeño de Norteamérica, y uno que sigue un reloj estricto de dos años: desova a los 2 años y muere.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Aún no se ha verificado si las corridas de Puget Sound pueden soportar la pesca, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Va de Alaska al centro de California, pero no se reproduce en número apreciable al sur de Puget Sound.",
+    "Las corridas del sur suelen desovar en años impares, y en esos años vuelven muchos más peces a la costa oeste.",
+    "Todos los adultos mueren después de desovar.",
+    "La agencia de Washington dice que las corridas de salmón rosado en el estado llegan solo en años impares. NOAA Fisheries dice que algunos ríos de Puget Sound tienen corridas en años pares. Se muestran las dos cosas hasta que esto se aclare.",
+    "La agencia de Washington nombra el río Stillaguamish, en el condado de Snohomish."
+   ],
+   "ident": [
+    "En promedio, de 20 a 25 pulgadas y de 3.5 a 5 libras."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Los adultos vuelven y desovan",
+     "Por lo general de agosto a octubre",
+     "En toda su área"
+    ]
+   ],
+   "calGap": "Nuestra fuente no nombra ningún río de Puget Sound ni da meses locales."
+  },
+  "paddlefish": {
+   "n": "Pez espátula",
+   "intro": "Un pez de río antiguo con un hocico largo en forma de pala. Puede alcanzar 7 pies y casi 200 libras.",
+   "mig": "Recorre hasta cientos de millas dentro del río para desovar",
+   "labelNote": "Su estado aún no se ha verificado, así que no se da una etiqueta de pesca. Ya desapareció de la cuenca de los Grandes Lagos.",
+   "life": [
+    "Los adultos pueden viajar cientos de millas antes de desovar.",
+    "Los huevos se ponen en barras de grava limpia, sin limo; las crías recién nacidas derivan río abajo hacia pozas más hondas.",
+    "Vive en toda la cuenca del río Misisipi, del suroeste de Nueva York al centro de Montana y por el sur hasta Luisiana, y en ríos del Golfo desde la bahía de Mobile hasta la bahía de Galveston.",
+    "Se dice que algunos viven 50 años o más.",
+    "Cuenca del Mobile: los peces espátula marcados se quedaron sobre todo entre las dos presas y volvieron a las aguas bajo Millers Ferry en primavera, así que los investigadores recomendaron operar las esclusas de enero a abril. En la Tenn-Tom se siguió el desove de fines de febrero a abril, con el máximo a 62–67 °F después de una gran subida del agua.",
+    "Ríos Tennessee y Cumberland: en el embalse Old Hickory, los peces espátula subieron hasta las aguas bajo Cordell Hull durante el período de desove de marzo–mayo; se encontraron huevos desde el 13 de abril en 1977."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Un pez que necesita agua alta y grava limpia para reproducirse se pierde con facilidad. Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "gap": "Faltan por añadir las amenazas, una descripción más completa y los valores de nutrientes.",
+   "calx": [
+    [
+     "Migración de desove",
+     "Finales de la primavera, cuando el agua está alta",
+     "En toda su área"
+    ],
+    [
+     "Subiendo el río",
+     "De enero a abril · estudiado en este río",
+     "Cuenca del Mobile"
+    ],
+    [
+     "Desove",
+     "De febrero a abril · estudiado en este río",
+     "Cuenca del Mobile"
+    ],
+    [
+     "Subiendo el río",
+     "De marzo a mayo · estudiado en este río",
+     "Ríos Tennessee y Cumberland"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estudiado en este río",
+     "Ríos Tennessee y Cumberland"
+    ]
+   ],
+   "calGap": "Nuestra fuente solo dice 'fines de la primavera'; los meses que se muestran son nuestra lectura de eso, y no se dan meses locales."
+  },
+  "river-herring": {
+   "n": "Arenques de río (alewife y blueback herring)",
+   "intro": "Dos arenques pequeños que cada primavera llenan los ríos de la costa este para desovar donde nacieron.",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Déjelos en paz por ahora: su número ha caído mucho desde los cientos de millones que hubo. Aún está por verificarse dónde las corridas pueden soportar la captura.",
+   "life": [
+    "Van por la costa este, de Florida a Maine.",
+    "Los adultos vuelven a los ríos donde nacieron.",
+    "Sus amenazas son las presas, los cruces de carretera y las construcciones que cierran o arruinan sus arroyos, la pesca excesiva, incluso quedar atrapados por accidente en otras pesquerías, y la contaminación.",
+    "En el Susquehanna, los elevadores para peces de las presas funcionan cada primavera para el sábalo y el arenque de río, para que lleguen a las zonas de desove del tramo medio y alto del río.",
+    "En el Kennebec, después de que se quitó la presa Edwards en 1999, más de un millón de peces venidos del mar llegó al río Sebasticook en un año; corridas posteriores pasaron de 5 millones, la mayor corrida de alewife de Estados Unidos (NOAA Fisheries).",
+    "En el Penobscot, más de 1.7 millones de arenques de río pasaron arriba de las presas retiradas en 2016, cuando antes eran solo unos miles (U.S. Fish & Wildlife Service).",
+    "Santee–Cooper: unos 350,000 arenques blueback pasan por el elevador cada año. Los recién nacidos se quedan varios meses en la parte baja del río antes de ir al mar.",
+    "Río St. Marys: las fechas del arenque blueback aquí se toman del estudio del St. Johns, al lado.",
+    "Río St. Johns: el arenque blueback es el más raro de los tres arenques que suben por el St. Johns. Están río arriba en enero y en el río hasta al menos abril.",
+    "Ríos costeros de Massachusetts: la alosa gaspareau desova de finales de marzo a mediados de mayo, cuando el agua llega a 51 °F; el arenque de lomo azul, de finales de abril a junio, a 57 °F. Seis ríos han tenido subidas de más de medio millón de arenques: el Nemasket, el Back, el Monument, el Herring River (Harwich), el Herring Brook (Pembroke) y el Mystic. Los jóvenes pasan varios meses en agua dulce antes de ir al mar.",
+    "Río Merrimack: en 2006 los primeros arenques de río se contaron en el elevador de peces de la represa Essex el 18 de abril, y la subida había terminado para el 23 de junio. Los arenques de río son uno de los cuatro peces centrales del plan de 2021 para el Merrimack, que busca reabrir el paso por las represas."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Las presas y los cruces de carretera que bloquean un arroyo son una de las principales razones de que su número bajara."
+   ],
+   "gap": "Faltan por añadir el tamaño, la longevidad, una forma de distinguir a los dos, más ríos con nombre y los valores de nutrientes.",
+   "calx": [
+    [
+     "Migración de desove de primavera",
+     "Cada primavera; nuestra fuente no da meses, así que de marzo a mayo es nuestra lectura",
+     "En toda su área"
+    ],
+    [
+     "Arenque de lomo azul entrando en arroyos del Hudson",
+     "De finales de abril a mediados de mayo",
+     "Río Hudson"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a abril · estimado para este río o estado",
+     "Santee–Cooper"
+    ],
+    [
+     "Migración de desove",
+     "De febrero a abril · contados aquí",
+     "Santee–Cooper"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · ventana regional",
+     "Río St. Marys"
+    ],
+    [
+     "Migración de desove",
+     "De enero a abril · estimado para este río o estado",
+     "Río St. Johns"
+    ],
+    [
+     "Desove de la alosa gaspareau",
+     "De finales de marzo a mediados de mayo · estudiado en este río",
+     "Massachusetts"
+    ],
+    [
+     "Desove del arenque de lomo azul",
+     "De finales de abril a junio · estudiado en este río",
+     "Massachusetts"
+    ],
+    [
+     "En el elevador de peces de la represa Essex",
+     "Abril a junio · contado aquí",
+     "Río Merrimack"
+    ]
+   ],
+   "calGap": "Nuestra fuente no da meses por región; los meses que se muestran son nuestra lectura de 'primavera'."
+  },
+  "lahontan-cutthroat-trout": {
+   "n": "Trucha degollada de Lahontan",
+   "intro": "La trucha gigante de los lagos desérticos de la Gran Cuenca, que antes llegaba a unos 4 pies y 40 libras.",
+   "mig": "Lago → arroyo para desovar (algunos se quedan en los arroyos)",
+   "labelNote": "Para conocer, no para tomar: su estado en cada agua aún no se ha verificado.",
+   "life": [
+    "Es nativa de la cuenca Lahontan, en el norte de Nevada, el noreste de California y el sureste de Oregón.",
+    "Algunas viven toda la vida en arroyos, otras en lagos, y otras viajan entre los lagos y los arroyos que los alimentan; antes nadaban unas 120 millas entre el lago Pyramid y el lago Tahoe.",
+    "Come insectos acuáticos, crustáceos, peces pequeños y materia vegetal flotante.",
+    "En Oregón, las truchas degolladas de Lahontan nativas viven en las cuencas de los arroyos Whitehorse y Willow, en el extremo sureste. Antes extendida por toda la cuenca Lahontan, hoy sobrevive en áreas nativas limitadas (Departamento de Pesca y Vida Silvestre de Oregón)."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calGap": "Nuestra fuente no da los meses de desove."
+  },
+  "apache-trout": {
+   "n": "Trucha apache",
+   "intro": "Una trucha dorada que solo se encuentra en los arroyos fríos de las White Mountains de Arizona.",
+   "mig": "Se mueve dentro del arroyo para desovar",
+   "labelNote": "Déjela en paz: una trucha amenazada que solo se encuentra en las White Mountains de Arizona.",
+   "life": [
+    "Sus amenazas son el cruce con truchas arcoíris y degolladas sembradas, los peces no nativos que se la comen o la desplazan, y los arroyos dañados."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "La White Mountain Apache Tribe actuó primero: en 1955 cerró la pesca en las aguas de la reserva que aún tenían peces nativos, y desde entonces ha manejado la madera y el pastoreo, ha construido barreras contra peces no nativos y ha retirado truchas invasoras."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "De marzo a mediados de junio",
+     "White Mountains"
+    ]
+   ]
+  },
+  "bonytail": {
+   "intro": "Un pez esbelto de los ríos del desierto, que antes se encontraba en tramos cálidos de grandes ríos desde México hasta Wyoming y que hoy se mantiene vivo mediante siembras.",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "Déjelo en paz: el más raro de los peces nativos en peligro de extinción del río Colorado.",
+   "life": [
+    "Desova sobre fondos rocosos de río, orillas de embalses y humedales de la llanura de inundación.",
+    "Sus números cayeron con los caudales controlados del río, el hábitat cambiado, los peces no nativos que se lo comen o lo desplazan, y el cruce con otras especies.",
+    "Puede vivir unos 50 años."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Si pesca uno por error, suéltelo de inmediato, con suavidad, dentro del agua."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Primavera; nuestra fuente no da meses, así que de marzo a mayo es nuestra lectura",
+     "Cuenca del río Colorado"
+    ]
+   ],
+   "calGap": "Los meses que se muestran son nuestra lectura de 'primavera'."
+  },
+  "rio-grande-cutthroat-trout": {
+   "n": "Trucha degollada del Río Grande",
+   "intro": "La trucha nativa de la región alta del Río Grande, hoy arrinconada en arroyos altos de cabecera.",
+   "mig": "Se mueve dentro del arroyo para desovar",
+   "labelNote": "Déjela en paz: hoy ocupa solo cerca del 12% de sus aguas históricas, unas 800 millas de arroyos, y los peces de raza pura están casi todos confinados a arroyos de cabecera (Colorado Parks and Wildlife). Si captura una, suéltela rápido y con cuidado.",
+   "life": [
+    "Sus amenazas son el cruce y la competencia con truchas traídas de otras partes, las barreras que aíslan a unos grupos de otros, el limo de caminos, tala y pastoreo, el agua más caliente y con menos oxígeno, la minería y el riego, y la sequía y los incendios forestales."
+   ],
+   "ident": [
+    "Los adultos de los pequeños arroyos de cabecera miden por lo general de 6 a 10½ pulgadas de largo."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Agencias estatales, federales y tribales trabajan juntas desde 2003 para mantenerlo en toda su área histórica, recogiendo huevos silvestres para iniciar nuevas poblaciones y retirando peces no nativos."
+   ],
+   "gap": "La fuente no da distancias de migración ni recuento de población. Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "calx": [
+    [
+     "Desove",
+     "Primavera tras el deshielo, de marzo a julio, cuando el agua se acerca a 50°F",
+     "Colorado y Nuevo México"
+    ]
+   ]
+  },
+  "cui-ui": {
+   "n": "Cui-ui",
+   "intro": "Un matalote grande y longevo que solo se encuentra en el lago Pyramid de Nevada, y que sube por el río Truckee para desovar.",
+   "mig": "Lago → río para desovar",
+   "status": "En peligro de extinción",
+   "labelNote": "Déjelo en el agua. En peligro de extinción (IUCN). Vive en el lago Pyramid y en ningún otro lugar. Esta página se apoya en un solo artículo de enciclopedia; aún hace falta una fuente de una agencia o de la tribu.",
+   "life": [
+    "Vive solo en el lago Pyramid. Antes vivía también en el lago Winnemucca, hasta que ese lago se secó en el siglo 20.",
+    "Vive unos 40 años y no está listo para reproducirse hasta los ocho años o más.",
+    "Si el río baja demasiado, los peces pueden intentar desovar en el lago mismo, por lo general con poco éxito porque el lago es salado.",
+    "Come sobre todo animales diminutos a la deriva (zooplancton).",
+    "La presa Derby, construida en 1905, desvió gran parte del caudal del Truckee. El agua baja y caliente en la boca del río hace volverse a los adultos que migran, y en muchos años de las décadas de 1970 y 1980 no sobrevivió ninguna cría."
+   ],
+   "ident": [
+    "Los machos llegan a unos 53 cm y 1.6 kg; las hembras, a unos 64 cm y 2.7 kg."
+   ],
+   "eat": [
+    "Hoy el cui-ui se cuida por razones culturales y ecológicas, no como alimento, dice nuestra fuente. No pesque ni coma ninguno."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "La Pyramid Lake Paiute Tribe mantiene tres criaderos para el cui-ui (Wikipedia). El conocimiento propio de la tribu sobre este pez no se da aquí: se añadirá solo a partir de una fuente de la propia tribu."
+   ],
+   "calx": [
+    [
+     "Migración de desove",
+     "Los adultos intentan subir el río Truckee a mediados de abril",
+     "Río Truckee"
+    ]
+   ],
+   "calGap": "Nuestra fuente solo da el comienzo de la migración. No dice cuánto dura ni cuándo vuelven las crías al lago."
+  },
+  "rainbow-smelt": {
+   "n": "Eperlano arcoíris",
+   "intro": "Un pez plateado, pequeño y esbelto de los ríos costeros, que sube río arriba a desovar de noche, justo después de que se va el hielo.",
+   "mig": "Mar o estuario → agua dulce para desovar",
+   "status": "En disminución",
+   "labelNote": "En disminución: su número ha caído bruscamente en las últimas décadas, los grupos al sur de Massachusetts ya no parecen capaces de sostenerse, y las capturas en Great Bay han bajado mucho desde la década de 1980 (New Hampshire Fish and Game). Aún está por verificarse si puede soportar la pesca, así que no se da una etiqueta de pesca.",
+   "life": [
+    "El eperlano de la costa entra en los ríos hasta la primera barrera por encima del límite de la marea. El eperlano que vive en lagos y estanques desova en bajos de grava.",
+    "Vive poco; la mayoría está lista para reproducirse en su segundo año.",
+    "Come gusanos marinos, camarones y zooplancton.",
+    "También vive en muchos lagos y estanques del interior de Nuevo Hampshire, donde sirve de alimento a salmones y truchas sembrados."
+   ],
+   "ident": [
+    "Esbelto y de forma cilíndrica, con el ojo grande para su tamaño. Sobre todo plateado, con morado, azul y rosa en los costados y el vientre blanco. Rara vez pasa de 10 pulgadas."
+   ],
+   "share": [
+    "El eperlano se pesca a través del hielo en Great Bay en invierno. Nuestra fuente no da consejos de seguridad sobre el hielo: consulte con la gente del lugar antes de caminar sobre él."
+   ],
+   "eat": [
+    "Nuestra fuente no dice nada sobre comer eperlano. Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "El lake chub, el creek chub y el pejerrey del Atlántico se confunden a menudo con él (New Hampshire Fish and Game)."
+   ],
+   "calGap": "Nuestra fuente no da meses: el desove llega poco después del deshielo, de noche, durante varios días."
+  },
+  "coastal-cutthroat-trout": {
+   "n": "Trucha degollada costera",
+   "intro": "La trucha degollada de los arroyos costeros y los estanques de castor de Oregón. Algunas bajan al estuario por unos meses y vuelven de un plateado brillante.",
+   "mig": "Algunas se quedan en los arroyos; otras pasan meses en el estuario",
+   "labelNote": "Para conocer, no para tomar: su estado en cada agua aún no se ha verificado.",
+   "life": [
+    "La agencia de vida silvestre de Oregón describe dos formas costeras: peces que se quedan en los arroyos y estanques de castor de las cuencas costeras, y peces que van al mar.",
+    "Los peces que van al mar pasan unos meses del año en estuarios de agua salada, cerca de su río de origen, y allí comen crustáceos y peces pequeños.",
+    "En agua salada pueden crecer cerca de una pulgada al mes. Vuelven al agua dulce en julio y agosto.",
+    "La página de la agencia no da los meses de desove ni nombra ningún río costero."
+   ],
+   "ident": [
+    "Marcas rojo anaranjadas bajo la mandíbula inferior, que dan nombre al pez.",
+    "Los peces de arroyo tienen el lomo azul verdoso, rojo a lo largo del costado, el vientre blanco y manchas escasas o abundantes. En arroyos pequeños puede que no pasen de 8 a 9 pulgadas.",
+    "Los peces que van al mar son de un plateado brillante, como una steelhead pequeña, y pueden alcanzar unas 18 pulgadas cuando vuelven."
+   ],
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio. Nuestra fuente no da los meses de desove.",
+   "calx": [
+    [
+     "Los peces que vienen del mar vuelven al agua dulce",
+     "Julio y agosto",
+     "Arroyos costeros de Oregón"
+    ]
+   ]
+  },
+  "hickory-shad": {
+   "n": "Alosa hickory (hickory shad)",
+   "intro": "Un sábalo gris verdoso y plateado del Atlántico que entra cada invierno en los ríos costeros para desovar en agua dulce de marea.",
+   "status": "Estado por confirmar",
+   "mig": "Mar → río para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en el océano Atlántico y suben por los ríos para desovar en la Llanura Costera.",
+    "En Carolina del Sur desovan de febrero a principios de marzo en agua dulce de marea: arroyos, pantanos inundados, canales y brazos de remanso.",
+    "Comen peces, cangrejos pequeños, insectos acuáticos, calamares y huevos de pez.",
+    "Río Roanoke: La temporada de primavera empieza con las subidas de alosa hickory en Weldon, seguidas por la lubina estriada. Los meses se estiman a partir de informes de NCWRC.",
+    "Santee–Cooper: La alosa hickory se adentra de diciembre a mediados de abril y desova sobre todo en febrero y principios de marzo. Las fechas son para los ríos de Carolina del Sur en general.",
+    "Río Altamaha: La alosa hickory se pesca junto con el sábalo americano. Las fechas que se muestran son las de Carolina del Sur.",
+    "Río St. Marys: Las fechas de la alosa hickory aquí se toman del estudio del St. Johns, el río vecino.",
+    "Río St. Johns: La alosa hickory llega para diciembre y se queda hasta marzo. No se sabe dónde desova aquí.",
+    "Ríos Neuse y Tar: cada primavera la alosa hickory sube por los ríos Roanoke, Chowan, Neuse y Tar; las subidas pueden llegar a cientos de millas, hasta las cabeceras. En el Roanoke la mejor pesca cerca de Weldon suele ser de mediados de marzo a principios de abril, a 52–58 °F."
+   ],
+   "ident": [
+    "Gris verdoso en el lomo y la parte alta de los costados, que se aclara a plateado, con una hilera de manchas oscuras a lo largo de los costados.",
+    "La mandíbula inferior sobresale más allá del hocico, y su punta es oscura.",
+    "Por lo general mide de 14 a 24 pulgadas y pesa unas 4 libras."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "El sábalo americano, el arenque de lomo azul y la alosa gaspareau se confunden a menudo con ellos."
+   ],
+   "calx": [
+    [
+     "Migración de desove",
+     "De febrero a abril · estimado para este río o estado",
+     "Río Roanoke"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a abril · estimado para este río o estado",
+     "Santee–Cooper"
+    ],
+    [
+     "Desove",
+     "De febrero a marzo · estimado para este río o estado",
+     "Santee–Cooper"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a abril · ventana regional",
+     "Río Altamaha"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a marzo · ventana regional",
+     "Río St. Marys"
+    ],
+    [
+     "Migración de desove",
+     "De diciembre a marzo · estimado para este río o estado",
+     "Río St. Johns"
+    ],
+    [
+     "Migración de desove",
+     "Primavera · ventana regional",
+     "Carolina del Norte"
+    ]
+   ]
+  },
+  "robust-redhorse": {
+   "n": "Matalote robusto (robust redhorse)",
+   "intro": "Un pez chupador pesado y bronceado de los grandes ríos del Atlántico Sur. Descrito por primera vez en 1870, no se volvió a encontrar hasta la década de 1980, porque se confundía una y otra vez con peces parecidos.",
+   "status": "Estado por confirmar",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "Tres grupos genéticamente distintos, en los ríos Pee Dee, Savannah y Altamaha, se cuidan cada uno por separado. Las represas les cierran el paso a la grava de desove. Déjelos en el agua.",
+   "life": [
+    "Viven en los grandes ríos de la Vertiente del Atlántico Sur, desde el río Pee Dee en Carolina del Norte hasta el río Altamaha en Georgia.",
+    "Pueden vivir 27 años o más.",
+    "Fuera de la época de desove, los adultos se quedan cerca de madera hundida en agua profunda con corriente sobre arena. Desovan en lechos de grava gruesa en agua bastante poco profunda.",
+    "Los adultos comen sobre todo larvas de mosquitos, ostrácodos y la almeja asiática introducida (Corbicula). Sus dientes faríngeos parecidos a muelas sugieren que antes comían caracoles y mejillones nativos.",
+    "Las represas les cierran el camino a la grava de desove, y la escorrentía y el sedimento de las construcciones entierran los lechos.",
+    "Río Savannah: Las migraciones empiezan entre febrero y mediados de marzo. El desove va de finales de abril a finales de mayo a 61–75 °F, en barras de grava como la que se observó en mayo de 2005.",
+    "Río Altamaha: La población más grande conocida vive en el Oconee. Se ha observado el desove desde finales de abril hasta la tercera semana de mayo.",
+    "Río Pee Dee: el Pee Dee alberga uno de los tres grupos genéticamente distintos, en el extremo norte de su área."
+   ],
+   "ident": [
+    "Un pez chupador de cuerpo pesado, con el lomo y los costados bronceados y manchas oscuras a lo largo de la mitad del costado.",
+    "Los peces jóvenes tienen bordes rojos en las aletas que se desvanecen con la edad.",
+    "Pueden alcanzar 31 pulgadas y 18.6 libras."
+   ],
+   "trig": "El desove ocurre a unos 61–75 °F.",
+   "gap": "No es un pez de consumo en este atlas. Es raro; déjelo en el agua.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua.",
+    "Ayude apoyando los ríos que fluyen libres y los pasos para peces en los ríos con presas."
+   ],
+   "look": [
+    "Otros matalotes se les parecen mucho; por eso pasaron desapercibidos tanto tiempo."
+   ],
+   "calx": [
+    [
+     "Subiendo el río",
+     "De febrero a marzo · estudiado en este río",
+     "Río Savannah"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Savannah"
+    ],
+    [
+     "Subiendo el río",
+     "De febrero a marzo · estimado para este río o estado",
+     "Río Altamaha"
+    ],
+    [
+     "Desove",
+     "De abril a mayo · estudiado en este río",
+     "Río Altamaha"
+    ]
+   ]
+  },
+  "red-drum": {
+   "n": "Corvina roja (redfish)",
+   "intro": "El pez rojo cobrizo, el pez de estuario más extendido de Florida, con una o más manchas oscuras en forma de ojo en la base de la cola.",
+   "status": "Estado por confirmar",
+   "mig": "Estuario → bocas y pasos para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Los peces rojos jóvenes se quedan cerca de la costa hasta medir unas 30 pulgadas, a los 4 años más o menos.",
+    "En invierno se encuentran sobre pastos marinos y fondos fangosos o arenosos.",
+    "Comen peces e invertebrados.",
+    "Desovan más o menos de agosto a diciembre en pasos, bocas y estuarios de laguna alrededor de Florida.",
+    "Río St. Johns: Los cardúmenes de desove se reúnen frente a las bocas de agosto a diciembre, con el pico a finales de septiembre–octubre. El pez rojo también sube por el río la mayor parte del año."
+   ],
+   "ident": [
+    "Cuerpo cobrizo y bronceado que se aclara hacia el vientre.",
+    "Una o más manchas oscuras con anillo en la base de la cola; de vez en cuando un pez no tiene ninguna.",
+    "Pueden alcanzar 61 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove frente a las bocas",
+     "De agosto a diciembre · ventana regional",
+     "Río St. Johns"
+    ],
+    [
+     "Punto máximo de la migración",
+     "De septiembre a octubre · ventana regional",
+     "Río St. Johns"
+    ]
+   ]
+  },
+  "spanish-mackerel": {
+   "n": "Carite atlántico (Spanish mackerel)",
+   "intro": "Una caballa rápida que nada en cardúmenes, con manchas amarillo dorado, que sigue el agua cálida hacia el norte por la costa en primavera y de nuevo hacia el sur en otoño.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Se encuentran en todas las aguas de Florida, cerca de la costa, en aguas costeras y mar adentro, a menudo sobre praderas marinas y arrecifes.",
+    "Van hacia el norte en primavera y vuelven al sur cuando el agua baja de 70 °F. En invierno no están en las aguas del norte de Florida.",
+    "Desovan mar adentro de la primavera al verano.",
+    "Comen peces pequeños e invertebrados.",
+    "Río St. Johns: El carite atlántico pasa por el noreste de Florida rumbo al norte en primavera y regresa cuando el agua baja de unos 70 °F."
+   ],
+   "ident": [
+    "Lomo verde azulado que pasa a costados y vientre plateados, con manchas irregulares amarillo dorado en los costados.",
+    "Una mancha negro azulada en la parte delantera de la primera aleta dorsal.",
+    "Hasta 36 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Carite lucio (king mackerel): su línea lateral baja bruscamente bajo la segunda aleta dorsal. En el carite atlántico desciende suavemente del opérculo a la cola.",
+    "Sierra (cero): una raya amarillenta a lo largo de los costados."
+   ],
+   "calx": [
+    [
+     "Pasando por la costa",
+     "De marzo a mayo · ventana regional",
+     "Río St. Johns"
+    ],
+    [
+     "Pasando por la costa",
+     "De octubre a noviembre · ventana regional",
+     "Río St. Johns"
+    ]
+   ]
+  },
+  "tarpon": {
+   "n": "Tarpón",
+   "intro": "El gran tarpón plateado, acorazado de escamas grandes, que traga aire en la superficie y viaja mar adentro para desovar.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Crecen despacio y no desovan hasta los 6 o 7 años. Los machos pueden vivir más de 30 años, y las hembras pueden pasar de 50.",
+    "Necesitan aire: una vejiga natatoria modificada les permite tragar aire en la superficie.",
+    "Viven sobre todo en aguas costeras, bahías, estuarios y lagunas de manglar, y pueden subir por los ríos hasta el agua dulce. La temperatura del agua limita adónde van.",
+    "Los adultos viajan a zonas de desove mar adentro, por lo general de mayo a julio. Las corrientes llevan a las crías hacia la costa, a las zonas de cría.",
+    "Las crías pasan por una etapa larval en forma de cinta (leptocephalus) que solo comparten unos pocos grupos de peces más.",
+    "Los adultos comen peces de media agua como lisas y sargos; las crías comen sobre todo zooplancton.",
+    "Río St. Johns: En los años buenos, el tarpón llega al noreste de Florida a principios del verano y vuelve a pasar hacia el sur en otoño."
+   ],
+   "ident": [
+    "Costados plateados altos y casi planos, cubiertos de escamas grandes.",
+    "Todas las aletas son blandas, sin espinas.",
+    "Las hembras pueden superar los 8 pies y acercarse a las 355 libras; los machos suelen ser más pequeños."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Los pescadores casi siempre los sueltan, y en Florida no se venden. Su carne no es muy apreciada en Estados Unidos, aunque algunas personas en Panamá, las Antillas y África la consideran un manjar."
+   ],
+   "kind": [
+    "Los científicos aún estudian qué tan bien se recupera el tarpón después de ser capturado y soltado.",
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "En la costa y la boca del río",
+     "De junio a agosto · ventana regional",
+     "Río St. Johns"
+    ],
+    [
+     "Pasando por la costa",
+     "De septiembre a noviembre · ventana regional",
+     "Río St. Johns"
+    ]
+   ]
+  },
+  "sauger": {
+   "n": "Sauger",
+   "intro": "Un primo delgado y moteado del walleye que se reúne en las aguas bajo las grandes represas del río Tennessee para desovar.",
+   "status": "Estado por confirmar",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Se extienden ampliamente por Canadá y la cuenca del río Mississippi. En Alabama viven solo en el sistema del río Tennessee.",
+    "Viven en remansos tranquilos sobre arena, lodo o roca madre, por lo general en la desembocadura de los afluentes, y en aguas más profundas con roca bajo las represas.",
+    "Los sauger pequeños comen crustáceos diminutos y larvas de insectos; los adultos grandes comen casi solo peces.",
+    "Ríos Tennessee y Cumberland: El seguimiento de TWRA muestra que los sauger se reúnen bajo las grandes represas durante el otoño y el invierno. Desovan de marzo a mayo en las aguas bajo Wilson, Wheeler y Guntersville."
+   ],
+   "ident": [
+    "Cuerpo redondeado en forma de tubo, con boca grande y dientes puntiagudos bien desarrollados.",
+    "Manchas en la aleta dorsal espinosa que pueden parecer bandas.",
+    "Los adultos miden de 10 a 18 pulgadas. La mayoría de los que se pescan pesan 2 libras o menos, aunque pueden llegar a 5."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Walleye: tienen de 19 a 22 radios dorsales blandos (el sauger tiene de 17 a 20), una mancha oscura en la base de la aleta dorsal espinosa y la punta blanca en el lóbulo inferior de la cola, donde la del sauger es moteada."
+   ],
+   "calx": [
+    [
+     "Se reúnen bajo las presas",
+     "De noviembre a febrero · estudiado en este río",
+     "Ríos Tennessee y Cumberland"
+    ],
+    [
+     "Desove",
+     "De marzo a mayo · estudiado en este río",
+     "Ríos Tennessee y Cumberland"
+    ],
+    [
+     "Desove",
+     "De marzo a mayo · ventana regional",
+     "Ríos Tennessee y Cumberland"
+    ]
+   ]
+  },
+  "white-bass": {
+   "n": "Lubina blanca (white bass)",
+   "intro": "Una lubina plateada y rayada que parece una lubina estriada corta y sube río arriba en grandes cardúmenes cada primavera para desovar bajo las represas y sobre los bajíos.",
+   "status": "Estado por confirmar",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "En Florida viven sobre todo en los sistemas de los ríos Apalachicola y Ochlockonee.",
+    "A principios de la primavera, los machos suben río arriba en grandes cardúmenes hasta una represa u otra barrera, y las hembras los siguen.",
+    "Desovan en agua en movimiento sobre bajíos o fondos duros. Una hembra puede poner hasta medio millón de huevos pegajosos que se adhieren a las rocas y la grava.",
+    "Comen pececillos y peces forrajeros de aguas abiertas como el sábalo molleja y el sábalo de hebra.",
+    "Las hembras de lubina blanca del Panhandle de Florida se usan para criar sunshine bass, un cruce con la lubina estriada.",
+    "Ríos Tennessee y Cumberland: En el embalse Center Hill, la lubina blanca subió río arriba a finales de febrero–principios de marzo cuando el agua pasó de 45 °F, y desovó desde mediados de marzo a 53 °F durante seis a ocho semanas. En Alabama desova a unos 60 °F, de finales de febrero a mayo."
+   ],
+   "ident": [
+    "Blanco plateado con cinco a ocho rayas oscuras en los costados. Las rayas bajo la línea lateral son tenues y pueden ser irregulares.",
+    "El récord de Florida es de 4.69 libras."
+   ],
+   "trig": "El desove empieza cuando el agua llega a unos 53 °F (embalse Center Hill, Tennessee).",
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Subiendo el río",
+     "De marzo a abril · ventana regional",
+     "Ríos Tennessee y Cumberland"
+    ],
+    [
+     "Desove",
+     "De marzo a mayo · ventana regional",
+     "Ríos Tennessee y Cumberland"
+    ],
+    [
+     "Subiendo el río",
+     "De febrero a marzo · estudiado en este río",
+     "Ríos Tennessee y Cumberland"
+    ],
+    [
+     "Desove",
+     "De marzo a mayo · estudiado en este río",
+     "Ríos Tennessee y Cumberland"
+    ]
+   ],
+   "look": [
+    "Lubina estriada (striped bass): la lubina blanca es más robusta, con la cabeza más pequeña y las aletas dorsales más juntas."
+   ]
+  },
+  "common-snook": {
+   "n": "Róbalo común (common snook)",
+   "intro": "Un cazador tropical al acecho de los manglares, bahías y bocas del sur de Florida, que se reúne cada verano en las grandes bocas para desovar.",
+   "status": "Estado por confirmar",
+   "mig": "Estuario → bocas y pasos para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven sobre todo en la costa sur de Florida. Su límite norte sigue la línea donde el agua de invierno se mantiene cerca de 50 °F.",
+    "Se vuelven lentos en agua más fría de 65 °F.",
+    "Todos los róbalos empiezan la vida como machos; entre unas 18 y 22 pulgadas de largo, algunos se convierten en hembras.",
+    "Los róbalos jóvenes crecen en manglares resguardados, brazos de agua y ríos y arroyos de agua dulce, y luego pasan al estuario bajo, más salado, a medida que maduran.",
+    "Los adultos no suelen viajar lejos, sobre todo en la costa del Golfo, y pasan el invierno en el estuario alto.",
+    "Desovan de abril o mayo a septiembre u octubre. Entre los lugares de desove conocidos están las bocas de Jupiter y Lake Worth en la costa atlántica y John's Pass y Clearwater Pass en la costa del Golfo.",
+    "Cazan al acecho y no persiguen a su presa muy lejos."
+   ],
+   "ident": [
+    "Boca grande con la mandíbula inferior saliente, y una aleta dorsal alta dividida en dos.",
+    "En aguas de Florida llegan a unas 48 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "FWC dice que la carne sabe mejor cuando el pescado está fresco y se ha guardado en hielo.",
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove en bocas y pasos",
+     "De abril o mayo a septiembre u octubre · ventana regional",
+     "Florida"
+    ]
+   ],
+   "calGap": "Aún no se han añadido las aguas de la costa del Golfo alrededor de la bahía de Tampa."
+  },
+  "king-mackerel": {
+   "n": "Carite lucio (king mackerel)",
+   "intro": "La mayor de las caballas de Florida, un pez de cardumen de aguas costeras y de mar adentro que pasa el invierno frente al sur de Florida y se mueve al norte en primavera.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en aguas costeras y de mar adentro, a menudo cerca de muelles, y de vez en cuando en aguas profundas.",
+    "Comen sobre todo peces, y también calamares.",
+    "Desovan mar adentro a mediados del verano."
+   ],
+   "ident": [
+    "Lomo verde azulado que pasa a costados y vientre plateados, sin manchas; los jóvenes pueden tener manchas amarillentas.",
+    "Sin mancha oscura en la parte delantera de la primera aleta dorsal.",
+    "Hasta 72 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Carite atlántico (Spanish mackerel): su línea lateral desciende suavemente y tienen una mancha oscura en la parte delantera de la primera aleta dorsal. En el carite lucio la línea baja bruscamente bajo la segunda aleta dorsal."
+   ],
+   "calx": [
+    [
+     "Invierno en aguas del sur de Florida",
+     "Invierno · ventana regional",
+     "Florida"
+    ],
+    [
+     "Rumbo al norte por la costa",
+     "Primavera · ventana regional",
+     "Florida"
+    ],
+    [
+     "Desove mar adentro",
+     "Mediados del verano · ventana regional",
+     "Florida"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "cobia": {
+   "n": "Cobia",
+   "intro": "Un pez largo, delgado y pardo, de cabeza ancha y plana y con una raya oscura del ojo a la cola, que se encuentra a menudo cerca de boyas, pilotes y naufragios.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en aguas costeras y cercanas a la orilla con bocas y bahías, a menudo cerca de boyas, pilotes y naufragios.",
+    "Comen cangrejos, calamares y peces pequeños.",
+    "Desovan en primavera y a principios del verano."
+   ],
+   "ident": [
+    "Largo y delgado, con la cabeza ancha y aplanada.",
+    "Pardo, que se aclara hacia un vientre blanquecino, con una raya oscura a lo largo del costado del ojo a la cola.",
+    "Hasta 6 pies y 150 libras; por lo común de 10 a 50 libras."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Primavera y principios del verano · ventana regional",
+     "Florida"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses, y no describe sus viajes; los meses que se muestran son nuestra lectura de esas estaciones."
+  },
+  "bluefish": {
+   "n": "Anjova (bluefish)",
+   "intro": "Un cazador de cardumen de lomo azul y costados plateados que sigue a los peces forrajeros. La población del noreste del Atlántico baja cada invierno a la costa este de Florida.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viajan en grandes cardúmenes de peces de tamaño parecido, siguiendo a los cardúmenes de peces forrajeros.",
+    "Los jóvenes se quedan cerca de la costa en primavera y verano y se van mar adentro con los adultos en otoño e invierno.",
+    "Desovan mar adentro en primavera y verano.",
+    "Muchos de la población del noreste del Atlántico viajan a la costa este de Florida para el invierno."
+   ],
+   "ident": [
+    "Azul o azul verdoso en el lomo, con los costados plateados.",
+    "La mayoría de los que se pescan en la costa del Golfo pesan menos de 3 libras; en la costa atlántica crecen mucho más, hasta 27 libras."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "En la costa este de Florida en invierno",
+     "Invierno · ventana regional",
+     "Costa atlántica de Florida"
+    ],
+    [
+     "Desove mar adentro",
+     "Primavera y verano · ventana regional",
+     "Florida"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "atlantic-menhaden": {
+   "n": "Lacha tirana (Atlantic menhaden)",
+   "intro": "Un pez pequeño, plateado y aceitoso que nada en cardúmenes en la costa atlántica, filtra plancton del agua y alimenta a muchísimos otros animales.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en aguas costeras y estuarios desde Nova Scotia hasta el norte de Florida.",
+    "Pueden vivir de 10 a 12 años.",
+    "Se alimentan filtrando, sobre todo fitoplancton y zooplancton del agua.",
+    "Los adultos desovan en aguas costeras frente a la costa este, con un pico que se cree va de diciembre a febrero. Los jóvenes pasan cerca de un año en los estuarios antes de unirse a los cardúmenes de adultos.",
+    "Muchos viajan a lo largo de la costa, pero otros se quedan en una misma zona todo el año.",
+    "Son alimento para la lubina estriada y otros peces, y para águilas pescadoras, águilas y otras aves rapaces.",
+    "Bahía de Chesapeake: son comunes en todas las salinidades de la bahía y nadan en grandes cardúmenes cerca de la superficie en primavera, verano y otoño. Los jóvenes se quedan cerca de un año antes de irse a unirse a los cardúmenes de adultos."
+   ],
+   "ident": [
+    "Plateado, con una clara mancha negra en el hombro, justo detrás de la abertura branquial.",
+    "Ya adultos alcanzan unas 15 pulgadas y pesan alrededor de una libra."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove mar adentro",
+     "De diciembre a febrero · ventana regional",
+     "En toda su área"
+    ]
+   ]
+  },
+  "spot": {
+   "n": "Verrugato pinto (spot)",
+   "intro": "Un pequeño pez tambor de las bahías y estuarios del Atlántico, con una mancha oscura detrás del opérculo, que entra en los estuarios cada primavera y vuelve al mar para desovar.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en estuarios y aguas costeras de la costa atlántica, desde el golfo de Maine hasta Florida.",
+    "Entran en bahías y estuarios en primavera y se quedan hasta finales del verano u otoño; luego se van mar adentro a desovar.",
+    "Desovan en el océano del otoño a principios de la primavera. Las crías llegan a los estuarios y crecen en arroyos de marea de baja salinidad.",
+    "Se alimentan en el fondo, sobre todo de gusanos, pequeños crustáceos, moluscos y materia en descomposición.",
+    "Pueden vivir unos seis años, pero los mayores de cuatro son poco comunes."
+   ],
+   "ident": [
+    "Lomo pardo azulado que pasa a costados dorado-cobrizos y un vientre blanco plateado.",
+    "Una mancha oscura detrás del opérculo. Es el único pez tambor de Florida con la cola ahorquillada.",
+    "Hasta 14 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "En bahías y estuarios",
+     "De la primavera a finales del verano u otoño · ventana regional",
+     "En toda su área"
+    ],
+    [
+     "Desove mar adentro",
+     "Del otoño a principios de la primavera · ventana regional",
+     "En toda su área"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "atlantic-croaker": {
+   "n": "Corvinón brasileño (Atlantic croaker)",
+   "intro": "Un pez tambor gris plateado a bronceado de las bahías y estuarios del norte de Florida, que pasa los meses cálidos cerca de la costa y desova mar adentro en otoño.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "En Florida se encuentran sobre todo al norte de la bahía de Tampa en la costa del Golfo y al norte de Cape Canaveral en la costa atlántica.",
+    "Los jóvenes viven en estuarios. Los mayores, de 2 a 3 años, pasan el invierno en aguas profundas mar adentro.",
+    "Entran en bahías y estuarios en primavera, verano y otoño.",
+    "Desovan mar adentro en otoño.",
+    "Comen peces e invertebrados."
+   ],
+   "ident": [
+    "Cuerpo gris plateado o bronceado, con brillo iridiscente en la cabeza.",
+    "Hasta 20 pulgadas y 4 libras."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "En bahías y estuarios",
+     "Primavera, verano y otoño · ventana regional",
+     "Florida"
+    ],
+    [
+     "Desove mar adentro",
+     "Otoño · ventana regional",
+     "Florida"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "southern-flounder": {
+   "n": "Lenguado del sur (southern flounder)",
+   "intro": "Un pez plano que reposa en el fondo de bahías salobres y arroyos de marea, con los dos ojos en el lado izquierdo, y que sale mar adentro a fines del otoño para desovar durante el invierno.",
+   "status": "Estado por confirmar",
+   "mig": "Estuario → mar adentro para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en bahías salobres y estuarios, a veces hasta arroyos de marea y agua dulce.",
+    "Los adultos se van mar adentro a fines del otoño y desovan allí durante el invierno; luego vuelven a la costa en primavera (South Carolina DNR).",
+    "Las crías crecen en arroyos de marea poco profundos y de fondo blando, en la parte alta de los estuarios.",
+    "Comen sobre todo peces pequeños, como lisas, verrugatos, mummichog y anchoas, y también crustáceos.",
+    "Los machos viven unos 5 años y las hembras 7 u 8; las hembras crecen más."
+   ],
+   "ident": [
+    "Un pez plano que vive en el fondo, con los dos ojos en el lado izquierdo.",
+    "Cinco o más manchas oscuras en el cuerpo, pero las manchas no parecen ojos.",
+    "Por lo común hasta 20 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Lenguado del Golfo (Gulf flounder): solo tres manchas destacadas que parecen ojos.",
+    "Lenguado de verano (summer flounder): cinco o más manchas que parecen ojos."
+   ],
+   "calx": [
+    [
+     "Salen mar adentro a desovar",
+     "Finales del otoño · ventana regional",
+     "Carolina del Sur"
+    ],
+    [
+     "Desove mar adentro",
+     "Invierno · ventana regional",
+     "Carolina del Sur"
+    ],
+    [
+     "De vuelta a la costa",
+     "Primavera · ventana regional",
+     "Carolina del Sur"
+    ]
+   ],
+   "calGap": "Las fechas vienen de Carolina del Sur y se dan en estaciones; los meses que se muestran son nuestra lectura. Aún no se han añadido los meses de Florida."
+  },
+  "skipjack-herring": {
+   "n": "Arenque saltarín (skipjack herring)",
+   "intro": "Un arenque delgado, plateado y saltarín de los grandes ríos abiertos, que abunda sobre todo en el Mississippi aguas abajo de la desembocadura del Ohio.",
+   "status": "Estado por confirmar",
+   "mig": "Se reúne bajo las represas en aguas rápidas",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Abundan sobre todo en el río Mississippi aguas abajo de la desembocadura del río Ohio, y aparecen en otros lugares donde las represas no les cierran el paso.",
+    "Viven en las aguas abiertas de los grandes ríos y a menudo se reúnen en las corrientes rápidas bajo las represas. Parece que no les va bien en agua que se mantiene turbia todo el tiempo.",
+    "Su área en el alto Mississippi se ha reducido, probablemente por las represas de navegación.",
+    "Comen sobre todo pececillos y otros peces pequeños, y a veces sábalos jóvenes en la superficie. A menudo saltan fuera del agua cuando persiguen a su presa.",
+    "Se sabe poco de cuándo y dónde desovan; la temporada podría ir de principios de mayo a poco después de principios de julio.",
+    "Son casi el único pez huésped del mejillón oreja de elefante, cuyas crías deben viajar un tiempo en las branquias de un pez. El mejillón no daña al pez."
+   ],
+   "ident": [
+    "Delgado y aerodinámico, con boca grande; la mandíbula inferior sobresale mucho más allá del hocico y solo tiene motas cerca de la punta.",
+    "Azulado o verdoso por arriba, con reflejos plateados.",
+    "Por lo común de 12 a 16 pulgadas, como máximo unas 21 pulgadas y 3½ libras."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Sábalo de Alabama (Alabama shad): su mandíbula inferior apenas pasa el hocico y tiene motas en casi toda su longitud, y suelen tener más de 30 branquispinas en la parte baja del primer arco (el skipjack suele tener menos de 30).",
+    "Sábalo molleja y sábalo de hebra (gizzard y threadfin shad): el último radio de la aleta dorsal es un hilo largo y fino, y hay una mancha oscura detrás de la abertura branquial."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "De principios de mayo a principios de julio · ventana regional",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Los meses de desove se conocen poco; la ventana que se muestra es la temporada posible que da nuestra fuente."
+  },
+  "pallid-sturgeon": {
+   "n": "Esturión pálido (pallid sturgeon)",
+   "intro": "Un gigante gris blanquecino de nariz de pala, de los cauces profundos y rápidos de los ríos Missouri y Mississippi, que puede vivir 80 años o más.",
+   "status": "En peligro",
+   "mig": "Recorre 100 millas o más dentro del río para desovar",
+   "labelNote": "En peligro. Se encuentran rara vez, aunque están repartidos ampliamente en los ríos Missouri y bajo Mississippi. Si se pesca uno, devuélvalo al agua sin daño de inmediato.",
+   "life": [
+    "Viven en grandes ríos, sobre todo el Missouri y el bajo Mississippi, en cauces profundos y turbios con corriente fuerte sobre arena firme o grava.",
+    "Pueden vivir al menos 80 años, quizá más.",
+    "Los esturiones pálidos jóvenes comen larvas de insectos acuáticos y peces pequeños; los adultos comen sobre todo otros peces, que aspiran del fondo.",
+    "Cuando están listos para desovar pueden recorrer 100 millas o más. Los machos maduran hacia los 7 años; las hembras quizá no desoven hasta los 15 o 20.",
+    "Se reconocieron por primera vez como distintos del esturión de nariz de pala en 1905."
+   ],
+   "ident": [
+    "Hocico aplanado en forma de pala, más largo y puntiagudo que el del esturión de nariz de pala.",
+    "Blanco grisáceo, con el vientre desnudo o con solo algunas placas dispersas.",
+    "Pueden llegar a medir 6 pies."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; devuélvalos al agua sin daño.",
+   "kind": [
+    "No remueva el fondo del río donde se encuentran los peces jóvenes, de abril a mediados de junio.",
+    "Ayude cuidando las formas naturales del río: puntas de islas como están, orillas bajas en pendiente y ninguna represa nueva."
+   ],
+   "look": [
+    "Esturión de nariz de pala: hocico más corto y menos puntiagudo, menos radios (30 a 36 en la aleta dorsal, frente a 37 a 43) y el vientre cubierto de placas."
+   ],
+   "calx": [
+    [
+     "Peces jóvenes en el río",
+     "De abril a mediados de junio · ventana regional",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Nuestras fuentes no dan meses de desove; la fila muestra cuándo se encuentran los jóvenes."
+  },
+  "shovelnose-sturgeon": {
+   "n": "Esturión de nariz de pala (shovelnose sturgeon)",
+   "intro": "El esturión más común de los ríos Missouri y Mississippi, un pequeño comedor de fondo de nariz de pala que puede recorrer cientos de millas.",
+   "status": "En declive",
+   "mig": "Recorre largas distancias dentro del río",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Son el esturión más abundante en los ríos Missouri y Mississippi.",
+    "Viven en los cauces abiertos y con corriente de los ríos grandes, sobre arena o grava.",
+    "Recorren largas distancias; se ha registrado a algunos viajando hasta 560 millas.",
+    "Comen en el fondo grandes cantidades de insectos acuáticos jóvenes: larvas de mosquitos, tricópteros, efímeras y plecópteros.",
+    "Maduran entre los cinco y siete años y pueden vivir al menos 14 años, probablemente más."
+   ],
+   "ident": [
+    "Hocico aplanado en forma de pala, con barbillas con flecos y un labio inferior de cuatro lóbulos.",
+    "Los adultos tienen el vientre cubierto de placas parecidas a escamas.",
+    "Hasta 30 pulgadas; rara vez pesan más de 5 libras."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Esturión pálido: hocico más largo y puntiagudo, más radios (37 a 43 en la aleta dorsal, frente a 30 a 36) y el vientre desnudo o casi desnudo."
+   ],
+   "calGap": "Nuestra fuente no da meses de desove."
+  },
+  "walleye": {
+   "n": "Lucioperca americana (walleye)",
+   "intro": "Un cazador nocturno de los bajíos, de color oliva a dorado y ojos vidriosos, presente en toda la cuenca de Mobile, que está entre los primeros peces en desovar cada primavera.",
+   "status": "Estado por confirmar",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "En Alabama se han registrado en toda la cuenca de Mobile, por encima y por debajo de la Fall Line. También se mencionan en la cuenca del río Tennessee, pero los muestreos recientes allí no han encontrado ninguno.",
+    "Viven en ríos grandes, sus afluentes y embalses, y prefieren remansos claros y tranquilos sobre arena, grava o lodo.",
+    "Desovan de marzo a mayo en bajíos, en las aguas bajo las represas sobre escolleras, y en arroyos que desembocan en los embalses. Los huevos quedan sobre las rocas sin cuidado de los padres.",
+    "Comen sobre todo de noche, pasando de aguas profundas a bajíos poco profundos.",
+    "Los walleye jóvenes comen crustáceos diminutos y larvas de insectos; los más grandes comen otros peces, como matalotes, dardos y pececillos.",
+    "Muchos viven unos siete años, y algunos llegan a 10 o 12."
+   ],
+   "ident": [
+    "Oliva a amarillo dorado con muchas manchas a lo largo de los costados, y vientre blanco o crema.",
+    "Una gran mancha negra en la base trasera de la aleta dorsal espinosa, y la punta blanca en el lóbulo inferior de la cola.",
+    "Boca grande con dientes grandes y puntiagudos. Una capa reflectante hace que el ojo parezca plateado.",
+    "Los adultos miden de 12 a 31 pulgadas."
+   ],
+   "trig": "El desove empieza cuando el agua sube de 46 °F (Missouri).",
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Sauger: no tienen la gran mancha negra del walleye en la base trasera de la aleta dorsal espinosa, y el lóbulo inferior de su cola es moteado en vez de tener la punta blanca."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "De marzo a mayo · ventana regional",
+     "Cuenca del Mobile"
+    ]
+   ]
+  },
+  "blue-sucker": {
+   "n": "Matalote azul (blue sucker)",
+   "intro": "Un pez chupador largo y gris azulado, con una aleta en forma de hoz, que vive en las corrientes más fuertes de los cauces de los grandes ríos y no puede vivir en el sedimento.",
+   "status": "Estado por confirmar",
+   "mig": "Recorre largas distancias dentro del río",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "En Illinois viven en los ríos Mississippi, Ohio y Wabash, en corriente fuerte en los cauces principales sobre roca, arena y grava.",
+    "No viven donde se deposita el sedimento.",
+    "Se desplazan mucho. Antes de que se construyeran las represas de navegación en el Mississippi y el Ohio, subían río arriba en primavera y otoño; las represas han reducido su área.",
+    "Desovan en primavera. Los machos maduran a los cuatro años y las hembras a los seis; muchos viven unos 10 años.",
+    "Comen insectos."
+   ],
+   "ident": [
+    "Cuerpo largo con cabeza pequeña, y un hocico romo sobre una boca horizontal de labios gruesos y rugosos.",
+    "Cola muy ahorquillada y una aleta dorsal larga en forma de hoz.",
+    "Lomo verde azulado o gris, costados y vientre blanco azulados, aletas gris azuladas o negras. Los machos en época de cría pueden volverse negro azulados con pequeños bultos blancos.",
+    "Pueden alcanzar de 16 a 24 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Primavera · ventana regional",
+     "Illinois"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "lake-sturgeon": {
+   "n": "Esturión de lago (lake sturgeon)",
+   "intro": "Un gigante largo, acorazado y con forma de tiburón de los grandes ríos, que puede vivir 150 años y que ahora se está devolviendo a los ríos Tennessee y Cumberland.",
+   "status": "En peligro",
+   "mig": "Recorre hasta cientos de millas dentro del río para desovar",
+   "labelNote": "Raros, y se están devolviendo a los ríos Tennessee y Cumberland. En peligro en Missouri; las páginas de Tennessee dicen en una que están en peligro y en otra que están amenazados. Si se pesca uno, suéltelo de inmediato y avise a TWRA (615-781-6575).",
+   "life": [
+    "Viven sobre todo en grandes ríos, a pesar de su nombre: en Missouri, el Mississippi y el Missouri y sus afluentes mayores, sobre arena firme, grava y roca sin sedimento.",
+    "Antes vivían en los ríos Cumberland, Mississippi y Tennessee en Tennessee, pero la sobrepesca, la pérdida de hábitat y las represas vaciaron esas aguas; el último registrado allí antes de la restauración fue en la década de 1970.",
+    "Desde 2000 se han soltado más de 300,000 esturiones de lago jóvenes en los ríos Tennessee y Cumberland para recuperar una población que se reproduzca sin ayuda.",
+    "Pueden vivir 150 años y tardan unos 20 años en madurar. Las hembras desovan solo cada 3 a 5 años.",
+    "En Missouri el desove alcanza su pico en abril, y recorren cientos de millas cada año para desovar.",
+    "Comen en el fondo larvas de insectos, cangrejos de río, caracoles, almejas pequeñas y peces pequeños."
+   ],
+   "ident": [
+    "Cuerpo largo, aerodinámico y parecido al de un tiburón, con hileras de placas óseas.",
+    "Hocico corto y redondeado con barbillas lisas, a diferencia de los hocicos en forma de pala de otros esturiones de río.",
+    "Los jóvenes tienen manchas pardas claras y oscuras; los adultos son pardo oscuro o pizarra con el vientre blanco.",
+    "Pueden llegar a 8 pies y 300 libras."
+   ],
+   "gap": "No es un pez para comer en este atlas. Son raros; suéltelos de inmediato.",
+   "kind": [
+    "Si pesca uno, anote la hora, el lugar y la longitud, suéltelo y avise a TWRA mediante el Lake Sturgeon Angler Report Form, el 615-781-6575 o sturgeon.reports@tn.gov."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Abril · ventana regional",
+     "Missouri"
+    ]
+   ],
+   "calGap": "En Missouri el desove alcanza su pico en abril; aún no se ha visto desove en los ríos restaurados de Tennessee."
+  },
+  "alabama-sturgeon": {
+   "n": "Esturión de Alabama (Alabama sturgeon)",
+   "intro": "Un esturión delgado y dorado de nariz de pala que solo vive en la cuenca de Mobile, tan raro que no se ha capturado ninguno desde 2007.",
+   "status": "En peligro",
+   "mig": "Se mueve dentro del río para desovar",
+   "labelNote": "En peligro, y quizá cerca de la extinción. El último se capturó en 2007. Si alguna vez se pesca uno, devuélvalo al agua sin daño de inmediato.",
+   "life": [
+    "Antes vivían en todos los ríos principales por debajo de la Fall Line en la cuenca de Mobile, entre ellos el Alabama, el Tombigbee y el Cahaba.",
+    "Los registros recientes vienen solo del bajo río Alabama y del bajo río Cahaba, y son extremadamente raros. La última captura fue el 3 de abril de 2007, por biólogos del Alabama Department of Conservation and Natural Resources.",
+    "Viven en los cauces principales de los grandes ríos de la Llanura Costera, sobre todo en corriente moderada a rápida a 6 a 14 m de profundidad, sobre arena, grava o lodo.",
+    "Comen en el fondo insectos acuáticos, restos de plantas y moluscos.",
+    "Se cree que maduran a los 5 a 7 años. Los adultos suelen nadar río arriba para desovar, probablemente impulsados por la temperatura, la duración del día y la crecida del agua a finales del invierno y principios de la primavera.",
+    "Las muchas grandes represas en los ríos de la cuenca de Mobile pueden afectar esas señales de desove."
+   ],
+   "ident": [
+    "Delgado, con el lomo y las aletas pardo anaranjados, los costados amarillo dorado y el vientre blanco crema.",
+    "Unas 30 pulgadas de adultos, y de 2 a 3 libras."
+   ],
+   "gap": "No es un pez para comer en este atlas. Quizá estén cerca de la extinción; devuélvalos al agua sin daño.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Subiendo a desovar",
+     "Finales del invierno y principios de la primavera · ventana regional",
+     "Cuenca del Mobile"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses, y dice que el desove solo es probable en esta época; los meses que se muestran son nuestra lectura."
+  },
+  "gulf-menhaden": {
+   "n": "Lacha escamuda (Gulf menhaden)",
+   "intro": "Un pequeño pez plateado mate y aceitoso que filtra plancton en todo el Golfo, cuyas crías suben muy lejos por los ríos antes de volver al mar.",
+   "status": "Estado por confirmar",
+   "mig": "A lo largo de la costa y mar adentro",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "gap": "No es un pez para comer en este atlas: nuestra fuente dice que son espinosos y aceitosos, y se usan como carnada.",
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "look": [
+    "Lacha de aleta amarilla (yellowfin menhaden, este del Golfo) y lacha de escama fina (finescale menhaden, oeste del Golfo): ninguna tiene la hilera de manchas pequeñas."
+   ],
+   "calx": [
+    [
+     "Desove mar adentro",
+     "De diciembre a febrero · ventana regional",
+     "En todo el Golfo"
+    ],
+    [
+     "De vuelta al mar",
+     "Finales del verano y otoño · ventana regional",
+     "En todo el Golfo"
+    ]
+   ],
+   "calGap": "El paso mar adentro se da en estaciones; esos meses son nuestra lectura.",
+   "life": [
+    "Viven en todo el Golfo: los adultos en aguas cercanas a la costa y bahías bajas, las crías en estuarios y ríos de agua dulce y salobre.",
+    "Empiezan su vida entre diciembre y febrero en aguas de mar adentro. Las larvas llegan a estuarios de baja salinidad, y alcanzarlos es clave para su supervivencia.",
+    "Los jóvenes a menudo entran en agua dulce, a veces más de 30 millas río arriba, y luego pasan a aguas más saladas hacia el verano. El paso mar adentro llega a finales del verano y en otoño.",
+    "Filtran plancton del agua cerca de la superficie con sus branquispinas.",
+    "Viven hasta 5 y quizá 6 años, aunque la mayoría tiene 1 o 2 años."
+   ],
+   "ident": [
+    "Plateado mate con el lomo verdoso, y una clara mancha negra detrás del opérculo seguida de una hilera de manchas más pequeñas.",
+    "Por lo común hasta 8 pulgadas, a veces 12."
+   ]
+  },
+  "white-perch": {
+   "n": "Lubina blanca americana (white perch)",
+   "intro": "Un primo pequeño, plateado y jorobado de la lubina estriada, que vive en el agua dulce y salobre de la Chesapeake y sube río arriba a desovar cada primavera.",
+   "status": "Estado por confirmar",
+   "mig": "Estuario → agua dulce para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en aguas dulces y salobres de toda la bahía de Chesapeake y de los ríos de marea que la alimentan. Suelen quedarse cerca del arroyo donde nacieron, así que los peces de cada río pueden ser una población aparte.",
+    "Las subidas de desove empiezan cuando el agua se calienta a finales de marzo. Los adultos suben a arroyos y ríos de agua dulce o algo salobre, y luego vuelven aguas abajo después de desovar.",
+    "Los adultos comen peces pequeños, insectos, restos y huevos y larvas de peces; los jóvenes comen zooplancton diminuto.",
+    "Pueden vivir hasta 17 años.",
+    "Son parientes cercanos de la lubina estriada."
+   ],
+   "ident": [
+    "Cuerpo plateado, gris verdoso, con líneas tenues en los costados y vientre blanquecino.",
+    "Lomo alto y abombado, mandíbula inferior un poco saliente y una muesca profunda en la aleta dorsal.",
+    "Por lo general de 7 a 10 pulgadas, y rara vez más de una libra."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Migración de desove",
+     "Desde finales de marzo · estudiado en este río",
+     "Bahía de Chesapeake"
+    ]
+   ],
+   "calGap": "Nuestra fuente solo da el comienzo de la subida, a finales de marzo."
+  },
+  "winter-flounder": {
+   "n": "Platija de invierno (winter flounder)",
+   "intro": "Un pez plano grueso y ovalado de las bahías del noreste, que se acerca a la costa en invierno para desovar, a menudo en las mismas aguas donde nació.",
+   "status": "Estado por confirmar",
+   "mig": "Mar adentro → bahías costeras para desovar",
+   "labelNote": "Evaluaciones de NOAA de 2022: la población del sur de Nueva Inglaterra y el Atlántico medio se ha recuperado hasta el nivel meta; el tamaño de la población del golfo de Maine no pudo estimarse. Aún no se ha revisado el estado en cada agua, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en estuarios y en la plataforma continental desde el golfo de San Lorenzo hasta Carolina del Norte, y son más comunes al norte de la bahía de Delaware.",
+    "Cerca de la costa reposan sobre fondos de lodo, arena, arcilla o grava, a menudo enterrados salvo los ojos.",
+    "En invierno los adultos pasan de las zonas de alimentación mar adentro a bahías y estuarios, y desovan en invierno y primavera en aguas poco profundas, a menudo donde nacieron. Las larvas y algunos de un año se quedan en esos estuarios.",
+    "Comen de día, guiándose por la vista, pequeños invertebrados, camarones, almejas y gusanos; su boca pequeña limita lo que pueden comer.",
+    "Viven unos 15 a 18 años."
+   ],
+   "ident": [
+    "Ovalado y grueso, con los dos ojos en el lado derecho y la línea lateral recta.",
+    "Oscuro por arriba, de tonos fangosos a casi negro según el fondo; blanco por debajo, con las aletas dorsal y anal a menudo teñidas de rosa, rojo o amarillo.",
+    "Crecen hasta más de 2 pies de largo."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Acercándose a la costa para desovar",
+     "Invierno · ventana regional",
+     "En toda su área"
+    ],
+    [
+     "Desove",
+     "Invierno y primavera · ventana regional",
+     "En toda su área"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "atlantic-tomcod": {
+   "n": "Bacalao tomcod (Atlantic tomcod)",
+   "intro": "Un pequeño bacalao delgado que vive en el fondo de la costa y sube a los ríos de marea en otoño e invierno para desovar.",
+   "status": "Estado por confirmar",
+   "mig": "Mar o estuario → agua dulce para desovar",
+   "labelNote": "Su número ha caído bruscamente hace poco en Connecticut y en gran parte de su área, por razones que aún se estudian, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en el fondo en aguas saladas costeras, estuarios y ríos conectados con el mar.",
+    "En Connecticut pueden encontrarse en o cerca de cualquier arroyo de agua dulce que desemboque en Long Island Sound, pero son poco comunes o raros.",
+    "En otoño e invierno los adultos suben a la parte alta de las aguas de marea para desovar.",
+    "Por razones aún poco claras, su número ha caído bruscamente hace poco en Connecticut y en gran parte de su área; los investigadores estudian por qué."
+   ],
+   "ident": [
+    "Cuerpo aerodinámico que se estrecha hasta una cola muy delgada.",
+    "Tres aletas dorsales, dos aletas anales y prolongaciones como hilos en las aletas pélvicas.",
+    "Pardo oscuro en el lomo, más claro en los costados, con el vientre blanco.",
+    "Por lo común de 6 a 10 pulgadas; el más grande visto en Connecticut midió 14 pulgadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Subiendo a desovar",
+     "Otoño e invierno · ventana regional",
+     "Connecticut"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "delta-smelt": {
+   "n": "Eperlano del Delta (delta smelt)",
+   "intro": "Un eperlano pequeño y delgado que no se encuentra en ningún lugar de la Tierra salvo el estuario de San Francisco, y que sube río arriba en invierno para desovar en agua dulce en primavera.",
+   "status": "En peligro",
+   "mig": "Estuario → río arriba para desovar",
+   "labelNote": "En peligro en California y amenazado a nivel nacional. No viven en ningún otro lugar que el estuario de San Francisco. Déjelos en el agua.",
+   "life": [
+    "Viven solo en el estuario de San Francisco; no se encuentran en ningún otro lugar.",
+    "En verano y otoño se quedan en la zona de baja salinidad, donde se mezclan el agua dulce y la salada.",
+    "Suben río arriba en invierno, poco antes del desove, y desovan en agua dulce en primavera, sobre todo en canales de remanso con marea y en los bordes de los cauces.",
+    "Suben y bajan en el agua con las mareas cada día, lo que los mantiene donde se concentra su alimento.",
+    "Comen sobre todo crustáceos diminutos a la deriva: copépodos, cladóceros y anfípodos."
+   ],
+   "ident": [
+    "Un pez pequeño de cuerpo delgado, que suele medir unos 60–70 mm y como máximo unos 120 mm."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; déjelos en el agua.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Subiendo el río",
+     "Invierno · ventana regional",
+     "Estuario de San Francisco"
+    ],
+    [
+     "Desove",
+     "Primavera · ventana regional",
+     "Estuario de San Francisco"
+    ]
+   ],
+   "calGap": "Nuestra fuente da estaciones, no meses; los meses que se muestran son nuestra lectura de ellas."
+  },
+  "gila-trout": {
+   "n": "Trucha del Gila (Gila trout)",
+   "intro": "Una trucha nativa de costados dorados de los arroyos altos y silvestres de Nuevo México, con colores de atardecer del desierto, que ha sido rescatada una y otra vez de los incendios.",
+   "status": "Amenazado",
+   "mig": "Se mueve dentro del arroyo para desovar",
+   "labelNote": "Amenazado (pasó de en peligro a amenazado en 2006). Sus arroyos son pocos y el fuego sigue arrasándolos. Si se pesca uno por accidente, devuélvalo al agua.",
+   "life": [
+    "El corazón de su área está en las áreas silvestres Gila y Aldo Leopold de Nuevo México, en arroyos fríos de montaña. En las sequías se refugian en pozas alimentadas por agua subterránea.",
+    "Desovan a principios de la primavera, cuando el agua se calienta.",
+    "Pueden cruzarse con la trucha arcoíris, lo que ha reducido mucho el área de la trucha del Gila pura. Para la década de 1950, cuando se describieron formalmente por primera vez, quedaban solo en cinco arroyos.",
+    "Nuevo México los cría desde la década de 1920, en el criadero Jenks Cabin, en el corazón del Gila.",
+    "En 2012 el incendio Whitewater Baldy arrasó casi la mitad de los arroyos donde vivían, y desaparecieron de seis de los ocho arroyos dentro de la zona quemada."
+   ],
+   "ident": [
+    "Costados dorados iridiscentes, opérculos de tono cobrizo y muchas manchas pequeñas en la parte alta del cuerpo.",
+    "Los adultos suelen mostrar una banda tenue rosa salmón, y la mayoría de los más grandes tienen una marca amarilla bajo la mandíbula como la de la trucha degollada.",
+    "Rara vez pasan de 12 pulgadas, pero en buenas aguas pueden superar las 15."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están amenazados; devuélvalos al agua.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Principios de la primavera · ventana regional",
+     "Nuevo México"
+    ]
+   ],
+   "calGap": "Nuestra fuente da la estación, no meses; los meses que se muestran son nuestra lectura."
+  },
+  "flannelmouth-sucker": {
+   "n": "Matalote boca de franela (flannelmouth sucker)",
+   "intro": "Un pez chupador de los grandes ríos de la cuenca del Colorado que sube cada primavera por pequeños arroyos laterales para desovar, junto al matalote cabeza azul y el carpa de cola redonda.",
+   "status": "En declive",
+   "mig": "Pasa de los grandes ríos a arroyos pequeños para desovar",
+   "labelNote": "Hoy viven solo en el 45 a 55 por ciento de su área nativa en la cuenca alta del río Colorado, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en los grandes ríos y en los arroyos laterales de baja altitud de la cuenca del río Colorado durante gran parte del año.",
+    "Desovan en pequeños afluentes; a finales de mayo de 2016 biólogos de Colorado los filmaron saliendo de un arroyo de desove en la cuenca de Roubideau Creek, cerca de Delta, un afluente del río Gunnison, cuando el agua bajaba y se aclaraba.",
+    "Comparten sus ríos y gran parte de su ciclo de vida con el matalote cabeza azul y el carpa de cola redonda; Colorado llama a los tres las \"tres especies\".",
+    "Hoy viven solo en el 45 a 55 por ciento de su área nativa en la cuenca alta del río Colorado, tras la pérdida de hábitat y la llegada de peces no nativos que se los comen o compiten con ellos.",
+    "Pueden cruzarse con matalotes blancos y matalotes de nariz larga introducidos."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calGap": "Nuestra fuente no da meses de desove; en un arroyo de desove se filmó a los peces saliendo a finales de mayo."
+  },
+  "longfin-smelt": {
+   "n": "Eperlano de aleta larga (longfin smelt)",
+   "intro": "Un pequeño eperlano plateado que va del mar al río, de aletas laterales largas, nativo de los grandes ríos de la costa oeste, que entra en el río Nooksack de Washington a comienzos del invierno.",
+   "status": "Estado por confirmar",
+   "mig": "Mar → río para desovar",
+   "labelNote": "Nuestra fuente no da el estado de la población en Washington, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "Son un eperlano que va del mar al río, nativo de los grandes ríos de la costa oeste desde Alaska hasta el centro de California.",
+    "En Washington se nombra el río Nooksack para ellos; allí la gente los pesca con salabardo de noviembre a diciembre."
+   ],
+   "ident": [
+    "Aletas pectorales (laterales) largas.",
+    "Hasta seis pulgadas de largo.",
+    "Son una especie distinta del eulachon y del eperlano de playa, aunque comparten algunos nombres comunes, como hooligan y candlefish."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "En el río",
+     "De noviembre a diciembre · estudiado en este río",
+     "Río Nooksack"
+    ]
+   ],
+   "calGap": "Nuestra fuente solo da los meses en que se pescan con salabardo en el Nooksack; no da meses de desove."
+  },
+  "lost-river-sucker": {
+   "n": "Matalote del río Lost (Lost River sucker)",
+   "intro": "Un pez chupador grande y longevo que solo vive en las cuencas del alto Klamath y del río Lost, y que se reúne cada primavera en manantiales de la orilla del lago y en las desembocaduras de los ríos para desovar.",
+   "status": "En peligro",
+   "mig": "Lago → río para desovar",
+   "labelNote": "En peligro desde 1988. Viven solo en las cuencas del alto Klamath y del río Lost. Déjelos en el agua.",
+   "life": [
+    "Viven solo en la cuenca alta del río Klamath en Oregón y en la cuenca del río Lost en California.",
+    "Son longevos; se han encontrado algunos de más de 40 años.",
+    "Dos grupos de desove distintos comparten el lago Upper Klamath: uno sube un corto trecho por los tramos bajos de los ríos Williamson y Sprague, y el otro desova en manantiales que brotan en la orilla este, bajo Modoc Rim. La mayor parte del desove ocurre en marzo y abril.",
+    "Un grupo más pequeño en el embalse Clear Lake, California, sube un corto trecho por Willow Creek para desovar a principios de la primavera.",
+    "El hábitat alterado y dañado y los peces no nativos están entre las amenazas para su recuperación."
+   ],
+   "ident": [
+    "Las hembras más grandes alcanzan unos 800 mm (longitud a la horquilla)."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; déjelos en el agua.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Marzo y abril · estudiado en este río",
+     "Lago Upper Klamath"
+    ]
+   ]
+  },
+  "oregon-chub": {
+   "n": "Carpita de Oregón (Oregon chub)",
+   "intro": "Un pececillo moteado diminuto que solo vive en el valle del Willamette, en remansos tranquilos, y que fue el primer pez de Estados Unidos en recuperarse de estar en peligro.",
+   "status": "Recuperado",
+   "mig": "Se queda en remansos tranquilos todo el año",
+   "labelNote": "En 2014 se convirtieron en el primer pez de Estados Unidos que se recuperó tanto que pudo salir de la lista de especies en peligro. Su estado aquí no se ha revisado más, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "Viven solo en la cuenca del río Willamette, en el oeste de Oregón, y pasan toda la vida en aguas lentas fuera del cauce principal.",
+    "Comen crustáceos diminutos y desovan entre abril y septiembre.",
+    "Las represas que domaron las crecidas hicieron que los cauces quedaran fijos, y los diques, los cauces rectificados, la retirada de troncos, la agricultura y el drenaje de humedales les quitaron sus remansos. Lobinas, bluegill y peces mosquito traídos de fuera compiten con ellos.",
+    "Se declararon en peligro en noviembre de 1993. Los socios los llevaron a 21 lugares nuevos; en 2012 y 2013 había 20 grupos sanos, y en 2014 pudieron salir de la lista, el primer pez de Estados Unidos en recuperarse."
+   ],
+   "ident": [
+    "Un pececillo pequeño y moteado, de 3 pulgadas como máximo."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "De abril a septiembre · estudiado en este río",
+     "Río Willamette"
+    ]
+   ]
+  },
+  "rio-grande-sucker": {
+   "n": "Matalote del Bravo (Rio Grande sucker)",
+   "intro": "Un pez chupador pequeño y moteado de los arroyos frescos de montaña de la región del Bravo, que raspa algas de los cantos y la grava.",
+   "status": "Estado por confirmar",
+   "mig": "Se mueve dentro del arroyo para desovar",
+   "labelNote": "En 2024 el Servicio de Pesca y Vida Silvestre de EE. UU. concluyó que no están en peligro de extinción; Colorado los considera en peligro allí. Aún no se ha revisado el estado en cada agua, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "Viven en las cabeceras y afluentes del Bravo en Colorado y Nuevo México, y también en los ríos Gila y San Francisco, las cuencas del Pecos y del Mimbres y seis cuencas de México. En el norte de Nuevo México se limitan a menos de 20 arroyos de los bosques nacionales Carson y Santa Fe.",
+    "Viven en pozas claras y rápidos de grava limpia de arroyos de poca pendiente con cobertura de madera y plantas acuáticas, rara vez por encima de unos 9,000 pies.",
+    "Raspan algas, restos y pequeños insectos acuáticos de las rocas y la grava.",
+    "El desove suele darse entre marzo y julio, y ya en febrero en el extremo sur, según la temperatura y el deshielo de primavera. La mayoría madura a los 3 o 4 años.",
+    "Hay 32 poblaciones conocidas. Los desvíos de agua, las represas, los cambios de hábitat y los peces no nativos las han reducido."
+   ],
+   "ident": [
+    "Un pequeño comedor de fondo, moteado.",
+    "Los adultos suelen medir menos de 6.7 pulgadas, con un promedio de 4 a 6 pulgadas en la naturaleza.",
+    "Una cresta especial en la mandíbula para raspar comida de las rocas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "De marzo a julio · ventana regional",
+     "En toda su área"
+    ]
+   ]
+  },
+  "sacramento-splittail": {
+   "n": "Cola partida del Sacramento (Sacramento splittail)",
+   "intro": "Un pececillo plateado grande del estuario de San Francisco, con el lóbulo superior de la cola más largo, que cada invierno remonta los ríos Sacramento y San Joaquín para desovar en llanuras inundadas y orillas.",
+   "status": "Estado por confirmar",
+   "mig": "Estuario → agua dulce para desovar",
+   "labelNote": "El estado de su población río por río aún no se ha verificado, así que no se da una etiqueta de pesca.",
+   "life": [
+    "Viven solo en el Delta del Valle Central de California y el estuario de la bahía de San Francisco. Antes llegaban al norte hasta Redding, en el río Sacramento, y al sur hasta el río San Joaquín cerca de la represa Friant.",
+    "Hoy viven sobre todo en el Delta, la bahía y la marisma de Suisun, los ríos Napa y Petaluma y otras partes del estuario. Toleran una gran variedad de salinidad, temperatura y oxígeno.",
+    "Los adultos remontan los ríos Sacramento y San Joaquín desde finales de noviembre hasta aproximadamente principios de marzo. Desovan a fines del invierno y principios de la primavera, cuando las crecidas de tormentas y deshielo cubren las llanuras de inundación y las orillas del Delta.",
+    "Una hembra puede poner más de 150,000 huevos sobre plantas sumergidas; los huevos eclosionan en pocos días. Cuando las crías miden unos centímetros dejan la llanura de inundación y bajan río abajo, y los adultos regresan río abajo tras desovar.",
+    "Maduran en dos a tres años y viven de 7 a 10 años. Comen muchos tipos de pequeños invertebrados y restos orgánicos."
+   ],
+   "ident": [
+    "Un pececillo grande que supera los 400 mm (longitud a la horquilla).",
+    "El lóbulo superior de la cola es más largo que el inferior, lo que los distingue de otros pececillos.",
+    "La boca queda un poco por debajo y puede tener barbillas pequeñas.",
+    "De plateado a gris oscuro; los adultos en celo tienen aletas rojo anaranjadas."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Subiendo río arriba para desovar",
+     "Finales de noviembre a principios de marzo · ventana regional",
+     "California"
+    ]
+   ],
+   "calGap": "El desove llega a fines del invierno y principios de la primavera, cuando las crecidas cubren las llanuras de inundación; nuestra fuente no da meses exactos de desove."
+  },
+  "gila-chub": {
+   "n": "Carpa del Gila (Gila chub)",
+   "intro": "Un pececillo oscuro, robusto y esquivo de los arroyos de cabecera y manantiales del desierto en la cuenca del río Gila, que se queda en pozas hondas y tranquilas.",
+   "status": "En peligro",
+   "mig": "Se queda en pozas hondas y tranquilas todo el año",
+   "labelNote": "En peligro desde 2005. En junio de 2025 el Servicio de Pesca y Vida Silvestre de EE. UU. propuso sacarlos de la lista de especies en peligro, porque concluyó que no son una especie distinta de la carpa de cola redonda (roundtail chub). Déjelos en el agua.",
+   "life": [
+    "Antes vivían en toda la cuenca del río Gila, en el sureste de Arizona, el suroeste de Nuevo México y el noreste de Sonora, México. Para 2005 ocupaban menos del 15 por ciento de esa área, en 29 poblaciones aisladas.",
+    "Viven en arroyos lentos que se secan en parte en las sequías de temporada, y son muy esquivos: se quedan en aguas tranquilas y más hondas, sobre todo en pozas.",
+    "En 2005 se reservaron para ellos 160 millas de arroyos de cabecera alimentados por manantiales y con agua todo el año, en siete cuencas: Upper Verde, Agua Fria, Middle Gila, Upper Gila, Lower Santa Cruz, Lower San Pedro y Babocomari.",
+    "El pastoreo intenso, la minería, el riego y la supresión de incendios a fines de los años 1800 dejaron daños que aún se ven. Hoy los amenazan el bombeo de agua subterránea, la construcción y los peces no nativos.",
+    "En junio de 2025 el Servicio de Pesca y Vida Silvestre de EE. UU. no halló ningún rasgo físico ni genético que los distinga, y dijo que deben contarse como roundtail chub."
+   ],
+   "ident": [
+    "Un pececillo oscuro y robusto, de cuerpo alto y aletas pequeñas.",
+    "Los machos llegan a 6 pulgadas; las hembras pueden superar las 8 pulgadas."
+   ],
+   "gap": "No es un pez para comer en este atlas. Están en peligro; déjelos en el agua.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua."
+   ],
+   "calGap": "Nuestras fuentes no dan meses de desove."
+  },
+  "olympic-mudminnow": {
+   "n": "Pez del barro olímpico (Olympic mudminnow)",
+   "intro": "Un pez pequeño de los humedales del oeste de Washington, el único de su género, que vive en aguas quietas, fangosas y con plantas, y aguanta con muy poco oxígeno.",
+   "status": "Sensible",
+   "mig": "Se queda en humedales tranquilos todo el año",
+   "labelNote": "Washington los considera una especie sensible (desde 1999). Su área es pequeña y dependen de humedales sanos. Déjelos en el agua.",
+   "life": [
+    "Viven en las cuencas del sur y de la costa de la península Olímpica, la cuenca del río Chehalis, el sur de Puget Sound al oeste del río Nisqually y algunos lugares de los condados de Snohomish y King.",
+    "Necesitan fondo de barro, poca o ninguna corriente y muchas plantas acuáticas, en arroyos lentos, humedales y charcas. No viven en agua rápida ni salada, y buscan sombra fresca con el calor del verano.",
+    "Comen muchos tipos de pequeños invertebrados y soportan muy poco oxígeno.",
+    "Suelen faltar donde viven grandes depredadores como la lobina negra.",
+    "La mayoría de las poblaciones vigiladas parecen estables, pero las capturas de 2010 y 2011 fueron mucho menores que en 1973 y 1993. La pérdida de humedales en Washington desde la colonización se calcula en 20 a más del 50 por ciento, según la zona."
+   ],
+   "ident": [
+    "Un pez pequeño, de 2 a 3 pulgadas (50 a 75 mm).",
+    "Machos y hembras se ven distintos."
+   ],
+   "gap": "No es un pez para comer en este atlas. Son una especie sensible; déjelos en el agua.",
+   "kind": [
+    "Si se pesca uno por accidente, suéltelo rápido, manteniéndolo en el agua."
+   ],
+   "calGap": "Nuestras fuentes no dan meses de desove."
+  },
+  "sea-run-brook-trout": {
+   "n": "Trucha de arroyo que va al mar («salters»)",
+   "intro": "Truchas de arroyo que dejan los arroyos costeros fríos para comer y crecer en el estuario, y luego vuelven al arroyo a desovar. La única trucha nativa de Massachusetts.",
+   "status": "Estado por confirmar",
+   "mig": "Arroyo ⇄ estuario",
+   "labelNote": "Massachusetts considera la trucha de arroyo una especie de máxima necesidad de conservación. Aún no se ha revisado el estado de los peces que van al mar arroyo por arroyo, por eso no se da una etiqueta de pesca.",
+   "life": [
+    "En Massachusetts las truchas de arroyo que van al mar viven en arroyos costeros fríos y sin represas de South Shore, Buzzards Bay, Cape Cod y Martha's Vineyard, y en al menos un arroyo de North Shore.",
+    "Algunos peces costeros dejan el arroyo y pasan parte de su vida adulta en el estuario, y luego vuelven al arroyo a desovar. En Maine los llaman «salters»; no se sabe bien cuántos hay ni cuánto se mezclan con las truchas que nunca van al mar.",
+    "Desovan en octubre y noviembre. La hembra cava un nido poco hondo en la grava donde brota agua subterránea; los huevos eclosionan en unos 3 a 4 meses, sin cuidado de los padres.",
+    "Necesitan agua fría con mucho oxígeno y grava limpia, y no aguantan mucho tiempo agua por encima de 68 °F.",
+    "Las represas y alcantarillas, la construcción en las orillas, la pérdida de manantiales, el calentamiento y la contaminación están entre las amenazas. Los peces necesitan pasos abiertos entre los arroyos y el mar."
+   ],
+   "ident": [
+    "Los que van al mar suelen verse plateados o desteñidos, sin los colores intensos de los de arroyo.",
+    "Los de arroyo son verde oscuro u oliva por encima, con marcas como gusanos, manchas rojas y amarillas a menudo rodeadas de azul, vientre blanco y bordes delanteros blancos en las aletas inferiores.",
+    "Cola recta o un poco bifurcada. Los machos en desove se vuelven rojos o anaranjados en los costados bajos y el vientre.",
+    "Los peces de arroyos costeros alimentados por manantiales y con salida al mar suelen crecer mucho más que las 6 a 8 pulgadas habituales."
+   ],
+   "gap": "Los valores de nutrientes están por añadirse a partir de una fuente de laboratorio.",
+   "eat": [
+    "Consulte los consejos sobre pescado del departamento de salud de su estado para el agua exacta antes de comer."
+   ],
+   "kind": [
+    "Vea la página actual de la agencia de vida silvestre de su estado antes de pescar."
+   ],
+   "calx": [
+    [
+     "Desove",
+     "Octubre y noviembre · ventana regional",
+     "Massachusetts"
+    ]
+   ]
+  }
+ },
+ "segments": {
+  "suwannee-mouth": {
+   "n": "Desembocadura y estuario",
+   "river": "Río Suwannee",
+   "d": "Donde el Suwannee se encuentra con el Golfo, alrededor del pueblo de Suwannee y los Cedar Keys."
+  },
+  "suwannee-lower": {
+   "n": "Bajo Suwannee",
+   "river": "Río Suwannee",
+   "d": "Desde el estuario hasta el río Santa Fe, pasando por los manantiales Fanning y Manatee."
+  },
+  "suwannee-middle": {
+   "n": "Suwannee medio",
+   "river": "Río Suwannee",
+   "d": "Desde el río Santa Fe, pasando por Branford y Dowling Park, hasta Ellaville."
+  },
+  "suwannee-upper": {
+   "n": "Alto Suwannee",
+   "river": "Río Suwannee",
+   "d": "Desde Ellaville hasta White Springs y el límite con Georgia."
+  },
+  "penobscot": {
+   "n": "Río Penobscot",
+   "river": "Río Penobscot",
+   "d": "El río Penobscot de Maine. Aún no está dividido en tramos."
+  },
+  "kennebec": {
+   "n": "Río Kennebec",
+   "river": "Río Kennebec",
+   "d": "El río Kennebec de Maine. Aún no está dividido en tramos."
+  },
+  "androscoggin": {
+   "n": "Río Androscoggin",
+   "river": "Río Androscoggin",
+   "d": "El río Androscoggin. Aún no está dividido en tramos."
+  },
+  "connecticut-river": {
+   "n": "Río Connecticut",
+   "river": "Río Connecticut",
+   "d": "El río más largo de Nueva Inglaterra, desde la frontera con Canadá hasta Long Island Sound. Aún no está dividido en tramos."
+  },
+  "hudson-river": {
+   "n": "Río Hudson",
+   "river": "Río Hudson",
+   "d": "El Hudson y su estuario, con marea hasta Troy. Aún no está dividido en tramos."
+  },
+  "delaware-river": {
+   "n": "Río Delaware",
+   "river": "Río Delaware",
+   "d": "Unas 330 millas desde Hancock, Nueva York, hasta la bahía de Delaware: el río más largo al este del Misisipi sin ninguna represa en su cauce principal."
+  },
+  "susquehanna-river": {
+   "n": "Río Susquehanna",
+   "river": "Río Susquehanna",
+   "d": "El río que alimenta la bahía de Chesapeake. En su tramo bajo hay cuatro represas hidroeléctricas, cada una con un elevador o una escalera para peces."
+  },
+  "mississippi-basin": {
+   "n": "Cuenca del río Misisipi",
+   "river": "Cuenca del río Misisipi",
+   "d": "El río Misisipi y los ríos que lo alimentan. Aún no está dividido en ríos con nombre."
+  },
+  "gulf-slope-rivers": {
+   "n": "Ríos de la vertiente del Golfo, de la bahía de Mobile a la bahía de Galveston",
+   "river": "Ríos de la vertiente del Golfo",
+   "d": "Los ríos que corren hacia el Golfo entre la bahía de Mobile en Alabama y la bahía de Galveston en Texas. Aún no está dividido en ríos con nombre."
+  },
+  "lahontan-basin": {
+   "n": "Lagos y arroyos de la cuenca Lahontan",
+   "river": "Cuenca Lahontan",
+   "d": "La cuenca cerrada del norte de Nevada, el noreste de California y el sureste de Oregón, que incluye el lago Pyramid y el lago Tahoe. Aún no está dividida en aguas con nombre."
+  },
+  "white-mountains-streams": {
+   "n": "Arroyos de las White Mountains (Arizona)",
+   "river": "Arroyos de las White Mountains",
+   "d": "Arroyos fríos de las White Mountains de Arizona, en las cuencas de los ríos Black, White y Little Colorado."
+  },
+  "colorado-grand-canyon": {
+   "n": "Gran Cañón (con el Little Colorado y Havasu Creek)",
+   "river": "Río Colorado",
+   "d": "El río Colorado a través del Gran Cañón, con el río Little Colorado y Havasu Creek."
+  },
+  "colorado-upper": {
+   "n": "Arriba del lago Powell",
+   "river": "Río Colorado",
+   "d": "El río Colorado arriba del lago Powell, con sus cañones: Black Rocks, Westwater y Cataract."
+  },
+  "green-river": {
+   "n": "Río Green",
+   "river": "Río Green",
+   "d": "El río Green y sus afluentes en Utah y Colorado, con los cañones Desolation y Gray."
+  },
+  "san-juan-river": {
+   "n": "Río San Juan",
+   "river": "Río San Juan",
+   "d": "El río San Juan arriba del lago Powell."
+  },
+  "colorado-lower-lakes": {
+   "n": "Lagos Mead, Mohave y Havasu",
+   "river": "Bajo río Colorado",
+   "d": "Los grandes embalses del bajo río Colorado."
+  },
+  "rio-grande-middle": {
+   "n": "De la represa Cochiti a Elephant Butte",
+   "river": "Río Grande",
+   "d": "El Río Grande en Nuevo México, desde la represa Cochiti hasta el embalse Elephant Butte."
+  },
+  "sacramento-river": {
+   "n": "Río Sacramento",
+   "river": "Río Sacramento",
+   "d": "El río Sacramento de California y su delta. Aún no está dividido en tramos."
+  },
+  "san-joaquin-river": {
+   "n": "Río San Joaquin",
+   "river": "Río San Joaquin",
+   "d": "El río San Joaquin de California. Aún no está dividido en tramos."
+  },
+  "carmel-river": {
+   "n": "Río Carmel",
+   "river": "Río Carmel",
+   "d": "El río Carmel, en la costa central de California."
+  },
+  "columbia-river": {
+   "n": "Río Columbia",
+   "river": "Río Columbia",
+   "d": "El río Columbia. Aún no está dividido en tramos."
+  },
+  "snake-river": {
+   "n": "Río Snake",
+   "river": "Río Snake",
+   "d": "El río Snake, el brazo más grande del Columbia. Aún no está dividido en tramos."
+  },
+  "ozette-lake": {
+   "n": "Lago Ozette",
+   "river": "Lago Ozette",
+   "d": "El lago Ozette y sus arroyos, en la costa Olympic de Washington."
+  },
+  "hood-canal": {
+   "n": "Hood Canal",
+   "river": "Hood Canal",
+   "d": "Los arroyos de Hood Canal, un brazo de Puget Sound."
+  },
+  "oregon-coast-rivers": {
+   "n": "Ríos de la costa de Oregón",
+   "river": "Ríos de la costa de Oregón",
+   "d": "Los ríos de la costa de Oregón, tomados en conjunto hasta que se agregue cada uno."
+  },
+  "klamath-river": {
+   "n": "Río Klamath",
+   "river": "Río Klamath",
+   "d": "El río Klamath y su brazo, el Trinity."
+  },
+  "rogue-river": {
+   "n": "Río Rogue",
+   "river": "Río Rogue",
+   "d": "El río Rogue de Oregón."
+  },
+  "willamette-river": {
+   "n": "Río Willamette",
+   "river": "Río Willamette",
+   "d": "El río Willamette de Oregón, que se une al Columbia. Nuestras fuentes nombran sus tramos altos."
+  },
+  "puget-sound-rivers": {
+   "n": "Ríos de Puget Sound",
+   "river": "Ríos de Puget Sound",
+   "d": "Los ríos que desembocan en Puget Sound desde el río Elwha hacia el este, incluidos los de Hood Canal, el South Sound, el North Sound y el estrecho de Georgia."
+  },
+  "rio-grande-headwaters": {
+   "n": "Arroyos de cabecera del Río Grande",
+   "river": "Cabeceras del Río Grande",
+   "d": "Arroyos y lagos de gran altitud de las cuencas del Río Grande, el Pecos y el Canadian, en Colorado y Nuevo México."
+  },
+  "new-hampshire-coast": {
+   "n": "Great Bay y ríos costeros de Nuevo Hampshire",
+   "river": "Ríos costeros de Nuevo Hampshire",
+   "d": "El estuario Great Bay y los ríos costeros de Nuevo Hampshire. Nuestra fuente nombra Great Bay, pero ningún río en particular."
+  },
+  "roanoke-a": {
+   "n": "Del Albemarle Sound a Williamston",
+   "river": "Río Roanoke",
+   "d": "Parte baja del río y el estrecho."
+  },
+  "roanoke-b": {
+   "n": "De Williamston a Weldon",
+   "river": "Río Roanoke",
+   "d": "Hasta la presa Roanoke Rapids · antiguas zonas de desove de la lubina rayada."
+  },
+  "cape-fear-a": {
+   "n": "De Wilmington a Lock and Dam 1",
+   "river": "Río Cape Fear",
+   "d": "Río de marea y parte baja · donde desova la mayoría de los sábalos."
+  },
+  "cape-fear-b": {
+   "n": "De Lock and Dam 1 a Lock and Dam 3",
+   "river": "Río Cape Fear",
+   "d": "Parte media del río · se llega por los rápidos de arco de roca."
+  },
+  "santee-cooper-a": {
+   "n": "Bajo Santee, río Cooper y Rediversion Canal",
+   "river": "Santee–Cooper",
+   "d": "Debajo de la presa St. Stephen."
+  },
+  "santee-cooper-b": {
+   "n": "Elevador de peces St. Stephen",
+   "river": "Santee–Cooper",
+   "d": "Se cuentan cada primavera · sala de observación abierta de mediados de marzo a abril."
+  },
+  "santee-cooper-c": {
+   "n": "Lagos Marion y Moultrie, Congaree y Wateree",
+   "river": "Santee–Cooper",
+   "d": "Por encima del elevador."
+  },
+  "savannah-a": {
+   "n": "Del puerto de Savannah a Ebenezer Creek",
+   "river": "Río Savannah",
+   "d": "Río de marea."
+  },
+  "savannah-b": {
+   "n": "Del río medio a New Savannah Bluff Lock and Dam",
+   "river": "Río Savannah",
+   "d": "Hasta el km 301 del río."
+  },
+  "savannah-c": {
+   "n": "Augusta Shoals",
+   "river": "Río Savannah",
+   "d": "Por encima de la esclusa y presa · solo se llega en primaveras de agua alta."
+  },
+  "altamaha-a": {
+   "n": "Del Altamaha Sound a Jesup",
+   "river": "Río Altamaha",
+   "d": "Darien y la parte baja del río."
+  },
+  "altamaha-b": {
+   "n": "Del Altamaha medio a la confluencia",
+   "river": "Río Altamaha",
+   "d": "Donde se unen el Ocmulgee y el Oconee."
+  },
+  "altamaha-c": {
+   "n": "Ríos Ocmulgee y Oconee",
+   "river": "Río Altamaha",
+   "d": "Hasta las presas East Juliette y Sinclair."
+  },
+  "st-marys": {
+   "n": "Todo el río",
+   "river": "Río St. Marys",
+   "d": "Del Cumberland Sound al Okefenokee."
+  },
+  "st-johns-s1": {
+   "n": "De la boca al centro de Jacksonville",
+   "river": "Río St. Johns",
+   "d": "Estuario salado · de Mayport al Main Street Bridge."
+  },
+  "st-johns-s2": {
+   "n": "De Jacksonville a Palatka",
+   "river": "Río St. Johns",
+   "d": "Río de marea · Mandarin, Green Cove Springs."
+  },
+  "st-johns-s3": {
+   "n": "De Palatka al lago George",
+   "river": "Río St. Johns",
+   "d": "Agua dulce con marea · Welaka, boca del río Ocklawaha."
+  },
+  "st-johns-s4": {
+   "n": "Del lago George al lago Monroe",
+   "river": "Río St. Johns",
+   "d": "Astor, Blue Spring, DeLand."
+  },
+  "st-johns-s5": {
+   "n": "Del lago Monroe al lago Harney",
+   "river": "Río St. Johns",
+   "d": "Sanford · principales zonas de desove del sábalo."
+  },
+  "st-johns-s6": {
+   "n": "Del lago Harney al lago Poinsett",
+   "river": "Río St. Johns",
+   "d": "Puzzle Lake, SR 50 · zonas de desove altas."
+  },
+  "apalachicola-a": {
+   "n": "De la bahía de Apalachicola a Jim Woodruff Lock and Dam",
+   "river": "Apalachicola–Chattahoochee–Flint",
+   "d": "Principal zona de desove del sábalo de Alabama, debajo de la presa."
+  },
+  "apalachicola-b": {
+   "n": "Lago Seminole y río Flint",
+   "river": "Apalachicola–Chattahoochee–Flint",
+   "d": "Se llega a través de la esclusa."
+  },
+  "choctawhatchee": {
+   "n": "Todo el río",
+   "river": "Río Choctawhatchee",
+   "d": "De la bahía de Choctawhatchee a la frontera de Alabama y más arriba."
+  },
+  "mobile-a": {
+   "n": "Del delta Mobile–Tensaw a Claiborne",
+   "river": "Cuenca del Mobile",
+   "d": "Parte baja de los ríos Alabama y Tombigbee."
+  },
+  "mobile-b": {
+   "n": "De Claiborne a Millers Ferry",
+   "river": "Cuenca del Mobile",
+   "d": "Parte media del río Alabama."
+  },
+  "mobile-c": {
+   "n": "El Tombigbee y la vía Tenn-Tom",
+   "river": "Cuenca del Mobile",
+   "d": "Parte alta de la cuenca."
+  },
+  "pascagoula": {
+   "n": "Cuenca del Pascagoula",
+   "river": "Ríos Pascagoula y Pearl",
+   "d": "Ríos Pascagoula, Leaf y Chickasawhay."
+  },
+  "tennessee-cumberland-a": {
+   "n": "Aguas debajo de las presas del bajo Tennessee",
+   "river": "Ríos Tennessee y Cumberland",
+   "d": "Debajo de las presas Pickwick, Wilson, Wheeler y Guntersville."
+  },
+  "tennessee-cumberland-b": {
+   "n": "Embalses del alto Tennessee",
+   "river": "Ríos Tennessee y Cumberland",
+   "d": "Chickamauga, Watts Bar, Fort Loudoun."
+  },
+  "tennessee-cumberland-c": {
+   "n": "Río Cumberland",
+   "river": "Ríos Tennessee y Cumberland",
+   "d": "Old Hickory, Cordell Hull, Center Hill."
+  },
+  "ne-florida-coast": {
+   "n": "Costa y bocas del noreste de Florida",
+   "river": "Costa atlántica del noreste de Florida",
+   "d": "La costa atlántica y las bocas en la desembocadura del río St. Johns, cerca de Mayport."
+  },
+  "big-bend-gulf-coast": {
+   "n": "Costa del Golfo en el Big Bend",
+   "river": "Costa del Golfo de Florida",
+   "d": "La costa del Golfo y las bahías frente a la boca del río Suwannee, cerca de Suwannee Sound y los Cedar Keys."
+  },
+  "south-florida-keys": {
+   "n": "Bocas del sureste de Florida, bahía Biscayne, bahía de Florida y los Cayos",
+   "river": "Costa del sur de Florida y los Cayos",
+   "d": "Las bocas atlánticas del sureste de Florida desde Jupiter hacia el sur, la bahía Biscayne, la bahía de Florida y las aguas de los Cayos de Florida."
+  },
+  "lower-mississippi": {
+   "n": "Río Mississippi aguas abajo del río Ohio",
+   "river": "Bajo río Mississippi",
+   "d": "El cauce principal del río Mississippi desde la desembocadura del río Ohio hacia abajo."
+  },
+  "neuse": {
+   "n": "Río Neuse",
+   "river": "Río Neuse",
+   "d": "El río Neuse del este de Carolina del Norte, desde Pamlico Sound río arriba."
+  },
+  "tar-pamlico": {
+   "n": "Río Tar–Pamlico",
+   "river": "Río Tar–Pamlico",
+   "d": "El río Tar del este de Carolina del Norte y el estuario del río Pamlico en que se convierte."
+  },
+  "ogeechee": {
+   "n": "Río Ogeechee",
+   "river": "Río Ogeechee",
+   "d": "El río Ogeechee de la costa de Georgia, al sur del Savannah."
+  },
+  "satilla": {
+   "n": "Río Satilla",
+   "river": "Río Satilla",
+   "d": "El río Satilla del sureste de Georgia, entre el Altamaha y el St. Marys."
+  },
+  "pee-dee-waccamaw": {
+   "n": "Ríos Pee Dee y Waccamaw",
+   "river": "Pee Dee–Waccamaw",
+   "d": "Los ríos Great Pee Dee y Waccamaw de Carolina del Sur, que se unen en la bahía de Winyah."
+  },
+  "edisto": {
+   "n": "Río Edisto",
+   "river": "Río Edisto",
+   "d": "El río Edisto de Carolina del Sur, que llega al mar en St. Helena Sound junto con el Ashepoo y el Combahee."
+  },
+  "escambia": {
+   "n": "Río Escambia",
+   "river": "Río Escambia",
+   "d": "El río Escambia del oeste del Panhandle de Florida, que desemboca en la bahía de Escambia cerca de Pensacola."
+  },
+  "yellow-blackwater": {
+   "n": "Ríos Yellow y Blackwater",
+   "river": "Yellow–Blackwater",
+   "d": "Los ríos Yellow y Blackwater del oeste del Panhandle de Florida, que desembocan en la bahía de Blackwater."
+  },
+  "chesapeake-bay": {
+   "n": "Bahía de Chesapeake y ríos de marea",
+   "river": "Bahía de Chesapeake",
+   "d": "La bahía de Chesapeake y los tramos de marea de los ríos que la alimentan."
+  },
+  "ma-coastal-rivers": {
+   "n": "Ríos costeros de Massachusetts",
+   "river": "Ríos costeros de Massachusetts",
+   "d": "Los arroyos costeros del este de Massachusetts con subidas de arenque, entre ellos los ríos Parker, Mystic, Charles, Back, Nemasket y Monument y Town Brook."
+  },
+  "long-island-sound": {
+   "n": "Long Island Sound y arroyos de Connecticut",
+   "river": "Long Island Sound",
+   "d": "Long Island Sound y los arroyos de agua dulce de Connecticut que desembocan en él."
+  },
+  "san-francisco-estuary": {
+   "n": "Estuario de San Francisco y el Delta",
+   "river": "Estuario de San Francisco",
+   "d": "La bahía de San Francisco y el Delta de los ríos Sacramento y San Joaquín, donde los dos ríos se unen al mar."
+  },
+  "california-north-coast": {
+   "n": "Arroyos costeros de salmón de California",
+   "river": "Arroyos costeros de California",
+   "d": "Los ríos y arroyos costeros de California desde el río Smith, cerca de Oregón, hasta el río San Lorenzo al sur."
+  },
+  "gila-headwaters": {
+   "n": "Cabeceras del río Gila",
+   "river": "Río Gila",
+   "d": "Arroyos fríos de montaña del alto río Gila, en las áreas silvestres Gila y Aldo Leopold de Nuevo México."
+  },
+  "cowlitz-river": {
+   "n": "Río Cowlitz",
+   "river": "Río Cowlitz",
+   "d": "El río Cowlitz del suroeste de Washington, que se une al bajo Columbia."
+  },
+  "tieton-river": {
+   "n": "Río Tieton (cuenca del Yakima)",
+   "river": "Río Tieton",
+   "d": "El río Tieton del condado de Yakima, Washington, en la cuenca del río Yakima, afluente del Columbia."
+  },
+  "nooksack-river": {
+   "n": "Río Nooksack",
+   "river": "Río Nooksack",
+   "d": "El río Nooksack del noroeste de Washington, que desemboca en la bahía de Bellingham."
+  },
+  "upper-klamath-lake": {
+   "n": "Lago Upper Klamath y sus ríos",
+   "river": "Lago Upper Klamath",
+   "d": "El lago Upper Klamath, en el sur de Oregón, con los ríos Williamson y Sprague que lo alimentan."
+  },
+  "merrimack-river": {
+   "n": "Río Merrimack",
+   "river": "Río Merrimack",
+   "d": "El río Merrimack de New Hampshire y Massachusetts, la cuarta cuenca más grande de Nueva Inglaterra. La represa Essex, en Lawrence, es la primera represa del río."
+  },
+  "ma-salter-streams": {
+   "n": "Arroyos de Cape Cod, Buzzards Bay y South Shore",
+   "river": "Arroyos costeros de agua fría de Massachusetts",
+   "d": "Arroyos costeros de agua fría y sin represas del sureste de Massachusetts y Martha's Vineyard."
+  },
+  "chehalis-river": {
+   "n": "Cuenca del río Chehalis",
+   "river": "Río Chehalis",
+   "d": "El río Chehalis y sus arroyos y humedales de tierras bajas en el suroeste de Washington."
+  }
+ }
+}

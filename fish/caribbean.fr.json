@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "seasonsText": "Les îles n'ont ni printemps, ni été, ni automne, ni hiver. Les mois les plus secs vont en général de décembre à mars, les pluies sont plus régulières d'avril à novembre et la saison des ouragans va du 1er juin au 30 novembre. À El Yunque, il pleut toute l'année.",
+  "ancList": "Rien n'a encore été ajouté au-delà des noms en usage. Les savoirs taïnos et des autres peuples caribéens viendront uniquement de sources publiées et nommées, attribuées au peuple concerné.",
+  "ancEntry": "Rien n'a encore été ajouté.",
+  "checked": "Vérifié le 24 novembre 2026.",
+  "warnNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "ancNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "firstSet": "Première série.",
+  "contentNote": "Seuls les textes d'introduction sont traduits ; les faits détaillés sont encore en anglais.",
+  "about": "Les poissons de rivière indigènes de Porto Rico et des Îles Vierges des États-Unis. Tous ont besoin à la fois des rivières et de la mer : une rivière coupée de la mer perd ses poissons.",
+  "pilot": "Six poissons et les guts des Îles Vierges. Viendront ensuite les dates de remontée par rivière, des photos et les données nutritionnelles.",
+  "healthTitle": "Avant de manger du poisson de rivière",
+  "foot": "À titre éducatif seulement. Renseignez-vous auprès du service de santé local avant de manger du poisson de n'importe quelle rivière ou ravine (gut), et demandez à un médecin pour le poisson pendant la grossesse ou pour les enfants.",
+  "anc": [
+   "Les récits espagnols rapportent que les Taíno pêchaient à la ligne, avec des nasses, des filets et des barrages, des barrières qui retiennent les poissons à marée basse."
+  ],
+  "health": [
+   "Aucun conseil actuel sur la consommation de poisson des rivières, ravines ou réservoirs de Puerto Rico ou des îles Vierges n'a été trouvé auprès de leurs services de santé ou d'environnement (recherche du 24 novembre 2026). Cela ne veut pas dire que le poisson est propre. Demandez au Departamento de Salud de Puerto Rico ou au Department of Planning and Natural Resources des îles Vierges avant de manger le poisson que vous pêchez.",
+   "Une étude de 13 rivières de Puerto Rico a trouvé que les cours d'eau ne sont en général pas très pollués, car les crues les nettoient souvent. Les rivières qui traversent les villes contenaient plus de PCB, de pesticides et de mercure, et certains poissons y dépassaient les repères de l'EPA sur la fréquence de consommation.",
+   "La leptospirose, une maladie transmise par l'urine des animaux dans l'eau et la boue, est toujours présente à Puerto Rico et augmente après les inondations ; 156 personnes sont tombées malades dans les 15 semaines après l'ouragan Fiona. Ne buvez pas, ne nagez pas et ne vous lavez pas dans les rivières et ruisseaux après de fortes pluies ou des inondations, et voyez un médecin si vous avez de la fièvre après avoir été dans l'eau d'une rivière.",
+   "Près de la côte : la barracuda et d'autres grands prédateurs du récif peuvent porter la ciguatera, un poison du poisson. St. Thomas et St. John sont parmi les endroits où elle est la plus fréquente. Demandez aux pêcheurs locaux quels poissons et quels endroits éviter."
+  ],
+  "kindTitle": "Pêcher avec respect"
+ },
+ "entries": {
+  "sirajo-goby": {
+   "intro": "Un petit gobie coloré muni d'une ventouse sous le ventre pour remonter les eaux vives. Les jeunes, appelés cetí, arrivent de la mer en immenses bancs ; les adultes, appelés olivo, vivent sous les pierres des rivières.",
+   "status": "Là où on l'a mesurée, la remontée de cetí reste importante et la pêche n'en prend qu'une petite part. Les barrages et les embouchures bouchées sont le plus grand danger. Prenez peu.",
+   "kind": "Mer ↔ rivière",
+   "facts": [
+    [
+     "L'ampleur de la remontée",
+     "Dans le Río Grande de Arecibo, une remontée a été estimée à 7.3 à 9.4 millions de jeunes poissons (environ 926 à 1,184 kg)"
+    ],
+    [
+     "Ce qui est pêché",
+     "Environ 6 à 7 pour cent de cette remontée"
+    ],
+    [
+     "Où l'on pêche le cetí",
+     "Aux embouchures des côtes ouest et nord de Porto Rico, chaque mois, avec un simple matériel à la main"
+    ],
+    [
+     "Aux Îles Vierges",
+     "Des gobies vivent dans les mares d'eau douce des guts"
+    ],
+    [
+     "Guts de Saint-Thomas",
+     "Trouvé dans les guts Neltjeberg et Dorothea, jusqu'à six par mare ; des mâles en livrée nuptiale ont été vus à Dorothea en septembre 2006"
+    ],
+    [
+     "Quatre espèces",
+     "Ce qu'on appelait un seul gobie, Sicydium plumieri, est un groupe d'espèces ; quatre ont été proposées pour Porto Rico, dont S. gilberti"
+    ]
+   ],
+   "cal": [
+    [
+     "Remontée des cetí",
+     "Les bancs entrent dans les embouchures vers le dernier quartier de lune de chaque cycle, de juin à janvier",
+     "Étudié à Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "La remontée nourrit toute la rivière : les jeunes poissons portent vers l'amont la nourriture de la mer. Laissez-en la plus grande partie.",
+    "Les poissons ont besoin d'un passage ouvert de la mer à la montagne. Soutenez l'ouverture ou le retrait des vieux barrages et des embouchures bouchées."
+   ],
+   "warn": [
+    "Les embouchures ont de forts courants et des crues soudaines après la pluie en amont. Gardez les enfants près de vous et n'entrez pas quand la rivière monte."
+   ]
+  },
+  "mountain-mullet": {
+   "intro": "Un poisson argenté et rapide des ruisseaux clairs de montagne, apprécié des pêcheurs de rivière.",
+   "status": "L'état de ses populations n'a pas encore été confirmé ici.",
+   "kind": "Mer ↔ rivière",
+   "facts": [
+    [
+     "Après l'ouragan María",
+     "Ses effectifs ont changé dans une rivière étudiée l'année suivant l'ouragan"
+    ],
+    [
+     "Un nouveau venu qui dérange",
+     "Un cichlidé non indigène, le diable rouge, change les lieux où se tient le dajao et son comportement"
+    ],
+    [
+     "Aux Îles Vierges",
+     "Vit dans les mares d'eau douce des guts"
+    ],
+    [
+     "Contaminants",
+     "Dans une rivière urbaine, le dajao contenait des PCB au-dessus du repère de l'EPA d'un repas par mois"
+    ],
+    [
+     "Guts de Saint-Thomas",
+     "Trouvé dans le gut Neltjeberg et à Turpentine Run, en groupes de six au plus par mare ; les plus grands mesuraient moins de 12 cm"
+    ]
+   ],
+   "kindly": [
+    "Ne relâchez jamais de poissons d'aquarium ou de bassin dans une rivière ou un gut. Des poissons non indigènes ont chassé les poissons indigènes de tronçons entiers de rivière."
+   ],
+   "warn": [
+    "Ne mangez pas de dajao des rivières qui traversent des villes : sur un site urbain, ils contenaient des PCB au-dessus du repère de l'EPA pour un repas par mois. Demandez au service de santé pour les autres rivières."
+   ]
+  },
+  "bigmouth-sleeper": {
+   "intro": "Un prédateur à grande bouche qui se repose au fond des rivières de Porto Rico.",
+   "status": "L'état de ses populations n'a pas encore été confirmé ici.",
+   "kind": "Mer ↔ rivière",
+   "facts": [
+    [
+     "L'un des neuf",
+     "Porto Rico compte neuf poissons d'eau douce indigènes, et tous ont besoin de la mer à un moment de leur vie"
+    ],
+    [
+     "À manger",
+     "Sa chair maigre contenait peu de contaminants chimiques ; les chercheurs l'ont décrit comme peut-être le meilleur poisson de rivière à manger sur toute l'île"
+    ],
+    [
+     "Mercure",
+     "Sur un site urbain, son mercure dépassait le repère de l'EPA de trois repas par mois"
+    ]
+   ],
+   "kindly": [
+    "Gardez la rivière ouverte sur la mer."
+   ],
+   "warn": [
+    "Pour les rivières des villes, ne mangez pas de guavina plus de trois fois par mois ; les femmes enceintes et les jeunes enfants devraient choisir du poisson de rivières loin des villes."
+   ]
+  },
+  "river-goby": {
+   "intro": "Un gobie couleur sable des fonds de rivière.",
+   "status": "L'état de ses populations n'a pas encore été confirmé ici.",
+   "kind": "Mer ↔ rivière",
+   "facts": [
+    [
+     "Entre rivière et mer",
+     "Ses jeunes arrivent de la mer avec les autres poissons de rivière"
+    ]
+   ],
+   "kindly": [
+    "Gardez la rivière ouverte sur la mer."
+   ]
+  },
+  "spinycheek-sleeper": {
+   "intro": "Un poisson sombre et discret des rivières de plaine et des embouchures.",
+   "status": "L'état de ses populations n'a pas encore été confirmé ici.",
+   "kind": "Mer ↔ rivière",
+   "facts": [
+    [
+     "Indigène des rivières de Porto Rico",
+     "L'un des poissons indigènes de l'île qui vivent entre mer et rivière"
+    ]
+   ],
+   "kindly": [
+    "Gardez la rivière ouverte sur la mer."
+   ]
+  },
+  "american-eel": {
+   "intro": "La même anguille que sur le continent : née dans la mer des Sargasses, grandie dans les rivières de l'île, repartie en mer pour frayer une seule fois.",
+   "status": "En déclin dans toute son aire et prioritaire pour la conservation dans la Caraïbe. N'en prenez que peu, ou pas du tout.",
+   "kind": "Rivière → mer pour frayer",
+   "facts": [
+    [
+     "Où sont les anguilles",
+     "Les anguilles sont plus nombreuses près de l'embouchure ; celles de l'amont sont plus grandes"
+    ],
+    [
+     "Femelles et mâles",
+     "Les femelles mesuraient en moyenne 463 mm, les mâles 260 mm"
+    ],
+    [
+     "Aux Îles Vierges",
+     "Pas encore confirmé par une source nommée"
+    ],
+    [
+     "Contaminants",
+     "Dans une rivière urbaine, les anguilles contenaient des PCB au-dessus du repère de l'EPA d'un repas par mois, et le pesticide dieldrine au-dessus du repère le plus élevé de l'EPA"
+    ]
+   ],
+   "kindly": [
+    "Les barrages empêchent les jeunes anguilles de monter et les adultes de descendre. Des rivières ouvertes les font revenir."
+   ],
+   "warn": [
+    "Ne mangez pas d'anguilles des rivières en aval des villes, et les enfants et les femmes enceintes ne devraient pas en manger du tout tant que le service de santé ne dit pas le contraire : les anguilles urbaines contenaient des PCB et le pesticide dieldrine au-dessus des repères de l'EPA.",
+    "Faites cuire l'anguille à cœur."
+   ]
+  },
+  "vi-guts": {
+   "intro": "Aux Îles Vierges, on appelle les ruisseaux des guts : des ravines escarpées qui portent la pluie des collines à la mer. Beaucoup coulaient autrefois toute l'année.",
+   "status": "Le débit permanent a beaucoup baissé au cours des dernières décennies.",
+   "kind": "Eaux",
+   "pill": "En déclin",
+   "facts": [
+    [
+     "Ce qui y vit",
+     "Une étude de 59 sites a trouvé 7,336 animaux et tous les poissons et crevettes d'eau douce indigènes connus des îles"
+    ],
+    [
+     "Crevettes",
+     "Cinq sortes de crevettes indigènes vivent dans les guts de Saint-Thomas ; les plus grandes atteignent la taille de jeunes homards"
+    ],
+    [
+     "Là où le gut rejoint la mer",
+     "Les embouchures saumâtres sont des nurseries pour les jeunes mulets, brochets de mer et tarpons"
+    ],
+    [
+     "Nouveaux venus",
+     "Des tilapias et des guppys ont été relâchés dans les guts"
+    ],
+    [
+     "Guts plus propres, plus d'espèces indigènes",
+     "À Saint-Thomas, le gut le moins construit étudié (Neltjeberg) abritait sept espèces indigènes et aucun nouveau venu ; Turpentine Run, le plus construit, abritait quatre indigènes plus des guppys et des tilapias"
+    ],
+    [
+     "Gobies de Sainte-Croix",
+     "Quatre espèces de gobies Sicydium vivent dans les eaux intérieures de Sainte-Croix"
+    ]
+   ],
+   "kindly": [
+    "Tout ce qui entre dans un gut en haut de la colline arrive à la mer. Gardez-en les déchets, l'huile et le savon.",
+    "Les animaux des guts doivent atteindre la mer pour finir leur vie. Gardez les guts ouverts, ni remblayés ni mis en tuyaux."
+   ],
+   "warn": [
+    "Les ravines (guts) s'inondent vite après la pluie. N'y entrez pas pendant un orage."
+   ],
+   "n": "Les guts des îles Vierges"
+  },
+  "fat-sleeper": {
+   "n": "Dormeur tacheté",
+   "intro": "Un dormeur trapu à tête plate, avec une tache bleue derrière les ouïes. Il se repose sur la vase molle des embouchures, des lagunes et des mangroves.",
+   "status": "Classé en préoccupation mineure car il vit sur une aire très vaste. Les dangers sont la perte des mangroves et des marais, et les obstacles dans les rivières.",
+   "kind": "Mer ↔ rivière",
+   "pill": "Préoccupation mineure",
+   "facts": [
+    [
+     "Indigène ici",
+     "L'un des trois dormeurs indigènes cités pour Porto Rico et les îles Vierges américaines"
+    ],
+    [
+     "Trouvé à Porto Rico",
+     "Prélevé dans un ruisseau d'eau douce à la plage de Córcega, sur la côte ouest"
+    ],
+    [
+     "Taille",
+     "Jusqu'à environ 15 cm"
+    ],
+    [
+     "Où il vit",
+     "De l'eau douce à l'eau salée : rivières côtières, mares, mangroves et fossés, sur la vase molle et dans les terriers de crabes"
+    ],
+    [
+     "Cycle de vie",
+     "Il pond dans les embouchures et les lagunes ; les larves partent en mer et les jeunes remontent la rivière"
+    ],
+    [
+     "Nourriture",
+     "Il mange des plantes aquatiques, de la vase, de petits animaux et des matières mortes"
+    ],
+    [
+     "Se cacher",
+     "Effrayé, il s'enfouit dans la vase molle"
+    ]
+   ],
+   "kindly": [
+    "Laissez debout les mangroves et les bords de marais ; c'est sa nurserie.",
+    "Gardez la rivière ouverte sur la mer."
+   ]
+  }
+ }
+}

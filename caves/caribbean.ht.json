@@ -1,0 +1,487 @@
+{
+ "meta": {
+  "seasonsText": "Zile yo pa gen prentan, ete, otòn ak ivè. Mwa ki pi sèk yo se anjeneral desanm rive mas, lapli tonbe pi regilyèman soti avril rive novanm, epi sezon siklòn lan ale soti 1ye jen rive 30 novanm. Nan El Yunque, lapli tonbe tout ane a.",
+  "ancList": "Poko gen anyen ki ajoute pase non moun itilize yo. Konesans Tayino ak lòt pèp Karayib yo ap soti sèlman nan sous ki pibliye epi ki gen non, epi n ap bay pèp la kredi.",
+  "ancEntry": "Poko gen anyen ki ajoute.",
+  "checked": "Verifye 24 novanm 2026.",
+  "warnNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "ancNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "firstSet": "Premye gwoup.",
+  "contentNote": "Se sèlman tèks prezantasyon yo ki tradui; detay yo toujou an anglè.",
+  "about": "Tè wo ak tè ki gen twou nan Pòtoriko ak Zile Vyèj Etazini yo: tèt mòn nan forè nwaj, yon nò kalkè ki plen gwòt, ak ti zile apik.",
+  "pilot": "Sèt zòn mòn, kast nò a, senk kote ki gen gwòt nan Pòtoriko, Zile Mona ak gwòt ak kote chovsourit nan Zile Vyèj yo. Foto yo ap vini apre.",
+  "kindTitle": "Kijan pou ede",
+  "foot": "Atlas sa a se pou aprann, se pa yon gid pou antre nan gwòt ni pou grenpe. Jwenn fòmasyon, dakò mèt tè a ak kondisyon jodi a anvan ou ale.",
+  "anc": [
+   "Sou kòt nò St. John, nan Cinnamon Bay, akeyològ yo te jwenn yon kote seremoni Taíno yo te sèvi pandan anviwon 500 an, apeprè 1000 rive 1490. Se yon kote sakre; nou nonmen l isit la, nou pa dekri l."
+  ]
+ },
+ "entries": {
+  "cordillera-central": {
+   "intro": "Chèn mòn ki travèse Pòtoriko de yon bout a lòt epi separe nò ki mouye a ak sid ki sèk la.",
+   "kind": "Mòn",
+   "pill": "Tè ki pi wo",
+   "facts": [
+    [
+     "Pi wo pwen",
+     "Cerro de Punta, 4,389 ft (1,338 m), tèt mòn ki pi wo nan Pòtoriko"
+    ],
+    [
+     "Fòm zile a",
+     "Tè a an mwayèn mwens pase 500 ft nan plèn bò lanmè, anviwon 1,000 ft nan ti mòn yo ak anviwon 3,000 ft nan mòn yo"
+    ],
+    [
+     "Lonbraj lapli",
+     "Chèn mòn lan bloke lapli van alize yo, se poutèt sa kòt sid la ak forè Guánica sèk"
+    ]
+   ],
+   "warn": [
+    "Wout mòn yo apik epi etwat, epi gwo lapli pote glisman tè ak inondasyon sibit. Tcheke previzyon tan an epi pa janm travèse yon wout oswa yon larivyè ki inonde."
+   ]
+  },
+  "sierra-de-luquillo": {
+   "intro": "Premye mòn van alize yo rankontre, ak sèl forè twopikal mouye nan sistèm forè nasyonal Etazini.",
+   "kind": "Mòn",
+   "pill": "Forè twopikal",
+   "facts": [
+    [
+     "Wotè",
+     "Soti anviwon 330 ft rive 3,533 ft; pi wo tèt mòn lan se El Toro"
+    ],
+    [
+     "Lapli",
+     "Anviwon 120 pous pa ane an mwayèn, jiska 250 yo anrejistre"
+    ],
+    [
+     "Lavi selon wotè: anba",
+     "Forè tabonuco, anba anviwon 2,000 ft: gwo pyebwa, zòn ki pi cho a"
+    ],
+    [
+     "Lavi selon wotè: nan mitan",
+     "Forè palo colorado, anwo anviwon 2,000 ft, sou tè mouye; forè palmis sierra sou pant apik ak bò ti larivyè"
+    ],
+    [
+     "Lavi selon wotè: anwo",
+     "Forè nwaj (tinen) sou tèt mòn yo: pyebwa kout, tòde, ak kous"
+    ],
+    [
+     "Pyebwa",
+     "Plis pase 240 espès pyebwa natif; 23 pouse sèlman isit"
+    ]
+   ],
+   "warn": [
+    "Larivyè isit yo monte nan kèk minit apre lapli anwo. Si dlo a vin mawon oswa li monte, soti tousuit.",
+    "Chemen yo glise epi fre anlè a; pote rad pou lapli ak dlo."
+   ]
+  },
+  "vi-high-points": {
+   "intro": "Sentomas ak Sen Jan apik depi bò lanmè rive sou krèt; ti mòn Sentkwa yo rasanble sou bò nò li.",
+   "kind": "Mòn",
+   "pill": "Zile apik",
+   "facts": [
+    [
+     "Sentomas",
+     "Crown Mountain, anviwon 1,555 ft (474 m), pi wo pwen nan Zile Vyèj Etazini yo"
+    ],
+    [
+     "Sen Jan",
+     "Bordeaux Mountain, 1,277 ft dapre Britannica (1,286 ft nan lòt sous), anndan pak nasyonal Zile Vyèj yo"
+    ],
+    [
+     "Sentkwa",
+     "Mount Eagle. Wotè yo pibliye pa dakò: 1,088 ft dapre Britannica, 1,160 ft lòt kote"
+    ]
+   ],
+   "warn": [
+    "Chemen yo cho epi san lonbraj. Pote plis dlo pase sa ou panse ou bezwen; zile yo prèske pa gen ti kouran dlo pou ranpli."
+   ],
+   "anc": [
+    "Gen kote seremoni Taíno nan Cinnamon Bay ak Trunk Bay anba kret St. John yo. Nou nonmen yo, nou pa dekri yo."
+   ],
+   "n": "Pi wo pwen Zile Vyèj yo"
+  },
+  "northern-karst": {
+   "intro": "Yon bann kalkè nan nò Pòtoriko ki fonn tounen twou, gwòt ak larivyè anba tè. Li kenbe akifè ki pi rich sou zile a.",
+   "kind": "Kast",
+   "pill": "Tè ki gen twou",
+   "facts": [
+    [
+     "Gwòt",
+     "Sistèm Río Camuy a sèl gen plis pase 220 gwòt yo fè kat, e yo panse gen anpil lòt ankò"
+    ],
+    [
+     "Lavi",
+     "Se nan gwòt kast la koulèv boa chase chovsourit, e forè li yo bay krapo, zandolit ak koulèv abri"
+    ],
+    [
+     "Dlo",
+     "Gade Atlas Dlo a: akifè kalkè kòt nò a pase nan wòch sa a"
+    ],
+    [
+     "Sendwòm nen blan",
+     "Yon analiz USGS sijere maladi chovsourit sa a petèt p ap gaye jiska Pòtoriko"
+    ]
+   ],
+   "warn": [
+    "Gwòt ka touye moun ki pa gen fòmasyon ak ekipman: inondasyon, tonbe, pèdi chemen ak move lè. Pa janm ale pou kont ou, di yon moun plan ou, pote twa limyè.",
+    "Gwòt chovsouri cho yo cho anpil epi yo pa gen ase bon lè. Pa antre, pou byen pa w ak pou chovsouri yo.",
+    "Fòmasyon yo pran plizyè milye ane pou yo grandi. Pa pran anyen, pa kite anyen, pa fè mak sou mi yo.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz).",
+    "Yon gwo pati nan zòn kalkè a se tè prive. Mande mèt tè a anvan ou ale; kote yo rete louvri lè mèt yo ka fè vizitè konfyans."
+   ],
+   "anc": [
+    "Gwòt yo te kote sakre pou Taíno yo. Anpil gwòt nan Puerto Rico gen petwoglif Taíno epi yo te kote seremoni ak antèman. Nou nonmen sa epi nou pa dekri seremoni yo."
+   ]
+  },
+  "rio-camuy-caves": {
+   "intro": "Yon pak nan Camuy, Hatillo ak Lares kote Río Camuy koule anba tè nan gwo chanm kalkè.",
+   "status": "Vizit ak gid; li te relouvri an fevriye 2023 apre li te fèmen pou siklòn Fiona. Jou ak lè yo chanje, kidonk tcheke ak pak la anvan ou vwayaje.",
+   "kind": "Gwòt · gwòt pou vizitè, kote a pibliye",
+   "pill": "Ouvè pou vizit",
+   "facts": [
+    [
+     "Larivyè a",
+     "Río Camuy, anpil moun dekri l kòm youn nan pi gwo larivyè anba tè sou latè"
+    ],
+    [
+     "Cueva Clara",
+     "Prensipal gwòt ki ouvè pou vizitè; yon chanm anba yon twou gen plis pase 700 ft lajè"
+    ],
+    [
+     "Chovsourit",
+     "Chovsourit viv nan gwòt yo. Chif yo pibliye ak kantite espès yo pa dakò, kidonk nou pa bay okenn isit"
+    ],
+    [
+     "Moun",
+     "Premye pèp zile a te konnen l lontan anvan eksplorasyon 1958 ki te fè l popilè"
+    ],
+    [
+     "Pak la",
+     "268 akr, kreye an 1987"
+    ]
+   ],
+   "warn": [
+    "Chemen yo mouye epi yo glise, epi mache a apik. Mete soulye ki kenbe byen.",
+    "Fòmasyon yo pran plizyè milye ane pou yo grandi. Pa pran anyen, pa kite anyen, pa fè mak sou mi yo.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz)."
+   ]
+  },
+  "cueva-de-los-culebrones": {
+   "intro": "Yon gwòt cho nan kast nò a kote, chak aswè, yon toubiyon chovsourit soti devan koulèv ki pann ap tann.",
+   "status": "Yon kote pou etid, pa yon gwòt pou vizitè. Mande moun k ap jere tè a anvan, epi atann yo di non.",
+   "kind": "Gwòt · kote pou etid nan kast nò a",
+   "pill": "Mande anvan",
+   "facts": [
+    [
+     "Gwòt la",
+     "182 mèt long, ak yon antre anviwon 5 mèt lajè"
+    ],
+    [
+     "Chovsourit",
+     "Plizyè santèn milye chovsourit plizyè espès"
+    ],
+    [
+     "Boa",
+     "Boa Pòtoriko pann nan lyann nan antre a pou kenbe chovsourit nan lè"
+    ],
+    [
+     "Lòt lavi toupre",
+     "Yon etid isit ak nan yon gwòt vwazen jwenn 4 anfibyen, 7 zandolit, 3 koulèv ak 8 espès chovsourit"
+    ]
+   ],
+   "warn": [
+    "Gwòt ka touye moun ki pa gen fòmasyon ak ekipman: inondasyon, tonbe, pèdi chemen ak move lè. Pa janm ale pou kont ou, di yon moun plan ou, pote twa limyè.",
+    "Gwòt chovsouri cho yo cho anpil epi yo pa gen ase bon lè. Pa antre, pou byen pa w ak pou chovsouri yo.",
+    "Fòmasyon yo pran plizyè milye ane pou yo grandi. Pa pran anyen, pa kite anyen, pa fè mak sou mi yo.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz)."
+   ],
+   "n": "Gwòt boa yo"
+  },
+  "vi-caves-and-roosts": {
+   "intro": "Zile Vyèj yo se zile volkanik apik ki gen ti kras kalkè, kidonk vrè gwòt ra. Chovsourit yo debouye yo nan ti gwòt nan falèz bò lanmè, fant nan wòch ak vye bilding an wòch.",
+   "status": "Nou pa montre kote egzak gwòt ak kote chovsourit dòmi yo. Pi fò ladan yo sou tè prive oswa nan pak nasyonal la; mande anvan ou pwoche.",
+   "kind": "Gwòt · zòn jeneral sèlman",
+   "pill": "Mande anvan",
+   "facts": [
+    [
+     "Sen Jan",
+     "Pa gen anpil gwòt chovsourit akoz fòm tè a; gen kèk gwòt sou kòt sidès, sid ak lwès, e anpil kote chovsourit dòmi sou bò sid la"
+    ],
+    [
+     "Sentkwa",
+     "Pi gwo koloni yo konnen viv nan yon ansyen faktori wonm; plizyè santèn chovsourit gwòt antiyè dòmi nan yon vye tou pi St. Croix Environmental Association kenbe pou yo"
+    ],
+    [
+     "Sentomas",
+     "Yon kote yo konnen sou bò nò a gen anviwon 30 chovsourit"
+    ],
+    [
+     "Apre tanpèt",
+     "Kèk gwòt te vid touswit apre siklòn 2017 yo, epi yo te plen chovsourit ankò pita"
+    ],
+    [
+     "Ale wè chovsourit",
+     "St. Croix Environmental Association òganize aktivite aswè pou gade chovsourit gwòt soti nan tou a"
+    ]
+   ],
+   "warn": [
+    "Gwòt ka touye moun ki pa gen fòmasyon ak ekipman: inondasyon, tonbe, pèdi chemen ak move lè. Pa janm ale pou kont ou, di yon moun plan ou, pote twa limyè.",
+    "Fòmasyon yo pran plizyè milye ane pou yo grandi. Pa pran anyen, pa kite anyen, pa fè mak sou mi yo.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz).",
+    "Gwòt lanmè yo inonde ak vag ak mare. Pa janm antre nan youn soti nan dlo a oswa lè mare a ap monte."
+   ],
+   "n": "Gwòt ak kote chovsouri dòmi nan Zile Vyèj yo",
+   "local": "Gwòt ak kote chovsouri dòmi"
+  },
+  "carite-forest": {
+   "n": "Forè Carite",
+   "intro": "Yon forè leta nan Sierra de Cayey, mòn sidès Pòtoriko yo, bò Ruta Panorámica a.",
+   "facts": [
+    [
+     "Gwosè ak wotè",
+     "Anviwon 6,500 akr; tèt li, Cerro La Santa, wo 2,962 pye (903 m), pwen ki pi wo nan Sierra de Cayey"
+    ],
+    [
+     "Vil yo",
+     "Caguas, Cayey, Guayama, Patillas ak San Lorenzo"
+    ],
+    [
+     "Pwoteje",
+     "Mete apa pa yon pwoklamasyon an 1935; DRNA okipe l"
+    ],
+    [
+     "Bèt ki ra",
+     "DRNA di malfini Pòtoriko a, ti malfini sierra a ak ti krapo coquí Eneida a an danje kritik isit la"
+    ]
+   ],
+   "kind": "Forè mòn",
+   "pill": "Forè mòn",
+   "warn": [
+    "Wout mòn yo apik epi etwat, epi gwo lapli pote glisman tè ak inondasyon sibit. Tcheke previzyon tan an epi pa janm travèse yon wout oswa yon larivyè ki inonde."
+   ]
+  },
+  "maricao-forest": {
+   "n": "Forè Maricao",
+   "intro": "Yon forè mòn nan lwès Pòtoriko, yo rele l Monte del Estado tou, ki pouse sou yon tè sèpantin ki ra.",
+   "facts": [
+    [
+     "Tè a",
+     "Prèske tout tè a soti nan sèpantinit, yon wòch ki pa gen anpil eleman nitritif; anpil plant ak bèt isit pa viv okenn lòt kote"
+    ],
+    [
+     "Gwosè ak laj",
+     "Pi gwo forè leta nan Pòtoriko, mete apa an 1919"
+    ],
+    [
+     "Ti zwazo forè nen an",
+     "Pi bon kote sou zile a pou wè zwazo sa a, syans dekri l an 1974 sèlman; tanagra Pòtoriko a komen isit tou"
+    ],
+    [
+     "De ti zwazo ansanm",
+     "Sèl forè kote ti zwazo Adelaide a ak ti zwazo forè nen an viv ansanm; yo konte 73 espès zwazo"
+    ],
+    [
+     "Ti malfini sierra",
+     "Yo te jwenn ti malfini sierra Pòtoriko a isit la pou premye fwa, an 1912"
+    ]
+   ],
+   "kind": "Forè mòn",
+   "pill": "Forè mòn",
+   "warn": [
+    "Wout mòn yo apik epi etwat, epi gwo lapli pote glisman tè ak inondasyon sibit. Tcheke previzyon tan an epi pa janm travèse yon wout oswa yon larivyè ki inonde."
+   ]
+  },
+  "toro-negro-forest": {
+   "n": "Forè Toro Negro",
+   "intro": "Forè nwaj ki pi wo nan Pòtoriko, sou twa tèt mòn ki pi wo nan Cordillera Central.",
+   "facts": [
+    [
+     "Tèt mòn yo",
+     "Cerro de Punta, Cerro Jayuya ak Cerro Rosa, twa ki pi wo sou zile a; Cerro de Punta wo anviwon 4,390 pye (1,338 m)"
+    ],
+    [
+     "Lak ki pi wo",
+     "Lago Guineo, lak ki pi wo sou zile a"
+    ],
+    [
+     "Kaskad",
+     "Salto de Doña Juana, anviwon 200 pye"
+    ],
+    [
+     "Gwosè",
+     "7,968 akr an sèt moso separe nan Ponce, Jayuya, Orocovis, Ciales ak Juana Díaz"
+    ],
+    [
+     "Malfini",
+     "Ansanm ak Maricao, se te pi gwo refij malfini Pòtoriko a ak ti malfini sierra a pandan lontan"
+    ]
+   ],
+   "kind": "Forè mòn",
+   "pill": "Tè ki pi wo",
+   "warn": [
+    "Wout mòn yo apik epi etwat, epi gwo lapli pote glisman tè ak inondasyon sibit. Tcheke previzyon tan an epi pa janm travèse yon wout oswa yon larivyè ki inonde.",
+    "Chemen ki monte Cerro de Punta a kout men li apik anpil. Ale dousman epi tounen si gen gwo lapli."
+   ]
+  },
+  "guilarte-forest": {
+   "n": "Forè Guilarte",
+   "intro": "Yon forè leta toutotou Monte Guilarte nan Adjuntas, byen wo nan Cordillera Central.",
+   "facts": [
+    [
+     "Gwosè ak wotè",
+     "4,822 akr; Monte Guilarte monte jiska anviwon 3,950 pye (1,200 m)"
+    ],
+    [
+     "Vil yo",
+     "Adjuntas, Guayanilla, Peñuelas ak Yauco"
+    ],
+    [
+     "Kijan sa te kòmanse",
+     "An 1935, Administrasyon Rekonstriksyon Pòtoriko te achte 3,500 akr toutotou Monte Guilarte pou kenbe yo kòm forè"
+    ],
+    [
+     "Ti malfini sierra",
+     "Youn nan kèk forè mòn kote ti malfini sierra Pòtoriko a toujou fè nich"
+    ]
+   ],
+   "kind": "Forè mòn",
+   "pill": "Forè mòn",
+   "warn": [
+    "Wout mòn yo apik epi etwat, epi gwo lapli pote glisman tè ak inondasyon sibit. Tcheke previzyon tan an epi pa janm travèse yon wout oswa yon larivyè ki inonde."
+   ]
+  },
+  "cueva-ventana": {
+   "n": "Gwòt Fenèt la (Cueva Ventana)",
+   "intro": "Yon gwòt byen wo sou yon falèz kalkè nan Arecibo, bouch li louvri tankou yon fenèt sou fon Río Grande de Arecibo a.",
+   "status": "Se yon biznis prive, sèlman ak vizit gide. Li relouvri 20 me 2024. Rezève davans epi tcheke lè yo anvan ou ale.",
+   "facts": [
+    [
+     "Ki kote",
+     "Bò wout 10, toupre liy ant Arecibo ak Utuado"
+    ],
+    [
+     "Vizit la",
+     "Yon mache gide nan gwòt la jiska fenèt la, yo ba ou kas ak limyè"
+    ],
+    [
+     "De gwòt",
+     "Gen de gwòt ou ka antre, youn bò lòt"
+    ],
+    [
+     "Chovsourit",
+     "Yon koloni chovsourit viv nan gwòt yo"
+    ]
+   ],
+   "kind": "Gwòt · ouvè pou vizitè",
+   "pill": "Ouvè pou vizit",
+   "warn": [
+    "Chemen yo mouye epi yo glise, epi mache a apik. Mete soulye ki kenbe byen.",
+    "Fòmasyon yo pran plizyè milye ane pou yo grandi. Pa pran anyen, pa kite anyen, pa fè mak sou mi yo.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz)."
+   ]
+  },
+  "cueva-del-indio": {
+   "n": "Cueva del Indio, Arecibo",
+   "intro": "Yon gwòt bò lanmè nan falèz kalkè sou kòt Atlantik Arecibo, yo rele l konsa pou petwoglif Taíno ki sou mi li yo.",
+   "status": "Yon rezèv natirèl DRNA sou kòt louvri. DRNA te retire nechèl ki desann nan gwòt la an 2017 pou sekirite; gwòt la louvri sou syèl la epi ou ka wè l depi anlè.",
+   "facts": [
+    [
+     "Pwoteje",
+     "Rezèv Natirèl Cueva del Indio, DRNA okipe l; lanmè devan l vin yon rezèv maren an 2015"
+    ],
+    [
+     "Petwoglif",
+     "Yo di li gen plis petwoglif pase nenpòt lòt kote sou kòt la"
+    ],
+    [
+     "Kòt la",
+     "Ark wòch natirèl bòde rivaj la toutotou gwòt la"
+    ],
+    [
+     "Domaj",
+     "Gen vizitè ki make kèk mi"
+    ]
+   ],
+   "kind": "Gwòt bò lanmè · rezèv natirèl",
+   "pill": "Kote sakre",
+   "warn": [
+    "Vag yo kraze sou falèz sa yo san avètisman epi wòch la file. Rete lwen rebò a epi pa janm vire do bay lanmè a.",
+    "Pa janm manyen, make ni kopye petwoglif yo."
+   ],
+   "anc": [
+    "Se Taíno yo ki te fè petwoglif yo. Se yon kote sakre; nou nonmen l isit la, nou pa dekri l."
+   ]
+  },
+  "aguas-buenas-caves": {
+   "n": "Gwòt Aguas Buenas yo",
+   "intro": "Yon sistèm gwòt ak kavèn nan ti mòn Aguas Buenas ak Cidra, kote Río Cagüitas kòmanse.",
+   "status": "Yon rezèv natirèl DRNA okipe. Gwòt yo pa gen anyen pou vizitè. Mande DRNA anvan ou ale.",
+   "facts": [
+    [
+     "Pwoteje",
+     "Vin rezèv natirèl an oktòb 2002"
+    ],
+    [
+     "Gwosè",
+     "Anviwon 1,800 kwèd basen ki bay Río Cagüitas dlo"
+    ],
+    [
+     "Dlo anba tè",
+     "Lapli antre nan tè a epi l koule sou tè a ak anba tè nan gwòt yo"
+    ],
+    [
+     "Chovsourit",
+     "Youn nan zòn kast ki pi ansyen sou zile a ak yon refij enpòtan pou chovsourit"
+    ],
+    [
+     "Vwazen yo",
+     "Yon komite sitwayen, Comité de Ciudadanos Pro Cuevas de Aguas Buenas, ap travay pou pwoteje gwòt yo ak rezèv la"
+    ]
+   ],
+   "kind": "Gwòt · rezèv natirèl",
+   "pill": "Mande anvan",
+   "warn": [
+    "Gwòt ka touye moun ki pa gen fòmasyon ak ekipman: inondasyon, tonbe, pèdi chemen ak move lè. Pa janm ale pou kont ou, di yon moun plan ou, pote twa limyè.",
+    "Fòmasyon yo pran plizyè milye ane pou yo grandi. Pa pran anyen, pa kite anyen, pa fè mak sou mi yo.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz)."
+   ]
+  },
+  "mona-island": {
+   "n": "Zile Mona",
+   "intro": "Yon zile kalkè kote pèsonn pa viv nan Pasaj Mona: yon plato plat ak falèz toutotou, plen gwòt.",
+   "status": "Yon rezèv natirèl DRNA. Mande DRNA anvan ou ale kanpe, mache, peche oswa fè lachas; se li ki pran swen zile a. Vizitè yo rive ak bato lwe. Se sèlman gad ak chèchè ki viv la.",
+   "facts": [
+    [
+     "Zile a",
+     "Tout zile a se yon plato kalkè ak falèz prèske dwat sou tout kote"
+    ],
+    [
+     "Gwòt",
+     "Anviwon 200 gwòt; Sèvis Pak Nasyonal yo di gwòt lanmè li yo se pami pi gwo ak pi etranj nan mond lan"
+    ],
+    [
+     "Gwano",
+     "Yo te fouye kaka chovsourit ak zwazo lanmè nan gwòt yo kòm angrè jiska 1927"
+    ],
+    [
+     "Igwàn Mona",
+     "Li pa viv okenn lòt kote; li kache nan gwòt ak fant wòch. Kochon, kabrit ak chat yo te pote se pi gwo menas li"
+    ],
+    [
+     "Pwoteje",
+     "38,893 akr tè ak lanmè, pi gwo zòn natirèl pwoteje nan Pòtoriko"
+    ]
+   ],
+   "kind": "Zile · plato ak gwòt",
+   "pill": "Mande DRNA anvan",
+   "warn": [
+    "Pa gen boutik, dlo ni èd sou zile a. Pote tout manje ak dlo ou, ak plis dlo pase sa ou panse ou bezwen.",
+    "Gwòt ka touye moun ki pa gen fòmasyon ak ekipman: inondasyon, tonbe, pèdi chemen ak move lè. Pa janm ale pou kont ou, di yon moun plan ou, pote twa limyè.",
+    "Pousyè ki soti nan kaka chovsouri ka bay yon enfeksyon nan poumon (istoplasmoz)."
+   ],
+   "anc": [
+    "Gwòt Mona yo gen petwoglif Taíno ak lòt mak. Se kote sakre; nou nonmen yo isit la, nou pa dekri yo."
+   ]
+  }
+ }
+}

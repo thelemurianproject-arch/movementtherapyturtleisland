@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fish Migration Atlas · Movement Therapy Turtle Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: same Atlas family, field-guide plain
+   IDEA: which fish are passing your stretch of river this month
+   PICTURE: the twelve-month run strip on every fish
+   COLOUR and TYPE: Site brights on warm paper, Archivo Black + Inter (single theme, as the Plant Atlas)
+   LAYOUT: one mobile column, cards, chips */
+:root{color-scheme:light;--bg:#FFFBF2;--ink:#111;--pink:#FF5FB0;--yellow:#FFD400;--cyan:#00B8F0;--violet:#B9A0FF;--green:#7BD88F;--white:#fff;--disp:'Archivo Black',Inter,sans-serif;--body:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-direction:column;gap:22px}
+h1,h2,.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;margin:0;line-height:1.05}
+h1{font-size:clamp(32px,9.5vw,50px);text-wrap:balance}h2{font-size:20px;margin-top:6px;text-wrap:balance}
+h3{margin:0;font-size:16px}
+p{margin:0}a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,.back{height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;font-family:var(--disp);font-size:13px;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.back{background:var(--white)}
+.card{border:3px solid var(--ink);border-radius:18px;background:var(--white);box-shadow:5px 5px 0 var(--ink);padding:18px}
+.hero{display:flex;flex-direction:column;gap:10px;padding:22px}
+.sci{font-style:italic;font-weight:600}
+.search{display:flex;align-items:center;gap:10px;height:60px;padding:0 18px;border:3px solid var(--ink);border-radius:30px;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.search input{flex:1;height:100%;border:0;outline:0;font:inherit;font-size:17px;background:transparent;color:inherit}
+.search:focus-within{outline:3px solid var(--cyan);outline-offset:2px}
+label.lab,.eyebrow{font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:22px;background:var(--white);font-weight:700;text-decoration:none;font-size:15px;cursor:pointer;font-family:inherit;color:inherit}
+.chip small{font-weight:500;margin-left:6px;opacity:.7}
+.chip.on{background:var(--ink);color:#fff}
+.chip.off{border-style:dashed;opacity:.6;cursor:default}
+.pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);border-radius:12px;background:var(--white);font-size:12px;font-weight:700}
+.y{background:var(--yellow)}.c{background:var(--cyan)}.p{background:var(--pink)}.v{background:var(--violet)}.g{background:var(--green)}
+.list{display:flex;flex-direction:column;gap:14px}
+.item{display:block;text-decoration:none}
+.item .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.item .nm{font-family:var(--disp);font-size:19px;text-transform:uppercase;line-height:1.1;overflow-wrap:anywhere}
+.item p{font-size:15px}
+ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+td{padding:10px 12px;border-top:2px solid var(--ink);vertical-align:top}tr:first-child td{border-top:0}
+td:last-child{text-align:right}
+.tbl{padding:0;overflow:hidden}
+.note{font-size:13px;border:2px dashed var(--ink);border-radius:14px;padding:12px 14px}
+.sec{display:flex;flex-direction:column;gap:10px}
+.warn{background:#FFF1C2}
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.mo{min-height:48px;border:3px solid var(--ink);border-radius:12px;background:var(--white);font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:inherit}
+.mo.now{background:var(--yellow)}.mo.on{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--pink)}
+.mo:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.strip{display:flex;flex-direction:column;gap:12px}
+.crow{display:flex;flex-direction:column;gap:4px}
+.crow .lbl{font-weight:700;font-size:14px}.crow small{display:block;font-weight:500;opacity:.8;font-size:12.5px}
+.bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.bar i{height:22px;border:2px solid var(--ink);border-radius:6px;background:var(--white)}
+.bar span{font-size:11px;font-weight:700;text-align:center}
+.k-spawn{background:var(--pink)!important}.k-young{background:var(--yellow)!important}.k-up{background:var(--cyan)!important}.k-down{background:var(--violet)!important}.k-hold{background:var(--green)!important}
+.key{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px}
+.key b{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:4px}
+.hap{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden}
+.hap a{display:flex;gap:10px;align-items:flex-start;padding:12px 16px;border-top:2px solid var(--ink);text-decoration:none}
+.hap a:first-child{border-top:0}
+.hap b{flex:0 0 14px;height:14px;margin-top:4px;border:2px solid var(--ink);border-radius:4px}
+.count{font-weight:700}
+.srcs{font-size:13px;display:flex;flex-direction:column;gap:6px;padding-left:20px}
+.links{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:8px 18px;border:3px solid var(--ink);border-radius:14px;background:var(--white);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.mo.on{transition:box-shadow .2s}}
+
+/* button spacing on narrow phones (2026-12-01): months in 4 columns, seasons in 3, words never touch the border */
+.mo{padding:0 4px;line-height:1.15}
+.tab{padding:6px 6px}
+@media(max-width:420px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chip{padding:6px 16px;max-width:100%;flex-wrap:wrap;row-gap:2px}.chip small{margin-inline-start:8px}
+a.card{overflow-wrap:anywhere}a.card *{min-width:0;overflow-wrap:anywhere;hyphens:auto}a.card .nm{max-width:100%;overflow-wrap:anywhere!important}
+</style>
+</head>
+<body>
+<script src="homebar.js"></script><script src="../train/save.js" defer></script><script src="../train/sitemenu.js" defer></script>
+<main id="app"><p>Loading the Atlas…</p></main>
+<script src="i18n.js"></script>
+<script src="cb.js"></script>
+<script>
+{
+const QS=[["Southeast",1],["Northeast",0],["Southwest",0],["Northwest",0],["Caribbean",0]];
+const WT=[["South Atlantic rivers",1],["Georgia & North Florida Atlantic rivers",1],["Florida Gulf rivers",1],["Mobile Basin",1],["Mississippi & Gulf Slope rivers",1],["Lower Mississippi & tributaries",1],["Tennessee & Cumberland",1],["Atlantic coast & estuaries",1],["Gulf coast & estuaries",1],["South Florida & Keys",1]];
+const LB={game:["Fished for food","g"],limited:["Fish with care","y"],protect:["Learn about, don't take","p"],pending:["Fishing status to confirm",""]};
+const KD={up:"Moving upriver",spawn:"Spawning",hold:"In the river",down:"Heading to sea",young:"Young on the move",pass:"Passing along the coast"};
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const FULL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const NOWM=new Date().getMonth();
+const S={m:NOWM,seg:"",lab:"",w:""};let Q="se";const QN={Southeast:"se",Northeast:"ne",Southwest:"sw",Northwest:"nw"};const QL={se:"Southeast",ne:"Northeast",sw:"Southwest",nw:"Northwest"};
+const WTS={nw:[["Columbia & Snake rivers",1],["Puget Sound & Olympic waters",1],["Oregon coast rivers",1],["Klamath & Rogue rivers",1]],sw:[["Colorado River basin",1],["Rio Grande",1],["California rivers",1],["Great Basin waters",1]],se:WT,ne:[["Gulf of Maine rivers",1],["Northeast coastal rivers",1],["Mid-Atlantic & southern New England rivers",1]]};
+const inA=s=>s&&(s.area||"se")===Q;const sg_=id=>SEG.find(s=>s.id===id);
+let C=[],SEG=[],by={};
+const e=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const app=document.getElementById("app");
+const top=(back)=>`<div class="top">${back?`<a class="back" href="#home">&larr; Atlas</a>`:``}<a class="logo" href="#home">Fish</a></div>`;
+const foot=`<p class="note">For education only. Check your state health department's fish advice for the exact water before eating any wild-caught fish, and ask a doctor about fish during pregnancy or for children. Exact spawning sites of rare fish are never shown.</p>`;
+const ul=a=>`<ul>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ul>`;
+const sec=(h,a)=>a&&a.length?`<div class="sec"><h2>${h}</h2>${ul(a)}</div>`:"";
+const lab=x=>{const l=LB[x.label];return `<span class="pill ${l[1]}">${l[0]}</span>`};
+/* Rule 4: ordinary descriptions may be shown in the reader's language from fish.<lang>.json. Safety, health and ancestral text stays English. */
+let TR={};
+const lang=()=>{let l="";try{l=localStorage.getItem("nfb-lang")||""}catch(_){}if(!["en","es","ht","fr","he"].includes(l)){l=(navigator.language||"en").slice(0,2).toLowerCase();if(l==="iw")l="he";if(!["es","ht","fr","he"].includes(l))l="en"}return l};
+const tx=(kind,o,f)=>{const t=TR[lang()],v=t&&t[kind]&&t[kind][o.id]&&t[kind][o.id][f];return v||o[f]};
+const txl=(kind,o,f)=>{const t=TR[lang()],v=t&&t[kind]&&t[kind][o.id]&&t[kind][o.id][f];return Array.isArray(v)&&Array.isArray(o[f])&&v.length===o[f].length?v:o[f]};
+const TF2={fish:["gap","trig","kind","share","eat","look","calGap"]};
+const overlay=d=>{for(const g in TF2)(d[g]||[]).forEach(x=>TF2[g].forEach(f=>{const en=x[f];if(Array.isArray(en)&&en.length&&en.every(y=>Array.isArray(y))){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?en.map((r,i)=>[v[i][0]||r[0],v[i][1]||r[1]].concat(r.slice(2))):en}});return}if(Array.isArray(en)&&en.length&&en.every(y=>typeof y==="string")){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?v:en}});return}if(typeof en!=="string")return;Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return v||en}})}))};
+const fn=x=>tx("fish",x,"n"), sn=s=>tx("segments",s,"n"), rv=s=>tx("segments",s,"river");
+const segName=id=>{const s=SEG.find(s=>s.id===id);return s?sn(s):id};
+const gauge=g=>`<a class="btn" href="https://waterdata.usgs.gov/monitoring-location/USGS-${g[1]}/">${e(g[0])} · ${e(g[2])}<span aria-hidden="true">&rarr;</span></a>`;
+const key=()=>`<p class="key">${Object.entries(KD).map(([k,l])=>`<span><b class="k-${k}"></b>${l}</span>`).join("")}</p>`;
+const rowHere=w=>!w||(S.seg?w.includes(S.seg):w.some(id=>inA(sg_(id))&&(!S.w||sg_(id).w===S.w)));const rowArea=w=>!w||w.some(id=>inA(sg_(id)));
+const here=x=>S.seg?x.segs.includes(S.seg):x.segs.some(id=>inA(sg_(id))&&(!S.w||sg_(id).w===S.w));
+function passing(){
+  const rows=[];C.filter(here).forEach(x=>x.cal.forEach((c,i)=>{const w=(x._cal||x.cal)[i][5];if(c[1].includes(S.m)&&rowHere(w)) rows.push([x,c])}));
+  const ord=["up","spawn","down","young","hold","pass"];rows.sort((a,b)=>ord.indexOf(a[1][3])-ord.indexOf(b[1][3])||a[0].n.localeCompare(b[0].n));
+  return rows.length?`<div class="card hap">${rows.map(([x,c])=>`<a href="#f-${x.id}"><b class="k-${c[3]}"></b><span><strong>${e(fn(x))}:</strong> ${e(c[0].toLowerCase())}. <span style="opacity:.8">${e(c[2])}</span></span></a>`).join("")}</div>`:`<p class="note">No verified timing for ${FULL[S.m]} here yet.</p>`;
+}
+function card(x){
+  const now=x.cal.filter((c,i)=>c[1].includes(S.m)&&rowHere((x._cal||x.cal)[i][5]));
+  const extra=now.length?now.map(c=>`<p><strong>${e(c[0])}:</strong> ${e(c[2])}</p>`).join(""):`<p>${e(tx("fish",x,"intro"))}</p>`;
+  return `<a class="card item" href="#f-${x.id}"><div class="hd"><span class="nm">${e(fn(x))}</span><span>${lab(x)}</span></div><p class="sci">${e(x.sci)}</p>${extra}</a>`;
+}
+const chip=(on,label,attr)=>`<button class="chip ${on?"on":""}" aria-pressed="${on}" ${attr}>${label}</button>`;
+function home(){
+  const sg=SEG.find(s=>s.id===S.seg);
+  app.innerHTML=top()+`<div class="sec"><h1>Fish Migration Atlas</h1><p>Native fish that travel between the sea and the rivers: which ones pass your stretch of water, when, how to stay safe around them, and which may be taken.</p><p class="note">${QL[Q]} so far: ${C.filter(x=>x.segs.some(id=>inA(sg_(id)))).length} fish on ${[...new Set(SEG.filter(inA).map(s=>s.river))].length} waters. More fish, more rivers and photos come next.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Quarter of America</p><div class="chips">${QS.map(([l,live])=>QN[l]?chip(Q===QN[l],l,`data-q="${QN[l]}"`):live?`<span class="chip on">${l}</span>`:`<span class="chip off">${l}<small>soon</small></span>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Waters</p><div class="chips">${chip(!S.w,"All waters",'data-w=""')}${WTS[Q].map(([l])=>SEG.some(s=>inA(s)&&s.w===l)?chip(S.w===l,`${e(l)}<small>${[...new Set(SEG.filter(s=>inA(s)&&s.w===l).map(s=>s.river))].length}</small>`,`data-w="${e(l)}"`):`<span class="chip off">${e(l)}<small>soon</small></span>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Find my water</p><div class="chips">${chip(!S.seg,"All of these",'data-s=""')}${SEG.filter(s=>inA(s)&&(!S.w||s.w===S.w)).map(s=>chip(S.seg===s.id,e(s.river===s.n?sn(s):rv(s).replace(" River","")+": "+sn(s)),`data-s="${s.id}"`)).join("")}</div>${sg?`<p>${e(tx("segments",sg,"d"))}</p>`:`<p>Pick the river or stretch nearest you.</p>`}</div>`
+  +`<div class="sec"><p class="eyebrow">What's passing here in</p><div class="months" role="tablist">${MN.map((m,i)=>`<button role="tab" aria-selected="${S.m===i}" class="mo ${S.m===i?"on":i===NOWM?"now":""}" data-m="${i}">${m}</button>`).join("")}</div><h2>${FULL[S.m]}${S.m===NOWM?" · now":""}${sg?" · "+e(sn(sg)):""}</h2>${passing()}${key()}<p style="font-size:13px">Runs follow water temperature and flow, so they shift by weeks from year to year. Dates are the usual pattern, not a promise. Rare fish are shown for the whole river, never a spot.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Check live: river gauges</p><div class="links">${(sg?sg.g:SEG.filter(s=>inA(s)&&(!S.w||s.w===S.w)).flatMap(s=>s.g)).map(gauge).join("")||`<p class="note">No river gauge has been added for this water yet.</p>`}<a class="btn" href="https://www.floridahealth.gov/programs-and-services/prevention/healthy-weight/nutrition/seafood-consumption/fish-advisories-page.html">Florida fish advice for eating (by water)<span aria-hidden="true">&rarr;</span></a></div><p style="font-size:13px">These pages show today's water temperature and flow. Compare the temperature with each fish's spawning range on their page.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Fishing label</p><div class="chips">${chip(!S.lab,"All",'data-l=""')}${chip(S.lab==="game","Fished for food",'data-l="game"')}${chip(S.lab==="limited","Fish with care",'data-l="limited"')}${chip(S.lab==="protect","Learn about, don't take",'data-l="protect"')}</div></div>`
+  +`<div class="sec"><p class="count" id="cnt"></p><div class="list" id="list"></div></div>`+foot;
+  const L=C.filter(x=>here(x)&&(!S.lab||x.label===S.lab));
+  document.getElementById("cnt").textContent=`${L.length} fish · ${sg?sn(sg):(S.w||"All waters")} · ${FULL[S.m]}`;
+  document.getElementById("list").innerHTML=L.map(card).join("")||`<p class="note">Nothing matches these filters yet.</p>`;
+  const keep=f=>()=>{const y=window.scrollY;f();home();window.scrollTo(0,y)};
+  app.querySelectorAll("[data-m]").forEach(b=>b.onclick=keep(()=>S.m=+b.dataset.m));
+  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=keep(()=>S.seg=b.dataset.s));
+  app.querySelectorAll("[data-q]").forEach(b=>b.onclick=keep(()=>{Q=b.dataset.q;S.w="";S.seg=""}));
+  app.querySelectorAll("[data-w]").forEach(b=>b.onclick=keep(()=>{S.w=b.dataset.w;S.seg=""}));
+  app.querySelectorAll("[data-l]").forEach(b=>b.onclick=keep(()=>S.lab=b.dataset.l));
+}
+function fish(id){
+  const x=by[id]; if(!x) return home();
+  const strip=`<div class="sec"><h2>Through the year</h2><div class="card strip"><div class="bar">${MN.map(m=>`<span>${m[0]}</span>`).join("")}</div>`
+   +x.cal.map((c,i)=>(!x.segs.some(id=>inA(sg_(id)))||rowArea((x._cal||x.cal)[i][5]))?`<div class="crow"><span class="lbl">${e(c[0])}<small>${e(c[2])} · <em>${e(c[4])}</em></small></span><div class="bar" role="img" aria-label="${e(c[0])}: ${e(c[2])}">${MN.map((m,i)=>`<i class="${c[1].includes(i)?"k-"+c[3]:""}"></i>`).join("")}</div></div>`:"").join("")+key()
+   +(x.calGap?`<p class="note"><strong>Not yet known here.</strong> ${e(x.calGap)}</p>`:"")
+   +(x.trig?`<p><strong>Water temperature:</strong> ${e(x.trig)} <span>Check today's reading on the river gauges.</span></p>`:"")
+   +`<p style="font-size:13px">The label in italics says how local each date is. "Studied here" was measured on one of this fish's rivers. Other labels are borrowed from nearby rivers or the whole range and are approximate here.</p></div></div>`;
+  const nut=x.nut?`<div class="sec"><h2>Nutrients</h2><div class="chips" style="gap:6px"><span class="pill g">${e(x.nut.match)}</span></div><p style="font-size:14px">${e(x.nut.per)}</p><div class="card tbl"><table>${x.nut.rows.map(n=>`<tr><td><strong>${e(n[0])}</strong></td><td>${e(n[1])}</td></tr>`).join("")}</table></div>${x.nut.note?`<p style="font-size:14px">${e(x.nut.note)}</p>`:""}<p style="font-size:13px"><span>Source:</span> ${e(x.nut.src)}</p></div>`:x.gap?`<div class="sec"><h2>Nutrients</h2><p class="note">${e(x.gap)}</p></div>`:"";
+  app.innerHTML=top(1)
+  +`<div class="card hero c"><div class="chips" style="gap:6px">${lab(x)}<span class="pill">${e(tx("fish",x,"mig"))}</span><span class="pill">${e(tx("fish",x,"status"))}</span></div><h1 style="overflow-wrap:anywhere">${e(fn(x))}</h1><p class="sci">${fn(x)!==x.n?`<span style="font-style:normal">${e(x.n)} · </span>`:""}${e(x.sci)}</p><p>${e(tx("fish",x,"intro"))}</p></div>`
+  +`<div class="card sec"><h2>${LB[x.label][0]}</h2><p>${e(tx("fish",x,"labelNote"))}</p></div>`
+  +strip
+  +`<div class="sec"><h2>Where they travel</h2><div class="chips">${x.basin?[...new Set(x.segs.map(s=>{const q=SEG.find(q=>q.id===s);return q?rv(q):""}))].map(r=>`<span class="pill">${e(r)}</span>`).join(""):x.segs.map(s=>`<span class="pill">${e(segName(s))}</span>`).join("")}</div>${x.basin?`<p class="note">A rare fish: shown for the whole river, never a spot.</p>`:""}</div>`
+  +sec("Their life",txl("fish",x,"life"))+sec("How to know them",txl("fish",x,"ident"))
+  +(x.look.length?`<div class="card warn sec"><h2>Don't confuse them with</h2>${ul(x.look)}</div>`:"")
+  +nut
+  +(x.eat.length?`<div class="card warn sec"><h2>Before you eat them</h2>${ul(x.eat)}</div>`:"")
+  +(x.share.length?`<div class="card warn sec"><h2>Stay safe on the water</h2>${ul(x.share)}</div>`:"")
+  +`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet. Entries come only from published, named sources and are credited to the specific nation.</p></div>`
+  +sec("Fish kindly",x.kind)
+  +`<div class="sec"><h2>Sources</h2><ul class="srcs">${x.src.map(s=>`<li><a href="${e(s[1])}">${e(s[0])}</a></li>`).join("")}</ul><p style="font-size:13px">Checked ${e(x.chk||"24 November 2026")}.</p></div>`+foot;
+}
+function route(){const h=location.hash.slice(1); if(h.startsWith("f-")) fish(h.slice(2)); else home(); window.scrollTo(0,0)}
+Promise.all(["es","ht","fr","he"].map(l=>fetch(`fish.${l}.json`).then(r=>r.ok?r.json():null).then(d=>{if(d){TR[l]=d;if(d.notice)(window.NFB_TNOTE=window.NFB_TNOTE||{})[l]=d.notice}}).catch(()=>{}))).then(()=>fetch("fish.json")).then(r=>r.json()).then(d=>{overlay(d);d.fish.forEach(x=>{if(!Array.isArray(x.cal))return;const en=x.cal;Object.defineProperty(x,"_cal",{value:en});Object.defineProperty(x,"cal",{enumerable:true,get(){const t=TR[lang()],tc=t&&t.fish&&t.fish[x.id]&&t.fish[x.id].calx;return Array.isArray(tc)&&tc.length===en.length?en.map((r,i)=>{const v=tc[i];return v?[v[0]||r[0],r[1],v[1]||r[2],r[3],v[2]||r[4]].concat(r.slice(5)):r}):en}})});SEG=d.segments;C=d.fish;by=Object.fromEntries(C.map(x=>[x.id,x]));window.addEventListener("hashchange",route);route()}).catch(()=>{app.innerHTML='<p>The Atlas could not load. Please refresh the page.</p>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutrient Atlas · Movement Therapy Turtle Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFBF2;--ink:#111;--pink:#FF5FB0;--yellow:#FFD400;--cyan:#00B8F0;--violet:#B9A0FF;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.45}
+main{max-width:720px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-direction:column;gap:22px}
+h1,h2,.disp{font-family:'Archivo Black',Inter,sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:1.05}
+h1{font-size:clamp(34px,10vw,52px)}h2{font-size:20px;margin-top:6px}
+p{margin:0}a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,.back{height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;font-family:'Archivo Black',Inter,sans-serif;font-size:13px;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.back{background:var(--white)}
+.card{border:3px solid var(--ink);border-radius:18px;background:var(--white);box-shadow:5px 5px 0 var(--ink);padding:18px}
+.hero{display:flex;flex-direction:column;gap:10px;padding:22px}
+.search{display:flex;align-items:center;gap:10px;height:60px;padding:0 18px;border:3px solid var(--ink);border-radius:30px;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.search input{flex:1;height:100%;border:0;outline:0;font:inherit;font-size:17px;background:transparent;min-width:0}
+.search:focus-within{outline:3px solid var(--cyan);outline-offset:2px}
+label.lab,.eyebrow{font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:22px;background:var(--white);font-weight:700;text-decoration:none;font-size:15px;cursor:pointer;font-family:inherit;color:inherit}
+.chip small{font-weight:500;margin-left:6px;opacity:.7}
+.chip.on{background:var(--ink);color:#fff}
+.pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);border-radius:12px;background:var(--white);font-size:12px;font-weight:700;white-space:nowrap}
+.y{background:var(--yellow)}.c{background:var(--cyan)}.p{background:var(--pink)}.v{background:var(--violet)}
+.list{display:flex;flex-direction:column;gap:14px}
+.item{display:block;text-decoration:none}
+.item .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+.item .nm{font-family:'Archivo Black',Inter,sans-serif;font-size:19px;text-transform:uppercase;line-height:1.1;overflow-wrap:anywhere}
+.item hr{border:0;border-top:2px solid var(--ink);margin:10px 0}
+.item p{font-size:15px}
+ul,ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:10px 12px;border-top:2px solid var(--ink);vertical-align:top}tr:first-child td{border-top:0}
+td:last-child{text-align:right}
+td .u{display:block;font-size:12px;font-weight:600;opacity:.75}
+.tbl{padding:0;overflow:hidden}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid a{text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.grid .disp{font-size:17px}
+.note{font-size:13px;border:2px dashed var(--ink);border-radius:14px;padding:12px 14px}
+.btns{display:flex;flex-direction:column;gap:12px}
+.btn{display:flex;align-items:center;justify-content:space-between;min-height:54px;padding:0 18px;border:3px solid var(--ink);border-radius:14px;background:var(--white);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}
+.sec{display:flex;flex-direction:column;gap:10px}
+.warn{background:#FFF1C2}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+
+/* button spacing on narrow phones (2026-12-01): months in 4 columns, seasons in 3, words never touch the border */
+.mo{padding:0 4px;line-height:1.15}
+.tab{padding:6px 6px}
+@media(max-width:420px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chip{padding:6px 16px;max-width:100%;flex-wrap:wrap;row-gap:2px}.chip small{margin-inline-start:8px}
+a.card{overflow-wrap:anywhere}a.card *{min-width:0;overflow-wrap:anywhere;hyphens:auto}a.card .nm{max-width:100%;overflow-wrap:anywhere!important}
+</style>
+</head>
+<body>
+<script src="homebar.js"></script><script src="../train/save.js" defer></script><script src="../train/sitemenu.js" defer></script>
+<main id="app"></main>
+<script>
+const D={tags:[{"key": "brain", "label": "Brain & memory", "group": "area"}, {"key": "bones", "label": "Bones", "group": "area"}, {"key": "energy", "label": "Energy", "group": "area"}, {"key": "muscles", "label": "Muscles", "group": "area"}, {"key": "heart", "label": "Heart", "group": "area"}, {"key": "skin", "label": "Skin", "group": "area"}, {"key": "bloodsugar", "label": "Blood sugar", "group": "area"}, {"key": "bloodpressure", "label": "Blood pressure", "group": "area"}, {"key": "eyes", "label": "Eyes", "group": "area"}, {"key": "thyroid", "label": "Thyroid", "group": "area"}, {"key": "cholesterol", "label": "Cholesterol", "group": "area"}, {"key": "liver", "label": "Liver", "group": "area"}, {"key": "gut", "label": "Gut & digestion", "group": "area"}, {"key": "sleep", "label": "Sleep & calm", "group": "area"}, {"key": "infections", "label": "Colds & infections", "group": "immune"}, {"key": "linings", "label": "Skin & body linings", "group": "immune"}, {"key": "wounds", "label": "Wound healing", "group": "immune"}, {"key": "antioxidant", "label": "Antioxidant defense", "group": "immune"}, {"key": "immunecells", "label": "Immune cells", "group": "immune"}, {"key": "inflammation", "label": "Inflammation", "group": "immune"}, {"key": "airways", "label": "Airways", "group": "immune"}]};let C=[],byId={};
+const CATS=[["Vitamins","y"],["Minerals & electrolytes","c"],["Flavonoids","p"],["Terpenes & terpenoids","v"],["Companion nutrient","y"]];
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const catSlug=c=>slug(c.split(" ")[0]);
+const col=c=>(CATS.find(k=>k[0]===c)||[0,"y"])[1];
+const short=c=>({"Minerals & electrolytes":"Mineral","Vitamins":"Vitamin","Flavonoids":"Flavonoid","Terpenes & terpenoids":"Terpene","Companion nutrient":"Nutrient"})[c]||c;
+const e=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const app=document.getElementById("app");
+const topBar=(back,label)=>`<div class="top">${back?`<a class="back" href="${back}">&larr; ${e(label)}</a>`:``}<a class="logo" href="#home">Atlas</a></div>`;
+const foot=`<p class="note">For education only. This is not medical advice. Ask a doctor or pharmacist about medicines and supplements.</p>`;
+const ul=a=>`<ul>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ul>`;
+const sec=(h,a,ord)=>a&&a.length?`<div class="sec"><h2>${h}</h2>${ord?`<ol>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ol>`:ul(a)}</div>`:"";
+const tagCount=k=>C.filter(x=>x.t[k]).length;
+function searchBox(q){return `<div class="sec"><label class="lab" for="q">Search a food or nutrient</label><div class="search"><span aria-hidden="true">&#128269;</span><input id="q" type="search" autocomplete="off" placeholder="Try kale, magnesium, apple peel" value="${e(q||"")}"></div><div id="res" class="list"></div></div>`}
+function results(q){
+  const n=norm(q.trim()); if(n.length<2) return "";
+  const nut=C.filter(x=>norm(x.a).includes(n)||norm(x.n).includes(n)).slice(0,8);
+  const foods=C.filter(x=>x.s.some(s=>norm(s[0]).includes(n))).length;
+  let h="";
+  if(foods) h+=`<a class="btn" href="#f-${slug(q)}"><span>&ldquo;${e(q.trim())}&rdquo; as a food: ${foods} nutrient${foods>1?"s":""}</span><span>&rarr;</span></a>`;
+  h+=nut.map(x=>`<a class="btn" href="#c-${x.id}"><span>${e(x.n)}</span><span class="pill ${col(x.cat)}">${short(x.cat)}</span></a>`).join("");
+  return h||`<p>Try another spelling, or browse the areas below.</p>`;
+}
+function home(){
+  const IM=D.tags.filter(t=>t.group==="immune").map(t=>t.key), cl=["c","p","y"];
+  const ar=[{key:"immune",label:"Immune system",n:C.filter(x=>IM.some(k=>x.t[k])).length}].concat(D.tags.filter(t=>t.group==="area").map(t=>({key:t.key,label:t.label,n:tagCount(t.key)})));
+  app.innerHTML=topBar()+`<div class="sec"><h1>Nutrient Atlas</h1><p>What each nutrient does in your body, where it comes from, and how to get the most from your food.</p></div>`
+  +searchBox()
+  +`<div class="sec"><p class="eyebrow">Explore by area of the body</p><div class="chips">${ar.map((t,i)=>`<a class="chip ${cl[i%3]}" href="#t-${t.key}">${e(t.label)}<small>${t.n}</small></a>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Browse by type</p><div class="grid">${CATS.slice(0,4).map(([c,k])=>`<a class="card ${k}" href="#cat-${catSlug(c)}"><span class="disp">${e(c.split(" ")[0])}</span><span>${C.filter(x=>x.cat===c||(c==="Vitamins"&&x.cat==="Companion nutrient")).length} entries</span></a>`).join("")}</div></div>`
+  +foot;
+  const q=document.getElementById("q"),r=document.getElementById("res");
+  q.addEventListener("input",()=>{r.innerHTML=results(q.value)});
+  q.addEventListener("keydown",ev=>{if(ev.key==="Enter"&&q.value.trim().length>1){const n=norm(q.value.trim());const hit=C.filter(x=>norm(x.a)===n);location.hash=hit.length?"#c-"+hit[0].id:"#f-"+slug(q.value)}});
+}
+function compound(id){
+  const x=byId[id]; if(!x) return home();
+  const tags=D.tags.filter(t=>x.t[t.key]&&t.group==="area"); if(D.tags.some(t=>t.group==="immune"&&x.t[t.key])) tags.unshift({key:"immune",label:"Immune system"});
+  app.innerHTML=topBar("#cat-"+(x.cat==="Companion nutrient"?"vitamins":catSlug(x.cat)),x.cat==="Companion nutrient"?"Vitamins":x.cat.split(" ")[0])
+  +`<div class="card hero ${col(x.cat)}"><div class="chips" style="gap:6px"><span class="pill">${e(x.sub||short(x.cat))}</span></div><h1 style="overflow-wrap:anywhere">${e(x.n)}</h1>${x.i[0]?`<p>${e(x.i[0])}</p>`:""}</div>`
+  +(tags.length?`<div class="chips">${tags.map(t=>`<a class="chip" href="#t-${t.key}">${e(t.label)}</a>`).join("")}</div>`:"")
+  +sec("What it does",x.b)+sec("How it works",x.m,1)
+  +sec("Found in people",x.h)+sec("Found in animals and the lab",x.an)
+  +(x.s.length?`<div class="sec"><h2>Richest sources</h2><div class="card tbl"><table>${x.s.map(s=>`<tr><td><strong>${e(s[0])}</strong></td><td>${e(s[1])}${s[2]?`<span class="u">${e(s[2])}</span>`:""}</td></tr>`).join("")}</table></div></div>`:"")
+  +sec("Where it comes from",x.o)+sec("Getting the most from it",x.bi.concat(x.i.slice(1)))
+  +sec("Pairs well with",x.pw)+sec("Keep apart from",x.ka)
+  +(x.ca.length?`<div class="card warn sec"><h2>Take care</h2>${ul(x.ca)}</div>`:"")
+  +sec("Signs of running low",x.df)+sec("How your body handles it",x.me,1)+foot;
+}
+function tagPage(key,only){
+  const im=D.tags.filter(t=>t.group==="immune"), IM=im.map(t=>t.key), isAll=key==="immune";
+  const t=isAll?{key:"immune",label:"Immune system",group:"area"}:D.tags.find(t=>t.key===key); if(!t) return home();
+  const how=x=>isAll?x.t[IM.find(k=>x.t[k])]:x.t[key];
+  let L=C.filter(x=>how(x)); const all=L.length; if(only) L=L.filter(x=>x.h.length);
+  const inIm=isAll||t.group==="immune";
+  app.innerHTML=topBar(inIm&&!isAll?"#t-immune":"#home",inIm&&!isAll?"Immune system":"Atlas")
+  +`<div class="card hero p"><div><span class="pill">${inIm&&!isAll?"Immune system":"Area of the body"}</span></div><h1>${e(t.label)}</h1><p>${all} nutrients in the Atlas are linked to this area. Each card says how.</p></div>`
+  +(inIm?`<div class="sec"><p class="eyebrow">Narrow it down</p><div class="chips"><a class="chip ${isAll?"on":""}" href="#t-immune">All immune</a>${im.map(s=>`<a class="chip ${s.key===key?"on":""}" href="#t-${s.key}">${e(s.label)}<small>${tagCount(s.key)}</small></a>`).join("")}</div></div>`:"")
+  +`<div class="chips"><a class="chip ${only?"":"on"}" href="#t-${key}">All</a><a class="chip ${only?"on":""}" href="#tp-${key}">Studied in people</a></div>`
+  +`<div class="list">${L.map(x=>`<a class="card item" href="#c-${x.id}"><div class="hd"><span class="nm">${e(x.n)}</span><span class="pill ${col(x.cat)}">${short(x.cat)}</span></div><p><strong>How:</strong> ${e(how(x))}</p>${x.h[0]?`<hr><p><strong>In people:</strong> ${e(x.h[0])}</p>`:""}</a>`).join("")}</div>`+foot;
+}
+function catPage(sl){
+  const c=(CATS.find(k=>catSlug(k[0])===sl)||[])[0]; if(!c) return home();
+  let L=C.filter(x=>x.cat===c||(c==="Vitamins"&&x.cat==="Companion nutrient")); if(!L.length) return home();
+  const subs=[...new Set(L.map(x=>x.sub||"Other"))];
+  app.innerHTML=topBar("#home","Atlas")+`<div class="card hero ${col(c)}"><h1 style="font-size:clamp(28px,8vw,44px)">${e(c)}</h1><p>${L.length} entries</p></div>`
+  +subs.map(s=>`<div class="sec"><p class="eyebrow">${e(s)}</p><div class="btns">${L.filter(x=>(x.sub||"Other")===s).map(x=>`<a class="btn" href="#c-${x.id}"><span>${e(x.n)}</span><span>&rarr;</span></a>`).join("")}</div></div>`).join("")+foot;
+}
+function food(sl){
+  const q=sl.replace(/-/g," "); const n=norm(q); const L=C.map(x=>[x,x.s.filter(s=>norm(s[0]).includes(n))]).filter(r=>r[1].length);
+  app.innerHTML=topBar("#home","Atlas")+searchBox(q)
+  +`<div class="sec"><h1 style="overflow-wrap:anywhere">${e(q)}</h1><p>${L.length?`Listed as a source of ${L.length} nutrient${L.length>1?"s":""} in the Atlas.`:"Try another spelling, or a simpler word like &ldquo;tomato&rdquo;."}</p></div>`
+  +`<div class="list">${L.map(([x,ss])=>`<a class="card item ${col(x.cat)}" href="#c-${x.id}"><div class="hd"><span class="nm">${e(x.n)}</span><span class="pill">${short(x.cat)}</span></div>${ss.map(s=>`<p>${e(s[0])}${s[1]?": "+e(s[1]):""}</p>`).join("")}</a>`).join("")}</div>`+foot;
+  const i=document.getElementById("q"),r=document.getElementById("res");
+  i.addEventListener("input",()=>{r.innerHTML=results(i.value)});
+  i.addEventListener("keydown",ev=>{if(ev.key==="Enter"&&i.value.trim().length>1)location.hash="#f-"+slug(i.value)});
+}
+function route(){
+  const h=location.hash.slice(1), k=h.indexOf("-"), a=k<0?h:h.slice(0,k), b=k<0?"":h.slice(k+1);
+  if(a==="c") compound(b); else if(a==="t") tagPage(b,false); else if(a==="tp") tagPage(b,true); else if(a==="cat") catPage(b); else if(a==="f"&&b) food(b); else home();
+  window.scrollTo(0,0);
+}
+app.innerHTML='<p>Loading the Atlas…</p>';
+fetch("atlas.json").then(r=>r.json()).then(a=>{C=a;byId=Object.fromEntries(C.map(x=>[x.id,x]));window.addEventListener("hashchange",route);route()}).catch(()=>{app.innerHTML='<p>The Atlas could not load. Please refresh the page.</p>'});
+</script>
+</body>
+</html>

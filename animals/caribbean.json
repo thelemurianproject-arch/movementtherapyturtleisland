@@ -1,0 +1,5900 @@
+{
+ "about": "Land animals native to Puerto Rico and the U.S. Virgin Islands. There are no native deer, bears or squirrels here: the only native land mammals are bats, and the stars are frogs, birds and reptiles found nowhere else.",
+ "pilot": "Sixty-seven entries: fifty birds, seven lizards, three sea turtles, three bat entries, two snakes, the coquí and the crested toad. Month-by-month calendars for every animal and photos come next. None of these animals is hunted for food.",
+ "foot": "For education only. Watch wild animals from a distance and never handle or feed them. Exact nests, roosts and dens of rare animals are never shown.",
+ "live": [],
+ "entries": [
+  {
+   "id": "common-coqui",
+   "n": "Common coquí",
+   "local": "Coquí común",
+   "sci": "Eleutherodactylus coqui",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Frog",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "The tiny tree frog whose two-note night song is the sound of Puerto Rico. \"Soy de aquí, como el coquí.\"",
+   "status": "Common across Puerto Rico. Some of their sister species are rare and live in only one small place. Listen; leave them where they are.",
+   "facts": [
+    [
+     "How many kinds",
+     "17 native coquí species live in Puerto Rico; 13 of them in El Yunque, and 11 of those live nowhere else on Earth",
+     "US Forest Service"
+    ],
+    [
+     "Who sings co-quí",
+     "Only two species, the common coquí and the mountain coquí, make the famous call",
+     "US Forest Service"
+    ],
+    [
+     "When",
+     "Males sing from dusk until dawn",
+     "Discover Puerto Rico"
+    ],
+    [
+     "One forest only",
+     "The coquí duende lives only in El Yunque's cloud forest",
+     "US Forest Service"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Do not carry coquís to other islands or countries; away from home they crowd out local wildlife."
+   ],
+   "src": [
+    [
+     "US Forest Service, El Yunque: Coquí",
+     "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5338952.pdf"
+    ],
+    [
+     "Discover Puerto Rico: Sounds of the coquí",
+     "https://www.discoverpuertorico.com/index.php/article/sounds-coqui-explained"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "img": {
+    "src": "img/cb/common-coqui.webp",
+    "credit": "Casey H. Richart · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Eleutherodactylus_coqui_230762425.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-parrot",
+   "n": "Puerto Rican parrot",
+   "local": "Iguaca · Cotorra puertorriqueña",
+   "sci": "Amazona vittata",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "Iguaca is their Taíno name. A bright green parrot found only in Puerto Rico and one of the rarest birds in the world.",
+   "status": "Endangered. About 250 were living wild in 2022, in three forests, with about 469 more in the breeding aviaries.",
+   "facts": [
+    [
+     "Where",
+     "El Yunque, the Río Abajo forest and the Maricao forest",
+     "USFWS"
+    ],
+    [
+     "Hurricane María, 2017",
+     "El Yunque's whole wild flock was lost and Río Abajo lost 40 percent of their wild birds; both have been rebuilt with released birds",
+     "USFWS 2026"
+    ],
+    [
+     "Nesting",
+     "They nest in holes in big old trees, and rangers guard every active nest through the breeding season",
+     "USFWS · US Forest Service"
+    ],
+    [
+     "Nesting months",
+     "Not yet added from a named source",
+     "Searched 24 Nov 2026"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "If you are lucky enough to see one, keep quiet and keep your distance, most of all near a nest.",
+    "Protecting old forest with hollow trees is what brings this bird back."
+   ],
+   "src": [
+    [
+     "USFWS: Recovery of the Puerto Rican parrot",
+     "https://fws.gov/project/recovery-puerto-rican-parrot"
+    ],
+    [
+     "USFWS: New step forward for the Puerto Rican parrot (2022)",
+     "https://fws.gov/press-release/2022-03/new-step-forward-future-recovery-puerto-rican-parrot"
+    ],
+    [
+     "USFWS: Cotorra puertorriqueña, hoja informativa (2026)",
+     "https://www.fws.gov/sites/default/files/documents/2026-02/202602_puerto-rican-parrot-info-doc-spanish.pdf"
+    ],
+    [
+     "US Forest Service: Puerto Rican parrot",
+     "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5338966.pdf"
+    ],
+    [
+     "National Wildlife: Puerto Rican parrot comeback (2015)",
+     "https://www.nwf.org/Magazines/National-Wildlife/2015/OctNov/Conservation/Puerto-Rican-Parrot-Comeback"
+    ]
+   ],
+   "anc": [
+    [
+     "Iguaca is the name the Taíno gave this parrot; they echo the bird's own harsh call. The breeding aviary in Río Abajo now carries the name Iguaca.",
+     "USFWS · National Wildlife"
+    ]
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-cordillera-central"
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-parrot.webp",
+    "credit": "Tom MacKenzie of U.S. Fish and Wildlife Service Southeast Region · CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Amazona_vittata_-Iguaca_Aviary,_Puerto_Rica-8a_(3).jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-boa",
+   "n": "Puerto Rican boa",
+   "local": "Boa puertorriqueña · Culebrón",
+   "sci": "Chilabothrus inornatus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Snake",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "Puerto Rico's largest snake, harmless to people, famous for hanging at cave mouths at dusk and catching bats out of the air.",
+   "status": "Found only in Puerto Rico and described as endangered in the research used here. Leave them be.",
+   "facts": [
+    [
+     "Size and venom",
+     "About 1 to 2 metres long, with no venom",
+     "BBC Discover Wildlife"
+    ],
+    [
+     "The bat hunt",
+     "Boas take their places at the cave mouth around 5:30 p.m. and catch most of their bats between 7 p.m. and midnight",
+     "US Forest Service research"
+    ],
+    [
+     "Together at caves",
+     "Usually alone, but dozens can gather at one cave",
+     "PLOS ONE 2013"
+    ],
+    [
+     "After the hurricanes",
+     "Storms stripped the vines boas hang from; adding artificial vines at one cave brought about three more snakes a night",
+     "Caribbean Journal of Science"
+    ]
+   ],
+   "warn": [
+    "They are not venomous. Do not kill a large snake because you fear them; step back and let them go."
+   ],
+   "kindly": [
+    "Protecting a bat cave and the forest around it protects the boas too."
+   ],
+   "src": [
+    [
+     "US Forest Service research: Foraging of the Puerto Rican boa at a cave",
+     "https://research.fs.usda.gov/treesearch/30294"
+    ],
+    [
+     "Puente-Rolón et al. 2013 (PLOS ONE): cave populations of the Puerto Rican boa",
+     "https://doi.org/10.1371/JOURNAL.PONE.0063899"
+    ],
+    [
+     "BBC Discover Wildlife: Puerto Rican boa",
+     "https://www.discoverwildlife.com/animal-facts/reptiles/puerto-rican-boa-snake"
+    ],
+    [
+     "Caribbean Journal of Science: boas using natural and artificial vines",
+     "https://bioone.org/journals/caribbean-journal-of-science/volume-53/issue-2/cjos.v53i2.a26/Foraging-Behavior-of-Chilabothrus-inornatus-Using-Natural-and-Artificial-Vines/10.18475/cjos.v53i2.a26.full"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-boa.webp",
+    "credit": "Thibaud Aronson · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Chilabothrus_inornatus_452917891.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-crested-toad",
+   "n": "Puerto Rican crested toad",
+   "local": "Sapo concho",
+   "sci": "Peltophryne lemur",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Toad",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "Puerto Rico's only native toad, with a turned-up button nose. They spend dry months hidden in limestone holes and comes out to breed only after great rains.",
+   "status": "Endangered. Their one large wild population lives in the Guánica dry forest.",
+   "facts": [
+    [
+     "When they breed",
+     "In Guánica, only after rains of more than four inches fill the breeding pools",
+     "USFWS"
+    ],
+    [
+     "They can wait years",
+     "Two years passed after Hurricane María before breeding was seen again, after Tropical Storm Karen in 2019",
+     "El Nuevo Día 2019"
+    ],
+    [
+     "Males in season",
+     "Males turn yellow along their sides when breeding",
+     "The Wildlife Society"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "The invasive cane toad looks similar and is everywhere. If you can't tell which toad it is, leave them alone.",
+    "Never drain or fill the seasonal pools of the dry forest."
+   ],
+   "src": [
+    [
+     "USFWS: Sapo concho, hoja informativa",
+     "https://corpora.tika.apache.org/base/docs/govdocs1/333/333775.pdf"
+    ],
+    [
+     "CienciaPR / El Nuevo Día: crested toad breeds after Tropical Storm Karen (2019)",
+     "https://www.cienciapr.org/en/external-news/puerto-rican-crested-toad-reproduces-after-rains-brought-tropical-storm-karen"
+    ],
+    [
+     "The Wildlife Society: The crested toad's revival",
+     "https://wildlife.org/the-crested-toads-revival/"
+    ],
+    [
+     "AmphibiaWeb: Peltophryne lemur",
+     "https://amphibiaweb.org/species/404"
+    ]
+   ],
+   "rg": [
+    "pr-south-coast"
+   ]
+  },
+  {
+   "id": "puerto-rico-bats",
+   "n": "Bats of Puerto Rico",
+   "local": "Murciélagos",
+   "sci": "13 species",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bats",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "The only native land mammals still living on Puerto Rico. Thirteen kinds, eating insects, fruit, nectar and even fish.",
+   "status": "Several species gather in a few hot caves in very large numbers, so harm to one cave harms a great many bats.",
+   "facts": [
+    [
+     "What they eat",
+     "Seven kinds eat insects, four eat fruit, one drinks nectar and one catches fish",
+     "Fauna of Puerto Rico"
+    ],
+    [
+     "Hot caves",
+     "Some caves hold tens or hundreds of thousands of bats of several species together",
+     "Novitates Caribaea 2023"
+    ],
+    [
+     "Counting them",
+     "Before a 2023 survey of nine hot caves, only two caves on the island had ever been counted",
+     "Novitates Caribaea 2023"
+    ],
+    [
+     "A threat at the door",
+     "Free-roaming cats catch bats at cave mouths",
+     "Acta Chiropterologica 2010"
+    ]
+   ],
+   "warn": [
+    "Never handle a bat. If one bites or scratches you, wash the wound and see a doctor the same day."
+   ],
+   "kindly": [
+    "Stay out of bat caves; the heat and air inside hot caves are also hard on people.",
+    "Keep cats indoors, most of all near caves."
+   ],
+   "src": [
+    [
+     "US Forest Service, El Yunque: Bats",
+     "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5338953.pdf"
+    ],
+    [
+     "CienciaPR: Millennial kings of the night",
+     "https://www.cienciapr.org/en/external-news/millennial-kings-night?page=1"
+    ],
+    [
+     "Novitates Caribaea 2023: bat numbers in Puerto Rico's hot caves",
+     "https://doaj.org/article/92c5ff268d5744d78c673e0e79c648da"
+    ],
+    [
+     "Acta Chiropterologica: cats preying on bats at Culebrones cave",
+     "https://bioone.org/journals/acta-chiropterologica/volume-12/issue-2/150811010X537945/Predation-by-Free-Roaming-Cats-on-an-Insular-Population-of/10.3161/150811010X537945.full"
+    ],
+    [
+     "Wikipedia: Fauna of Puerto Rico (bat diets)",
+     "https://en.wikipedia.org/wiki/Fauna_of_Puerto_Rico"
+    ],
+    [
+     "Scientific American: Under the sand at Cinnamon Bay",
+     "https://www.scientificamerican.com/article/under-the-sand-at-cinnamo/"
+    ]
+   ],
+   "anc": [
+    [
+     "Bats hold a place in Taíno sacred life. As with every sacred matter in these atlases, it is named here and not described.",
+     "Scientific American (Cinnamon Bay)"
+    ]
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-northern-karst"
+   ]
+  },
+  {
+   "id": "virgin-islands-tree-boa",
+   "n": "Virgin Islands tree boa",
+   "local": "Virgin Islands tree boa · Boa de las Islas Vírgenes",
+   "sci": "Chilabothrus granti",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Snake",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "A slim, harmless night snake that hunts sleeping lizards in dry coastal forest.",
+   "status": "Endangered. Only four small natural populations are known: eastern St. Thomas, Culebra, and two small places in Puerto Rico.",
+   "cal": [
+    [
+     "Mating",
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "February to May",
+     "Published for the species"
+    ],
+    [
+     "Young born",
+     [
+      7,
+      8
+     ],
+     "Live young in August and September",
+     "Published for the species"
+    ]
+   ],
+   "facts": [
+    [
+     "Size",
+     "Often one to two feet long and no wider than a finger on St. Thomas; up to 3 to 4 feet",
+     "St. Croix Source · Encyclopedia.com"
+    ],
+    [
+     "By day",
+     "Rests under debris, in old termite nests, rock holes and tangled treetops",
+     "St. Croix Source"
+    ],
+    [
+     "Why they are rare",
+     "Cleared forest, cats, rats and people killing snakes",
+     "Encyclopedia.com"
+    ]
+   ],
+   "warn": [
+    "They have no venom. If you find one, leave them or call the Division of Fish and Wildlife; do not kill them."
+   ],
+   "kindly": [
+    "Keep some dry forest and tangled trees standing when land is cleared."
+   ],
+   "src": [
+    [
+     "USFWS: Virgin Islands tree boa",
+     "https://www.fws.gov/species/virgin-island-tree-boa-chilabothrus-granti"
+    ],
+    [
+     "Encyclopedia.com: Virgin Islands tree boa",
+     "https://encyclopedia.com/environment/science-magazines/virgin-islands-tree-boa"
+    ],
+    [
+     "St. Croix Source: tree boa sightings",
+     "https://stcroixsource.com/?p=112763"
+    ]
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "pr-vieques-culebra"
+   ]
+  },
+  {
+   "id": "st-croix-ground-lizard",
+   "n": "St. Croix ground lizard",
+   "local": "St. Croix ground lizard",
+   "sci": "Pholidoscelis polops",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "A small striped lizard found nowhere but St. Croix's waters, and gone from St. Croix itself for more than a century.",
+   "status": "Endangered. They survive only on four small islands off St. Croix.",
+   "facts": [
+    [
+     "What happened",
+     "After the mongoose was brought to St. Croix in 1884 and land was cleared for farms, the lizard vanished from 99.97 percent of their home",
+     "Oryx"
+    ],
+    [
+     "Coming home",
+     "Habitat on St. Croix was restored in 2025 as a step toward bringing them back to the main island",
+     "USFWS 2026"
+    ],
+    [
+     "A helper",
+     "By digging, they loosen and airs the soil",
+     "St. Croix Source"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "On the small islands where they live, stay on paths and never bring pets.",
+    "Rats destroy the leaf litter they live in; keeping rats off the cays keeps the lizard alive."
+   ],
+   "src": [
+    [
+     "Oryx: Reintroducing the St. Croix ground lizard",
+     "https://www.cambridge.org/core/journals/oryx/article/reintroducing-species-when-threats-still-exist-assessing-the-suitability-of-contemporary-landscapes-for-island-endemics/93DC4D6D066CFC9F0EB64C594B37EB4E"
+    ],
+    [
+     "USFWS: Expanding habitat for an endangered lizard in the USVI (2026)",
+     "https://www.fws.gov/story/2026-02/expanding-potential-habitat-endangered-lizard-usvi"
+    ],
+    [
+     "St. Croix Source: saving the St. Croix ground lizard",
+     "https://stcroixsource.com/?p=379342"
+    ]
+   ],
+   "rg": [
+    "vi-st-croix"
+   ]
+  },
+  {
+   "id": "puerto-rican-tody",
+   "n": "Puerto Rican tody",
+   "local": "San Pedrito · Medio peso",
+   "sci": "Todus mexicanus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A tiny green bird with a red throat that sits still with their bill tipped up, watching for insects. Found only on the main island of Puerto Rico.",
+   "status": "Common across the island's forests.",
+   "cal": [
+    [
+     "Digging nest burrows",
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Usually February to May; each pair digs a new burrow every year",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "The nest",
+     "The pair digs a narrow, bent tunnel 25 to 35 cm long into an earth bank, with the nest at the end; digging takes about eight weeks",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Where",
+     "Any forest with thickets and vines, as long as there are earth banks or road cuts to dig into",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Sharing",
+     "Coquís often move into abandoned tody burrows",
+     "Wikipedia: Puerto Rican tody"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "In spring, leave earth banks and road cuts with small round holes alone; they may be tody nests."
+   ],
+   "src": [
+    [
+     "Puerto Rico's Birds in Photographs (Oberle), via Fatbirder",
+     "https://fatbirder.com/ornithology/todidae-todies/"
+    ],
+    [
+     "Birds of Puerto Rico: Puerto Rican tody",
+     "https://birdsofpuertorico.com/bird/188/Puerto-Rican-Tody"
+    ],
+    [
+     "Wikipedia: Puerto Rican tody",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_tody"
+    ],
+    [
+     "Puerto Rico's Birds in Photographs: Puerto Rican tody",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/197.htm?html=true"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-tody.webp",
+    "credit": "Dick Daniels · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Puerto_Rican_Tody_(Todus_mexicanus)_RWD.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-spindalis",
+   "n": "Puerto Rican spindalis",
+   "local": "Reina mora",
+   "sci": "Spindalis portoricensis",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "The male is green with an orange neck and chest and a striped black head. Often called Puerto Rico's national bird.",
+   "status": "Common and widespread across the main island.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "January to June",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Where",
+     "Throughout the main island, wherever fruit is ripe; rarely above 1,000 m",
+     "Wikipedia · Cornell Celebrate Urban Birds"
+    ],
+    [
+     "Planting forests",
+     "They travel widely for ripe fruit and spreads the seeds of forest plants",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Not on the small islands",
+     "No records on Puerto Rico's outer islands",
+     "Birds of Puerto Rico breeding atlas"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Native fruiting trees and shrubs in a yard feed reina moras and help them spread the forest."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican spindalis",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_spindalis"
+    ],
+    [
+     "Birds of Puerto Rico: Puerto Rican spindalis",
+     "https://birdsofpuertorico.com/bird/270/Puerto-Rican-Spindalis"
+    ],
+    [
+     "Puerto Rico's Birds in Photographs: Puerto Rican spindalis",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/286.htm?html=true"
+    ],
+    [
+     "Cornell Celebrate Urban Birds: Puerto Rican spindalis",
+     "https://celebrateurbanbirds.org/birds/puerto-rican-spindalis/"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-spindalis.webp",
+    "credit": "Ligocsicnarf89 · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:0_Spindalis_portoricensis-4.jpg"
+   }
+  },
+  {
+   "id": "elfin-woods-warbler",
+   "n": "Elfin-woods warbler",
+   "local": "",
+   "sci": "Setophaga angelae",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-cordillera-central"
+   ],
+   "intro": "A small black-and-white warbler of Puerto Rico's high forests, first described only in the 1970s.",
+   "status": "Threatened. They now live only in El Yunque and in and around the Maricao forest; they once lived more widely on the island.",
+   "facts": [
+    [
+     "How many",
+     "Roughly 2,000 in the Maricao forest and about 700 in El Yunque, by habitat-based estimates",
+     "BirdLife International"
+    ],
+    [
+     "El Yunque",
+     "Thought to have declined there; found at about 600 to 900 m and still dependent on palo colorado forest",
+     "Journal of Caribbean Ornithology"
+    ],
+    [
+     "Maricao",
+     "The population around Maricao appears stable",
+     "Journal of Caribbean Ornithology"
+    ],
+    [
+     "Coffee farms",
+     "Shade-grown coffee with native shade trees is good habitat for them",
+     "USFWS 2016"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Shade-grown coffee from Puerto Rico's western mountains helps keep this bird's forest standing."
+   ],
+   "src": [
+    [
+     "USFWS: Elfin-woods warbler and shade coffee (2016)",
+     "https://www.fws.gov/press-release/2016-06/us-fish-and-wildlife-service-lists-elfin-woods-warbler-threatened-species"
+    ],
+    [
+     "BirdLife International: Elfin Woods Warbler",
+     "https://datazone.birdlife.org/species/factsheet/elfin-woods-warbler-setophaga-angelae/text"
+    ],
+    [
+     "Journal of Caribbean Ornithology: Status of the Elfin-woods Warbler",
+     "https://jco.birdscaribbean.org/index.php/jco/article/view/406"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/elfin-woods-warbler.webp",
+    "credit": "Adam Jackson · CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Setophaga_angelae_341383374.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-nightjar",
+   "n": "Puerto Rican nightjar",
+   "local": "Guabairo",
+   "sci": "Antrostomus noctitherus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-south-coast",
+    "pr-cordillera-central"
+   ],
+   "intro": "A night bird of the dry southwestern forests, camouflaged like dead leaves, that catches moths and beetles in the dark.",
+   "status": "Endangered. Thought extinct until one was found in the Guánica forest in 1961.",
+   "facts": [
+    [
+     "Where",
+     "Dry forests of the southwest: Guánica, Susúa and the Guayanilla hills; first found nesting in the Maricao forest in 2005",
+     "Wikipedia: Puerto Rican nightjar"
+    ],
+    [
+     "How few",
+     "In 1962 fewer than 100 breeding pairs were estimated",
+     "Wikipedia: Puerto Rican nightjar"
+    ],
+    [
+     "Home",
+     "Mostly closed-canopy dry forest on limestone with deep leaf litter",
+     "Wikipedia · BirdLife International"
+    ],
+    [
+     "Food",
+     "Flies out from a perch to catch large insects, mostly moths and beetles",
+     "Birds of the World"
+    ],
+    [
+     "Why they are sensitive",
+     "They stay in one place and nests on the forest floor, so they depend on mature dry forest",
+     "Bird Conservation International"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "In the dry forest, stay on the trails: guabairos nest on the ground in the leaf litter.",
+    "Keeping mature dry forest standing, on public and private land, is what this bird needs most."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican nightjar",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_nightjar"
+    ],
+    [
+     "BirdLife International: Puerto Rican Nightjar",
+     "https://datazone.birdlife.org/species/factsheet/puerto-rican-nightjar-antrostomus-noctitherus/text"
+    ],
+    [
+     "Birds of the World: Puerto Rican Nightjar behavior",
+     "https://birdsoftheworld.org/bow/historic/nb/purnig1/1.0/behavior"
+    ],
+    [
+     "Bird Conservation International: Nightjar reproductive ecology",
+     "https://www.cambridge.org/core/journals/bird-conservation-international/article/reproductive-ecology-and-behaviour-of-the-puerto-rican-nightjar-caprimulgus-noctitherus/58301CFE58488E2436F832038A93A06C"
+    ],
+    [
+     "Journal of Caribbean Ornithology: Nightjar range expansion",
+     "https://jco.birdscaribbean.org/index.php/jco/article/download/1404/1054"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-nightjar.webp",
+    "credit": "Mike Morel of U.S. Fish and Wildlife Service Southeast Region · CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Antrostomus_noctitherus_-Puerto_Rico-8.jpg"
+   }
+  },
+  {
+   "id": "yellow-shouldered-blackbird",
+   "n": "Yellow-shouldered blackbird",
+   "local": "Mariquita · Capitán",
+   "sci": "Agelaius xanthomus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-south-coast",
+    "pr-west",
+    "pr-north-coast",
+    "pr-mona"
+   ],
+   "intro": "A glossy black bird with a bright yellow patch on each wing, found only in Puerto Rico and on Mona and Monito.",
+   "status": "Endangered. About 600 to 700 were estimated across Puerto Rico in 2023.",
+   "facts": [
+    [
+     "Where",
+     "Southwestern Puerto Rico, Ceiba in the east, and Mona and Monito islands",
+     "USFWS 2024"
+    ],
+    [
+     "The main threat",
+     "The shiny cowbird, which arrived in Puerto Rico by 1955, lays their eggs in mariquita nests; by 1976 nearly all mariquita nests on the main island held cowbird eggs",
+     "Birds of the World (HBW)"
+    ],
+    [
+     "Nest raiders",
+     "Rats, mongooses and cats, all brought by people, eat their eggs",
+     "Wikipedia: Yellow-shouldered blackbird"
+    ],
+    [
+     "Help",
+     "Artificial nest structures have been put up where they nest",
+     "USFWS 2024"
+    ],
+    [
+     "Where to see them",
+     "Cabo Rojo and Laguna Cartagena wildlife refuges",
+     "USFWS 2024"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep cats indoors and food scraps away from the coast, where rats and mongooses gather.",
+    "Watch from a distance and leave nest boxes and structures alone."
+   ],
+   "src": [
+    [
+     "USFWS: May 2024 bird of the month, yellow-shouldered blackbird",
+     "https://fws.gov/story/2024-05/may-2024-bird-month-yellow-shouldered-blackbird"
+    ],
+    [
+     "Birds of the World: Yellow-shouldered Blackbird",
+     "https://www.hbw.com/node/62301"
+    ],
+    [
+     "USGS: Conservation of the yellow-shouldered blackbird",
+     "https://pubs.usgs.gov/publication/5220979"
+    ],
+    [
+     "Wikipedia: Yellow-shouldered blackbird",
+     "https://en.wikipedia.org/wiki/Yellow-shouldered_blackbird"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-woodpecker",
+   "n": "Puerto Rican woodpecker",
+   "local": "Carpintero de Puerto Rico",
+   "sci": "Melanerpes portoricensis",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-vieques-culebra"
+   ],
+   "intro": "Black above with a bright red throat and breast and a white forehead. The only woodpecker that lives in Puerto Rico all year.",
+   "status": "Common in forests and woodlots across the main island; also on Vieques.",
+   "cal": [
+    [
+     "Digging nest holes",
+     [
+      0,
+      1
+     ],
+     "Most often starting in January or February",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Eats both animals and fruit: insects, spiders, worms, even coquís, along with figs and other fruit",
+     "Cornell Celebrate Urban Birds"
+    ],
+    [
+     "Where they do best",
+     "More plentiful in shade coffee farms than in native forest, and more common in the Guánica dry forest than in El Yunque",
+     "Cornell Celebrate Urban Birds"
+    ],
+    [
+     "Nests",
+     "Carves holes 3.5 to 6 m up in live or dead trees and palms, sometimes in utility poles",
+     "Cornell Celebrate Urban Birds"
+    ],
+    [
+     "Housing for others",
+     "Other birds move into their old nest holes",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Once on St. Croix",
+     "They once lived on St. Croix and the Virgin Islands, but is no longer found there",
+     "Wikipedia · J. Morlan"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Where it is safe, leave dead trees and palm trunks standing; woodpeckers and the birds that follow them nest in them."
+   ],
+   "src": [
+    [
+     "Cornell Celebrate Urban Birds: Puerto Rican Woodpecker",
+     "https://celebrateurbanbirds.org/?p=4984"
+    ],
+    [
+     "Birds of Puerto Rico: Puerto Rican Woodpecker",
+     "https://birdsofpuertorico.com/bird/190/Puerto-Rican-Woodpecker"
+    ],
+    [
+     "Puerto Rico's Birds in Photographs: Puerto Rican Woodpecker",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/198.htm?html=true"
+    ],
+    [
+     "Wikipedia: Puerto Rican woodpecker",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_woodpecker"
+    ],
+    [
+     "J. Morlan: Puerto Rican Woodpecker photo notes",
+     "https://fog.ccsf.edu/~jmorlan/PuertoRico/PuertoRicanWoodpeckerCP1160712.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-woodpecker.webp",
+    "credit": "Ryan Douglas · CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Puerto_Rican_Woodpecker_(Melanerpes_portoricensis).jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-broad-winged-hawk",
+   "n": "Puerto Rican broad-winged hawk",
+   "local": "Guaraguao de bosque",
+   "sci": "Buteo platypterus brunnescens",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst"
+   ],
+   "intro": "The darkest form of the broad-winged hawk, with a black-and-white banded tail and rusty breast, found only in Puerto Rico's mountain forests.",
+   "status": "Endangered. About 125 were estimated across the whole island in 1994.",
+   "facts": [
+    [
+     "Where",
+     "Mountain forests of the Cordillera Central, Sierra de Cayey and Sierra de Luquillo, and the moist karst forest around Río Abajo",
+     "Wikipedia · The Peregrine Fund"
+    ],
+    [
+     "Strongholds",
+     "Essentially three forests: Río Abajo, Carite and El Yunque; the highest numbers in recent surveys were at Río Abajo",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Forest types",
+     "Elfin woodland, sierra palm and tabonuco forest, shade coffee and mature second-growth forest",
+     "Wikipedia"
+    ],
+    [
+     "Home range",
+     "Radio-tracked adults at Río Abajo used about 213 hectares on average over a year",
+     "Ornitología Neotropical (Vilella et al.)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep mature mountain forest standing and keep your distance from any hawk that circles and calls above you; they may be guarding a nest."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican broad-winged hawk",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_broad-winged_hawk"
+    ],
+    [
+     "USFWS ECOS: Puerto Rican broad-winged hawk",
+     "https://ecos.fws.gov/ecp/species/5512"
+    ],
+    [
+     "The Peregrine Fund: Puerto Rican Broad-winged Hawk",
+     "https://peregrinefund.org/puerto-rico-program-broad-winged-hawk"
+    ],
+    [
+     "Puerto Rico's Birds in Photographs: Broad-winged Hawk",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/065.htm?html=true"
+    ],
+    [
+     "Ornitología Neotropical: Movements and habitat use of the Guaraguao de Bosque",
+     "https://sora.unm.edu/sites/default/files/journals/on/v017n04/p0563-p0580.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-lizard-cuckoo",
+   "n": "Puerto Rican lizard-cuckoo",
+   "local": "Pájaro bobo mayor · Pájaro de lluvia",
+   "sci": "Coccyzus vieilloti",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A long-tailed gray-and-tan cuckoo with a red eye-ring that creeps through vines hunting lizards. More often heard than seen.",
+   "status": "Found across the island, most often below 900 m.",
+   "facts": [
+    [
+     "Food",
+     "Lizards, mostly anoles, make up perhaps three quarters of their diet; they also eat large spiders and insects",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Rain bird",
+     "Called pájaro de lluvia or pájaro de agua from the belief that their call foretells rain",
+     "Wikipedia"
+    ],
+    [
+     "Habitat",
+     "Thickets, forests and shade coffee farms, including the Guánica dry forest",
+     "Birds of the World · Oberle"
+    ],
+    [
+     "Nesting",
+     "A loose platform of sticks in a tree or bush with two or three eggs; almost nothing is known about when they breed",
+     "Wikipedia (citing Birds of the World)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Vines, thickets and lizards are their whole world; leave some tangled growth when clearing land."
+   ],
+   "src": [
+    [
+     "Birds of the World: Puerto Rican Lizard-Cuckoo",
+     "https://birdsoftheworld.org/bow/historic/nb/purlic1/1.0/overview"
+    ],
+    [
+     "Wikipedia: Puerto Rican lizard cuckoo",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_lizard_cuckoo"
+    ],
+    [
+     "Puerto Rico's Birds in Photographs: Puerto Rican Lizard-Cuckoo",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/174.htm?html=true"
+    ],
+    [
+     "Birds of Puerto Rico: Puerto Rican Lizard-Cuckoo",
+     "https://birdsofpuertorico.com/bird/82/Puerto-Rican-Lizard-Cuckoo"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-lizard-cuckoo.webp",
+    "credit": "Ron Knight · CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Coccyzus_vieilloti.jpg"
+   }
+  },
+  {
+   "id": "bananaquit",
+   "n": "Bananaquit",
+   "local": "Yellow breast · Sugar bird",
+   "sci": "Coereba flaveola",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A tiny dark bird with a bright yellow breast and a white stripe over the eye, sipping nectar in every garden. The official bird of the U.S. Virgin Islands.",
+   "status": "Common throughout the West Indies.",
+   "facts": [
+    [
+     "Territorial bird",
+     "Named the official bird of the U.S. Virgin Islands in 1970",
+     "Britannica"
+    ],
+    [
+     "Why they were chosen",
+     "For being everywhere, for their friendly nature, and for their old tie to the sugar economy: they once flew into the sugar factories by the hundreds to eat the sugar",
+     "St. Croix Source (Olasee Davis)"
+    ],
+    [
+     "Where",
+     "Shrubbery, forest edges, open areas and gardens",
+     "NPS: Forest birds of the Virgin Islands"
+    ],
+    [
+     "Island forms",
+     "Puerto Rico and the Virgin Islands each have their own named form of the species",
+     "Wikipedia: Bananaquit"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Flowering native shrubs feed yellow breasts better than sugar; sugar bowls and feeders draw them but are not good food."
+   ],
+   "src": [
+    [
+     "Britannica: List of U.S. state and territory birds",
+     "https://www.britannica.com/topic/list-of-U-S-state-birds"
+    ],
+    [
+     "St. Croix Source: Our national bird and St. Croix's onetime sugar economy",
+     "https://stcroixsource.com/2024/11/15/op-ed-our-national-bird-and-st-croixs-onetime-sugar-economy/"
+    ],
+    [
+     "NPS: Forest birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "Wikipedia: Bananaquit",
+     "https://en.wikipedia.org/wiki/Bananaquit"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/bananaquit.webp",
+    "credit": "Supertita · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Bananaquit_(Coereba_flaveola)_sobre_la_flor_de_un_banano.jpg"
+   }
+  },
+  {
+   "id": "bridled-quail-dove",
+   "n": "Bridled quail-dove",
+   "local": "Bridled quail-dove",
+   "sci": "Geotrygon mystacea",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A shy, ground-walking dove of dark, mature forest, with a white stripe under the eye, more often heard as a deep, low coo than seen.",
+   "status": "Uncommon on St. John and gone from some islands. In Puerto Rico they are ranked the highest territorial priority for conservation.",
+   "facts": [
+    [
+     "Habitat",
+     "Mountain forest with a dense understory and deep leaf litter",
+     "Wikipedia (citing Birds of the World)"
+    ],
+    [
+     "St. John",
+     "Linked with mature forest in Virgin Islands National Park surveys",
+     "US Forest Service (Boal et al.)"
+    ],
+    [
+     "Nest",
+     "A platform of twigs in vines, shrubs or trees, with one or two eggs",
+     "Wikipedia (citing Birds of the World)"
+    ],
+    [
+     "Native",
+     "Recorded as native and present in Virgin Islands National Park",
+     "NPS species list"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "They feed on the forest floor: keep dogs leashed and cats home on forest trails."
+   ],
+   "src": [
+    [
+     "NPS species list: Bridled Quail-Dove, Virgin Islands National Park",
+     "https://irma.nps.gov/NPSpecies/Species/Profile/109676"
+    ],
+    [
+     "US Forest Service: Landbirds on St. John (2005–2006 counts)",
+     "https://research.fs.usda.gov/treesearch/33397"
+    ],
+    [
+     "Wikipedia: Bridled quail-dove",
+     "https://en.wikipedia.org/wiki/Bridled_quail-dove"
+    ],
+    [
+     "NPS: Birds of St. John checklist photo guide",
+     "https://home.nps.gov/viis/learn/nature/upload/viisbirdchecklistphotoguide.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "green-throated-carib",
+   "n": "Green-throated carib",
+   "local": "Green-throated carib",
+   "sci": "Eulampis holosericeus",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "The larger of the Virgin Islands' two resident hummingbirds, with a green throat and a flash of blue on the breast.",
+   "status": "Common throughout St. John and the Virgin Islands; also found in Puerto Rico and the Lesser Antilles.",
+   "facts": [
+    [
+     "Pollinator",
+     "An important pollinator of flowering plants",
+     "NPS: Forest birds of the Virgin Islands"
+    ],
+    [
+     "Their smaller cousin",
+     "The Antillean crested hummingbird is the smallest Virgin Islands hummingbird and one of the few with a crest",
+     "NPS: Forest birds of the Virgin Islands"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Plant native flowering shrubs and trees; hummingbirds carry pollen from flower to flower as they feed."
+   ],
+   "src": [
+    [
+     "NPS: Forest birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/green-throated-carib.webp",
+    "credit": "Christoph Moning · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Eulampis_holosericeus_102402815.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-owl",
+   "n": "Puerto Rican owl (screech-owl)",
+   "local": "Múcaro · Mucarito",
+   "sci": "Gymnasio nudipes",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A small brown or reddish owl with bare legs, hidden in thick leaves by day and trilling softly at night. Puerto Rico's only native tree owl.",
+   "status": "Common and widespread on the main island; their numbers are thought to be falling. They once lived on Vieques, Culebra and the Virgin Islands, where they have not been found in years of searching.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      3,
+      4,
+      5
+     ],
+     "April to June, in natural tree holes, usually one or two eggs",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Where",
+     "Forests, coasts and towns across the island; they need hardwood trees with holes to nest in and thick leaves to hide in by day",
+     "The Peregrine Fund"
+    ],
+    [
+     "Food",
+     "Mostly large insects such as cockroaches and grasshoppers",
+     "Wikipedia: Puerto Rican owl"
+    ],
+    [
+     "Trend",
+     "Population thought to be decreasing; total numbers unknown",
+     "American Bird Conservancy"
+    ],
+    [
+     "The Virgin Islands form",
+     "A Virgin Islands form, called the cuckoo bird there, is no longer found",
+     "Birds of Puerto Rico · BirdsCaribbean"
+    ]
+   ],
+   "anc": [
+    [
+     "Múcaro comes from the Taíno word múcuru, given as \"eagle of the night\".",
+     "American Bird Conservancy · The Peregrine Fund"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave old trees with hollows standing; owls have nowhere else to nest."
+   ],
+   "src": [
+    [
+     "The Peregrine Fund: Puerto Rican Screech-owl",
+     "https://peregrinefund.org/explore-raptors-species/owls/puerto-rican-screech-owl"
+    ],
+    [
+     "American Bird Conservancy: Puerto Rican Owl",
+     "https://abcbirds.org/birds/puerto-rican-owl/"
+    ],
+    [
+     "BirdsCaribbean: Endemic bird of the day, Puerto Rican Screech-Owl",
+     "https://www.birdscaribbean.org/?p=13527"
+    ],
+    [
+     "Birds of Puerto Rico: Puerto Rican Owl",
+     "https://birdsofpuertorico.com/bird/184/Puerto-Rican-Owl"
+    ],
+    [
+     "Wikipedia: Puerto Rican owl",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_owl"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-sharp-shinned-hawk",
+   "n": "Puerto Rican sharp-shinned hawk",
+   "local": "Falcón de sierra · Gavilán de sierra",
+   "sci": "Accipiter striatus venator",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo"
+   ],
+   "intro": "A small, fast forest hawk of Puerto Rico's highest mountains that hunts small birds among the trees.",
+   "status": "Endangered, and close to disappearing. Hurricane María in 2017 cut their numbers sharply; hand-rearing chicks is now part of the effort to save them.",
+   "facts": [
+    [
+     "Where",
+     "Mature and older second-growth mountain forest and shade coffee farms",
+     "USGS (Gallardo & Vilella 2017)"
+    ],
+    [
+     "Mountain forests",
+     "Breeding birds have been found in the Maricao, Toro Negro, Guilarte and Carite forests and El Yunque",
+     "Encyclopedia.com (from USFWS)"
+    ],
+    [
+     "What kills the chicks",
+     "Bot fly larvae burrow into nestlings and can kill them",
+     "Audubon"
+    ],
+    [
+     "Hand-rearing",
+     "In the first year of captive rearing, six young were raised and released, while wild pairs raised two",
+     "The Peregrine Fund"
+    ],
+    [
+     "Food",
+     "Small birds, from tanager size down to hummingbirds",
+     "Wikipedia"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Stay well back from any hawk calling sharply near you in the mountains; disturbance at the nest costs chicks."
+   ],
+   "src": [
+    [
+     "The Peregrine Fund: Puerto Rican Sharp-shinned Hawk",
+     "https://peregrinefund.org/explore-raptors-species/hawks/puerto-rican-sharp-shinned-hawk"
+    ],
+    [
+     "Audubon: Hurricane Maria almost wiped out these hawks",
+     "https://audubon.org/news/hurricane-maria-almost-wiped-out-these-hawks-can-we-save-them-next-big-storm"
+    ],
+    [
+     "USGS: Conservation status of the Sharp-shinned Hawk in Puerto Rico",
+     "https://www.usgs.gov/publications/conservation-status-assessment-endangered-insular-raptor-sharp-shinned-hawk-puerto"
+    ],
+    [
+     "Encyclopedia.com: Puerto Rican Sharp-shinned Hawk",
+     "https://www.encyclopedia.com/environment/science-magazines/puerto-rican-sharp-shinned-hawk"
+    ],
+    [
+     "Wikipedia: Puerto Rican sharp-shinned hawk",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_sharp-shinned_hawk"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-bullfinch",
+   "n": "Puerto Rican bullfinch",
+   "local": "Comeñame",
+   "sci": "Melopyrrha portoricensis",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A stocky black finch with orange over the eyes, at the throat and under the tail, living in thick forest.",
+   "status": "Common in dense forest across Puerto Rico, except the island's far eastern tip.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      2,
+      3,
+      4,
+      5
+     ],
+     "Thought to be mainly March to June",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Seeds, fruit, insects and spiders",
+     "Wikipedia: Puerto Rican bullfinch"
+    ],
+    [
+     "Nest",
+     "A ball of plant material with a door on the side; usually three pale green eggs",
+     "Wikipedia: Puerto Rican bullfinch"
+    ],
+    [
+     "Size",
+     "17 to 19 cm long",
+     "Wikipedia: Puerto Rican bullfinch"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "They need thick forest; keeping forest patches connected lets them move between them."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican bullfinch",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_bullfinch"
+    ],
+    [
+     "Discover Puerto Rico: Endemic birds",
+     "https://www.discoverpuertorico.com/things-to-do/outdoors/birding"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-bullfinch.webp",
+    "credit": "Ligocsicnarf89 · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:0_Melopyrrha_portoricensis_in_Quebradillas,_Puerto_Rico.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-vireo",
+   "n": "Puerto Rican vireo",
+   "local": "Bien-te-veo",
+   "sci": "Vireo latimeri",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-south-coast"
+   ],
+   "intro": "A small gray-headed songbird with a yellow belly, named for their song: \"bien-te-veo\", I see you well.",
+   "status": "Declined steadily in the Guánica forest from 1973 to 1996, and maybe elsewhere.",
+   "facts": [
+    [
+     "The song",
+     "Sung in several versions all day, most often early in the morning",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Why they declined",
+     "Nest raiders and the shiny cowbird, which lays their eggs in vireo nests",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Not the kiskadee",
+     "Unrelated to the great kiskadee, which is also called bien-te-veo in other countries",
+     "Wikipedia: Puerto Rican vireo"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep cats indoors; nest raiders are part of why this bird is losing ground."
+   ],
+   "src": [
+    [
+     "Puerto Rico's Birds in Photographs: Puerto Rican Vireo",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/212.htm?html=true"
+    ],
+    [
+     "Wikipedia: Puerto Rican vireo",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_vireo"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-vireo.webp",
+    "credit": "Abby Darrah · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Vireo_latimeri_184651046.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-emerald",
+   "n": "Puerto Rican emerald",
+   "local": "Zumbadorcito de Puerto Rico",
+   "sci": "Riccordia maugaeus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-northern-karst",
+    "pr-west",
+    "pr-south-coast"
+   ],
+   "intro": "Puerto Rico's own small green hummingbird, most common in the west of the island.",
+   "status": "The usual small hummingbird over most of Puerto Rico.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Any time of year, but mostly February to May, before the heavy rains",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Where they are not",
+     "On the northeast coast, Culebra and Vieques, the Antillean crested hummingbird takes their place",
+     "Oberle, Puerto Rico's Birds in Photographs"
+    ],
+    [
+     "Feeding",
+     "Takes nectar from many flowering plants and trees, mostly low to middle in the forest",
+     "Wikipedia: Puerto Rican emerald"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Native flowering shrubs and trees feed hummingbirds all year."
+   ],
+   "src": [
+    [
+     "Puerto Rico's Birds in Photographs: Puerto Rican Emerald",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/E194.htm?html=true"
+    ],
+    [
+     "Wikipedia: Puerto Rican emerald",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_emerald"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-emerald.webp",
+    "credit": "Thibaud Aronson · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Puerto_Rican_emerald_(Riccordia_maugaeus)_and_nest_01.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-flycatcher",
+   "n": "Puerto Rican flycatcher",
+   "local": "Juí",
+   "sci": "Myiarchus antillarum",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-northern-karst",
+    "pr-cordillera-central",
+    "pr-vieques-culebra",
+    "vi-st-john",
+    "vi-st-thomas"
+   ],
+   "intro": "A plain olive-brown flycatcher with a dark crest and a gray breast, calling from the canopy of dry forest, mangroves and coffee farms.",
+   "status": "Common in Puerto Rico; uncommon on St. John and rare on St. Thomas. Their numbers are thought to be falling, though no count exists.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "February to July",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Size",
+     "16 to 18 cm long",
+     "Wikipedia: Puerto Rican flycatcher"
+    ],
+    [
+     "Where",
+     "Dry and pine forest, mangroves, coffee farms and dry scrub, from sea level to 800 m; across Puerto Rico, Vieques and Culebra",
+     "Wikipedia: Puerto Rican flycatcher"
+    ],
+    [
+     "Food",
+     "Mostly insects, fruit and seeds, now and then snails and lizards, taken high in the trees",
+     "Wikipedia: Puerto Rican flycatcher"
+    ],
+    [
+     "Nest",
+     "In tree holes or nest boxes, lined with soft plants, hair and feathers; three to six cream eggs with violet-gray marks",
+     "Wikipedia: Puerto Rican flycatcher"
+    ],
+    [
+     "A bringer of news",
+     "In Puerto Rican tradition the juí is said to bring news, good or bad",
+     "Wikipedia: Puerto Rican flycatcher"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "They nest in tree holes and nest boxes; leave old trees with hollows standing, or put up a box."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican flycatcher",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_flycatcher"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-flycatcher.webp",
+    "credit": "Ligocsicnarf89 · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:0_Myiarchus_antillarum_in_Cabo_Rojo_NWR.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-tanager",
+   "n": "Puerto Rican tanager",
+   "local": "Llorosa",
+   "sci": "Nesospingus speculiferus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo"
+   ],
+   "intro": "An olive-brown mountain bird with a white throat and a white spot on each wing. Their name, llorosa, means \"the crier\".",
+   "status": "Found only in Puerto Rico and rated vulnerable (IUCN). Forest clearing has split them into pieces: they once lived along the whole Cordillera Central and is now limited to forest reserves and high peaks.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "January to late July; some breed at other times",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Size",
+     "18 to 20 cm long",
+     "Wikipedia: Puerto Rican tanager"
+    ],
+    [
+     "Where",
+     "Mountain forest from 300 to 1,350 m, mature and regrowing; mostly the east and west of the Cordillera Central, El Yunque and the Maricao forest",
+     "Wikipedia: Puerto Rican tanager"
+    ],
+    [
+     "Food",
+     "Spiders, insects, centipedes and snails, fruit (especially Cecropia and Clusia), and coquís",
+     "Wikipedia: Puerto Rican tanager"
+    ],
+    [
+     "Flock leader",
+     "They often form the core of mixed flocks of birds feeding together, most of all in winter",
+     "Wikipedia: Puerto Rican tanager"
+    ],
+    [
+     "Nest",
+     "A cup 2 to 10 m up, with two or three white eggs blotched reddish-brown",
+     "Wikipedia: Puerto Rican tanager"
+    ],
+    [
+     "Hunted by",
+     "Roosting together makes them easy prey for the Puerto Rican owl and the Puerto Rican sharp-shinned hawk",
+     "Wikipedia: Puerto Rican tanager"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "They need unbroken mountain forest; connecting forest patches is what lets they spread back."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican tanager",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_tanager"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-tanager.webp",
+    "credit": "Wich’yanan (Jay) Limparungpatthanakij · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Nesospingus_speculiferus_282336457.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-oriole",
+   "n": "Puerto Rican oriole",
+   "local": "Calandria",
+   "sci": "Icterus portoricensis",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [],
+   "intro": "A black oriole with yellow on the shoulder and lower belly, which weaves a hanging basket nest under a palm leaf.",
+   "status": "Found only in Puerto Rico. Rated least concern (IUCN), but the shiny cowbird lays their eggs in calandria nests, most of all along the coast.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "Mainly February to July",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Where",
+     "Tropical forest, mangroves and plantations; the source names no particular regions",
+     "Wikipedia: Puerto Rican oriole"
+    ],
+    [
+     "Food",
+     "Fruit, insects, lizards, nuts and grain, found in thick leaves",
+     "Wikipedia: Puerto Rican oriole"
+    ],
+    [
+     "Nest",
+     "A basket woven of palm fibers, hung from the underside of a palm leaf; about three white eggs with a bluish tint and speckles",
+     "Wikipedia: Puerto Rican oriole"
+    ],
+    [
+     "Young birds",
+     "Young are tawny with an olive rump; the black and yellow come with age",
+     "Wikipedia: Puerto Rican oriole"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Palms are their nesting trees; leave palms standing where calandrias live."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican oriole",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_oriole"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-oriole.webp",
+    "credit": "Annika Lindqvist · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Icterus_portoricensis_imported_from_iNaturalist_photo_6037124_on_4_September_2019.jpg"
+   }
+  },
+  {
+   "id": "green-mango",
+   "n": "Green mango",
+   "local": "Zumbador verde",
+   "sci": "Anthracothorax viridis",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ],
+   "intro": "A large emerald-green hummingbird with a blue-black tail, found only on Puerto Rico's main island, mostly in the mountains.",
+   "status": "Common in the mountains, and they do well in coffee farms; rare along the coast. Population size and trend unknown.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "October to May",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Size",
+     "11 to 14 cm long, about 7 g",
+     "Wikipedia: Green mango"
+    ],
+    [
+     "Where",
+     "Forest and plantations of the central and western mountains, most common at 800 to 1,200 m; they move up and down the mountains as trees come into flower",
+     "Wikipedia: Green mango"
+    ],
+    [
+     "Food",
+     "Nectar from many trees, shrubs and vines, plus insects caught in the air and spiders; males defend flowering trees",
+     "Wikipedia: Green mango"
+    ],
+    [
+     "Nest",
+     "A soft cup covered in lichen on a vertical branch, usually 8 m or more up; two eggs",
+     "Wikipedia: Green mango"
+    ],
+    [
+     "Telling the mangos apart",
+     "The green mango's tail is blue; the Puerto Rican mango's tail is violet",
+     "Primera Hora: Identifican dos nuevas aves boricuas"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Shade coffee and native flowering trees in the mountains feed this hummingbird."
+   ],
+   "src": [
+    [
+     "Wikipedia: Green mango",
+     "https://en.wikipedia.org/wiki/Green_mango"
+    ],
+    [
+     "Primera Hora: Identifican dos nuevas aves boricuas",
+     "https://www.primerahora.com/noticias/puerto-rico/notas/identifican-dos-nuevas-aves-boricuas"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/green-mango.webp",
+    "credit": "Wes Gapp · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Anthracothorax_viridis_171430669.jpg"
+   }
+  },
+  {
+   "id": "puerto-rican-mango",
+   "n": "Puerto Rican mango",
+   "local": "Zumbador dorado",
+   "sci": "Anthracothorax aurulentus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-vieques-culebra"
+   ],
+   "intro": "The big bronze-green hummingbird of lowland gardens and forest edges. Once lumped with a Hispaniola bird as the \"Antillean mango\"; named their own species in 2022.",
+   "status": "Generally common along the coast. Rated least concern (IUCN), but thought to be declining, and gone from Vieques and some small islands.",
+   "facts": [
+    [
+     "Size",
+     "11 to 12 cm long",
+     "Wikipedia: Puerto Rican mango"
+    ],
+    [
+     "Where",
+     "Puerto Rico, Culebra and the Virgin Islands, almost all below 250 m; gardens and forest edges",
+     "Wikipedia: Puerto Rican mango"
+    ],
+    [
+     "Names",
+     "Zumbador dorado or colibrí dorado, \"golden hummingbird\"",
+     "BirdsCaribbean: Puerto Rican mango"
+    ],
+    [
+     "Food",
+     "Nectar from many flowers, plus insects caught in the air and spiders from leaves and bark",
+     "Wikipedia: Puerto Rican mango"
+    ],
+    [
+     "Nest",
+     "A cup of plant fiber and spider silk covered with lichen and bark; two eggs. In Puerto Rico nests have even been found on power lines, antennas and fences",
+     "Wikipedia: Puerto Rican mango"
+    ],
+    [
+     "When they nest",
+     "Not studied; thought to nest at any time of year, perhaps twice a year in Puerto Rico",
+     "Wikipedia: Puerto Rican mango"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Flowering native shrubs in a yard feed the zumbador dorado; skip the bug spray so they can catch insects too."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican mango",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_mango"
+    ],
+    [
+     "BirdsCaribbean: Puerto Rican mango",
+     "https://www.birdscaribbean.org/?p=24722"
+    ],
+    [
+     "Birds of the World: Puerto Rican Mango",
+     "https://birdsoftheworld.org/bow/species/antman3/cur/introduction"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-mango.webp",
+    "credit": "Ligocsicnarf89 · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:0_Anthracothorax_aurulentus_in_Manati,_Puerto_Rico.jpg"
+   }
+  },
+  {
+   "id": "adelaides-warbler",
+   "n": "Adelaide's warbler",
+   "local": "Reinita mariposera",
+   "sci": "Setophaga adelaidae",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-south-coast",
+    "pr-vieques-culebra"
+   ],
+   "intro": "A small gray-and-yellow warbler with a yellow line over the eye and a white crescent under it, singing in the dry forests of the south.",
+   "status": "Found only on Puerto Rico's main island and Vieques. Rated least concern (IUCN).",
+   "facts": [
+    [
+     "Size",
+     "About 12 cm long and 7 g",
+     "Wikipedia: Adelaide's warbler"
+    ],
+    [
+     "Where",
+     "Mainly the dry forests of the south, such as Guánica; some sightings in northern moist forest and the Cordillera Central",
+     "Wikipedia: Adelaide's warbler"
+    ],
+    [
+     "Food",
+     "Mostly insects picked from the middle and top of the forest; now and then spiders and small coquís. Often travels in mixed flocks",
+     "Wikipedia: Adelaide's warbler"
+    ],
+    [
+     "Nest",
+     "1 to 7 m up; two to four white eggs with small brown spots",
+     "Wikipedia: Adelaide's warbler"
+    ],
+    [
+     "When they nest",
+     "Not yet added from a named source",
+     "Wikipedia: Adelaide's warbler"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keeping the southern dry forest standing keeps this warbler; stay on trails in Guánica."
+   ],
+   "src": [
+    [
+     "Wikipedia: Adelaide's warbler",
+     "https://en.wikipedia.org/wiki/Adelaide%27s_warbler"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-euphonia",
+   "n": "Puerto Rican euphonia",
+   "local": "Jilguero de Puerto Rico",
+   "sci": "Chlorophonia sclateri",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-cordillera-central",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A tiny jewel of a bird: the male has a sky-blue cap, a dark violet head and a bright yellow belly. They live almost entirely on mistletoe berries.",
+   "status": "Found only in Puerto Rico; named the island's nineteenth endemic bird in 2023, when they were split from the Antillean euphonia. Rated least concern (IUCN) and thought stable, but urban sprawl and broken-up forest are taking their home.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      2,
+      3,
+      4,
+      5
+     ],
+     "All year, most of all March to June",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Size",
+     "10 to 12 cm long",
+     "Wikipedia: Puerto Rican euphonia"
+    ],
+    [
+     "Where",
+     "Forest interiors and edges from sea level to about 1,300 m, wherever mistletoe is plentiful; common in El Yunque",
+     "Wikipedia: Puerto Rican euphonia"
+    ],
+    [
+     "Important bird areas",
+     "Listed for El Yunque, Carite, the Cordillera Central, Maricao and Susúa, the northern and southern karst, Caño Tiburones, Humacao, Jobos Bay and Laguna Cartagena, among others",
+     "BirdLife International: Puerto Rican Euphonia"
+    ],
+    [
+     "Food",
+     "Mostly mistletoe fruit, plus other small fruit and tiny insects, high in the trees",
+     "Wikipedia: Puerto Rican euphonia"
+    ],
+    [
+     "Nest",
+     "A ball with a side door, of lichen, moss, bark and spider web, hidden in moss or air plants 3 to 20 m up; two to four eggs",
+     "Wikipedia: Puerto Rican euphonia"
+    ],
+    [
+     "What harms them",
+     "Urban sprawl and forest broken into pieces",
+     "Primera Hora: Identifican dos nuevas aves boricuas"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Mistletoe on a tree is their food; leave it where jilgueros feed."
+   ],
+   "src": [
+    [
+     "Wikipedia: Puerto Rican euphonia",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_euphonia"
+    ],
+    [
+     "Ciencia Puerto Rico: El jilguero de Puerto Rico recibe la designación de ave endémica",
+     "https://www.cienciapr.org/es/external-news/el-jilguero-de-puerto-rico-recibe-la-designacion-de-ave-endemica"
+    ],
+    [
+     "Primera Hora: Identifican dos nuevas aves boricuas",
+     "https://www.primerahora.com/noticias/puerto-rico/notas/identifican-dos-nuevas-aves-boricuas"
+    ],
+    [
+     "BirdLife International: Puerto Rican Euphonia",
+     "https://datazone.birdlife.org/species/factsheet/puerto-rican-euphonia-euphonia-sclateri/details"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/puerto-rican-euphonia.webp",
+    "credit": "Ryan F. Mandelbaum · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Puerto_Rican_Euphonia_(Chlorophonia_sclateri)_male_in_Puerto_Rico_(cropped).jpg"
+   }
+  },
+  {
+   "id": "american-kestrel",
+   "n": "American kestrel",
+   "local": "Killy-killy",
+   "sci": "Falco sparverius caribaearum",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "North America's smallest falcon, hovering over brushy hillsides to drop on lizards. In the Virgin Islands they are named for their shrill call.",
+   "status": "A common year-round resident; the Virgin Islands birds do not migrate.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "February to May",
+     "St. Croix (early record)"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Insects, small rodents and lizards",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Lizard hunter",
+     "Kestrels in the Virgin Islands often eat anoles, head first; males bring lizards to their mates as courtship gifts",
+     "St. Thomas Source: American Kestrels courting"
+    ],
+    [
+     "Island form",
+     "One of three Caribbean forms; this one lives in Puerto Rico, the Virgin Islands and the Lesser Antilles south to Grenada",
+     "BirdsCaribbean: American Kestrel"
+    ],
+    [
+     "Nest",
+     "In holes in trees",
+     "Beatty, Birds of St. Croix"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Kestrels nest in tree holes; leave old trees with hollows standing."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "St. Thomas Source: American Kestrels courting",
+     "https://stthomassource.com/?p=263695"
+    ],
+    [
+     "BirdsCaribbean: American Kestrel",
+     "https://www.birdscaribbean.org/?p=26311"
+    ],
+    [
+     "Beatty, Birds of St. Croix",
+     "https://yosemite.epa.gov/OA/EAB_WEB_Docket.nsf/Attachments%20By%20ParentFilingId/38D2BCBADCAD08CD85258671006452E0/$FILE/Ex.%2019%20-%20Beatty%20Birds%20of%20St.%20Croix.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "zenaida-dove",
+   "n": "Zenaida dove",
+   "local": "Zenaida dove",
+   "sci": "Zenaida aurita",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A brown dove with a purple sheen on the neck and white patches on the folded wings, found almost everywhere, yards included.",
+   "status": "A common permanent resident of the Virgin Islands.",
+   "cal": [
+    [
+     "Breeding",
+     [
+      4,
+      5,
+      6,
+      7
+     ],
+     "May to August",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Not a mourning dove",
+     "Mourning doves are not found here; the zenaida dove is the islands' own",
+     "St. Croix Source: Seeing Zenaida Doves, Not Mourning Doves"
+    ],
+    [
+     "Through the year",
+     "Numbers rise in spring before nesting and fall after the young fly",
+     "Population Status of Zenaida Doves and Other Columbids in the Virgin Islands"
+    ],
+    [
+     "On the cays",
+     "Nests are often thicker on small cays than on the main islands; land crabs were the main nest raiders on cays off St. Thomas",
+     "McNair & Lombard 2006, Journal of Caribbean Ornithology"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Cats take ground-feeding doves; keep cats indoors."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "St. Croix Source: Seeing Zenaida Doves, Not Mourning Doves",
+     "https://stcroixsource.com/?p=383403"
+    ],
+    [
+     "Population Status of Zenaida Doves and Other Columbids in the Virgin Islands",
+     "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_13985852"
+    ],
+    [
+     "McNair & Lombard 2006, Journal of Caribbean Ornithology",
+     "https://jco.birdscaribbean.org/index.php/jco/article/download/201/136/639"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/zenaida-dove.webp",
+    "credit": "Charles J. Sharp · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Zenaida_dove_(Zenaida_aurita)_male.JPG"
+   }
+  },
+  {
+   "id": "scaly-naped-pigeon",
+   "n": "Scaly-naped pigeon",
+   "local": "Scaly-naped pigeon",
+   "sci": "Patagioenas squamosa",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A large gray-blue pigeon with a purplish-red neck and a ring around the eye. Their call sounds like \"who-are-you?\"",
+   "status": "A permanent resident throughout the Caribbean; common on St. John.",
+   "facts": [
+    [
+     "Call",
+     "Sounds like \"who-are-you?\"",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "On the cays",
+     "Studied nesting on four cays off St. Croix, where roof rats were on two",
+     "McNair & Lombard 2006, Journal of Caribbean Ornithology"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keeping rats off the small cays protects pigeon and dove nests."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "National Park Service: Birds of St. John checklist (Brannick & Catanzaro 2002)",
+     "https://npshistory.com/publications/viis/brochures/birds.pdf"
+    ],
+    [
+     "McNair & Lombard 2006, Journal of Caribbean Ornithology",
+     "https://jco.birdscaribbean.org/index.php/jco/article/download/201/136/639"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/scaly-naped-pigeon.webp",
+    "credit": "Postdlf · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Patagioenas_squamosa_in_Barbados_a-01.jpg"
+   }
+  },
+  {
+   "id": "common-ground-dove",
+   "n": "Common ground dove",
+   "local": "Common ground dove",
+   "sci": "Columbina passerina",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A tiny sandy-brown dove with dark wing spots and a pink-red bill, walking along paths and yards.",
+   "status": "Common on St. John. The form here lives only in Puerto Rico and the Virgin Islands.",
+   "facts": [
+    [
+     "Look",
+     "Males have a pinkish wash on the head and chest and a bluish crown; both sexes have pink-red bills with dark tips",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Their own form",
+     "A subspecies found only in Puerto Rico and the Virgin Islands",
+     "St. Croix Source: Seeing Zenaida Doves, Not Mourning Doves"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "They feed on the ground; keep cats indoors."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "National Park Service: Birds of St. John checklist (Brannick & Catanzaro 2002)",
+     "https://npshistory.com/publications/viis/brochures/birds.pdf"
+    ],
+    [
+     "St. Croix Source: Seeing Zenaida Doves, Not Mourning Doves",
+     "https://stcroixsource.com/?p=383403"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/common-ground-dove.webp",
+    "credit": "Alan Vernon · CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Columbina_passerina_-near_Salton_Sea,_California,_USA-8.jpg"
+   }
+  },
+  {
+   "id": "pearly-eyed-thrasher",
+   "n": "Pearly-eyed thrasher",
+   "local": "Thrusie",
+   "sci": "Margarops fuscatus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A bold brown mockingbird cousin with pale eyes that sings through the night when the moon is full.",
+   "status": "Found in Puerto Rico, the Virgin Islands and some of the Lesser Antilles.",
+   "facts": [
+    [
+     "Bold",
+     "They threaten other animals that come near their nest, park staff included",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Night singer",
+     "Very vocal, and sings through the night at full moon",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Name",
+     "Called thrusie on St. John",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Give nesting thrushies room; they will tell you when you are too close."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/pearly-eyed-thrasher.webp",
+    "credit": "Mike's Birds · CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Margarops_fuscatus_-Guana_Island,_British_Virgin_Islands-8.jpg"
+   }
+  },
+  {
+   "id": "smooth-billed-ani",
+   "n": "Smooth-billed ani",
+   "local": "Black witch",
+   "sci": "Crotophaga ani",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "An all-black cuckoo with a long tail and a big parrot-like bill, gliding from bush to bush in noisy flocks.",
+   "status": "Seen in the Virgin Islands National Park; numbers are not given in the sources used here.",
+   "facts": [
+    [
+     "Flocks",
+     "Often in flocks of 5 to 12 birds gliding one after another",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Call",
+     "A loud, squawky \"wei-ik\"",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Family",
+     "A member of the cuckoo family",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave brushy edges and thickets where the flocks feed."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/smooth-billed-ani.webp",
+    "credit": "Charles J. Sharp · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Smooth-billed_ani_(Crotophaga_ani)_GC.JPG"
+   }
+  },
+  {
+   "id": "lesser-antillean-bullfinch",
+   "n": "Lesser Antillean bullfinch",
+   "local": "Lesser Antillean bullfinch",
+   "sci": "Loxigilla noctis",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A small black finch with a red chin and throat and a touch of red in front of the eyes.",
+   "status": "Common throughout the Lesser Antilles and the Virgin Islands.",
+   "facts": [
+    [
+     "Look",
+     "Small and black, with a reddish chin and throat",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Range",
+     "The Lesser Antilles and the Virgin Islands",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Native shrubs with seeds and fruit feed bullfinches; keep cats indoors."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/lesser-antillean-bullfinch.webp",
+    "credit": "Postdlf · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Loxigilla_noctis_a2.jpg"
+   }
+  },
+  {
+   "id": "antillean-crested-hummingbird",
+   "n": "Antillean crested hummingbird",
+   "local": "Antillean crested hummingbird",
+   "sci": "Orthorhyncus cristatus",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "The smallest hummingbird in the Virgin Islands, and one of the few hummingbirds in the world with a crest.",
+   "status": "Found in the Lesser Antilles, the Virgin Islands and Puerto Rico.",
+   "facts": [
+    [
+     "Crest",
+     "Males have a crest; the female's is much smaller",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Smallest",
+     "The smallest of the Virgin Islands hummingbirds",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "In Puerto Rico",
+     "They take the place of the Puerto Rican emerald on the northeast coast, Culebra and Vieques",
+     "Wikipedia: Puerto Rican emerald"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Plant native flowering shrubs; hummingbirds carry pollen from flower to flower."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "Wikipedia: Puerto Rican emerald",
+     "https://en.wikipedia.org/wiki/Puerto_Rican_emerald"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/antillean-crested-hummingbird.webp",
+    "credit": "Kim Hansen (dark areas lifted by Archaeodontosaurus) · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Orthorhyncus_cristatus_male_guadeloupe_crop_2010-04-05_2.jpg"
+   }
+  },
+  {
+   "id": "mangrove-cuckoo",
+   "n": "Mangrove cuckoo",
+   "local": "Mangrove cuckoo",
+   "sci": "Coccyzus minor",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-northern-karst",
+    "pr-west",
+    "vi-st-john"
+   ],
+   "intro": "A secretive cuckoo with a black ear patch, a buff belly and a long tail, more often heard than seen.",
+   "status": "Found in the Virgin Islands National Park; numbers are not given in the sources used here.",
+   "facts": [
+    [
+     "Where",
+     "Despite their name, more common in dry tropical forest than in mangroves",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Food",
+     "Walking sticks, leafhoppers and caterpillars, found with keen eyesight",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Call",
+     "A thick, throaty \"gah-gah-gah\"",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "In Puerto Rico",
+     "Called pájaro bobo menor; quite common but hard to see, and they nest on the island",
+     "O"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keeping dry forest standing keeps this cuckoo."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "Oberle: Puerto Rico's Birds in Photographs, Mangrove cuckoo",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/173.htm?html=true"
+    ],
+    [
+     "Puerto Rico Breeding Bird Atlas: Mangrove cuckoo",
+     "https://birdsofpuertorico.com/bird/80/Mangrove-Cuckoo"
+    ]
+   ]
+  },
+  {
+   "id": "gray-kingbird",
+   "n": "Gray kingbird",
+   "local": "Gray kingbird",
+   "sci": "Tyrannus dominicensis",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-vieques-culebra",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A gray flycatcher with a dark mask through the eye, calling \"pipiri pipiri\" from the treetops.",
+   "status": "Found in trees and shrubs all over St. John; one of the birds most often seen on St. Croix and Buck Island.",
+   "facts": [
+    [
+     "Look",
+     "Gray above, whitish below, brownish wings and tail, a hidden yellow crown stripe and a dusky eye mask",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Food",
+     "A busy flycatcher",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Call",
+     "A long, rolling \"pipiri pipiri\"",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "In Puerto Rico",
+     "Called pitirre; one of the commonest birds in Puerto Rico, and a common saying goes \"cada guaraguao tiene su pitirre\" (every hawk has its kingbird)",
+     "Oberle: Puerto Rico's Birds in Photographs, Gray kingbird"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Skip the bug spray; kingbirds catch flying insects all day."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ],
+    [
+     "Oberle: Puerto Rico's Birds in Photographs, Gray kingbird",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/208.htm?html=true"
+    ],
+    [
+     "Puerto Rico Breeding Bird Atlas: Gray kingbird",
+     "https://birdsofpuertorico.com/bird/218/Gray-Kingbird"
+    ]
+   ]
+  },
+  {
+   "id": "yellow-warbler",
+   "n": "Yellow warbler",
+   "local": "Yellow warbler",
+   "sci": "Setophaga petechia",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A small yellow songbird, and the only warbler that lives on St. John all year.",
+   "status": "A permanent resident on St. John.",
+   "facts": [
+    [
+     "All year",
+     "The only warbler that lives on St. John all year",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "Wide range",
+     "One of the most widely spread warblers",
+     "National Park Service: Forest Birds of the Virgin Islands"
+    ],
+    [
+     "St. Croix",
+     "Seen at Sandy Point National Wildlife Refuge",
+     "U.S. Fish and Wildlife Service: Sandy Point refuge facts"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave native trees and shrubs standing where yellow warblers sing."
+   ],
+   "src": [
+    [
+     "National Park Service: Forest Birds of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/forestbirdsVI.htm"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Sandy Point refuge facts",
+     "https://webarchive.library.unt.edu/web/20170201013157/https://www.fws.gov/southeast/pubs/facts/sandy_point_facts_english.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "least-tern",
+   "n": "Least tern",
+   "local": "Least tern",
+   "sci": "Sternula antillarum",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix"
+   ],
+   "intro": "A small pale tern that nests right on open sandy beaches, with eggs that are easy to step on.",
+   "status": "Rated threatened in their range. On open beaches, disturbance by people can make the adults leave their eggs or chicks.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      4,
+      5,
+      6,
+      7
+     ],
+     "May to August",
+     "Buck Island and St. Croix"
+    ]
+   ],
+   "facts": [
+    [
+     "Where they nest",
+     "Open sandy beaches, including Buck Island and Sandy Point",
+     "National Park Service: Animals of Buck Island Reef"
+    ],
+    [
+     "Why disturbance matters",
+     "Eggs and chicks left alone overheat in the sun and are taken by predators",
+     "National Park Service: Animals of Buck Island Reef"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "From May to August, walk around tern colonies on open sand; if adults circle and call overhead, you are too close."
+   ],
+   "src": [
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Sandy Point refuge facts",
+     "https://webarchive.library.unt.edu/web/20170201013157/https://www.fws.gov/southeast/pubs/facts/sandy_point_facts_english.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "brown-pelican",
+   "n": "Brown pelican",
+   "local": "Brown pelican",
+   "sci": "Pelecanus occidentalis",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "The big brown seabird at almost every beach, diving bill-first into schools of baitfish.",
+   "status": "Most populations have recovered across their range, but nesting pairs in the U.S. Virgin Islands fell from about 300 to 350 in 2000 to 105 in 2018.",
+   "facts": [
+    [
+     "How they eat",
+     "Hits the water with their bill open, scoops up water and fish, drains the water, then swallows the fish",
+     "National Park Service: Seabirds of Virgin Islands"
+    ],
+    [
+     "Nesting pairs",
+     "U.S. Virgin Islands: 300 to 350 (2000), 158 (2016), 147 (2017), 105 (2018)",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Nesting cays",
+     "Among the key nesting birds of the North-west Cays off St. Thomas",
+     "BirdLife International: North-west Cays Important Bird Area"
+    ],
+    [
+     "Nest",
+     "One to three eggs in a stick nest in trees or low plants; they may nest in any month",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "National Park Service: Seabirds of Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/seabirdsvi.htm"
+    ],
+    [
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands",
+     "https://www.jco.birdscaribbean.org/index.php/jco/article/download/1387/1036"
+    ],
+    [
+     "BirdLife International: North-west Cays Important Bird Area",
+     "https://datazone.birdlife.org/site/factsheet/north-west-cays-iba-virgin-islands-(to-usa)"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ],
+    [
+     "NOAA / DPNR: Wildlife sanctuaries of the U.S. Virgin Islands",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/wildlife_sanctuaries_usvi_english.pdf"
+    ],
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/brown-pelican.webp",
+    "credit": "Frank Schulenburg · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pelecanus_occidentalis_at_Bodega_Head.jpg"
+   }
+  },
+  {
+   "id": "brown-booby",
+   "n": "Brown booby",
+   "local": "Brown booby",
+   "sci": "Sula leucogaster",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A slender, mostly brown seabird that skims low over the waves or rides the air behind boats, then plunges for a single fish.",
+   "status": "Declining. Nesting pairs in the U.S. Virgin Islands fell from 670 in 2000 to 160 in 2018.",
+   "facts": [
+    [
+     "Most common booby",
+     "The most common booby in the Virgin Islands",
+     "NOAA: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Nesting pairs",
+     "U.S. Virgin Islands: 670 (2000), 242 (2013), 109 (2016), 173 (2017), 160 (2018)",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Cousins",
+     "The masked booby is near disappearing (17 pairs in 2018) and the red-footed booby no longer nests here",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Nesting cays",
+     "The North-west Cays off St. Thomas; on Cockroach Cay, sedge growing over the nesting ground has to be cleared by hand",
+     "BirdLife International: North-west Cays Important Bird Area"
+    ],
+    [
+     "Food",
+     "Fish and squid",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "National Park Service: Seabirds of Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/seabirdsvi.htm"
+    ],
+    [
+     "NOAA: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands",
+     "https://www.jco.birdscaribbean.org/index.php/jco/article/download/1387/1036"
+    ],
+    [
+     "BirdLife International: North-west Cays Important Bird Area",
+     "https://datazone.birdlife.org/site/factsheet/north-west-cays-iba-virgin-islands-(to-usa)"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ],
+    [
+     "NOAA / DPNR: Wildlife sanctuaries of the U.S. Virgin Islands",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/wildlife_sanctuaries_usvi_english.pdf"
+    ],
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ]
+   ],
+   "cal": [
+    [
+     "Nesting",
+     [
+      8,
+      9,
+      10,
+      11,
+      0,
+      1
+     ],
+     "Mostly fall and winter",
+     "U.S. Virgin Islands"
+    ]
+   ]
+  },
+  {
+   "id": "magnificent-frigatebird",
+   "n": "Magnificent frigatebird",
+   "local": "Man-of-war bird",
+   "sci": "Fregata magnificens",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A large seabird with a scissor tail, riding warm rising air high above the islands.",
+   "status": "Seen soaring along the coasts; their nesting numbers in the U.S. Virgin Islands are not given in the sources used here.",
+   "facts": [
+    [
+     "Can't float",
+     "They lack the waterproofing other seabirds have, so they cannot sit on the water",
+     "National Park Service: Seabirds of Virgin Islands"
+    ],
+    [
+     "Food",
+     "Snatches food from the surface with their hooked bill, or steals it from other birds",
+     "National Park Service: Seabirds of Virgin Islands"
+    ],
+    [
+     "The name",
+     "Man-of-war bird, for their pirate habit of robbing other birds",
+     "National Park Service: Seabirds of Virgin Islands"
+    ],
+    [
+     "Flight",
+     "Travels great distances riding rising warm air under cumulus clouds",
+     "National Park Service: Seabirds of Virgin Islands"
+    ],
+    [
+     "Nesting cays",
+     "One egg in a stick nest in shrubs, on Congo, Whistling and Dutchcap Cays, Mary's Point on St. John and Buck Island off St. Croix; smaller colonies on Hans Lollick, Inner Brass and Thatch Cays",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Fishing line",
+     "Often hooked after grabbing fish thrown away by fishers",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "National Park Service: Seabirds of Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/seabirdsvi.htm"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ],
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "red-billed-tropicbird",
+   "n": "Red-billed tropicbird",
+   "local": "Buoy bird",
+   "sci": "Phaethon aethereus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A seabird of the open ocean that comes ashore to nest on remote cays, their long tail feathers standing up stiffly on the nest.",
+   "status": "Their offshore cays in Virgin Islands National Park once held thriving colonies; rats that eat eggs and chicks are on most of the park's small islands.",
+   "cal": [
+    [
+     "Peak nesting",
+     [
+      11,
+      0,
+      1,
+      2
+     ],
+     "December to March; some pairs nest almost any month",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Largest colony",
+     "Cockroach Cay, off St. Thomas, holds the largest nesting colony in the Virgin Islands",
+     "BirdLife International: North-west Cays Important Bird Area"
+    ],
+    [
+     "When they nest",
+     "Peak December to March, but a pair may nest almost any time, depending on sea temperature and fish",
+     "St. Thomas Source: Seabirds Nest on Offshore Islands"
+    ],
+    [
+     "Rats",
+     "Black rats are on most of the small islands in the national park",
+     "St. Thomas Source: Seabirds Nest on Offshore Islands"
+    ],
+    [
+     "Help under way",
+     "Work is under way to restore nesting cays in the national park",
+     "U.S. Fish and Wildlife Service: Protecting Seabird Nesting Habitat in the U.S. Virgin Islands"
+    ],
+    [
+     "Nest",
+     "One purplish-brown egg in a rock crack or under thick plants, on Cockroach, Dutchcap, Kalkun, Inner Brass, Hans Lollick, Congo, Mingo, Grass, Carval Rock and other small cays",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee.",
+    "Never bring food or anything that could carry rats onto a small cay."
+   ],
+   "src": [
+    [
+     "BirdLife International: North-west Cays Important Bird Area",
+     "https://datazone.birdlife.org/site/factsheet/north-west-cays-iba-virgin-islands-(to-usa)"
+    ],
+    [
+     "St. Thomas Source: Seabirds Nest on Offshore Islands",
+     "https://stthomassource.com/?p=427332"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Protecting Seabird Nesting Habitat in the U.S. Virgin Islands",
+     "https://www.fws.gov/story/2026-10/collaborative-conservation-caribbean"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ],
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "roseate-tern",
+   "n": "Roseate tern",
+   "local": "Pilinki bird",
+   "sci": "Sterna dougallii",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A summer seabird that comes from South and Central America to nest on small rocky cays.",
+   "status": "Declining. Nesting pairs in the U.S. Virgin Islands fell from 1,143 in 2016 to 472 in 2019.",
+   "cal": [
+    [
+     "Nesting season on the cays",
+     [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "April to mid-November, when the cays are left to the birds",
+     "U.S. Virgin Islands"
+    ],
+    [
+     "Breeding",
+     [
+      4,
+      5,
+      6
+     ],
+     "May to July",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Nesting pairs",
+     "U.S. Virgin Islands: 1,143 (2016), 750 (2017), 836 (2018), 472 (2019)",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Where they nest",
+     "Small, sparsely planted rocky cays",
+     "BirdsCaribbean: seabird surveys in the British Virgin Islands"
+    ],
+    [
+     "Rats",
+     "Rats have caused total nest failure in smaller colonies",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Other summer terns",
+     "Royal and Sandwich terns also nest here, and both have declined",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Local names",
+     "Pilinki bird and bonito bird",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Nesting cays",
+     "Shark, Kalkun, Flanagan, Leduck, Saba, Flat, Pelican, Rata and Two Brothers",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands",
+     "https://www.jco.birdscaribbean.org/index.php/jco/article/download/1387/1036"
+    ],
+    [
+     "St. Croix Source: Cays Closed for Summer to Protect Migratory Seabirds",
+     "https://stcroixsource.com/?p=194958"
+    ],
+    [
+     "BirdsCaribbean: seabird surveys in the British Virgin Islands",
+     "https://www.birdscaribbean.org/?p=3425"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Protecting Seabird Nesting Habitat in the U.S. Virgin Islands",
+     "https://www.fws.gov/story/2026-10/collaborative-conservation-caribbean"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ],
+    [
+     "NOAA / DPNR: Wildlife sanctuaries of the U.S. Virgin Islands",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/wildlife_sanctuaries_usvi_english.pdf"
+    ],
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "audubons-shearwater",
+   "n": "Audubon's shearwater",
+   "local": "Audubon's shearwater",
+   "sci": "Puffinus lherminieri",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ],
+   "intro": "A small seabird, dark brown above and white below, that lives far out at sea and visits their hidden nests only at night.",
+   "status": "Their nests are hard to find, so their numbers are not known. Disturbance can make whole colonies leave.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      11,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "December to June, at night",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Nesting cays",
+     "Saba, Frenchcap, Flat, Cockroach and other cays",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Chicks",
+     "Look like gray puffballs",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "At sea",
+     "Adults stay far out at sea when they are not at the nest",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "masked-booby",
+   "n": "Masked booby",
+   "local": "Masked booby",
+   "sci": "Sula dactylatra",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ],
+   "intro": "A white booby with dark flight feathers, a dark tail and a yellow bill, nesting on just two cays.",
+   "status": "Near disappearing. Nesting pairs in the U.S. Virgin Islands fell from 105 in 2000 to 17 in 2018.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      11,
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "Mostly winter and spring",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Only colony",
+     "Cockroach and Sula Cays, off St. Thomas, are the only nesting places for masked boobies in the Virgin Islands",
+     "BirdLife International: North-west Cays Important Bird Area"
+    ],
+    [
+     "Nesting pairs",
+     "105 (2000), 19 (2013), 14 (2016), 17 (2017), 17 (2018)",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "Look",
+     "Males and females look alike",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands",
+     "https://www.jco.birdscaribbean.org/index.php/jco/article/download/1387/1036"
+    ],
+    [
+     "BirdLife International: North-west Cays Important Bird Area",
+     "https://datazone.birdlife.org/site/factsheet/north-west-cays-iba-virgin-islands-(to-usa)"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "white-tailed-tropicbird",
+   "n": "White-tailed tropicbird",
+   "local": "Long-tail",
+   "sci": "Phaethon lepturus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A white seabird with very long tail streamers, black stripes on the wings and a yellow-orange bill, nesting in cracks on sea cliffs.",
+   "status": "Nests on only a few cliffs and cays; nesting numbers are not given in the sources used here.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "Mostly March to August",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Where they nest",
+     "Rock cracks on lonely sea cliffs and remote cays: mainly Water Island, Congo and Hans Lollick, and a few pairs on cliffs on the south side of St. Croix",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Food",
+     "Squid and fish",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Courtship",
+     "Pairs court with displays in the air",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "royal-tern",
+   "n": "Royal tern",
+   "local": "Royal tern",
+   "sci": "Thalasseus maximus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ],
+   "intro": "A large white tern with an orange bill and a short forked tail, nesting in crowded colonies with Sandwich terns.",
+   "status": "Declining. About 116 to 124 pairs nested in the U.S. Virgin Islands from 2016 to 2018; they no longer nests in the British Virgin Islands.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      3,
+      4,
+      5,
+      6
+     ],
+     "April to July",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Nesting cays",
+     "Dog, Turtledove and Pelican Cays, sometimes Flat Cay and Little Hans Lollick",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Egg",
+     "One large spotted egg laid in low grass or sand",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Chicks",
+     "Chicks gather in groups, like a nursery",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Nesting pairs",
+     "124 (2016), 116 (2017), 118 (2018)",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands",
+     "https://www.jco.birdscaribbean.org/index.php/jco/article/download/1387/1036"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/royal-tern.webp",
+    "credit": "EyeLoveBirds from Vancouver, Canada · CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Royal_Tern_-_Thalasseus_maximus_(33285813120).jpg"
+   }
+  },
+  {
+   "id": "sandwich-tern",
+   "n": "Sandwich tern",
+   "local": "Sandwich tern",
+   "sci": "Thalasseus sandvicensis",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ],
+   "intro": "A pale tern with black legs, a black bill tipped in yellow and a scruffy black crest when nesting.",
+   "status": "Declining moderately. Nesting pairs in the U.S. Virgin Islands were 455 in 2016 and 342 in 2018.",
+   "facts": [
+    [
+     "Nesting cays",
+     "Dense colonies on Dog, Turtledove and Pelican Cays, sometimes Flat Cay and Little Hans Lollick",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Egg",
+     "One spotted egg",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Chicks",
+     "Chicks gather in tight groups",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Nesting pairs",
+     "455 (2016), 299 (2017), 342 (2018)",
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands"
+    ],
+    [
+     "When they nest",
+     "Not given in the sources used here",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "Byerly et al. 2023, Journal of Caribbean Ornithology: breeding seabird trends in the U.S. and British Virgin Islands",
+     "https://www.jco.birdscaribbean.org/index.php/jco/article/download/1387/1036"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "laughing-gull",
+   "n": "Laughing gull",
+   "local": "Laughing gull",
+   "sci": "Leucophaeus atricilla",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "The only gull that nests in the Virgin Islands: dark head, gray wings and a dark red bill in the nesting season. They arrive in spring and leaves in fall.",
+   "status": "A summer resident that nests on many cays; nesting numbers are not given in the sources used here.",
+   "cal": [
+    [
+     "Here",
+     [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "April to September",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Nesting cays",
+     "Big colonies on Saba, Turtledove, Flat, Dog, Flanagan, Little Hans Lollick and Buck Island (St. Thomas), with smaller ones on many other cays",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Food",
+     "Feeds at the water's surface, often next to pelicans",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds; National Park Service: Seabirds of Virgin Islands"
+    ],
+    [
+     "Begging",
+     "They also beg food from people, which is unhealthy for them",
+     "National Park Service: Seabirds of Virgin Islands"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee.",
+    "Don't feed the gulls; people food is unhealthy for them."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "National Park Service: Seabirds of Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/seabirdsvi.htm"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "sooty-tern",
+   "n": "Sooty tern",
+   "local": "Booby bird",
+   "sci": "Onychoprion fuscatus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix"
+   ],
+   "intro": "A black-capped tern with a white V on the forehead, nesting on the beaches and salt flats of St. Croix. Locally called the booby bird, though they are not a booby.",
+   "status": "Nests at a few places around St. Croix; nesting numbers are not given in the sources used here.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      3,
+      4,
+      5,
+      6
+     ],
+     "April to July",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Where they nest",
+     "Ruth Cay, Buck Island (St. Croix) and more than 14 sites on St. Croix itself: beaches, salt flats, and sometimes dirt, gravel and industrial ground",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Name",
+     "Called booby bird locally; many fishers mix up terns, noddies and boobies",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee.",
+    "Beaches and salt flats on St. Croix may hold tern nests from April to July; walk around nesting birds."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "brown-noddy",
+   "n": "Brown noddy",
+   "local": "Brown noddy",
+   "sci": "Anous stolidus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ],
+   "intro": "A dark brown tern with a silvery-white cap, laying their egg on cliff edges and under rocks.",
+   "status": "Nests on several cays; nesting numbers are not given in the sources used here.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      4,
+      5,
+      6,
+      7
+     ],
+     "May to August",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Nesting cays",
+     "Mainly Saba, Turtledove, Flat, Frenchcap, Kalkun, Cricket and Carval Rock",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Egg",
+     "One lightly spotted egg on a cliff edge or under rocks",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "bridled-tern",
+   "n": "Bridled tern",
+   "local": "Bridled tern",
+   "sci": "Onychoprion anaethetus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ],
+   "intro": "A tern dark brown above and white below, with a forked tail edged in white, guarding a single egg tucked under plants or rock.",
+   "status": "Nests on a few cays; nesting numbers are not given in the sources used here.",
+   "cal": [
+    [
+     "Nesting",
+     [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "April to August",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Nesting cays",
+     "Saba, Turtledove, Flat and Frenchcap Cays",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ],
+    [
+     "Egg",
+     "One egg on the ground under plants",
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds"
+    ]
+   ],
+   "warn": [
+    "If you hook a seabird, don't cut the line. Slow or stop the boat and bring the bird in gently. Support their body and never hold their beak shut, or they may suffocate. Push the barb through the skin, cut it, back the hook out and remove all the line. Guard your eyes: seabirds are strong and their beaks are sharp. Take an injured bird to a vet or call the Division of Fish and Wildlife: 340-775-6762 (St. Thomas) or 340-772-1955 (St. Croix)."
+   ],
+   "kindly": [
+    "DPNR asks people to stay off the territory's offshore cays from April through mid-November while seabirds nest. Birds frightened off their nests can crush eggs and chicks as they flee."
+   ],
+   "src": [
+    [
+     "NOAA / DPNR: A Fisherman's Guide to U.S. Virgin Islands Seabirds",
+     "https://data.nodc.noaa.gov/coris/library/NOAA/CRCP/project/10037/fisherman_guide_usvi_seabirds_english.pdf"
+    ],
+    [
+     "St. Thomas Source: staying off the offshore cays, April to mid-November",
+     "https://stthomassource.com/?p=346581"
+    ]
+   ]
+  },
+  {
+   "id": "mona-iguana",
+   "n": "Mona ground iguana",
+   "local": "Iguana de Mona",
+   "sci": "Cyclura stejnegeri",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-mona"
+   ],
+   "intro": "A heavy, horned, gray rock iguana up to about 1.2 m long, found only on Mona Island. Puerto Rico's largest native land lizard.",
+   "status": "Endangered. Estimated at 4,000 to 5,000; very few young survive to grow up.",
+   "cal": [
+    [
+     "Mating",
+     [
+      5
+     ],
+     "June",
+     "Mona Island"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Mostly plants: fruit (especially prickly pear), leaves and flowers, with some caterpillars",
+     "Encyclopedia.com · Animalia"
+    ],
+    [
+     "The nesting walk",
+     "Females travel 0.3 to 12.8 km to find a nest site; eggs are laid about a month after mating",
+     "Pérez-Buitrago, Sabat & McMillan 2016"
+    ],
+    [
+     "What threatens them",
+     "Cats, rats, goats and pigs brought by people; pigs dig up nesting areas and can eat every egg. Floods also hit nests",
+     "International Iguana Foundation"
+    ],
+    [
+     "Gardener of Mona",
+     "As the island's largest plant-eater they spread seeds across Mona",
+     "Animalia"
+    ],
+    [
+     "Helping the young",
+     "Young iguanas have been raised in safety and released (headstarting)",
+     "García et al. (headstarting study)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "On Mona, keep food sealed and never bring pets: rats, cats and pigs are what keep this iguana rare.",
+    "Watch from a distance; do not feed iguanas."
+   ],
+   "src": [
+    [
+     "Wikipedia: Mona ground iguana",
+     "https://en.wikipedia.org/wiki/Mona_ground_iguana"
+    ],
+    [
+     "International Iguana Foundation: Mona Rhinoceros Iguana",
+     "https://www.iguanafoundation.org/what-we-support/rock-iguanas/mona-rhinoceros-iguana/"
+    ],
+    [
+     "Pérez-Buitrago et al. 2016: Nesting migrations of the Mona Rhinoceros Iguana",
+     "https://repository.si.edu/bitstream/handle/10088/31675/McMillan%2C%20O.2016.Nesting%20migrations%20and%20reproductive....pdf?sequence=1"
+    ],
+    [
+     "Encyclopedia.com: Mona Island Ground Iguana",
+     "https://www.encyclopedia.com/environment/science-magazines/mona-island-ground-iguana"
+    ],
+    [
+     "Herpetological Monographs: Mona iguana home ranges",
+     "https://bioone.org/journals/herpetological-monographs/volume-24/issue-1"
+    ],
+    [
+     "García et al.: Headstarted Mona Island iguanas",
+     "https://core.ac.uk/download/427640027.pdf"
+    ],
+    [
+     "Animalia: Mona ground iguana",
+     "https://animalia.bio/mona-ground-iguana"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-giant-anole",
+   "n": "Puerto Rican giant anole",
+   "local": "Lagarto verde · Lagarto chipojo",
+   "sci": "Anolis cuvieri",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ],
+   "intro": "A big green tree lizard found only in Puerto Rico, usually high in the trees.",
+   "status": "Found only in Puerto Rico; common in the Toro Negro forest.",
+   "facts": [
+    [
+     "Names",
+     "Lagarto verde or lagarto chipojo in Spanish; giant anole or Cuvier's anole in English",
+     "Wikipedia: Anolis cuvieri"
+    ],
+    [
+     "Where to see them",
+     "Common in the Toro Negro State Forest",
+     "Animalia"
+    ],
+    [
+     "Food",
+     "Eats insects such as beetles",
+     "Wikipedia: Anolis cuvieri"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Big old trees are their home; leave them standing."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis cuvieri",
+     "https://en.wikipedia.org/wiki/Anolis_cuvieri"
+    ],
+    [
+     "Animalia: Anolis cuvieri",
+     "https://animalia.bio/anolis-cuvieri"
+    ]
+   ]
+  },
+  {
+   "id": "crested-anole",
+   "n": "Puerto Rican crested anole",
+   "local": "Lagartijo común · Crested anole",
+   "sci": "Anolis cristatellus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-vieques-culebra",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "The brown lizard bobbing their head and flashing their throat fan on every wall and tree trunk.",
+   "status": "Extremely common in Puerto Rico and the Virgin Islands.",
+   "facts": [
+    [
+     "Where",
+     "Almost every habitat, from open fields to rainforest, except some high elfin forest",
+     "Animalia"
+    ],
+    [
+     "Native range",
+     "Puerto Rico with Vieques and Culebra, and the Virgin Islands including St. John and St. Thomas",
+     "Animal Diversity Web"
+    ],
+    [
+     "In towns",
+     "More often on walls, fences and buildings than other town anoles",
+     "Ecology and Evolution (2018)"
+    ],
+    [
+     "Eggs",
+     "Females lay one or two eggs under logs and rocks about every two weeks, fewer in cool and dry months",
+     "Animal Diversity Web"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Lizards eat insects in the garden; skip the bug spray where you can."
+   ],
+   "src": [
+    [
+     "Wikipedia: Crested anole",
+     "https://en.wikipedia.org/wiki/Anolis_cristatellus"
+    ],
+    [
+     "Animal Diversity Web: Anolis cristatellus",
+     "https://animaldiversity.org/accounts/Anolis_cristatellus"
+    ],
+    [
+     "Animalia: Puerto Rican crested anole",
+     "https://animalia.bio/index.php/puerto-rican-crested-anole"
+    ],
+    [
+     "Ecology and Evolution: Urban anoles in Puerto Rico",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5756862"
+    ]
+   ]
+  },
+  {
+   "id": "st-croix-anole",
+   "n": "St. Croix anole",
+   "local": "St. Croix anole",
+   "sci": "Anolis acutus",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix"
+   ],
+   "intro": "A tan to olive tree lizard with a yellow-orange throat fan, found nowhere but St. Croix and its small cays.",
+   "status": "Found only on St. Croix, Buck Island, Protestant Cay and Green Cay.",
+   "facts": [
+    [
+     "Where",
+     "St. Croix and the cays Buck Island, Protestant Cay and Green Cay",
+     "Wikipedia: Anolis acutus"
+    ],
+    [
+     "Buck Island",
+     "Buck Island is very important habitat for them",
+     "National Park Service: Animals of Buck Island Reef"
+    ],
+    [
+     "Size",
+     "Males about 67 mm and females about 49 mm from snout to vent",
+     "Wikipedia: Anolis acutus"
+    ],
+    [
+     "A new threat",
+     "The Puerto Rican ground lizard, brought to St. Croix with shipped goods, eats their eggs",
+     "Treglia et al. 2013, Caribbean Journal of Science: the Puerto Rican ground lizard on St. Croix"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Check plants and goods shipped from other islands for stowaway lizards before they reach St. Croix."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis acutus",
+     "https://en.wikipedia.org/wiki/Anolis_acutus"
+    ],
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ],
+    [
+     "Treglia et al. 2013, Caribbean Journal of Science: the Puerto Rican ground lizard on St. Croix",
+     "https://bioone.org/journals/caribbean-journal-of-science/volume-47/issue-2%e2%80%933/cjos.v47i3.a26/Establishment-of-the-Puerto-Rican-Ground-Lizard-Ameiva-exsul/10.18475/cjos.v47i3.a26.full"
+    ]
+   ]
+  },
+  {
+   "id": "cotton-ginner",
+   "n": "Cotton ginner (big-scaled dwarf gecko)",
+   "local": "Cotton ginner",
+   "sci": "Sphaerodactylus macrolepis",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix",
+    "vi-st-john",
+    "pr-vieques-culebra"
+   ],
+   "intro": "A dwarf gecko about an inch long, living in leaf litter on the forest floor, and one of the most crowded land animals on Earth.",
+   "status": "Native to the Virgin Islands and Culebra; common in leaf litter.",
+   "facts": [
+    [
+     "Crowded",
+     "Measured at 21,367 per acre, the densest land vertebrate on record",
+     "Reptile Database: Sphaerodactylus macrolepis"
+    ],
+    [
+     "Where",
+     "Leaf litter on the forest floor; first described from St. Croix in 1859",
+     "Wikipedia: Sphaerodactylus macrolepis"
+    ],
+    [
+     "Names",
+     "Cotton ginner; some call them wood slave",
+     "Anole Annals: Getting To Know Your Virgin Island Lizards"
+    ],
+    [
+     "Native",
+     "A native lizard; many other geckos here came on sailing ships",
+     "National Park Service: Virgin Islands National Park animals"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave the leaf litter under trees; that is where dwarf geckos live."
+   ],
+   "src": [
+    [
+     "Reptile Database: Sphaerodactylus macrolepis",
+     "https://reptile-database.reptarium.cz/Sphaerodactylus/macrolepis"
+    ],
+    [
+     "Wikipedia: Sphaerodactylus macrolepis",
+     "https://en.wikipedia.org/wiki/Sphaerodactylus_macrolepis"
+    ],
+    [
+     "Anole Annals: Getting To Know Your Virgin Island Lizards",
+     "https://www.anoleannals.org/2020/05/24/article-on-st-john-lizards/"
+    ],
+    [
+     "National Park Service: Virgin Islands National Park animals",
+     "https://webarchive.library.unt.edu/eot2008/20090507165714/http://www.nps.gov/viis/naturescience/animals.htm"
+    ],
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-ground-lizard",
+   "n": "Puerto Rican ground lizard",
+   "local": "Skink",
+   "sci": "Ameiva exsul",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-thomas"
+   ],
+   "intro": "A big, fast ground lizard with a snake-like body, slinking across yards and trails. Often called a skink in the Virgin Islands, though they are not one.",
+   "status": "Native to Puerto Rico, the northern U.S. Virgin Islands and the British Virgin Islands. On St. Croix they are a newcomer that harms native lizards.",
+   "facts": [
+    [
+     "Look",
+     "Larger and heavier than the anoles, with a snake-like body",
+     "Anole Annals: Getting To Know Your Virgin Island Lizards"
+    ],
+    [
+     "Food",
+     "Eats both small animals and insects",
+     "Treglia et al. 2013, Caribbean Journal of Science: the Puerto Rican ground lizard on St. Croix"
+    ],
+    [
+     "On St. Croix",
+     "Found there first in 2006, brought with shipped goods; they eat dwarf geckos and St. Croix anole eggs and may compete with the St. Croix ground lizard",
+     "Treglia et al. 2013, Caribbean Journal of Science: the Puerto Rican ground lizard on St. Croix"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Don't move lizards between islands, even by accident in plants or cargo."
+   ],
+   "src": [
+    [
+     "Anole Annals: Getting To Know Your Virgin Island Lizards",
+     "https://www.anoleannals.org/2020/05/24/article-on-st-john-lizards/"
+    ],
+    [
+     "Treglia et al. 2013, Caribbean Journal of Science: the Puerto Rican ground lizard on St. Croix",
+     "https://bioone.org/journals/caribbean-journal-of-science/volume-47/issue-2%e2%80%933/cjos.v47i3.a26/Establishment-of-the-Puerto-Rican-Ground-Lizard-Ameiva-exsul/10.18475/cjos.v47i3.a26.full"
+    ]
+   ]
+  },
+  {
+   "id": "greater-bulldog-bat",
+   "n": "Greater bulldog bat (fishing bat)",
+   "local": "Murciélago pescador · Fisherman bat",
+   "sci": "Noctilio leporinus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bat",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-northern-karst",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A big bat that skims ponds, rivers and the sea at night and gaffs fish with their huge clawed feet.",
+   "status": "Common across the West Indies; probably gone from Mona Island, where they are known from fossils.",
+   "facts": [
+    [
+     "Fishing gear",
+     "Very long hind legs and very large feet with hook-like claws",
+     "Animal Diversity Web"
+    ],
+    [
+     "A surprising diet",
+     "In caves of northwestern Puerto Rico (Amador in Camuy; Ventana and Matos in Arecibo) they also eat other bats, along with fish and insects",
+     "Acta Chiropterologica (Rodríguez-Durán & Rosa 2020)"
+    ],
+    [
+     "Roosts",
+     "Caves, rock crevices and hollow trees; roosts of hundreds have been reported",
+     "Animal Diversity Web"
+    ],
+    [
+     "Virgin Islands",
+     "Recorded on St. Thomas and St. John",
+     "List of bats of the Caribbean"
+    ]
+   ],
+   "warn": [
+    "Never handle a bat. If one bites or scratches you, wash the wound and see a doctor the same day."
+   ],
+   "kindly": [
+    "Keep lights off ponds and shorelines at night where you can; fishing bats hunt in the dark."
+   ],
+   "src": [
+    [
+     "Acta Chiropterologica: The fishing bat turns carnivorous (2020)",
+     "https://bioone.org/journals/acta-chiropterologica/volume-22/issue-1/15081109ACC2020.22.1.016/Remarkable-Variation-in-the-Diet-of-Noctilio-leporinus-in-Puerto/10.3161/15081109ACC2020.22.1.016.full"
+    ],
+    [
+     "Animal Diversity Web: Noctilio leporinus",
+     "https://animaldiversity.org/accounts/Noctilio_leporinus/"
+    ],
+    [
+     "Smithsonian: Probable extinction of the fishing bat on Mona",
+     "https://repository.si.edu/handle/10088/15646"
+    ],
+    [
+     "Wikipedia: List of bats of the Caribbean",
+     "https://en.wikipedia.org/wiki/List_of_bats_of_the_Caribbean"
+    ]
+   ]
+  },
+  {
+   "id": "virgin-islands-bats",
+   "n": "Bats of the Virgin Islands",
+   "local": "Bats",
+   "sci": "5 species",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bats",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "The only native land mammals of the Virgin Islands: three fruit-eaters, one insect-eater and one fisher.",
+   "status": "Little studied. The Antillean cave bat is of greatest concern to the territory's wildlife biologists because roost caves are few; the red fig-eating bat has not been seen on St. John since 2016.",
+   "facts": [
+    [
+     "Five kinds",
+     "Three fruit-eating bats, one insect-eater and one fish-eater",
+     "St. Croix Environmental Association"
+    ],
+    [
+     "Cave bats",
+     "Antillean cave bats roost in caves and rock crevices and are among the noisiest bats; a shrill squeaking racket at dusk is likely them",
+     "V.I. Division of Fish and Wildlife (via V.I. Source)"
+    ],
+    [
+     "Few caves",
+     "St. John has few caves; bats roost mostly elsewhere, many on the south shore",
+     "St. John Tradewinds"
+    ],
+    [
+     "Old buildings",
+     "The largest known bat colony on St. Croix lives in an old rum factory; another St. Croix colony lives in an old well tower kept for them",
+     "V.I. Source · St. Croix Environmental Association"
+    ],
+    [
+     "After hurricanes",
+     "Some caves emptied after the 2017 storms and later filled again",
+     "St. Croix Source (Platenberg)"
+    ]
+   ],
+   "warn": [
+    "Never handle a bat. If one bites or scratches you, wash the wound and see a doctor the same day."
+   ],
+   "kindly": [
+    "If bats live in your roof, ask the Division of Fish and Wildlife how to let them out without harm, outside the season when young are born.",
+    "Leave old ruins and towers that house bats standing."
+   ],
+   "src": [
+    [
+     "St. Croix Environmental Association: Bat Week",
+     "https://www.stxenvironmental.org/post/bat-week"
+    ],
+    [
+     "V.I. Source: V.I. bats no cause for terror",
+     "https://visourcearchives.com/content/2009/10/29/vi-bats-no-cause-terror-biologist-says/"
+    ],
+    [
+     "St. John Tradewinds: Bat research on St. John",
+     "https://stjohntradewinds.com/?p=4249"
+    ],
+    [
+     "St. Thomas Source: Frogs and bats abound on St. John (2023)",
+     "https://stthomassource.com/?p=365505"
+    ],
+    [
+     "St. Croix Source: Bats after the hurricanes",
+     "https://stcroixsource.com/?p=298711"
+    ],
+    [
+     "St. Thomas Source: SEA Bat Tower",
+     "https://stthomassource.com/?p=426789"
+    ],
+    [
+     "DPNR: Wildlife resources (bats)",
+     "https://dpnr.vi.gov/fish-and-wildlife/wild/"
+    ]
+   ]
+  },
+  {
+   "id": "leatherback-sea-turtle",
+   "n": "Leatherback sea turtle",
+   "local": "Leatherback",
+   "sci": "Dermochelys coriacea",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Sea turtle",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix",
+    "vi-st-john"
+   ],
+   "intro": "The largest sea turtle: no hard shell, just black leathery skin with seven ridges, up to 6 feet long and 2,000 pounds.",
+   "status": "Endangered. Sandy Point on St. Croix is the main leatherback nesting beach in the northern Caribbean; 18 to 55 females have nested there each year.",
+   "cal": [
+    [
+     "Peak nesting",
+     [
+      4,
+      5,
+      6
+     ],
+     "May to July",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Mainly jellyfish and other soft-bodied animals",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ],
+    [
+     "Nest",
+     "Mid-beach on wide, gently sloping sand; 60 to 110 eggs per nest, 4 to 11 nests a season",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ],
+    [
+     "Saving nests",
+     "Moving nests from eroding sand has cut nest losses at Sandy Point to under 5 percent a year",
+     "National Park Service: Animals of Buck Island Reef"
+    ],
+    [
+     "Mark",
+     "Each has their own pink spot on the forehead",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Give nesting turtles and hatchlings room and quiet. A female disturbed as she comes ashore may go back to sea without laying.",
+    "Sandy Point on St. Croix is closed to visitors from April 1 to September 1 to protect nesting turtles."
+   ],
+   "src": [
+    [
+     "National Park Service: Sea Turtles of Virgin Islands National Park",
+     "https://npshistory.com/publications/viis/brochures/sea-turtles.pdf"
+    ],
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ],
+    [
+     "Go To St. Croix: Sandy Point National Wildlife Refuge",
+     "https://www.gotostcroix.com/discover/points-interest/sandy-point-national-wildlife-refuge/"
+    ],
+    [
+     "St. Croix Source: sea turtle nesting season",
+     "https://stcroixsource.com/?p=180618"
+    ],
+    [
+     "X-Ray Mag: St. Croix, Changing Tides on the Caribbean Isle",
+     "https://old.xray-mag.com/node/14074"
+    ]
+   ]
+  },
+  {
+   "id": "hawksbill-sea-turtle",
+   "n": "Hawksbill sea turtle",
+   "local": "Hawksbill",
+   "sci": "Eretmochelys imbricata",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Sea turtle",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix",
+    "vi-st-john",
+    "vi-st-thomas"
+   ],
+   "intro": "A reef turtle with a hawk-like beak and overlapping brown, gold and mahogany shell plates, nesting in the beach forest above the sand.",
+   "status": "Endangered. Buck Island and the east-end beaches of St. Croix hold two remnant groups of 20 to 40 nesting females a season; fewer nest on St. John and St. Thomas.",
+   "cal": [
+    [
+     "Peak nesting",
+     [
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "July to November",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Scrapes sponges and other animals from coral reefs",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ],
+    [
+     "Nest",
+     "In the beach forest behind the berm; 120 to 160 eggs per nest, 1 to 5 nests a season",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ],
+    [
+     "Returning",
+     "Females come back to nest every 2 to 4 years",
+     "National Park Service: Animals of Buck Island Reef"
+    ],
+    [
+     "Size",
+     "Up to 3 feet and 200 pounds",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Give nesting turtles and hatchlings room and quiet. A female disturbed as she comes ashore may go back to sea without laying.",
+    "Hawksbills nest in the shrubs above the beach; don't clear beach forest."
+   ],
+   "src": [
+    [
+     "National Park Service: Sea Turtles of Virgin Islands National Park",
+     "https://npshistory.com/publications/viis/brochures/sea-turtles.pdf"
+    ],
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ],
+    [
+     "St. Croix Source: sea turtle nesting season",
+     "https://stcroixsource.com/?p=180618"
+    ],
+    [
+     "X-Ray Mag: St. Croix, Changing Tides on the Caribbean Isle",
+     "https://old.xray-mag.com/node/14074"
+    ]
+   ]
+  },
+  {
+   "id": "green-sea-turtle",
+   "n": "Green sea turtle",
+   "local": "Green turtle",
+   "sci": "Chelonia mydas",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Sea turtle",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "vi-st-croix",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A heart-shaped turtle that grazes seagrass as an adult; the most common turtle in Virgin Islands waters.",
+   "status": "Threatened. The Virgin Islands matter most as a feeding ground for young greens; St. Croix is the only island with steady nesting.",
+   "cal": [
+    [
+     "Peak nesting",
+     [
+      7,
+      8,
+      9
+     ],
+     "August to October",
+     "U.S. Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Food",
+     "Young eat fish eggs and small animals; adults mostly eat seagrass",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ],
+    [
+     "Nest",
+     "Mid-beach on sand; 100 to 140 eggs per nest, 2 to 6 nests a season",
+     "National Park Service: Sea Turtles of Virgin Islands National Park"
+    ],
+    [
+     "St. John",
+     "Nest raiding and egg taking ended green nesting on St. John for years; the first documented nest there in recent times was found in 2017",
+     "National Park Service: Sea Turtles of Virgin Islands National Park; National Park Service: VIIS Turtle Monitoring"
+    ],
+    [
+     "St. Croix",
+     "About 100 nests a year on St. Croix (1980 to 1990); 8 to 10 a year on Buck Island",
+     "National Park Service: Animals of Buck Island Reef"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Give nesting turtles and hatchlings room and quiet. A female disturbed as she comes ashore may go back to sea without laying."
+   ],
+   "src": [
+    [
+     "National Park Service: Sea Turtles of Virgin Islands National Park",
+     "https://npshistory.com/publications/viis/brochures/sea-turtles.pdf"
+    ],
+    [
+     "National Park Service: Animals of Buck Island Reef",
+     "https://nps.gov/buis/learn/nature/animals.htm"
+    ],
+    [
+     "X-Ray Mag: St. Croix, Changing Tides on the Caribbean Isle",
+     "https://old.xray-mag.com/node/14074"
+    ],
+    [
+     "National Park Service: VIIS Turtle Monitoring",
+     "https://www.nps.gov/viis/learn/nature/viisturtlemonitoring.htm"
+    ]
+   ]
+  },
+  {
+   "id": "rare-coquis",
+   "n": "Rare coquís of Puerto Rico",
+   "local": "Coquí llanero · Coquí guajón · Coquí dorado",
+   "sci": "Eleutherodactylus spp.",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Frog",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-cordillera-central",
+    "pr-luquillo"
+   ],
+   "intro": "Most of Puerto Rico's coquís live in tiny ranges. A few are among the rarest frogs in the world.",
+   "status": "The coquí llanero lives in one wetland, the guajón in a few southeastern hills, and the golden coquí has not been seen since 1981.",
+   "facts": [
+    [
+     "Coquí llanero",
+     "The smallest coquí, about the width of a dime, found only in the freshwater wetland of Sabana Seca in Toa Baja",
+     "Center for Biological Diversity: Coquí llanero natural history"
+    ],
+    [
+     "Llanero eggs",
+     "Lays just one to five eggs in the leaf bases of bulltongue arrowhead; tiny frogs hatch about three weeks later",
+     "Center for Biological Diversity: Coquí llanero natural history"
+    ],
+    [
+     "Coquí guajón",
+     "Lives in rock caves and crevices (guajonales) of the southeast, from San Lorenzo and Juncos to Maunabo and Patillas",
+     "U.S. Fish and Wildlife Service: Guajón (rock frog)"
+    ],
+    [
+     "Guajón fathers",
+     "Males guard the eggs, keep them moist and protect them; the call is low and melodious, almost like an echo",
+     "U.S. Fish and Wildlife Service: Guajón (rock frog)"
+    ],
+    [
+     "Coquí dorado",
+     "Olive-gold, they lived in bromeliads high in the Sierra de Cayey and was the only coquí known to give birth to live young; last seen in 1981",
+     "Wikipedia: Golden coquí"
+    ],
+    [
+     "Mountain coquís",
+     "Thirteen coquí species live in El Yunque; Hurricane María devastated 53 percent of their rainforest in 2017",
+     "Wikipedia: Coquí"
+    ],
+    [
+     "Threats",
+     "Habitat loss, invasive species, a warming climate and chytrid fungus",
+     "Wikipedia: Coquí"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Don't drain, fill or dump in wetlands.",
+    "Leave bromeliads, rocks and crevices as you find them.",
+    "Watch them, photograph them, and let them go about their day; don't catch them or keep them as a pet."
+   ],
+   "src": [
+    [
+     "Center for Biological Diversity: Coquí llanero natural history",
+     "https://biologicaldiversity.org/species/amphibians/coqui_llanero/natural_history.html"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Guajón (rock frog)",
+     "https://fws.gov/species/rock-frog-eleutherodactylus-cooki"
+    ],
+    [
+     "Wikipedia: Golden coquí",
+     "https://en.wikipedia.org/wiki/Golden_coqui"
+    ],
+    [
+     "Wikipedia: Coquí",
+     "https://en.wikipedia.org/wiki/Coqu%C3%AD"
+    ]
+   ]
+  },
+  {
+   "id": "barred-anole",
+   "n": "Barred anole",
+   "local": "Lagartijo manchado",
+   "sci": "Anolis stratulus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-vieques-culebra",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A small gray tree lizard with pale hourglass spots down their back, common from the trunks to the canopy.",
+   "status": "Common and widespread in Puerto Rico and the Virgin Islands, except St. Croix.",
+   "facts": [
+    [
+     "Names",
+     "Lagartijo manchado in Spanish; barred, spotted or saddled anole in English",
+     "Wikipedia: Anolis stratulus"
+    ],
+    [
+     "Size",
+     "Males about 4 to 4.4 cm from snout to vent",
+     "Wikipedia: Anolis stratulus"
+    ],
+    [
+     "Where",
+     "Tree trunks and canopy; in El Yunque they live 10 to 20 m up; from sea level to about 945 m",
+     "Wikipedia: Anolis stratulus"
+    ],
+    [
+     "Islands",
+     "Puerto Rico, Vieques, Culebra, St. Thomas, St. John, Water Island and many cays, but not St. Croix",
+     "Wikipedia: Anolis stratulus"
+    ],
+    [
+     "Food",
+     "Mainly ants, plus beetles, flies, snails and spiders",
+     "Wikipedia: Anolis stratulus"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Big trees and forest edges are their home; leave them standing."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis stratulus",
+     "https://en.wikipedia.org/wiki/Anolis_stratulus"
+    ]
+   ]
+  },
+  {
+   "id": "grass-anole",
+   "n": "Puerto Rican grass anole",
+   "local": "Puerto Rican anole",
+   "sci": "Anolis pulchellus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "pr-vieques-culebra",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A slim yellow-brown lizard of grass and bushes; males flash a purple and crimson throat fan.",
+   "status": "Among the most common lizards in Puerto Rico.",
+   "facts": [
+    [
+     "Names",
+     "Puerto Rican anole, bush anole, snake anole",
+     "Wikipedia: Anolis pulchellus"
+    ],
+    [
+     "Size",
+     "About 3.5 to 4.3 cm from snout to vent",
+     "Wikipedia: Anolis pulchellus"
+    ],
+    [
+     "Where",
+     "Bushes and grass",
+     "Wikipedia: Anolis pulchellus"
+    ],
+    [
+     "Islands",
+     "Puerto Rico, Vieques, Culebra and the Virgin Islands except St. Croix",
+     "Wikipedia: Anolis pulchellus"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave some tall grass and bushes unmowed; that's where they live."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis pulchellus",
+     "https://en.wikipedia.org/wiki/Anolis_pulchellus"
+    ]
+   ]
+  },
+  {
+   "id": "emerald-anole",
+   "n": "Emerald anole",
+   "local": "Small green anole",
+   "sci": "Anolis evermanni",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-cordillera-central"
+   ],
+   "intro": "A bright emerald-green tree lizard of Puerto Rico's wet mountain forests, with a yellow throat fan.",
+   "status": "Found only in Puerto Rico, in the Luquillo mountains and the Cordillera Central.",
+   "facts": [
+    [
+     "Look",
+     "Bright green; turns dark brown when excited; both sexes have a yellow dewlap",
+     "Wikipedia: Anolis evermanni"
+    ],
+    [
+     "Size",
+     "Males up to about 7 cm from snout to vent, females about 4.5 cm",
+     "Wikipedia: Anolis evermanni"
+    ],
+    [
+     "Where",
+     "Wet forests, on trees, rocks and bamboo, and coffee farms near forest, including El Yunque",
+     "Wikipedia: Anolis evermanni"
+    ],
+    [
+     "Food",
+     "Mainly small insects; they have also been seen drinking flower nectar",
+     "Wikipedia: Anolis evermanni"
+    ],
+    [
+     "Eggs",
+     "Females breed mainly from April to September and hide their eggs",
+     "Wikipedia: Anolis evermanni"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Big trees and forest edges are their home; leave them standing."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis evermanni",
+     "https://en.wikipedia.org/wiki/Anolis_evermanni"
+    ]
+   ]
+  },
+  {
+   "id": "yellow-chinned-anole",
+   "n": "Yellow-chinned anole",
+   "local": "Gundlach's anole",
+   "sci": "Anolis gundlachi",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-luquillo"
+   ],
+   "intro": "A brown, blue-eyed lizard of the shady rainforest floor and lower trunks in the Luquillo Mountains.",
+   "status": "Found only in Puerto Rico, in the inner rainforest of the Luquillo Mountains.",
+   "facts": [
+    [
+     "Look",
+     "Brown or olive-brown with spots, blue eyes and a yellow-brown dewlap; males have crested tails",
+     "Wikipedia: Anolis gundlachi"
+    ],
+    [
+     "Size",
+     "Males average 6.8 cm from snout to vent, females 4.5 cm",
+     "Wikipedia: Anolis gundlachi"
+    ],
+    [
+     "Where",
+     "Shaded mountain rainforest from 244 to 1,158 m, rarely more than 5 m up a trunk",
+     "Wikipedia: Anolis gundlachi"
+    ],
+    [
+     "Food",
+     "Insects and other small animals, even other anoles and small frogs",
+     "Wikipedia: Anolis gundlachi"
+    ],
+    [
+     "Night",
+     "They return to the same sleeping leaf each night",
+     "Wikipedia: Anolis gundlachi"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Big trees and forest edges are their home; leave them standing."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis gundlachi",
+     "https://en.wikipedia.org/wiki/Anolis_gundlachi"
+    ]
+   ]
+  },
+  {
+   "id": "krugs-anole",
+   "n": "Krug's anole",
+   "local": "Olive bush anole",
+   "sci": "Anolis krugi",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo",
+    "pr-northern-karst",
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A slender forest anole with a tail more than twice the length of their body.",
+   "status": "Found only in Puerto Rico, from sea level to 1,200 m.",
+   "facts": [
+    [
+     "Names",
+     "Krug's anole, olive bush anole, orange dewlap anole",
+     "Wikipedia: Anolis krugi"
+    ],
+    [
+     "Size",
+     "About 17 cm long including the tail",
+     "Wikipedia: Anolis krugi"
+    ],
+    [
+     "Where",
+     "Forest, from sea level to 1,200 m",
+     "Wikipedia: Anolis krugi"
+    ],
+    [
+     "Food",
+     "Small invertebrates",
+     "Wikipedia: Anolis krugi"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Big trees and forest edges are their home; leave them standing."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis krugi",
+     "https://en.wikipedia.org/wiki/Anolis_krugi"
+    ]
+   ]
+  },
+  {
+   "id": "twig-anole",
+   "n": "Puerto Rican twig anole",
+   "local": "Dwarf anole",
+   "sci": "Anolis occultus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ],
+   "intro": "Puerto Rico's smallest anole, a mottled gray lizard that hides on bare twigs and vines in the canopy.",
+   "status": "Found only in Puerto Rico, mainly in the Cordillera Central from the Sierra de Cayey to Maricao.",
+   "facts": [
+    [
+     "Size",
+     "3.4 to 4.2 cm from snout to vent; the smallest Puerto Rican anole",
+     "Wikipedia: Anolis occultus"
+    ],
+    [
+     "Where",
+     "Bare twigs and vines near gaps in the canopy, from about 65 to 1,326 m",
+     "Wikipedia: Anolis occultus"
+    ],
+    [
+     "Food",
+     "Small insects, and nectar from flower buds",
+     "Wikipedia: Anolis occultus"
+    ],
+    [
+     "Sleep",
+     "They sleep on thin twigs with their tail wrapped around the perch; pairs often sleep close together",
+     "Wikipedia: Anolis occultus"
+    ],
+    [
+     "Described",
+     "Named by Williams and Rivero in 1965",
+     "Wikipedia: Anolis occultus"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Big trees and forest edges are their home; leave them standing."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis occultus",
+     "https://en.wikipedia.org/wiki/Anolis_occultus"
+    ]
+   ]
+  },
+  {
+   "id": "cooks-anole",
+   "n": "Cook's anole",
+   "local": "Guánica pallid anole",
+   "sci": "Anolis cooki",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-south-coast"
+   ],
+   "intro": "A pale lowland anole of Puerto Rico's dry southwest coast.",
+   "status": "Endangered, found only in southwestern Puerto Rico, including Caja de Muertos island.",
+   "facts": [
+    [
+     "Status",
+     "Endangered on the IUCN Red List (2021)",
+     "Wikipedia: Anolis cooki"
+    ],
+    [
+     "Where",
+     "Forest from sea level to 100 m in the southwest, including Caja de Muertos",
+     "Wikipedia: Anolis cooki"
+    ],
+    [
+     "Size",
+     "Males about 7 cm from snout to vent, females about 6 cm",
+     "Wikipedia: Anolis cooki"
+    ],
+    [
+     "Name",
+     "Named for the botanist Melville Thurston Cook",
+     "Wikipedia: Anolis cooki"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep the dry coastal forest standing; they live nowhere else.",
+    "Watch them, photograph them, and let them go about their day; don't catch them or keep them as a pet."
+   ],
+   "src": [
+    [
+     "Wikipedia: Anolis cooki",
+     "https://en.wikipedia.org/wiki/Anolis_cooki"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-rican-racer",
+   "n": "Puerto Rican racer",
+   "local": "Culebra corredora",
+   "sci": "Borikenophis portoricensis",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Snake",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-luquillo"
+   ],
+   "intro": "A slim brown daytime snake that hunts lizards. When provoked they spread a narrow hood, like a small cobra.",
+   "status": "Least Concern; found in Puerto Rico and the Virgin Islands.",
+   "facts": [
+    [
+     "Names",
+     "Culebra corredora in Spanish; Puerto Rican racer in English",
+     "Wikipedia: Borikenophis portoricensis"
+    ],
+    [
+     "The name",
+     "Their genus, Borikenophis, comes from Borikén, the Taíno name for Puerto Rico",
+     "Wikipedia: Borikenophis"
+    ],
+    [
+     "Size and look",
+     "Up to about 3 feet; solid brown, each scale edged darker",
+     "Wikipedia: Borikenophis portoricensis"
+    ],
+    [
+     "Where",
+     "Forests including Toro Negro and El Yunque",
+     "Wikipedia: Borikenophis portoricensis"
+    ],
+    [
+     "Food",
+     "A daytime hunter that can live on lizards alone",
+     "Wikipedia: Borikenophis portoricensis"
+    ]
+   ],
+   "warn": [
+    "Their bite is mildly venomous: they can cause swelling and severe numbness lasting up to a month, though no deaths are reported. Don't pick them up or corner them; step back and let them leave."
+   ],
+   "kindly": [
+    "Watch them, photograph them, and let them go about their day; don't catch them or keep them as a pet."
+   ],
+   "src": [
+    [
+     "Wikipedia: Borikenophis portoricensis",
+     "https://en.wikipedia.org/wiki/Borikenophis_portoricensis"
+    ],
+    [
+     "Wikipedia: Borikenophis",
+     "https://en.wikipedia.org/wiki/Borikenophis"
+    ]
+   ]
+  },
+  {
+   "id": "mona-reptiles",
+   "n": "Reptiles of Mona",
+   "local": "Mona boa · Mona racer · Mona anole · Mona ameiva",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Reptiles",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-mona"
+   ],
+   "intro": "Mona Island, between Puerto Rico and Hispaniola, has its own snakes and lizards alongside the Mona iguana.",
+   "status": "Several live nowhere else. The Mona racer is Near Threatened.",
+   "facts": [
+    [
+     "Mona racer",
+     "Found only on Mona; Near Threatened",
+     "Wikipedia: Borikenophis variegatus (Mona racer)"
+    ],
+    [
+     "Mona anole",
+     "Found on Mona; Least Concern",
+     "Wikipedia: Anolis monensis"
+    ],
+    [
+     "Mona ameiva",
+     "A ground lizard found only on Mona",
+     "Wikipedia: Pholidoscelis alboguttatus (Mona ameiva)"
+    ],
+    [
+     "Mona boa",
+     "Lives on Mona and Cayo Diablo; invasive boa constrictors may prey on them",
+     "Wikipedia: Mona boa"
+    ],
+    [
+     "Mona coquí",
+     "Mona also has its own coquí, Eleutherodactylus monensis",
+     "Wikipedia: Coquí"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave animals where you find them on Mona, and take nothing away.",
+    "Never release pet snakes or lizards; invasive boas already threaten native ones."
+   ],
+   "src": [
+    [
+     "Wikipedia: Borikenophis variegatus (Mona racer)",
+     "https://en.wikipedia.org/wiki/Borikenophis_variegatus"
+    ],
+    [
+     "Wikipedia: Anolis monensis",
+     "https://en.wikipedia.org/wiki/Anolis_monensis"
+    ],
+    [
+     "Wikipedia: Pholidoscelis alboguttatus (Mona ameiva)",
+     "https://en.wikipedia.org/wiki/Pholidoscelis_alboguttatus"
+    ],
+    [
+     "Wikipedia: Mona boa",
+     "https://en.wikipedia.org/wiki/Mona_boa"
+    ],
+    [
+     "Wikipedia: Coquí",
+     "https://en.wikipedia.org/wiki/Coqu%C3%AD"
+    ]
+   ]
+  },
+  {
+   "id": "worm-lizards",
+   "n": "Puerto Rican worm lizard",
+   "local": "Culebra de dos cabezas",
+   "sci": "Amphisbaena caeca",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Lizard",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-vieques-culebra"
+   ],
+   "intro": "A legless, pinkish-brown burrower that looks like a big earthworm. They are lizards, not snakes.",
+   "status": "Widespread in Puerto Rico's central mountains, and also found on Vieques, Culebra and in the Virgin Islands.",
+   "facts": [
+    [
+     "Name",
+     "Culebra de dos cabezas, \"two-headed snake,\" because their head and tail look alike",
+     "Wikipedia: Amphisbaena caeca"
+    ],
+    [
+     "Size",
+     "Up to about 25 cm",
+     "Wikipedia: Amphisbaena caeca"
+    ],
+    [
+     "Look",
+     "Ringed like an earthworm, with 214 to 237 rings and tiny eyes",
+     "Wikipedia: Amphisbaena caeca"
+    ],
+    [
+     "Where",
+     "Under logs, rocks and stumps, in soil and in termite and ant nests, up to about 670 m",
+     "Wikipedia: Amphisbaena caeca"
+    ],
+    [
+     "Relatives",
+     "Puerto Rico has another large worm lizard, Amphisbaena bakeri",
+     "Wikipedia: Amphisbaena caeca"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "They are harmless; if you dig one up, cover them back with soil."
+   ],
+   "src": [
+    [
+     "Wikipedia: Amphisbaena caeca",
+     "https://en.wikipedia.org/wiki/Amphisbaena_caeca"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/worm-lizards.webp",
+    "credit": "Johana Goyes-Vallejos · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Amphisbaena_caeca_(Johana_Goyes-Vallejos).JPG"
+   }
+  },
+  {
+   "id": "plain-pigeon",
+   "n": "Puerto Rican plain pigeon",
+   "local": "Paloma sabanera",
+   "sci": "Patagioenas inornata wetmorei",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ],
+   "intro": "A large blue-gray pigeon with a wine-red wash, pale eyes and a white wing edge, living in the hills of east-central Puerto Rico.",
+   "status": "Endangered since 1970. Experts estimate only 55 to 200 remain in the wild.",
+   "facts": [
+    [
+     "Name",
+     "Paloma sabanera",
+     "U.S. Fish and Wildlife Service: Puerto Rican plain pigeon 5-year review"
+    ],
+    [
+     "Threats",
+     "Habitat loss and hunting",
+     "Wikipedia: Plain pigeon"
+    ],
+    [
+     "Brought back from the edge",
+     "Thought nearly extinct by the 1930s; 52 birds were found in Cidra in 1963",
+     "U.S. Fish and Wildlife Service: Puerto Rican plain pigeon 5-year review"
+    ],
+    [
+     "Where",
+     "Mainly around Cidra and nearby Comerío, Caguas, Cayey, Aibonito and San Lorenzo",
+     "Puerto Rico Breeding Bird Atlas: Plain pigeon"
+    ],
+    [
+     "How many",
+     "Experts estimate 55 to 200 birds in the wild",
+     "Primera Hora 2026: Petition for the paloma sabanera"
+    ],
+    [
+     "Look",
+     "38 to 41 cm; pale blue-gray with a wine-colored wash, a white wing edge and a pale yellow eye",
+     "Wikipedia: Plain pigeon"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave tall trees and forest patches standing in the Cidra–Cayey hills.",
+    "Don't hunt pigeons in their range; hunting is one of the threats to this species."
+   ],
+   "src": [
+    [
+     "U.S. Fish and Wildlife Service: Puerto Rican plain pigeon 5-year review",
+     "https://ecosphere-documents-production-public.s3.amazonaws.com/sams/public_docs/species_nonpublish/2707.pdf"
+    ],
+    [
+     "Puerto Rico Breeding Bird Atlas: Plain pigeon",
+     "https://birdsofpuertorico.com/bird/56/Plain-Pigeon"
+    ],
+    [
+     "Primera Hora 2026: Petition for the paloma sabanera",
+     "https://www.primerahora.com/noticias/puerto-rico/notas/solicitan-darle-la-mano-a-nuestra-paloma-sabanera/"
+    ],
+    [
+     "Center for Biological Diversity 2026: Plain pigeon habitat petition",
+     "https://biologicaldiversity.org/w/news/press-releases/petition-aims-to-protect-habitat-for-endangered-puerto-rican-plain-pigeon-2026-02-17/"
+    ],
+    [
+     "Wikipedia: Plain pigeon",
+     "https://en.wikipedia.org/wiki/Plain_pigeon"
+    ]
+   ]
+  },
+  {
+   "id": "west-indian-whistling-duck",
+   "n": "West Indian whistling-duck",
+   "local": "Chiriría caribeña",
+   "sci": "Dendrocygna arborea",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-west",
+    "pr-north-coast",
+    "pr-vieques-culebra"
+   ],
+   "intro": "A large, dark, long-legged duck that whistles their own Spanish name. They roost in mangroves by day and feeds at night.",
+   "status": "Near Threatened. Recent counts suggest more live in Puerto Rico than once thought.",
+   "facts": [
+    [
+     "Name",
+     "Chiriría; their whistled call sounds like the name",
+     "Oberle: Puerto Rico's Birds in Photographs, West Indian whistling-duck"
+    ],
+    [
+     "Where in Puerto Rico",
+     "Wetlands such as the Humacao reserve, Laguna Cartagena and Laguna Kiani on Vieques",
+     "Oberle: Puerto Rico's Birds in Photographs, West Indian whistling-duck"
+    ],
+    [
+     "Night shift",
+     "Ducks roost in Boquerón's mangroves by day and fly to Laguna Cartagena to feed at night; counts there averaged about 132",
+     "Goodman et al. 2018, Journal of Caribbean Ornithology: whistling-duck flocks in Puerto Rico"
+    ],
+    [
+     "Food",
+     "Plants, including royal palm fruit",
+     "Wikipedia: West Indian whistling duck"
+    ],
+    [
+     "Threats",
+     "Hunting, egg taking and the loss of wetlands and mangroves",
+     "Wikipedia: West Indian whistling duck"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep mangroves and wetland edges standing.",
+    "Leave ducks and their eggs alone."
+   ],
+   "src": [
+    [
+     "Oberle: Puerto Rico's Birds in Photographs, West Indian whistling-duck",
+     "https://discmaster.textfiles.com/file/16219/NEW.iso/Pages/020.HTM?html=true"
+    ],
+    [
+     "Goodman et al. 2018, Journal of Caribbean Ornithology: whistling-duck flocks in Puerto Rico",
+     "https://jco.birdscaribbean.org/index.php/jco/article/download/482/343/1561"
+    ],
+    [
+     "Wikipedia: West Indian whistling duck",
+     "https://en.wikipedia.org/wiki/West_Indian_whistling_duck"
+    ],
+    [
+     "BirdsCaribbean: Ducks of the West Indies",
+     "https://www.birdscaribbean.org/wp-content/uploads/2026/03/Ducks-WI-2-sided-small-compressed.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "white-cheeked-pintail",
+   "n": "White-cheeked pintail",
+   "local": "White-cheeked pintail",
+   "sci": "Anas bahamensis",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-vieques-culebra",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "intro": "A brown duck with bright white cheeks and a red-based bill, dabbling in salt ponds and mangrove lagoons.",
+   "status": "Least Concern; found on Vieques's salt flats and in Virgin Islands salt ponds.",
+   "facts": [
+    [
+     "Where",
+     "Found on the salt flats of Vieques",
+     "Wikipedia: List of birds of Puerto Rico"
+    ],
+    [
+     "Virgin Islands",
+     "One of the birds of Virgin Islands salt ponds",
+     "Wikipedia: Tropical salt pond ecosystem"
+    ],
+    [
+     "Habitat",
+     "Brackish lakes, estuaries and mangrove swamps, and also fresh ponds",
+     "Wikipedia: White-cheeked pintail"
+    ],
+    [
+     "Food",
+     "Water plants, seeds, algae and small water animals",
+     "Wikipedia: White-cheeked pintail"
+    ],
+    [
+     "Nest",
+     "On the ground under plants near water",
+     "Wikipedia: White-cheeked pintail"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep dogs away from salt-pond shores where ducks nest on the ground."
+   ],
+   "src": [
+    [
+     "Wikipedia: List of birds of Puerto Rico",
+     "https://en.wikipedia.org/wiki/List_of_birds_of_Puerto_Rico"
+    ],
+    [
+     "Wikipedia: Tropical salt pond ecosystem",
+     "https://en.wikipedia.org/wiki/Tropical_salt_pond_ecosystem"
+    ],
+    [
+     "Wikipedia: White-cheeked pintail",
+     "https://en.wikipedia.org/wiki/White-cheeked_pintail"
+    ]
+   ]
+  },
+  {
+   "id": "red-legged-thrush",
+   "n": "Eastern red-legged thrush",
+   "local": "Zorzal de patas coloradas",
+   "sci": "Turdus ardosiaceus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [],
+   "intro": "A slate-gray thrush with bright orange-red legs, bill and eye ring.",
+   "status": "Recognized as their own species in 2025; found on Hispaniola, Puerto Rico and Dominica.",
+   "facts": [
+    [
+     "Name",
+     "Zorzal de patas coloradas in Puerto Rico",
+     "Wikipedia: Eastern red-legged thrush"
+    ],
+    [
+     "Their own species",
+     "Split from the red-legged thrush in 2025",
+     "Wikipedia: Eastern red-legged thrush"
+    ],
+    [
+     "Range",
+     "Hispaniola, Puerto Rico and Dominica",
+     "Wikipedia: Eastern red-legged thrush"
+    ],
+    [
+     "Food",
+     "Mostly fruit; about a third is insects, with the odd snail, frog or lizard",
+     "Wikipedia: Eastern red-legged thrush"
+    ],
+    [
+     "Where",
+     "Dry and moist forests, from lowlands to mountains, and even heavily cut-over land",
+     "Wikipedia: Eastern red-legged thrush"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Plant native fruiting trees; thrushes spread their seeds."
+   ],
+   "src": [
+    [
+     "Wikipedia: Eastern red-legged thrush",
+     "https://en.wikipedia.org/wiki/Eastern_red-legged_thrush"
+    ]
+   ]
+  },
+  {
+   "id": "black-necked-stilt",
+   "n": "Black-necked stilt",
+   "local": "Black-necked stilt",
+   "sci": "Himantopus mexicanus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [],
+   "intro": "A black-and-white shorebird on very long pink legs, wading in salt ponds and shallow wetlands.",
+   "status": "Least Concern; found throughout the West Indies.",
+   "facts": [
+    [
+     "Size",
+     "35 to 39 cm, with long pink legs and a thin black bill",
+     "Wikipedia: Black-necked stilt"
+    ],
+    [
+     "Where",
+     "Salt ponds, estuaries and shallow salty wetlands",
+     "Wikipedia: Black-necked stilt"
+    ],
+    [
+     "Food",
+     "Shrimp and other small water animals, small fish and tadpoles",
+     "Wikipedia: Black-necked stilt"
+    ],
+    [
+     "Nests",
+     "In loose colonies on mudflats; neighbors defend the colony together, and chicks can swim within two hours of hatching",
+     "Wikipedia: Black-necked stilt"
+    ],
+    [
+     "Here",
+     "Listed for Puerto Rico and seen at Virgin Islands salt ponds",
+     "W"
+    ]
+   ],
+   "warn": [
+    "If stilts circle and call loudly over you, you are near their nests or chicks; back away carefully and watch your step."
+   ],
+   "kindly": [
+    "Keep dogs leashed on pond shores."
+   ],
+   "src": [
+    [
+     "Wikipedia: Black-necked stilt",
+     "https://en.wikipedia.org/wiki/Black-necked_stilt"
+    ],
+    [
+     "Wikipedia: List of birds of Puerto Rico",
+     "https://en.wikipedia.org/wiki/List_of_birds_of_Puerto_Rico"
+    ],
+    [
+     "Wikipedia: Tropical salt pond ecosystem",
+     "https://en.wikipedia.org/wiki/Tropical_salt_pond_ecosystem"
+    ]
+   ]
+  },
+  {
+   "id": "caribbean-elaenia",
+   "n": "Caribbean elaenia",
+   "local": "Caribbean elaenia",
+   "sci": "Elaenia martinica riisii",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [],
+   "intro": "A plain olive flycatcher with a bushy crest, eating insects and fruit in scrub, gardens and mangroves.",
+   "status": "Least Concern; common in most lowland habitats.",
+   "facts": [
+    [
+     "Here",
+     "The riisii subspecies lives in Puerto Rico, its offshore islands and the Virgin Islands",
+     "Wikipedia: Caribbean elaenia"
+    ],
+    [
+     "Size",
+     "14 to 18 cm",
+     "Wikipedia: Caribbean elaenia"
+    ],
+    [
+     "Call",
+     "A repeated \"jui-up, wit-churr\"",
+     "Wikipedia: Caribbean elaenia"
+    ],
+    [
+     "Food",
+     "Insects and fruit, picked off while perched or hovering",
+     "Wikipedia: Caribbean elaenia"
+    ],
+    [
+     "Where",
+     "Forest edges, dry woods, scrub, parks, gardens and coastal mangroves",
+     "Wikipedia: Caribbean elaenia"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Plant native fruiting shrubs and skip the bug spray."
+   ],
+   "src": [
+    [
+     "Wikipedia: Caribbean elaenia",
+     "https://en.wikipedia.org/wiki/Caribbean_elaenia"
+    ]
+   ]
+  },
+  {
+   "id": "antillean-nighthawk",
+   "n": "Antillean nighthawk",
+   "local": "Querequequé",
+   "sci": "Chordeiles gundlachii",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bird",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [],
+   "intro": "A long-winged bird of dusk that calls \"pikadik\" overhead as they hunt insects over open ground.",
+   "status": "They raise their young in the islands, then leaves; where they spend the winter is unknown.",
+   "facts": [
+    [
+     "Name",
+     "Querequequé in Puerto Rico, a name from the Taíno that echoes their call",
+     "Wikipedia: Antillean nighthawk"
+    ],
+    [
+     "Call",
+     "A short \"pikadik,\" usually heard overhead",
+     "Wikipedia: Antillean nighthawk"
+    ],
+    [
+     "No nest",
+     "Two eggs laid straight on bare ground, or sometimes on gravel roofs; young fly at about 20 days",
+     "Wikipedia: Antillean nighthawk"
+    ],
+    [
+     "Where",
+     "Open country: cleared land, airfields, cane fields and pastures",
+     "Wikipedia: Antillean nighthawk"
+    ],
+    [
+     "Winter",
+     "They leave after breeding; their winter home is not known",
+     "Wikipedia: Antillean nighthawk"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Walk carefully in open fields; eggs lie right on the ground."
+   ],
+   "src": [
+    [
+     "Wikipedia: Antillean nighthawk",
+     "https://en.wikipedia.org/wiki/Antillean_nighthawk"
+    ]
+   ]
+  }
+ ],
+ "kindTitle": "How to help"
+}

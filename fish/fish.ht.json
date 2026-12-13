@@ -1,0 +1,3301 @@
+{
+ "notice": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+ "fish": {
+  "gulf-sturgeon": {
+   "n": "Estijon Gòlf la",
+   "intro": "Yon pwason ansyen, ki gen plak di sou kò l ak yon ke tankou reken. Li manje nan Gòlf la pandan ivè epi li pase mwa cho yo ap repoze nan rivyè a, kote li renome paske li vole soti nèt nan dlo a.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Menase",
+   "labelNote": "Menase. Suwannee gen pi gwo monte nan Florid, men pwason an toujou ra nan tout Gòlf la. Kite l nan dlo a.",
+   "trig": "Yo anrejistre ponn lè tanperati dlo a anviwon 17–23 °C (63–73 °F).",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Li ra; kite l nan dlo a.",
+   "share": [
+    "Estijon k ap sote ka blese moun nan bato grav, e yon ti fi te mouri an 2015. Pa gen okenn avètisman: yo jis sote.",
+    "Ale dousman, veye toutotou bato a, epi fè tout moun mete jilè sovtaj, sitou moun ki chita devan bato a.",
+    "Sote yo pi souvan kote estijon yo rasanble nan twou fon, soti prentan rive fen ete.",
+    "Si yon estijon frape ou, fè FWC konnen pou yo ka aprann ki kote risk la pi gwo."
+   ],
+   "kind": [
+    "Si ou pran youn pa aksidan, kenbe l nan dlo a epi lage l vit e dousman.",
+    "Tout lavi li depann de yon rivyè ki koule lib: pa gen baraj ki bloke Suwannee, se poutèt sa monte li a se pi fò nan Florid.",
+    "Ede lè ou kenbe rivyè a ak sous yo pwòp e ap koule, epi lè ou ralanti sou dlo a."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a",
+     "Soti fevriye rive avril; yo monte pi vit nan mas ak avril",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Ponn",
+     "Sitou nan avril, sou gravye nan pati anwo rivyè a, a anviwon 17–23 °C",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Y ap repoze nan rivyè a",
+     "Granmoun yo rasanble nan twou fon e yo prèske pa manje tout ete a",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Y ap tounen nan Gòlf la",
+     "Yo pati soti mitan septanm rive kòmansman novanm; yo tout tounen nan Gòlf la nan kòmansman desanm",
+     "Yo etidye l isit la"
+    ],
+    [
+     "Jèn yo rive nan bouch rivyè a",
+     "Jèn ane a rive nan bouch rivyè a nan janvye ak fevriye",
+     "Yo etidye l isit la"
+    ]
+   ],
+   "life": [
+    "Kèk estijon Suwannee ponn ze nan otòn tou; etid yo fè kwè jiska anviwon yon pwason sou senk soti nan ponn otòn nan.",
+    "De gwoup ki diferan nan jèn yo sèvi ak Suwannee a, e chak rete fidèl ak pwòp sezon ponn li.",
+    "Yo ka viv plizyè dizèn ane; pi vye estijon Suwannee yo te make epi repran an te gen anviwon 27–28 ane.",
+    "Rivyè Suwannee: granmoun yo soti nan Gòlf la sitou an mas ak avril, yo pa manje tout ete a nan rivyè a, yo kòmanse desann bò septanm epi yo ale nan fen oktòb oswa an novanm lè dlo a desann anba anviwon 68 °F. Yon etid 2025 jwenn de popilasyon isit la, youn ki ponn nan prentan ak youn nan otòn. Yo sote: FWC mande moun ki nan bato pou yo ale dousman epi mete jilè sovtaj soti prentan rive ete.",
+    "Apalachicola–Chattahoochee–Flint: youn nan sèt rivyè kote estijon Gòlf la toujou ponn. Yo antre soti nan Gòlf la an mas–me epi yo pase oktòb/novanm rive mas nan bè yo ak nan Gòlf la toupre kòt la.",
+    "Rivyè Choctawhatchee: estijon Gòlf la toujou ponn nan sistèm Choctawhatchee a.",
+    "Basen Mobile: yo panse popilasyon ki te konn ponn nan sistèm Mobile la disparèt.",
+    "Rivyè Pascagoula ak Pearl: estijon Gòlf la ponn nan sistèm Pascagoula ak Pearl. Nan Pascagoula yo kòmanse kite dlo dous soti fen septanm rive mitan oktòb, lè dlo a refwadi bò 70–79 °F.",
+    "Rivyè Escambia ak Yellow–Blackwater: NOAA Fisheries mete tou de nan sèt sistèm rivyè kote estijon Gòlf la toujou fè pitit. Yo fè ze nan prentan ak otòn; nan prentan yo fè ze nan pati anwo rivyè yo vè 59–68 °F."
+   ],
+   "ident": [
+    "Kò long ak ranje plak zo (ekay di), yon ke ki sanble ak ke reken, ak yon bèk long ki gen bab devan yon bouch ki souse."
+   ]
+  },
+  "alabama-shad": {
+   "intro": "Yon aran koulè ajan ki soti nan Gòlf la, ki monte chak prentan nan rivyè ki koule lib pou ponn sou sab ak gravye, epi ki tounen nan lanmè.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Ap diminye",
+   "labelNote": "Ra epi l ap diminye nan tout zòn li. Suwannee se bò lès kote li toujou ponn. Kite l nan dlo a.",
+   "trig": "Yo anrejistre ponn lè tanperati dlo a anviwon 19–23 °C (66–73 °F).",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Li ra; kite l nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a.",
+    "Ede lè ou sipòte rivyè ki koule lib ak pasaj pou pwason sou rivyè ki gen baraj."
+   ],
+   "look": [
+    "Aran skipjack ak gizzard shad pataje rivyè sa yo. Pou distenge yo fòk ou konte ti zo ki nan zòrèy pwason an; si ou pa sèten, lage l."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a",
+     "Li kòmanse nan fevriye e li kontinye rive nan prentan",
+     "Rivyè Gòlf la nan Florid"
+    ],
+    [
+     "Ponn",
+     "Pi fò soti mitan mas rive mitan avril nan Apalachicola, a anviwon 19–23 °C; poko gen dat pou Suwannee",
+     "Rivyè Apalachicola"
+    ],
+    [
+     "Granmoun yo tounen nan lanmè",
+     "Yon ti tan apre yo fin ponn",
+     "Nan tout zòn li"
+    ],
+    [
+     "Jèn yo ale nan lanmè",
+     "Jèn ane a pati pou dlo sale anvan premye sezon fredi yo",
+     "Rivyè Gòlf la nan Florid"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive me · etidye nan rivyè sa a",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Pi gwo moman kous la",
+     "Avril · etidye nan rivyè sa a",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive me · fenèt rejyonal",
+     "Rivyè Choctawhatchee"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive me · fenèt rejyonal",
+     "Basen Mobile"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive me · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Pascagoula ak Pearl"
+    ]
+   ],
+   "calGap": "Okenn etid pa t mezire dat migrasyon an nan Suwannee a li menm; dat yo soti nan lòt larivyè Gòlf la nan Florid.",
+   "life": [
+    "Li viv kèk ane sèlman (jiska anviwon 6).",
+    "Baraj sou lòt rivyè Gòlf la koupe wout li pou rive kote li ponn; rivyè ki koule lib tankou Suwannee a enpòtan pou li ka siviv.",
+    "Apalachicola–Chattahoochee–Flint: granmoun yo antre nan fen fevriye epi yo pi plis soti mitan rive fen avril. Ze yo te kale byen lè dlo a te chofe ant 49–71 °F ak bon debi. Yo fè shad pase nan eklis la an mas–me, e kounye a jèn shad yo komen anwo baraj la.",
+    "Rivyè Choctawhatchee: yo te pran echantiyon kous ponn isit la an 1999–2000. Alabama shad monte rivyè Gòlf yo an fevriye–me; mwa yo se pou tout Gòlf la.",
+    "Basen Mobile: li nan lis pwason ouvèti eklis nan prentan yo vle ede, ansanm ak blue sucker, striped bass ak paddlefish. Mwa yo se pou tout Gòlf la.",
+    "Rivyè Pascagoula ak Pearl: yo jwenn jèn Alabama shad nan twa rivyè basen an. Ze yo te kale byen nan dlo 49–71 °F."
+   ],
+   "ident": [
+    "Yon aran ajante, ak kote plat, anjeneral 12 a 18 pous longè."
+   ]
+  },
+  "american-eel": {
+   "n": "Zangi Amerik",
+   "intro": "Li fèt nan lanmè Sargas, li flote rive sou kòt Amerik di Nò tankou yon ti zangi transparan, li viv plizyè ane nan rivyè ak sous, epi li naje plizyè milye mil pou tounen nan lanmè pou ponn yon sèl fwa epi mouri.",
+   "mig": "Rivyè → lanmè pou ponn",
+   "status": "Ap diminye",
+   "labelNote": "L ap diminye nan tout zòn li. Pran kèk sèlman, oswa pa pran ditou, epi kite gwo zangi ajan k ap desann nan lanmè yo pase.",
+   "eat": [
+    "Kwit zangi a nèt.",
+    "Pwason nan sistèm Suwannee a gen avi sou mèki pou plizyè espès; tcheke konsèy Florida Department of Health pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Kantite zangi bese toupatou nan Amerik di Nò. Kite zangi ajante yo, ki nan sèl vwayaj yo pou al ponn.",
+    "Long lavi li nan dlo dous depann de rivyè ak sous ki rete pwòp e ki konekte ak lanmè."
+   ],
+   "look": [
+    "Zangi vè ak koulèv: yon zangi gen ouvèti zòrèy pwason ak zèl naje; yon koulèv gen kal e li pa gen zèl naje."
+   ],
+   "calx": [
+    [
+     "Y ap viv nan rivyè a ak sous yo",
+     "Zangi jòn viv nan rivyè, ti rivyè ak sous pandan plizyè ane",
+     "Rivyè Florid"
+    ],
+    [
+     "Jèn k ap rive soti nan lanmè",
+     "Yo pran echantiyon ti zangi vè chak prentan sou kòt Atlantik Florid; yo poko etidye dat yo sou kòt Gòlf la",
+     "Kòt Atlantik Florid"
+    ],
+    [
+     "Y ap ale nan lanmè pou ponn",
+     "Zangi ajante pati soti fen ete rive pandan otòn",
+     "Nan tout zòn li"
+    ],
+    [
+     "Granmoun k ap pati pou lanmè",
+     "Chak sezon fredi, zangi ki fin grandi kite rivyè ak estyè yo pou Lanmè Sagas",
+     "Nan tout zòn li (U.S. Fish & Wildlife Service)"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive mas · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Zangi ajante yo ale nan lanmè",
+     "Soti septanm rive novanm · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ]
+   ],
+   "life": [
+    "Nan Florid, kèk etid ki fèt sou zangi anndan peyi a te gade popilasyon nan sous dlo yo, tankou Peacock Springs nan konte Suwannee.",
+    "Zangi ajante ki fin grandi gen do pi fonse, vant ajante ak gwo je.",
+    "Li viv nan rivyè ak anbouchi sou tout kòt Atlantik la, soti Venezwela rive Grenlann ak Islann, epi sou kòt Gòlf la ak nan Mississippi a.",
+    "Kouran lanmè yo pote ti zangi yo pandan jiska yon ane anvan yo rive sou kòt la tankou zangi vit ki mezire 2 a 3 pous.",
+    "Femèl yo grandi jiska 4 pye; mal yo sèlman anviwon yon pye edmi. Yon zangi ka viv soti 5 rive plis pase 40 ane.",
+    "De sous nou yo pa dakò sou ki lè granmoun yo pati: youn di fen ete rive otòn, lòt la di ivè. Nou montre tou de.",
+    "Nan Delaware a, zangi se prensipal pwason moul elliptio lès yo bezwen pou yo fè pitit, e moul sa yo fè pi gwo pwa lavi bèt ki nan rivyè a.",
+    "Nan New Hampshire li ase komen nan rivyè bò kòt yo men, akòz baraj, li viv sèlman nan yon ti pati nan dlo li te konn sèvi. Zangi ajante granmoun yo kòmanse desann ak premye gwo lapli nan mitan ete, e yo kontinye rive nan fen otòn (New Hampshire Fish and Game).",
+    "Rivyè St. Johns: yo swiv jèn zangi vè yo toupre la an janvye–mas. Zangi ajante yo ale nan lanmè nan otòn; yo poko mezire kilè yo kite St. Johns.",
+    "Rivyè Merrimack: lontan zangi Amerik te monte Merrimack an gwo kantite, e yo se youn nan kat pwason ki nan kè plan 2021 pou relouvri chemen an nan baraj rivyè a."
+   ],
+   "ident": [
+    "Pwason ki gen fòm koulèv, ak yon zèl long ki kouri sou do a, vire sou ke a epi kontinye anba vant lan, ak ti zèl dèyè tèt la.",
+    "Jòn-vèt rive mawon oliv pandan l ap grandi; ajante lè li pare pou ponn."
+   ]
+  },
+  "striped-mullet": {
+   "intro": "Pwason sotè rivyè ak sous Florid yo. Li manje alg ak debri, li monte byen lwen nan rivyè yo pandan ete, epi chak otòn li fè gwoup pou l al ponn nan Gòlf la.",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "status": "Estab",
+   "labelNote": "An sante epi l ap refè nan Florid. Moun peche l pou manje; kite sa k ap ponn nan otòn yo fè vwayaj yo.",
+   "eat": [
+    "Florida Department of Health mete milèt pami pwason ki gen mwens mèki pou chwazi olye pwason ki gen anpil mèki.",
+    "Kanmenm, tcheke konsèy pou dlo egzak kote w ap peche a."
+   ],
+   "kind": [
+    "Kite gwo bann milèt ki gen ze nan otòn fè vwayaj yo pou al ponn; se yo ki pwason ane pwochèn.",
+    "FWC fikse sezon ak kantite milèt chak ane pou rekiperasyon an kontinye; gade paj aktyèl la."
+   ],
+   "calx": [
+    [
+     "Monte rivyè a ak sous yo",
+     "Li monte anpil mil nan rivyè pandan ete",
+     "Nan tout Gòlf la"
+    ],
+    [
+     "An bann nan pati anba estyè a",
+     "Pwason ki pare rasanble anvan yo pati nan fon lanmè",
+     "Nan tout Gòlf la"
+    ],
+    [
+     "Ponn nan fon lanmè",
+     "Soti oktòb rive janvye, pi fò nan novanm–desanm, a 40–50 mil nan fon lanmè",
+     "Nan tout Gòlf la"
+    ],
+    [
+     "Y ap ale nan gwo lanmè pou ponn",
+     "Soti oktòb rive janvye · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Pi gwo moman yo ale nan lanmè",
+     "Soti novanm rive desanm · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Y ap ale nan gwo lanmè pou ponn",
+     "Soti oktòb rive janvye · fenèt rejyonal",
+     "Rivyè Suwannee"
+    ],
+    [
+     "Pi gwo moman yo ale nan lanmè",
+     "Soti novanm rive desanm · fenèt rejyonal",
+     "Rivyè Suwannee"
+    ]
+   ],
+   "calGap": "Okenn etid pa t mezire dat milèt nan Suwannee a li menm; dat yo se pou tout Gòlf la.",
+   "life": [
+    "Ti pwason yo tounen soti nan fon lanmè al nan anbouchi yo lè yo rive anviwon yon pous longè.",
+    "Yo te peche mullet Florid yo twòp anvan yo te sispann lapèch ak filè an 1995, e depi lè sa a y ap refè.",
+    "Rivyè St. Johns: granmoun yo ale an gwoup pou ponn nan gwo lanmè, sitou an novanm ak desanm.",
+    "Rivyè Suwannee: nan Gòlf la, striped mullet ponn nan gwo lanmè soti oktòb rive janvye, sitou an novanm ak desanm. Dat yo se pou tout Gòlf la."
+   ],
+   "ident": [
+    "Tèt won, de zèl byen separe sou do a, ak ti liy fonse sou kote yo. Yo wè li souvan ap sote.",
+    "Mullet blan (ajante) pi piti, pi klere, e li pa gen liy."
+   ]
+  },
+  "atlantic-sturgeon": {
+   "n": "Estijon Atlantik",
+   "intro": "Yon jeyan kòt la ki ka rive 14 pye, 800 liv ak 60 an, epi ki antre nan rivyè pou ponn.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "An danje pou disparèt",
+   "labelNote": "Kite l nan dlo a. Si yon moun kenbe youn pa aksidan, lage l ak anpil swen (New York).",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; kite yo nan dlo a.",
+   "share": [
+    "Estijon sote soti nan dlo a e yo lou e yo gen plak di sou kò yo. Sou rivyè kote yo sote, ale dousman epi mete jilè sovtaj."
+   ],
+   "kind": [
+    "Si ou kwoke youn pa aksidan, lage l ak swen e vit.",
+    "Si ou jwenn yon estijon ki bloke atè, ki blese oswa ki mouri nan Sidès la, rele NOAA nan (844) 788-7491 oswa ekri noaa.sturg911@noaa.gov."
+   ],
+   "look": [
+    "Estijon nen kout la pataje rivyè sa yo. Toulède ra: lage nenpòt nan yo touswit."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Fen ete ak otòn, lè dlo a ap refwadi, nan rivyè soti Georgia rive Bè Chesapeake; kèk rivyè gen yon gwoup prentan tou",
+     "Soti Georgia rive Bè Chesapeake"
+    ],
+    [
+     "Ponn nan Hudson",
+     "Granmoun yo tounen nan Hudson pou ponn nan me ak jen, apre sa yo tounen nan lanmè; jèn yo rete nan rivyè a 2 a 6 ane",
+     "Rivyè Hudson"
+    ]
+   ],
+   "calGap": "Dat Hudson yo ajoute dapre New York. Mwa Delaware ak Connecticut yo poko ajoute.",
+   "life": [
+    "Ti pwason ki fèk kale yo desann ak kouran an rive nan dlo ki mele ak sèl, e yo ka rete la 1 a 5 ane anvan yo soti sou kòt la.",
+    "Baraj bloke kote li ponn sou Cape Fear, Santee-Cooper ak Savannah. Bato ki frape yo ak filè ki mete pou lòt pwason touye estijon tou.",
+    "Li viv soti Maine rive Florid. Nan Nòdès la, popilasyon New York Bight ak Chesapeake Bay yo an danje, e popilasyon Gòlf Maine nan menase.",
+    "Yo te estime kantite ki monte Hudson pou ponn a anviwon 870 granmoun pa ane (600 mal, 270 femèl); pa Delaware a, mwens pase 300. Tou de kont yo ansyen (anviwon 2012) e yo ka pa ajou.",
+    "Dènyèman yo jwenn jèn estijon Atlantik nan pati anba rivyè Connecticut la, yon siy ke petèt l ap fè pitit la ankò.",
+    "Rivyè Cape Fear: Toude te konn anpil nan Cape Fear. Shad, striped bass ak aran rivyè yo diminye isit la tou; yo kite aran rivyè yo trankil pou yo ka refè.",
+    "Santee–Cooper: toude an danje epi yo itilize basen Santee a. SCDNR swiv migrasyon estijon nen kout la nan kad Santee River Basin Accord.",
+    "Rivyè Altamaha: etid swivi yo montre estijon Atlantik Altamaha a ponn sèlman nan otòn. Estijon nen kout la pafwa tonbe nan filè shad epi yo remete l nan rivyè a.",
+    "Rivyè St. Johns: an danje nan Sidès la. Chèchè lokal yo di an 2024 yo kòmanse jwenn estijon nan rivyè a ankò.",
+    "Rivyè Pee Dee ak Edisto: nan Kawolin di Sid, yo te wè ze nan otòn ak nan prentan nan rivyè Pee Dee, Edisto, Combahee ak Savannah, e petèt nan Waccamaw.",
+    "Chesapeake Bay: nan rivyè soti Georgia rive Chesapeake, granmoun yo fè ze nan fen ete ak nan otòn, e nan kèk nan rivyè sa yo yon lòt gwoup fè ze nan prentan. NOAA site James, York ak Rappahannock pami rivyè estijon bè a."
+   ],
+   "ident": [
+    "Senk ranje plak zo, kat bab devan bouch la ak yon ke ki sanble ak ke reken.",
+    "Nwa ble rive mawon oliv anwo, blan anba. Pi gwo pase estijon bèk kout la, ak yon bouch pi piti."
+   ]
+  },
+  "shortnose-sturgeon": {
+   "n": "Estijon bèk kout",
+   "intro": "Pi piti estijon nan rivyè kòt lès yo, ki pase pi fò lavi l nan bouch rivyè a.",
+   "mig": "Bouch rivyè → anwo rivyè a pou ponn",
+   "status": "An danje pou disparèt",
+   "labelNote": "An danje pou disparèt. Kite l nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; kite yo nan dlo a.",
+   "kind": [
+    "Si ou kwoke youn pa aksidan, lage l ak swen e vit.",
+    "Si ou jwenn yon estijon ki bloke atè, ki blese oswa ki mouri nan Sidès la, rele NOAA nan (844) 788-7491 oswa ekri noaa.sturg911@noaa.gov."
+   ],
+   "look": [
+    "Estijon Atlantik la pataje rivyè sa yo. Toulède ra: lage nenpòt nan yo touswit."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a",
+     "Soti janvye rive avril nan Sid la",
+     "Rivyè sid yo"
+    ],
+    [
+     "Granmoun yo redesann",
+     "Touswit apre yo fin ponn",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Sous nou an pa bay tanperati dlo pou ponn ni dat larivyè pa larivyè.",
+   "life": [
+    "Li kale nan dlo dous e li pase pifò tan li nan anbouchi a. Apre ponn, granmoun yo tounen desann rivyè a byen vit.",
+    "Li viv anviwon 30 ane an mwayèn e li ka rive 67. Li grandi jiska 4.5 pye ak 50 liv.",
+    "Lontan li te rive nan sid jis nan rivyè St. Johns nan Florid. Jodi a li viv nan omwen 41 bè ak rivyè, pami yo Cape Fear, Cooper, Savannah ak Altamaha.",
+    "Menas li yo se baraj, move kalite dlo, fouye fon rivyè, dlo yo retire, ak filè ki mete pou lòt pwason.",
+    "Zòn li te konn soti nan rivyè Saint John nan New Brunswick rive nan rivyè St. Johns nan Florid.",
+    "Sou rivyè Connecticut la, baraj bloke vwayaj li e yo chanje koule dlo ki te konn bay siyal pou ponn; pwason ki anba baraj Holyoke yo koupe ak kote pou fè pitit ki pi wo nan rivyè a.",
+    "Estijon bèk kout yo te make toupre Albany nan ane 1990 yo te repran la an avril 2026, prèske 30 ane apre.",
+    "Rivyè Cape Fear: Toude te konn anpil nan Cape Fear. Shad, striped bass ak aran rivyè yo diminye isit la tou; yo kite aran rivyè yo trankil pou yo ka refè.",
+    "Santee–Cooper: toude an danje epi yo itilize basen Santee a. SCDNR swiv migrasyon estijon nen kout la nan kad Santee River Basin Accord.",
+    "Rivyè Savannah: granmoun yo ponn nan ivè ak prentan, soti janvye rive avril, epi pifò kite dlo dous la touswit apre. Kèk estijon Atlantik nan rivyè sid yo monte nan otòn oswa nan toude sezon yo.",
+    "Rivyè Altamaha: etid swivi yo montre estijon Atlantik Altamaha a ponn sèlman nan otòn. Estijon nen kout la pafwa tonbe nan filè shad epi yo remete l nan rivyè a.",
+    "Rivyè St. Marys: an danje epi yo jwenn li nan St. Marys. Nenpòt fwa ou wè youn, sa ede chèchè FWC yo: rapòte l.",
+    "Rivyè St. Johns: an danje depi plizyè dizèn ane. Yon gid 2023 di popilasyon St. Johns la ka disparèt oswa prèske.",
+    "Rivyè Pee Dee ak Edisto: South Carolina DNR site popilasyon posib nan rivyè Ashepoo, Combahee ak Edisto ak nan rivyè Winyah Bay yo (Pee Dee, Waccamaw ak Black); moun pa konnen anpil sou eta yo. Sanble yo raman kite rivyè kote yo te fèt la."
+   ],
+   "ident": [
+    "Pi piti pase estijon Atlantik la, ak yon bouch pi gwo ak yon bèk pi kout."
+   ]
+  },
+  "striped-bass": {
+   "intro": "Yon gwo pwason kòt ki gen tras sou kò l, ki antre chak prentan nan dlo dous oswa dlo somat pou ponn. St. Johns se pwent sid zòn li sou Atlantik la.",
+   "mig": "Lanmè oswa bouch rivyè → dlo dous pou ponn",
+   "status": "Ap refè",
+   "labelNote": "Popilasyon Atlantik la pi ba pase gwosè yo vize a epi y ap refè l. Eta l nan chak rivyè Sidès poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "NOAA di se yon bon sous pwoteyin ki pa gen anpil grès ak selenyòm. Valè laboratwa pou chak 100 g poko ajoute.",
+   "eat": [
+    "Rivyè Hudson: Department of Health New York di pa manje ba raye yo pran ant Troy ak Catskill. Kèk rete la lontan apre yo fin ponn e yo gen nivo PCB ki souvan twa a kat fwa pi wo pase ba ki pi nan sid.",
+    "Konsèy sou ki kantite ou ka manje san danje diferan selon eta ak selon dlo a. Tcheke paj depatman sante eta ou a pou rivyè egzak la."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche; yo fikse kantite ak gwosè pou ede pwason yo tounen an kantite."
+   ],
+   "calx": [
+    [
+     "Y ap monte pou ponn",
+     "Prentan",
+     "Nan tout zòn li"
+    ],
+    [
+     "Monte pou ponn nan Hudson",
+     "Granmoun yo monte soti nan lanmè chak prentan pou ponn; ekip eta a pran pwason k ap ponn la soti avril rive jen",
+     "Rivyè Hudson"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti mas rive avril · etidye nan rivyè sa a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Y ap tounen nan lanmè",
+     "Soti me rive jen · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Cape Fear"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Cape Fear"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Y ap repoze nan ti rivyè fre sous yo",
+     "Soti jen rive out · etidye nan rivyè sa a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive kòmansman jen · etidye nan rivyè sa a",
+     "Chesapeake Bay"
+    ]
+   ],
+   "calGap": "Sous nou an di sèlman 'prentan'. Mwa St. Johns ak lòt larivyè Sidès yo poko ajoute.",
+   "life": [
+    "Sou kòt lès la li soti nan rivyè St. Lawrence rive nan rivyè St. Johns, e nan Gòlf la soti Florid rive Lwizyàn.",
+    "Kèk granmoun pase pifò lavi yo nan rivyè ak anbouchi; lòt yo viv nan lanmè.",
+    "Lav yo desann ak kouran an al nan dlo kote yo grandi: dèlta rivyè, bra lanmè ak anbouchi.",
+    "Li ka rive 5 pye ak 77 liv, e viv 30 ane. Granmoun yo manje ti pwason, krab ak kalma.",
+    "Yo jwenn li nan bouch rivyè Connecticut la.",
+    "Hudson se yon kote ti pwason ki fèk kale yo grandi.",
+    "Pou twazyèm ane youn dèyè lòt (2023–2025), ankèt New York la jwenn striped bass pa fè anpil pitit nan Hudson; yo pa konnen rezon an.",
+    "Rivyè Roanoke: pwason ki fèt isit la kòmanse migrasyon ponn yo an mas epi yo antre nan rivyè a lè dlo a monte nan 60 °F yo. Kòmansman 60 yo atire yo sou kote ponn yo; pi gwo ponn lan fèt a 64–68 °F. NCWRC pran echantiyon Weldon chak semèn soti kòmansman avril rive mitan me. Apre yo fin ponn yo tounen nan Albemarle Sound.",
+    "Rivyè Cape Fear: striped bass Cape Fear depann de pwason yo mete. An 2018, dlo ki t ap chofe nan mitan avril te lanse kous ponn yo; se ant Lock and Dams 2 ak 3 yo ranmase plis ze.",
+    "Rivyè Savannah: ze striped bass ak shad flote pase bò Savannah River Site an avril ak me.",
+    "Rivyè St. Johns: ponn natirèl la te sispann nan kòmansman ane 1970 yo; yo mete pwason chak ane depi 1972. Nan ete yo rete nan ti rivyè fre sous yo tankou Blue Spring.",
+    "Chesapeake Bay: 70 a 90 pousan bas raye Atlantik fè ze nan bè a, soti avril rive kòmansman jen, nan dlo dous oswa dlo sale-dous toupre rivaj rivyè mare li yo. Apre sa granmoun yo desann nan bè a, e kèk ale jiska oseyan an."
+   ],
+   "ident": [
+    "Yon kò solid ak sèt oswa uit liy fonse san koupe sou chak kote.",
+    "Oliv, ble oswa fonse anwo, e blan oswa ajante anba."
+   ]
+  },
+  "atlantic-salmon": {
+   "n": "Somon Atlantik",
+   "intro": "Dènye somon Atlantik sovaj Etazini yo monte nan kèk grenn rivyè nan Maine.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "An danje pou disparèt",
+   "labelNote": "An danje pou disparèt. Mwens pase anviwon 1000 a 1200 granmoun tounen nan rivyè Etazini yo nan yon ane. Kite l nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Somon Atlantik sovaj an danje; kite yo nan dlo a.",
+   "kind": [
+    "Si ou kwoke youn pa aksidan, lage l touswit san ou pa leve l soti nan dlo a.",
+    "Ede lè ou sipòte pasaj pou pwason ak retire baraj sou rivyè somon Maine yo."
+   ],
+   "calx": [
+    [
+     "Jèn yo ale nan lanmè",
+     "Prentan",
+     "Gòlf Maine"
+    ],
+    [
+     "Granmoun yo tounen nan rivyè kote yo te fèt",
+     "Soti me rive oktòb, apre 1 a 3 ane nan lanmè; ponn nan vini apre sa nan oktòb ak novanm",
+     "Rivyè Maine"
+    ],
+    [
+     "Ponn",
+     "Otòn",
+     "Gòlf Maine"
+    ]
+   ],
+   "calGap": "Mwa yo se pou larivyè Maine yo an jeneral. Dat larivyè pa larivyè pou Kennebec ak Androscoggin poko ajoute.",
+   "life": [
+    "Dènye popilasyon sovaj Etazini yo viv nan omwen uit rivyè nan Maine, pami yo Penobscot, Kennebec ak Androscoggin.",
+    "Pifò pase de ivè nan lanmè anvan yo tounen.",
+    "Menas li yo se baraj, ti kantite ki siviv nan lanmè, kote li viv ki gate, maladi ak elvaj pwason.",
+    "Lontan Penobscot te konn wè 75,000 a 100,000 somon tounen chak ane; jodi a li toujou gen pi gwo kantite ki rete Ozetazini.",
+    "Trè piti siviv nan lanmè: pou chak 1,000 jèn somon ki kite Penobscot, sèlman anviwon 5 tounen kòm granmoun.",
+    "Depi 1992, plis pase 80% granmoun ki tounen nan rivyè Maine yo te soti nan jèn somon yo te lage nan Penobscot.",
+    "Rivyè Merrimack: lontan somon Atlantik te monte Merrimack an gwo kantite. Chak ane nan senk ane anvan 2021, dis oswa mwens te retounen nan rivyè a."
+   ],
+   "ident": [
+    "Granmoun k ap tounen yo ajante klere, apre sa yo vin fonse rive koulè bwonz anvan yo ponn. Anjeneral 28 a 30 pous ak 8 a 12 liv.",
+    "Jèn pwason yo gen ba fonse kanpe ak tach wouj ak nwa."
+   ]
+  },
+  "american-shad": {
+   "intro": "Pi gwo nan aran rivyè yo, ki monte nan rivyè Atlantik yo depi Florid rive Newfoundland.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Eta pou konfime",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "trig": "Ponn nan rive nan pi wo nivo li a anviwon 65 °F, anjeneral ant solèy kouche ak minwi.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou rivyè egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Monte a kòmanse nan Florid",
+     "Depi novanm nan Florid",
+     "Florid"
+    ],
+    [
+     "Monte nan dlo nò yo",
+     "Me oswa jen",
+     "Rivyè nò yo"
+    ],
+    [
+     "Y ap antre nan Hudson",
+     "Yon lè nan avril, lè pyebwa shadbush la fè flè",
+     "Rivyè Hudson"
+    ],
+    [
+     "Asansè pwason yo louvri sou Susquehanna",
+     "Soti anviwon 1 avril, oswa depi dlo a rive 50°F",
+     "Rivyè Susquehanna"
+    ],
+    [
+     "Monte Connecticut",
+     "Li antre nan rivyè a nan fen mas oswa nan avril e li rive nan asansè pwason Holyoke Dam nan fen avril oswa kòmansman me",
+     "Rivyè Connecticut"
+    ],
+    [
+     "Redesann Connecticut",
+     "Apre yo fin ponn, granmoun yo naje tounen desann, sitou lajounen, nan jen ak jiyè; jèn yo ale nan lanmè soti septanm rive novanm",
+     "Rivyè Connecticut"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti mas rive me · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive avril · etidye nan rivyè sa a",
+     "Rivyè Cape Fear"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Rivyè Cape Fear"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Rivyè Cape Fear"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Santee–Cooper"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive avril · konte isit la",
+     "Santee–Cooper"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Santee–Cooper"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Y ap tounen nan lanmè",
+     "Soti novanm rive desanm · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · etidye nan rivyè sa a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Ponn",
+     "Soti janvye rive avril · etidye nan rivyè sa a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Ponn",
+     "Soti fevriye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive mas · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Altamaha"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Altamaha"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive me · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Altamaha"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive avril · fenèt rejyonal",
+     "Rivyè St. Marys"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive mas · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Pi gwo moman kous la",
+     "Soti desanm rive janvye · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · etidye nan rivyè sa a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Ponn",
+     "Soti janvye rive avril · etidye nan rivyè sa a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Monte pou ponn",
+     "Prentan · fenèt rejyonal",
+     "Kawolin di Nò"
+    ],
+    [
+     "Granmoun yo sonde nan rivyè a",
+     "Soti fevriye rive me oswa jen · etidye nan rivyè sa a",
+     "Rivyè Ogeechee"
+    ],
+    [
+     "Jèn yo sonde nan rivyè a",
+     "Soti jiyè rive septanm · etidye nan rivyè sa a",
+     "Rivyè Ogeechee"
+    ],
+    [
+     "Monte pou ponn",
+     "Prentan · fenèt rejyonal",
+     "Chesapeake Bay"
+    ],
+    [
+     "Nan asansè pwason baraj Essex la",
+     "Me rive kòmansman jiyè · konte isit la",
+     "Rivyè Merrimack"
+    ]
+   ],
+   "calGap": "Sous nou an pa nonmen larivyè. Dat pou chak larivyè poko ajoute.",
+   "life": [
+    "Nan sid Kawolin di Nò, granmoun yo ponn yon sèl fwa epi yo mouri. Nan rivyè nò yo, yo ka tounen nan lanmè epi ponn ankò.",
+    "Yon femèl ka ponn jiska 600,000 ze nan yon sezon.",
+    "Lontan Delaware te gen pi gwo kantite shad pami tout rivyè kòt Atlantik la, petèt plizyè dizèn milyon pwason. Kòm pa gen baraj sou gwo kouran li, shad toujou ka naje 330 mil oswa plis monte rivyè a.",
+    "Sou Susquehanna a, gen kat baraj nan wout la. Chak gen yon asansè oswa yon nechèl pou pwason, e nan baraj Conowingo yo pote shad nan kamyon epi lage yo pi wo pou yo ponn.",
+    "Baraj ki te bloke kote yo ponn fè shad disparèt nan anpil rivyè depi kòmansman ane 1800 yo.",
+    "Nan baraj Holyoke, yo te deja monte 324,172 shad rive 1 jiyè 2025.",
+    "Nan New Hampshire pifò shad monte pa rivyè Merrimack ak Connecticut, e rete kèk ti popilasyon nan rivyè bò kòt yo. Eta a pote granmoun nan kamyon anwo baraj yo, e yo leve jèn shad nan Nashua National Fish Hatchery (New Hampshire Fish and Game).",
+    "Rivyè Roanoke: American shad rive nan kote ponn Weldon ak Gaston nan prentan. Ponn lan t ap fini nan mitan me 2018, e yon gwoup an reta te rive jiska fen me an 2013.",
+    "Rivyè Cape Fear: pifò ponn American shad fèt anba Lock and Dam 1. Peche ak filè anba l te kòmanse 20 fevriye an 2015, yon siy kous la te kòmanse, epi NCWRC pran echantiyon pandan prentan jiskaske dlo a vin twò cho.",
+    "Santee–Cooper: shad antre nan rivyè Kawolin di Sid yo lè dlo a rive 55 °F, souvan soti mitan janvye rive avril; pi gwo ponn lan jeneralman an mas ak avril. Asansè a konte yo lè yo pase.",
+    "Rivyè Savannah: American shad ponn nan rivyè a soti janvye rive avril; ze yo desann ak dlo a epi jèn shad yo ale nan fen otòn oswa kòmansman ivè. Anviwon 158,000–217,000 shad te rive nan eklis ak baraj la an 2001–2002. Nan prentan dlo wo 2020 an, yo te rive pase jiska Augusta Shoals.",
+    "Rivyè Altamaha: Georgia DNR kenbe peche shad nan janvye–mas, pandan kous la ap fèt; gade dat yo kounye a. Yon etid 2023–2024 te pran echantiyon soti mitan janvye rive fen me pou jwenn kote shad ponn nan pati anwo sistèm nan; yo poko pibliye kote yo ye.",
+    "Rivyè St. Marys: American shad, hickory shad ak blueback herring antre nan St. Marys nan ivè ak prentan pou ponn.",
+    "Rivyè St. Johns: shad Florid yo mouri apre yo fin ponn. Yo deplase plis lè dlo a pi frèt nan ane a, anviwon 57–68 °F.",
+    "Rivyè Neuse ak Tar: chak prentan alòz ameriken, yo rele alòz blan nan Kawolin di Nò, monte rivyè Roanoke, Chowan, Neuse, Tar ak Cape Fear pou fè ze.",
+    "Rivyè Ogeechee: Georgia DNR fè sondaj alòz granmoun isit la chak mwa soti fevriye rive me oswa jen, ak jèn alòz nan jiyè, out ak septanm.",
+    "Rivyè Satilla: Georgia DNR mete Satilla nan lis rivyè kote yo te konn peche alòz, epi li pa bay okenn nouvèl sou monte a kounye a.",
+    "Chesapeake Bay: alòz yo tounen chak prentan nan rivyè bè a pou fè ze. Yo pa peche yo pou vann ankò nan pifò rejyon an, e ajans yo ap mete alòz ki leve nan pepinyè nan rivyè yo. Jèn yo rete nan dlo kote yo grandi, epi yo manje zooplankton ak ensèk.",
+    "Rivyè Merrimack: shad monte rivyè a chak prentan jiska asansè pwason baraj Essex nan Lawrence, Massachusetts, premye baraj sou rivyè a. Nan 2006 premye shad yo te rive 5 me; New Hampshire di monte shad la anjeneral fini ant kòmansman ak mitan jiyè. Yon plan 2021 pou louvri sèt lòt baraj ka prèske double abita ze pou shad ak aran rivyè, soti 4,200 rive plis pase 7,200 kawo."
+   ],
+   "ident": [
+    "Do ble oswa vèt ak kote ajante, ak yon tach fonse dèyè kouvèti zòrèy la, epi yon ranje tach pi piti apre li.",
+    "Femèl yo souvan rive anviwon 24 pous e mal yo anviwon 20."
+   ]
+  },
+  "sea-lamprey": {
+   "n": "Lanpwa lanmè",
+   "intro": "Yon pwason ki gen fòm zangi, natif natal Atlantik la, ki bati nich wòch nan rivyè, ki ponn yon sèl fwa epi mouri.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Natif natal kòt Atlantik la",
+   "labelNote": "Yon pwason natif natal rivyè Atlantik yo. Kite l fini vwayaj li.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a.",
+   "kind": [
+    "Pa deranje nich yo ni pwason k ap ponn."
+   ],
+   "calx": [
+    [
+     "Monte rivyè a epi ponn",
+     "Li antre nan ti rivyè nan kòmansman prentan; yo anrejistre ponn nan avril e sa ka kontinye rive nan ete",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ponn nan rivyè Massachusetts",
+     "Me ak jen, lè ti rivyè yo rive 50 a 59°F; ze yo kale nan anviwon de semèn",
+     "Rivyè Connecticut ak Merrimack (Massachusetts)"
+    ]
+   ],
+   "calGap": "Mwa pou larivyè Connecticut ak Merrimack yo soti Massachusetts. Lòt larivyè Nòdès yo poko ajoute.",
+   "life": [
+    "Mal yo retire gravye ak wòch pou fè yon nich an fòm kwasan; femèl yo konn ede.",
+    "Granmoun yo fè pitit yon sèl fwa epi yo mouri.",
+    "Ti lanpwa yo viv antere nan labou ak sab rivyè a pandan anviwon 4 a 17 ane, y ap filtre manje nan dlo a.",
+    "Menm espès sa a te rive nan Gran Lak yo pa kanal nan ane 1800 yo. La, se yon etranje; sou kòt Atlantik la, li natif natal.",
+    "Rivyè Connecticut gen youn nan pi gwo kantite lanpwa lanmè yo konnen sou kòt lès la.",
+    "Kont ki fèt nan baraj Holyoke sou Connecticut la montre kantite jodi a se anviwon mwatye sa li te ye.",
+    "Nich wòch yo netwaye fon rivyè a, e lòt pwason tankou shiner, fallfish ak twit sèvi ak nich yo kite yo apre.",
+    "Nan New Hampshire li monte Connecticut, Merrimack ak rivyè bò kòt yo rive nan premye baryè li pa ka pase; baraj anpeche li rive nan pifò kote li pi renmen ponn (New Hampshire Fish and Game).",
+    "Rivyè Sidès yo: paj USFWS la bay zòn natif yo sèlman kòm kòt Atlantik lès Etazini, kidonk pa gen okenn rivyè Sidès ki mete isit la ankò (tcheke 28 Nov 2026).",
+    "Rivyè Merrimack: lontan lanprwa lanmè te monte Merrimack an gwo kantite, e yo se youn nan kat pwason ki nan kè plan 2021 pou relouvri chemen an nan baraj rivyè a."
+   ],
+   "ident": [
+    "305 a 610 mm longè, mawon fonse rive nwa, ak desen mab sou do a.",
+    "De zèl do byen separe ak yon ke an fòm pèl."
+   ]
+  },
+  "humpback-chub": {
+   "intro": "Yon ti pwason fanmi kap yo ki viv nan kanyon cho ak wòch rivyè Colorado a, ak yon bòs dèyè tèt li.",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "status": "Ra",
+   "labelNote": "Ra, epi anba pwoteksyon depi 1973. Se senk popilasyon sèlman ki rete. Kite l nan dlo a.",
+   "trig": "Li ponn lè dlo a rive 15 a 20 °C (59 a 68 °F).",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Li ra; kite l nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Prentan, lè dlo a rive 59 a 68 °F",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Sous nou an pa bay mwa egzak yo nan chak kanyon.",
+   "life": [
+    "Rete senk popilasyon: kat nan kanyon anwo Lak Powell (Black Rocks, Westwater, Desolation ak Gray, ak Cataract) e youn nan Grand Canyon, ak rivyè Little Colorado ak Havasu Creek.",
+    "Yon pwason anjeneral rete nan yon mòso rivyè 16 a 32 km.",
+    "Li viv 20 a 40 ane.",
+    "Gwo baraj ak anpil dlo moun pran chanje fason rivyè a koule, e pwason yo pote soti lòt kote manje ti pitit yo."
+   ],
+   "ident": [
+    "Yon bòs ki leve dèyè tèt la ak yon kò mens e plat.",
+    "Granmoun yo rive anviwon 1.5 pye ak 2.6 liv."
+   ]
+  },
+  "razorback-sucker": {
+   "intro": "Yon gwo pwason rivyè Colorado a ki viv lontan, ak yon do zo file dèyè tèt li.",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "status": "An danje pou disparèt",
+   "labelNote": "An danje pou disparèt. Li ka viv plis pase 40 an, men pwason yo mennen soti lòt kote manje ze l ak pitit li. Kite l nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; kite yo nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Pandan gwo dlo prentan, nenpòt lè soti anviwon novanm rive jen selon tanperati dlo a",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Sous nou an pa bay mwa ponn pou chak larivyè ak lak.",
+   "life": [
+    "Granmoun yo vwayaje al sou ban wòch won pou ponn, e yo tounen sou menm ban yo chak prentan.",
+    "Ti pwason ki fèk kale yo desann ak kouran an al nan dlo kalm ak marekaj ki inonde bò rivyè a.",
+    "Li viv plis pase 40 ane.",
+    "Baraj chanje fason rivyè a koule, tanperati li ak plenn inondasyon li yo, e pwason yo pote soti lòt kote manje ze yo ak ti pitit yo."
+   ],
+   "ident": [
+    "Yon do zo file tankou razwa dèyè tèt la.",
+    "Oliv, pi fonse anwo e pi klè anba; jiska anviwon 3 pye ak anviwon 10 liv."
+   ]
+  },
+  "colorado-pikeminnow": {
+   "intro": "Pi gwo pwason fanmi kap yo ki natif natal Amerik di Nò, ki te konn rive sis pye longè, epi yon gwo vwayajè rivyè Colorado a.",
+   "mig": "Li vwayaje jiska 200 mil anndan rivyè a pou ponn",
+   "status": "Ra",
+   "labelNote": "Ra, epi anba pwoteksyon depi 1973. Kite l nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Li ra; kite l nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Y ap ale sou ban pou ponn",
+     "Fen prentan",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ponn",
+     "Soti mitan rive fen jen",
+     "Nan tout zòn li"
+    ]
+   ],
+   "life": [
+    "Granmoun yo ka vwayaje plis pase 200 mil pou rive sou ban gravye kote yo ponn.",
+    "Lontan li te konn grandi jiska 6 pye ak 88 liv; pi long yo pran dènye tan sa yo te anviwon 4 pye.",
+    "Li viv plis pase 50 ane.",
+    "Jodi a li viv nan rivyè Colorado, Green ak San Juan; pwason San Juan yo soti nan elvaj.",
+    "Gwo baraj ak dlo moun pran chanje fason rivyè a koule e yo bloke vwayaj li."
+   ],
+   "ident": [
+    "Blan ajante ak vant koulè krèm, ak yon machwè long san dan."
+   ]
+  },
+  "rio-grande-silvery-minnow": {
+   "intro": "Yon ti pwason ki te konn naje nan Rio Grande ak Pecos jis nan Gòlf la, epi ki kounye a kenbe nan yon sèl bout rivyè nan New Mexico.",
+   "mig": "Ze yo desann ak kouran an",
+   "status": "Li viv nan 7% ansyen zòn li",
+   "labelNote": "Li siviv nan anviwon 7 pousan dlo kote li te konn viv. Kite l nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a.",
+   "kind": [
+    "Si ou pran youn nan filè pa aksidan, remete l touswit nan rivyè a."
+   ],
+   "calGap": "Sous nou an pa bay mwa ponn yo. Ponn nan dire youn a de mwa.",
+   "life": [
+    "Jodi a li viv sèlman nan Rio Grande, soti nan baraj Cochiti desann rive nan rezèvwa Elephant Butte.",
+    "Li disparèt nan rivyè Pecos ak nan pati Texas Rio Grande la.",
+    "Li lage ze li nan dlo louvri, kote yo flote jis anba sifas la.",
+    "Pifò viv anviwon 18 mwa; kèk rive 3 ane."
+   ],
+   "ident": [
+    "Jiska anviwon 4.6 pous longè."
+   ]
+  },
+  "chinook-salmon": {
+   "n": "Somon chinook",
+   "intro": "Pi gwo somon Pasifik la. Li monte nan Sacramento ak San Joaquin nan Kalifòni epi, pi nan nò, nan Klamath, Columbia, Snake, anwo Willamette ak rivyè Puget Sound yo.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "An danje pou disparèt (monte ivè Sacramento)",
+   "labelNote": "Monte ivè rivyè Sacramento a an danje pou disparèt. Monte nan rivyè Snake, Puget Sound, Central Valley ak sou kòt Kalifòni menase. Nou poko verifye ki monte ki ka sipòte lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche: gen kèk monte ki gen twò piti pwason pou pran."
+   ],
+   "calx": [
+    [
+     "Ponn monte ivè a",
+     "Ete; ze yo bezwen dlo frèt pou yo viv",
+     "Rivyè Sacramento"
+    ]
+   ],
+   "calGap": "Sous nou yo nonmen migrasyon sezon fredi, prentan, ete ak otòn men yo pa bay mwa pou lè granmoun yo antre nan larivyè Nòdwès yo, lè yo ponn la, oswa lè pitit yo rive nan lanmè. Ajans Washington nan dekri migrasyon yo pa sezon men li pa bay mwa nonplis.",
+   "life": [
+    "Jèn pwason yo desann al nan lanmè; gwo dlo ki vini nan ivè ak prentan ede yo travèse Delta a.",
+    "Pifò viv 3 a 4 ane.",
+    "Menas li yo se baraj ki bloke kote li ponn, dlo yo retire nan rivyè yo, dlo cho nan sechrès, ak pwason yo pote soti lòt kote.",
+    "Nan Nòdwès la, chak rivyè ka gen plis pase yon gwoup k ap monte, e yo ba yo non sezon granmoun yo antre a: rivyè Snake gen yon gwoup prentan ak ete ak yon gwoup otòn.",
+    "Chinook Puget Sound yo sèvi ak rivyè yo depi Elwha al nan lès; Skykomish, rivyè White ak Hamma Hamma pami sa yo nonmen.",
+    "Nan Washington, gwoup prentan ak ete yo antre bonè e yo vwayaje plizyè santèn mil monte rivyè a; gwoup otòn yo ponn pi pre lanmè, souvan nan ti rivyè bò kòt. Tout gwoup rive kote yo ponn anvan otòn fini.",
+    "Ti pwason yo rete nan dlo dous soti twa mwa rive yon ane anvan yo al nan lanmè; Chinook prentan yo anjeneral rete yon ane.",
+    "Sou Klamath la, yo te fin retire kat baraj nèt rive 2 oktòb 2024, e somon ka rive ankò nan anviwon 400 mil kote pou viv; nan mwa oktòb sa a yo te wè yon Chinook gwoup otòn nan yon ti rivyè Oregon, premye ki tounen la depi 1916 (Eta Kalifòni, NOAA Fisheries, Oregon Department of Fish and Wildlife, atravè VOA)."
+   ],
+   "ident": [
+    "Do ble-vèt, kote ajante ak vant blan, ak ti tach nwa sou anwo kò a ak sou ke a.",
+    "Anviwon 3 pye longè e anjeneral 40 liv."
+   ]
+  },
+  "steelhead": {
+   "n": "Twit lakansyèl lanmè (steelhead)",
+   "intro": "Yon twit lakansyèl ki ale nan lanmè, ki vin gwo epi ki tounen nan ti rivyè kote l fèt la pou ponn.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "An danje pou disparèt (sid Kalifòni)",
+   "labelNote": "An danje pou disparèt nan sid Kalifòni. Menase sou rès kòt Kalifòni an, nan Central Valley, nan basen rivyè Snake la ak nan Puget Sound.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a toutotan monte li yo nan Kalifòni an danje oswa menase.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calGap": "Sous nou yo pa bay mwa pou lè granmoun yo retounen oswa ponn, ni nan California ni nan Nòdwès. Ajans Washington nan dekri migrasyon yo pa sezon men li pa bay mwa nonplis.",
+   "life": [
+    "Twit lakansyèl ki rete nan dlo dous tout lavi yo se menm espès la; steelhead se sa ki al nan lanmè yo.",
+    "Kontrèman ak pifò somon Pasifik, yon steelhead ka ponn plis pase yon fwa.",
+    "Anjeneral li viv 5 a 8 ane.",
+    "Sous nou an nonmen rivyè Carmel, rivyè Calaveras, Alameda Creek ak Prairie Creek; pou kounye a se Carmel sèlman ki sou kat la.",
+    "Menas li yo se baraj, kote li viv ki gate oswa ki pèdi, ak yon klima k ap chanje.",
+    "Nan Nòdwès la, sous nou yo nonmen Columbia (anwo, mitan ak anba), basen rivyè Snake, anwo Willamette ak Puget Sound, kote yo nonmen rivyè Elwha, Green ak White.",
+    "Baryè ki rete li soti nan tiyo anba wout ki mal mete rive nan gwo baraj.",
+    "Washington gen gwoup ete ak gwoup ivè. Pwason gwoup ete yo antre sitou nan ete nan rivyè ki nan lès mòn Cascades yo, e yo rive kote yo ponn nan prentan apre a. Pwason gwoup ivè yo ponn pi pre lanmè e yo vwayaje mwens.",
+    "Nan Oregon, steelhead gwoup ivè yo domine ti rivyè bò kòt yo: yo tounen nan dlo dous ant novanm ak avril e yo ponn yon ti tan apre. Pwason gwoup ete yo tounen ant me ak oktòb (Oregon Department of Fish and Wildlife)."
+   ],
+   "ident": [
+    "Jiska anviwon 40 pous ak 30 liv."
+   ]
+  },
+  "green-sturgeon": {
+   "n": "Estijon vèt",
+   "intro": "Yon estijon vèt oliv sou kòt Pasifik la ki ka viv 60 a 70 an.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Menase (popilasyon sid la)",
+   "labelNote": "Popilasyon sid la, ki ponn nan sistèm rivyè Sacramento a, menase. Kite l nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Li menase; kite l nan dlo a.",
+   "kind": [
+    "Si ou kwoke youn pa aksidan, lage l ak swen."
+   ],
+   "look": [
+    "Estijon blan an pataje dlo sa yo. Si ou pa ka konnen kilès ou kwoke, lage l."
+   ],
+   "calx": [
+    [
+     "Y ap antre nan Bè San Francisco",
+     "Soti mitan fevriye rive kòmansman me, apre sa yo monte rivyè Sacramento",
+     "Rivyè Sacramento"
+    ]
+   ],
+   "life": [
+    "Popilasyon sid la ponn nan rivyè Sacramento, Feather ak Yuba; pa nò a nan Klamath, Eel ak Rogue.",
+    "Granmoun yo ponn plizyè fwa nan lavi yo, yo tounen nan rivyè lakay yo chak 3 a 5 ane, e yo pa fè pitit anvan anviwon laj 15 ane.",
+    "Pami menas li yo gen baraj, dlo yo retire nan rivyè yo, polisyon, bato ki frape yo ak alg ki fè mal."
+   ],
+   "ident": [
+    "Vèt oliv; anjeneral 4.5 a 6.5 pye longè e jiska 350 liv."
+   ]
+  },
+  "sockeye-salmon": {
+   "n": "Somon wouj (sockeye)",
+   "intro": "Somon ki bezwen yon lak: ti pitit yo grandi nan lak ak ti rivyè yo anvan yo ale nan lanmè.",
+   "mig": "Lanmè → rivyè ak lak pou ponn",
+   "status": "An danje pou disparèt (rivyè Snake)",
+   "labelNote": "Monte rivyè Snake la an danje pou disparèt epi monte lak Ozette la menase. Kite pwason sa yo nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a pou de monte sa yo. Lòt monte somon sockeye poko ajoute.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calGap": "Sous nou an pa bay mwa pou migrasyon yo ni pou ponn.",
+   "life": [
+    "Li ponn e li grandi nan lak ak nan ti rivyè ki bay lak yo dlo, apre sa li al nan lanmè pou manje e fin grandi.",
+    "Anjeneral li viv 3 a 5 ane.",
+    "Menas li yo se baraj ak tiyo anba wout ki bloke wout kote li ponn, kote li viv ki gate oswa ki pèdi, lapèch ak yon klima k ap chanje.",
+    "Somon wouj bezwen yon lak nan rivyè li: ti pwason yo viv ladan l youn oswa de ane. Nan Washington, pami yo gen Lak Washington, Lak Baker, Lak Ozette, Lak Quinault ak Lak Wenatchee."
+   ],
+   "ident": [
+    "Anviwon 8 liv an mwayèn e jiska 3 pye longè."
+   ]
+  },
+  "coho-salmon": {
+   "n": "Somon coho",
+   "intro": "Yon somon ajan ki gen pitit ki pase omwen yon ete nan ti rivyè, bouch rivyè ak tè mouye anvan yo ale nan lanmè.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Menase (ba Columbia, kòt Oregon)",
+   "labelNote": "Menase nan ba rivyè Columbia, sou kòt Oregon ak sou kòt sid Oregon ak nò Kalifòni; an danje pou disparèt sou kòt santral Kalifòni. Nou poko verifye ki monte ki ka sipòte lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche: gen kèk monte ki gen twò piti pwason pou pran."
+   ],
+   "calGap": "Sous nou an pa bay mwa pou lè granmoun yo retounen.",
+   "life": [
+    "Ti pwason yo rete nan rivyè, anbouchi ak marekaj pandan omwen yon ete.",
+    "Pifò viv twa ane.",
+    "Sou kòt santral Kalifòni, kote coho an danje, sous la nonmen rivyè Russian ak Scott Creek; dlo sa yo poko ajoute nan Sidwès la.",
+    "Menas li yo se baraj ak tiyo anba wout ki bloke wout kote li ponn, kote li viv ki gate oswa ki pèdi, lapèch ak yon klima k ap chanje.",
+    "Nan Washington, granmoun k ap tounen yo rasanble nan bouch ti rivyè yo e yo tann lapli fè dlo a monte anvan yo monte. Yo ponn nan otòn, e ti pwason yo al nan lanmè nan dezyèm prentan yo, anviwon 18 mwa apre.",
+    "Ti rivyè somon bò lanmè Kalifòni: koho te konn soti rivyè Smith toupre Oregon rive rivyè San Lorenzo; kounye a yo pa nan okenn ti rivyè ki vide nan bè San Francisco ankò, ni nan anpil ti rivyè pi lwen nan sid. Granmoun yo antre nan dlo dous soti septanm rive janvye epi yo fè ze sitou soti novanm rive janvye, pafwa jiska fevriye oswa mas. Pifò jèn pase anviwon yon ane nan dlo dous. Gwoup kòt santral Kalifòni an an danje; nan Klamath yo rive jiska baraj Iron Gate ak rivyè Shasta."
+   ],
+   "ident": [
+    "Do ble metal fonse, kote ajante ak vant klè, ak tach nwa sou anwo zèl ke a.",
+    "8 a 12 liv ak 2 a 2.5 pye longè."
+   ],
+   "calx": [
+    [
+     "Y ap antre nan dlo dous pou fè ze",
+     "Soti septanm rive janvye · fenèt rejyonal",
+     "Kalifòni"
+    ],
+    [
+     "Ponn",
+     "Soti novanm rive janvye · fenèt rejyonal",
+     "Kalifòni"
+    ]
+   ]
+  },
+  "chum-salmon": {
+   "n": "Somon chum (keta)",
+   "intro": "Yon gwo somon, ki peze an mwayèn 8 a 15 liv.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Menase (rivyè Columbia, monte ete Hood Canal)",
+   "labelNote": "Monte rivyè Columbia a ak monte ete Hood Canal la menase. Kite pwason sa yo nan dlo a.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a pou de monte sa yo. Lòt monte somon chum poko ajoute.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calGap": "Sous nou an pa bay mwa pou migrasyon yo ni pou ponn.",
+   "life": [
+    "Li ponn nan rivyè; ti pwason yo al nan dlo sale pou manje e fin grandi.",
+    "Anjeneral li viv 3 a 5 ane.",
+    "Menas li yo se baraj ak tiyo anba wout ki bloke wout kote li ponn, kote li viv ki gate oswa ki pèdi, lapèch ak yon klima k ap chanje.",
+    "Nan Washington, somon chum ponn nan ti rivyè bò kòt ak nan pati anba pi gwo rivyè yo, kote moun ka wè yo an gwo kantite nan otòn. Ti pwason yo pase sèlman kèk jou nan dlo dous anvan yo al nan anbouchi a.",
+    "Ajans lavi sovaj Oregon nan nonmen rivyè Kilchis ak Miami pou somon chum; atlas sa a mete yo anba rivyè kòt Oregon yo. Paj li a pa bay mwa yo monte yo."
+   ],
+   "ident": [
+    "Do ble-vèt metal fonse ak ti tach nwa, ak vant pal.",
+    "Li ka rive 45 liv ak 3.6 pye."
+   ]
+  },
+  "eulachon": {
+   "intro": "Yon ti pwason, yo rele l tou hooligan oswa oolichan, ki monte nan rivyè pandan ivè ak prentan epi ki mouri apre li fin ponn.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Menase (popilasyon sid la)",
+   "labelNote": "Popilasyon sid la menase. Kantite l tonbe anpil depi nan mitan ane 1990 yo.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "kind": [
+    "Pèp natif natal yo toujou peche eulachon nan fason tradisyonèl yo pou manje ak pou remèd. N ap ajoute konesans yo isit la sèlman apati sous chak nasyon pibliye li menm.",
+    "Kite monte pwason yo pou moun ki depann de yo, ak pou rivyè a."
+   ],
+   "calx": [
+    [
+     "Monte pou ponn",
+     "Anjeneral soti desanm rive jen",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Dat rivyè pa rivyè yo poko ajoute; Washington site Cowlitz kòm rivyè ze men li pa bay mwa.",
+   "life": [
+    "Li soti nan rivyè Mad nan Kalifòni rive nan rivyè Nass nan British Columbia.",
+    "Pifò granmoun mouri apre yo ponn.",
+    "Kantite li te desann anpil depi mitan ane 1990 yo, e ankò soti 2016 rive 2018; kondisyon lanmè a pi bon depi 2020.",
+    "Menas li yo se chanjman alontèm nan lanmè a, chanjman nan rivyè yo, ak lè yo pran li pa aksidan nan filè kribich.",
+    "Rivyè Cowlitz: Washington site Cowlitz kòm yon rivyè ze. Eulachon toujou tounen nan menm rivyè yo pou fè ze, anvan gwo dlo prentan an; ze yo kale ak pi gwo kouran prentan an, ki pote pitit yo desann rive nan lanmè, kote yo manje kopepod."
+   ],
+   "ident": [
+    "Anviwon 8.5 pous longè ak 2.5 ons."
+   ]
+  },
+  "pacific-lamprey": {
+   "n": "Lanpwa Pasifik",
+   "intro": "Yon pwason ki gen fòm zangi ki tounen soti nan lanmè pou ponn epi mouri.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "status": "Eta pou konfime",
+   "labelNote": "Yon pwason natif natal rivyè Pasifik yo. Eta popilasyon l poko verifye; kite l fini vwayaj li.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a jiskaske nou ajoute sa chak nasyon di sou li li menm.",
+   "kind": [
+    "Plizyè tribi konsidere lanprè a kòm yon 'premye pwason'. Sous nou an pa nonmen okenn nasyon, kidonk konesans sa a poko ekri isit la.",
+    "Pa deranje lanprè k ap ponn yo ni nich yo."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti mas rive jiyè, selon kote a",
+     "Nan tout zòn li"
+    ]
+   ],
+   "life": [
+    "Ti lanpwa yo viv antere nan labou rivyè a pandan de a sèt ane, apre sa yo pase jiska senk ane nan lanmè.",
+    "Granmoun yo mouri ant 3 ak 36 jou apre yo ponn.",
+    "Li viv toutotou Pasifik la; sous nou an nonmen pami rivyè li yo Columbia, Klamath-Trinity, Eel ak Sacramento-San Joaquin.",
+    "Rivyè Kalifòni: yo te konn rive soti nan ti rivyè wo Sierra yo desann rive rivyè Sacramento epi monte ti rivyè somon ak steelhead bò lanmè yo; kounye a yo pa nan kèk pati Sid Kalifòni ankò, ni nan dlo anwo baraj ak lòt baryè. Granmoun yo sispann manje pandan y ap migre, kèk pandan de a kat mwa, epi yo fè ze yon sèl fwa nan yon nich gravye anvan yo mouri. Nan Klamath kèk tann anviwon yon ane nan dlo dous epi fè ze nan prentan. Kalifòni konsidere yo kòm yon espès ki merite atansyon espesyal."
+   ],
+   "ident": [
+    "Granmoun yo mezire 1.5 a 2.5 pye longè."
+   ]
+  },
+  "bull-trout": {
+   "intro": "Yon pwason natif natal ti rivyè frèt Nòdwès yo.",
+   "mig": "Kèk pa deplase; lòt yo pase ant ti rivyè, lak epi, raman, lanmè",
+   "status": "Eta pou konfime",
+   "labelNote": "Yon pwason dlo frèt ki disparèt lè ti rivyè yo vin cho. Eta popilasyon l poko verifye; lage tout sa ou kenbe.",
+   "trig": "Yo raman jwenn li kote dlo a pi cho pase 59 a 64 °F.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l touswit, pandan w ap kenbe l nan dlo a."
+   ],
+   "look": [
+    "Twit brook gen mak nwa sou zèl do li; twit bull pa genyen. Si ou pa sèten, lage pwason an."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti out rive novanm, pafwa rive nan desanm",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Yo bay mwa ze yo pou tout zòn nan; poko gen dat rivyè pa rivyè.",
+   "life": [
+    "Kèk bull trout viv tout lavi yo nan yon sèl ti rivyè; lòt yo deplase al nan pi gwo rivyè oswa nan lak, e kèk al nan lanmè.",
+    "Menas li yo se kote li viv ki gate, baraj ak ti baraj ki bloke vwayaj li, ak pwason yo pote soti lòt kote.",
+    "Rivyè Tieton: pi gwo bull trout ki janm kenbe nan Washington te soti nan rivyè Tieton nan konte Yakima. Bull trout se char, fanmi pwòch lake trout ak brook trout; tankou brook trout yo gen tach klè sou yon fon fonse, pa tankou twit lakansyèl ak cutthroat. Kèk ale soti nan ti rivyè rive nan pi gwo rivyè, lak oswa rezèvwa, epi yo tounen nan ti rivyè a pou fè ze. Yo bezwen dlo frèt e yo raman la kote dlo a pi cho pase 59 a 64 °F."
+   ],
+   "ident": [
+    "Pa gen tach sou zèl do a, e gen tach jòn pal, zoranj oswa koulè somon sou kò a.",
+    "Souvan 25 pous longè."
+   ]
+  },
+  "white-sturgeon": {
+   "n": "Estijon blan",
+   "intro": "Jeyan rivyè Nòdwès yo. Li ka depase 10 pye, peze plizyè santèn liv epi viv plis pase san an.",
+   "mig": "Pifò rete nan rivyè a; kèk ale nan lanmè",
+   "status": "Bezwen atansyon pou konsèvasyon (Washington)",
+   "labelNote": "Kite l an repo pou kounye a: Eta Washington konte l pami espès ki pi bezwen konsèvasyon, epi yo pa kenbe okenn nan Willapa Bay, Grays Harbor oswa Puget Sound. Nou poko verifye ki kote li ka sipòte lapèch.",
+   "gap": "Yon deskripsyon pou distenge l ak estijon vèt, ansanm ak valè nitritif yo, poko ajoute.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Yon pwason ki fè pitit dousman konsa pa ka ranplase sa moun pran vit. Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calGap": "Sous nou an pa bay mwa ponn yo.",
+   "life": [
+    "Pifò rete nan dlo dous tout lavi yo; kèk al nan lanmè e yo gaye nan bè bò kòt ak anbouchi.",
+    "Li pran tan pou fè pitit: li rive nan laj pou sa ant 15 ak 25 ane, e yon femèl ponn sèlman chak 4 a 6 ane.",
+    "Nan Washington, yo nonmen li nan rivyè Columbia, Chehalis, Skagit, Stillaguamish ak Snohomish, ak nan Puget Sound.",
+    "Menas li yo se dlo ki pi cho, ti kantite dlo nan prentan ak ete ki fè kote li ponn vin pi piti, maladi ak mwens manje nan anbouchi yo."
+   ]
+  },
+  "pink-salmon": {
+   "n": "Somon woz",
+   "intro": "Pi piti somon Pasifik nan Amerik di Nò, ki swiv yon revèy strik de zan: li ponn lè l gen 2 zan epi li mouri.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "labelNote": "Nou poko verifye si monte Puget Sound yo ka sipòte lapèch, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Granmoun yo tounen epi ponn",
+     "Anjeneral soti out rive oktòb",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Sous nou an pa nonmen okenn larivyè Puget Sound ni bay mwa lokal.",
+   "life": [
+    "Li soti Alaska rive nan mitan Kalifòni, men li pa fè pitit an kantite nan sid Puget Sound.",
+    "Gwoup sid yo anjeneral ponn nan ane enpè, e anpil plis pwason tounen sou kòt lwès la nan ane sa yo.",
+    "Tout granmoun mouri apre yo ponn.",
+    "Ajans Washington nan di somon woz monte nan eta a sèlman nan ane enpè. NOAA Fisheries di kèk rivyè Puget Sound gen gwoup nan ane pè. Nou montre tou de jiskaske sa klè.",
+    "Ajans Washington nan nonmen rivyè Stillaguamish nan konte Snohomish."
+   ],
+   "ident": [
+    "An mwayèn 20 a 25 pous ak 3.5 a 5 liv."
+   ]
+  },
+  "paddlefish": {
+   "intro": "Yon ansyen pwason rivyè ki gen yon bèk long tankou yon pagay. Li ka rive 7 pye ak prèske 200 liv.",
+   "mig": "Li vwayaje jiska plizyè santèn mil anndan rivyè a pou ponn",
+   "labelNote": "Eta l poko verifye, kidonk nou pa bay okenn etikèt lapèch. Li deja disparèt nan basen Gran Lak yo.",
+   "gap": "Menas yo, yon deskripsyon ki pi konplè ak valè nitritif yo poko ajoute.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Yon pwason ki bezwen dlo wo ak gravye pwòp pou l fè pitit ka pèdi fasil. Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Monte pou ponn",
+     "Fen prentan, lè dlo a wo",
+     "Nan tout zòn li"
+    ],
+    [
+     "Y ap monte rivyè a",
+     "Soti janvye rive avril · etidye nan rivyè sa a",
+     "Basen Mobile"
+    ],
+    [
+     "Ponn",
+     "Soti fevriye rive avril · etidye nan rivyè sa a",
+     "Basen Mobile"
+    ],
+    [
+     "Y ap monte rivyè a",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Rivyè Tennessee ak Cumberland"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Tennessee ak Cumberland"
+    ]
+   ],
+   "calGap": "Sous nou an di sèlman 'fen prentan'; mwa nou montre yo se fason nou li sa, epi yo pa bay mwa lokal.",
+   "life": [
+    "Granmoun yo ka vwayaje plizyè santèn mil anvan yo ponn.",
+    "Yo ponn ze yo sou ban gravye pwòp san labou; ti pwason ki fèk kale yo desann ak kouran an al nan basen pi fon.",
+    "Li viv nan tout basen rivyè Mississippi a, soti nan sidwès New York rive nan mitan Montana e nan sid rive Lwizyàn, ak nan rivyè Gòlf la soti Mobile Bay rive Galveston Bay.",
+    "Yo rapòte ke kèk viv 50 ane oswa plis.",
+    "Basen Mobile: paddlefish yo te make yo te rete sitou ant de baraj yo epi yo te tounen anba Millers Ferry nan prentan, kidonk chèchè yo te rekòmande pou eklis yo fonksyone soti janvye rive avril. Nan Tenn-Tom yo te swiv ponn lan soti fen fevriye rive avril, sitou a 62–67 °F apre dlo a te monte anpil.",
+    "Rivyè Tennessee ak Cumberland: nan rezèvwa Old Hickory, paddlefish yo te monte jiska anba Cordell Hull pandan peryòd ponn mas–me; yo te jwenn ze depi 13 avril an 1977."
+   ]
+  },
+  "river-herring": {
+   "intro": "De ti aran ki plen rivyè kòt lès yo chak prentan pou ponn kote yo te fèt.",
+   "mig": "Lanmè → rivyè pou ponn",
+   "labelNote": "Kite yo an repo pou kounye a: kantite yo tonbe byen lwen anba plizyè santèn milyon ki te genyen yo. Nou poko verifye ki kote monte yo ka sipòte lapèch.",
+   "gap": "Gwosè, konbyen tan li viv, yon fason pou distenge toulède, plis rivyè ki gen non ak valè nitritif yo poko ajoute.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Baraj ak pasaj wout ki bloke yon ti rivyè se youn nan pi gwo rezon ki fè kantite yo bese."
+   ],
+   "calx": [
+    [
+     "Monte pou ponn nan prentan",
+     "Chak prentan; sous nou an pa bay mwa, kidonk mas rive me se sa nou menm nou konprann",
+     "Nan tout zòn li"
+    ],
+    [
+     "Aran do ble k ap antre nan ti rivyè Hudson",
+     "Soti fen avril rive mitan me",
+     "Rivyè Hudson"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Santee–Cooper"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive avril · konte isit la",
+     "Santee–Cooper"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · fenèt rejyonal",
+     "Rivyè St. Marys"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti janvye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Ze alewife",
+     "Soti fen mas rive mitan me · etidye nan rivyè sa a",
+     "Massachusetts"
+    ],
+    [
+     "Ze blueback herring",
+     "Soti fen avril rive jen · etidye nan rivyè sa a",
+     "Massachusetts"
+    ],
+    [
+     "Nan asansè pwason baraj Essex la",
+     "Avril rive jen · konte isit la",
+     "Rivyè Merrimack"
+    ]
+   ],
+   "calGap": "Sous nou an pa bay mwa pa rejyon; mwa nou montre yo se fason nou li 'prentan'.",
+   "life": [
+    "Yo viv sou kòt lès la soti Florid rive Maine.",
+    "Granmoun yo tounen nan rivyè kote yo te fèt.",
+    "Menas yo se baraj, wout ki travèse dlo ak konstriksyon ki bloke oswa gate ti rivyè yo, twòp lapèch, tankou lè yo pran yo pa aksidan nan lòt lapèch, ak polisyon.",
+    "Sou Susquehanna a, asansè pwason baraj yo mache chak prentan pou shad ak river herring, pou yo ka rive kote yo ponn nan mitan ak anwo rivyè a.",
+    "Sou Kennebec la, apre yo te retire baraj Edwards an 1999, plis pase yon milyon pwason ki soti nan lanmè rive nan rivyè Sebasticook nan yon ane; pita kantite yo depase 5 milyon, pi gwo kantite alewife Ozetazini (NOAA Fisheries).",
+    "Sou Penobscot la, plis pase 1.7 milyon river herring pase anwo baraj yo te retire yo an 2016, pandan anvan sa se te kèk mil sèlman (U.S. Fish & Wildlife Service).",
+    "Santee–Cooper: anviwon 350,000 blueback herring pase nan asansè a chak ane. Pitit ki fèk kale yo rete plizyè mwa nan pati anba rivyè a anvan yo ale nan lanmè.",
+    "Rivyè St. Marys: dat blueback herring isit la soti nan etid St. Johns ki toupre a.",
+    "Rivyè St. Johns: blueback herring se pi ra nan twa aran ki monte St. Johns. Yo anwo rivyè a depi janvye epi yo nan rivyè a omwen jiska avril.",
+    "Rivyè bò lanmè Massachusetts: alewife fè ze soti fen mas rive mitan me, lè dlo a rive 51 °F; blueback herring soti fen avril rive jen, nan 57 °F. Sis rivyè te gen monte plis pase mwatye yon milyon aran: Nemasket, Back, Monument, Herring River (Harwich), Herring Brook (Pembroke) ak Mystic. Jèn yo pase plizyè mwa nan dlo dous anvan yo ale nan lanmè.",
+    "Rivyè Merrimack: nan 2006 yo te konte premye aran rivyè yo nan asansè pwason baraj Essex 18 avril, e monte a te fini anvan 23 jen. Aran rivyè se youn nan kat pwason ki nan kè plan 2021 pou Merrimack la, pou relouvri chemen an nan baraj yo."
+   ]
+  },
+  "lahontan-cutthroat-trout": {
+   "n": "Twit Lahontan",
+   "intro": "Twit jeyan lak dezè Great Basin yo, ki te konn rive anviwon 4 pye ak 40 liv.",
+   "mig": "Lak → ti rivyè pou ponn (kèk rete nan ti rivyè yo)",
+   "labelNote": "Pou aprann sou li, pa pou pran: eta l, dlo pa dlo, poko verifye.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calGap": "Sous nou an pa bay mwa ponn yo.",
+   "life": [
+    "Li natif natal nan basen Lahontan, nan nò Nevada, nòdès Kalifòni ak sidès Oregon.",
+    "Kèk viv tout lavi yo nan ti rivyè, kèk nan lak, e kèk vwayaje ant lak ak ti rivyè ki ba yo dlo; lontan yo te konn naje anviwon 120 mil ant Lak Pyramid ak Lak Tahoe.",
+    "Li manje ensèk dlo, kristase, ti pwason ak moso plant k ap flote.",
+    "Nan Oregon, twit Lahontan natif natal yo viv nan basen Whitehorse Creek ak Willow Creek, nan sidès nèt. Lontan li te gaye nan tout basen Lahontan; jodi a li siviv nan kèk zòn natif limite (Oregon Department of Fish and Wildlife)."
+   ]
+  },
+  "apache-trout": {
+   "n": "Twit Apache",
+   "intro": "Yon twit koulè lò ki egziste sèlman nan ti rivyè frèt White Mountains nan Arizona.",
+   "mig": "Li deplase anndan ti rivyè a pou ponn",
+   "labelNote": "Kite l an repo: yon twit menase ki egziste sèlman nan White Mountains nan Arizona.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "White Mountain Apache Tribe te aji an premye: an 1955 li te fèmen lapèch nan dlo rezèv la ki te toujou gen pwason natif natal, epi depi lè sa a li jere bwa ak patiraj, li bati baryè kont pwason ki pa natif natal e li retire twit anvayisè."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti mas rive mitan jen",
+     "White Mountains"
+    ]
+   ],
+   "life": [
+    "Menas li yo se kwazman ak twit lakansyèl ak twit cutthroat yo lage, pwason ki pa natif ki manje li oswa pran plas li, ak ti rivyè ki gate."
+   ]
+  },
+  "bonytail": {
+   "intro": "Yon pwason fen rivyè dezè, ki te konn egziste nan bout cho gwo rivyè yo depi Meksik rive Wyoming, epi ki kounye a rete vivan gras a pwason yo lage nan dlo a.",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "labelNote": "Kite l an repo: pi ra nan pwason natif natal rivyè Colorado a ki an danje pou disparèt.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Si ou pran youn pa erè, lage l touswit, dousman, nan dlo a."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Prentan; sous nou an pa bay mwa, kidonk mas rive me se sa nou menm nou konprann",
+     "Basen rivyè Colorado"
+    ]
+   ],
+   "calGap": "Mwa nou montre yo se fason nou li 'prentan'.",
+   "life": [
+    "Li ponn sou fon wòch nan rivyè, sou rivaj rezèvwa ak nan marekaj plenn inondasyon.",
+    "Kantite li te desann akòz dlo rivyè yo kontwole, kote li viv ki chanje, pwason ki pa natif ki manje li oswa pran plas li, ak kwazman ak lòt espès.",
+    "Li ka viv anviwon 50 ane."
+   ]
+  },
+  "rio-grande-cutthroat-trout": {
+   "n": "Twit Rio Grande",
+   "intro": "Twit natif natal peyi anwo Rio Grande la, ki kounye a rete sèlman nan ti rivyè wo nan tèt dlo yo.",
+   "mig": "Li deplase anndan ti rivyè a pou ponn",
+   "labelNote": "Kite l an repo: kounye a li kenbe sèlman anviwon 12% nan dlo istorik li yo, apeprè 800 mil ti rivyè, epi pwason ras pi yo rete sitou nan ti rivyè tèt dlo yo (Colorado Parks and Wildlife). Si ou kenbe youn, lage l vit epi dousman.",
+   "gap": "Sous la pa bay distans migrasyon ni kantite pwason. Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Ajans eta, federal ak tribal ap travay ansanm depi 2003 pou kenbe l nan tout zòn istorik li, y ap ranmase ze sovaj pou kòmanse nouvo popilasyon e y ap retire pwason ki pa natif natal."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Prentan apre dlo nèj fin desann, soti mas rive jiyè, lè dlo a pwoche 50°F",
+     "Colorado ak New Mexico"
+    ]
+   ],
+   "life": [
+    "Menas li yo se kwazman ak konpetisyon ak twit yo pote soti lòt kote, baryè ki separe gwoup yo youn ak lòt, labou ki soti nan wout, koupe bwa ak patiraj, dlo ki pi cho ak mwens oksijèn, min ak irigasyon, ak sechrès ak dife nan forè."
+   ],
+   "ident": [
+    "Granmoun ki nan ti rivyè tèt dlo yo anjeneral mezire 6 a 10½ pous longè."
+   ]
+  },
+  "cui-ui": {
+   "n": "Cui-ui",
+   "intro": "Yon gwo pwason ki viv lontan, ki egziste sèlman nan lak Pyramid nan Nevada, epi ki monte rivyè Truckee pou ponn.",
+   "mig": "Lak → rivyè pou ponn",
+   "status": "An danje pou disparèt",
+   "labelNote": "Kite l nan dlo a. An danje pou disparèt (IUCN). Li viv nan lak Pyramid epi okenn lòt kote. Paj sa a chita sou yon sèl atik ansiklopedi; nou toujou bezwen yon sous ki soti nan yon ajans oswa nan tribi a.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Jodi a yo jere cui-ui pou rezon kiltirèl ak ekolojik, se pa kòm manje, dapre sous nou an. Pa pran youn, pa manje youn."
+   ],
+   "kind": [
+    "Pyramid Lake Paiute Tribe kenbe twa elvaj pou cui-ui (Wikipedia). Konesans tribi a li menm sou pwason sa a pa bay isit la: n ap ajoute l sèlman apati yon sous ki soti nan tribi a li menm."
+   ],
+   "calx": [
+    [
+     "Monte pou ponn",
+     "Granmoun yo eseye monte rivyè Truckee nan mitan avril",
+     "Rivyè Truckee"
+    ]
+   ],
+   "calGap": "Sous nou an bay sèlman kòmansman migrasyon an. Li pa di konbyen tan li dire ni ki lè pitit yo tounen nan lak la.",
+   "life": [
+    "Li viv sèlman nan Lak Pyramid. Lontan li te viv nan Lak Winnemucca tou, anvan lak sa a te seche nan 20yèm syèk la.",
+    "Li viv anviwon 40 ane e li pa pare pou fè pitit anvan laj uit ane oswa plis.",
+    "Si rivyè a twò ba, pwason yo ka eseye ponn nan lak la menm, anjeneral san anpil siksè paske lak la sale.",
+    "Li manje sitou ti bèt tou piti k ap flote (zooplankton).",
+    "Baraj Derby, ki te bati an 1905, te detounen yon gwo pati nan dlo Truckee a. Dlo ba e cho nan bouch rivyè a fè granmoun k ap vwayaje yo vire tounen, e nan anpil ane nan ane 1970 ak 1980 yo okenn ti pwason pa t siviv."
+   ],
+   "ident": [
+    "Mal yo rive anviwon 53 cm ak 1.6 kg; femèl yo anviwon 64 cm ak 2.7 kg."
+   ]
+  },
+  "rainbow-smelt": {
+   "intro": "Yon ti pwason ajan mens nan rivyè kòt yo, ki monte al ponn lannuit, jis apre glas la fin ale.",
+   "mig": "Lanmè oswa bouch rivyè → dlo dous pou ponn",
+   "status": "Ap diminye",
+   "labelNote": "Ap diminye: kantite l tonbe anpil nan dènye deseni yo, gwoup ki nan sid Massachusetts yo sanble pa ka kenbe ankò, epi kantite yo kenbe nan Great Bay bese anpil depi ane 1980 yo (New Hampshire Fish and Game). Nou poko verifye si li ka sipòte lapèch, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "share": [
+    "Yo pran pwason smelt nan twou nan glas sou Great Bay nan sezon fredi. Sous nou an pa bay konsèy sekirite sou glas: mande moun nan zòn nan sou eta glas la anvan ou mache sou li."
+   ],
+   "eat": [
+    "Sous nou an pa di anyen sou manje pwason smelt. Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Moun souvan konfonn lake chub, creek chub ak Atlantic silverside avè l (New Hampshire Fish and Game)."
+   ],
+   "calGap": "Sous nou an pa bay mwa: ponn nan vini yon ti tan apre glas la fonn, lannwit, pandan plizyè jou.",
+   "life": [
+    "Smelt bò kòt yo antre nan rivyè rive nan premye baryè ki anwo limit lamare a. Smelt ki viv nan lak ak letan ponn sou ban gravye ki pa fon.",
+    "Li pa viv lontan; pifò pare pou fè pitit nan dezyèm ane yo.",
+    "Li manje vè lanmè, kribich ak zooplankton.",
+    "Li viv tou nan anpil lak ak letan anndan New Hampshire, kote li sèvi manje pou somon ak twit yo lage."
+   ],
+   "ident": [
+    "Mens e an fòm silenn, ak yon je ki gwo pou gwosè li. Sitou ajante, ak mov, ble ak woz sou kote yo ak yon vant blan. Li raman depase 10 pous."
+   ]
+  },
+  "coastal-cutthroat-trout": {
+   "n": "Twit cutthroat kòt",
+   "intro": "Twit cutthroat ki nan ti rivyè bò kòt ak letan kastò Oregon. Kèk desann nan anbouchi a pou kèk mwa e yo tounen ajante klere.",
+   "mig": "Kèk rete nan ti rivyè; lòt pase plizyè mwa nan anbouchi a",
+   "labelNote": "Pou aprann sou li, pa pou pran: eta l, dlo pa dlo, poko verifye.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa. Sous nou an pa bay mwa pwason an ponn.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Pwason ki soti nan lanmè tounen nan dlo dous",
+     "Jiyè ak out",
+     "Ti rivyè kòt Oregon"
+    ]
+   ],
+   "life": [
+    "Ajans lavi sovaj Oregon nan dekri de fòm bò kòt: pwason ki rete nan ti rivyè ak letan kastò basen bò kòt yo, ak pwason ki al nan lanmè.",
+    "Pwason ki al nan lanmè yo pase kèk mwa nan ane a nan anbouchi dlo sale, toupre rivyè lakay yo, e la yo manje kristase ak ti pwason.",
+    "Nan dlo sale yo ka grandi anviwon yon pous pa mwa. Yo tounen nan dlo dous nan jiyè ak out.",
+    "Paj ajans lan pa bay mwa yo ponn e li pa nonmen okenn rivyè bò kòt."
+   ],
+   "ident": [
+    "Mak wouj-zoranj anba machwè anba a, ki bay pwason an non li.",
+    "Pwason ti rivyè yo gen do ble-vèt, wouj sou kote a, vant blan ak tach ki pa anpil oswa ki anpil. Nan ti rivyè piti yo ka pa depase 8 a 9 pous.",
+    "Pwason ki al nan lanmè yo ajante klere, tankou yon ti steelhead, e yo ka rive anviwon 18 pous lè yo tounen."
+   ]
+  },
+  "hickory-shad": {
+   "n": "Alòz hickory (hickory shad)",
+   "intro": "Yon alòz gri-vèt ak ajan nan Atlantik ki antre nan rivyè bò lanmè yo chak livè pou fè ze nan dlo dous ki gen mare.",
+   "status": "Estati pou konfime",
+   "mig": "Lanmè → rivyè pou ponn",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Moun souvan konfonn yo ak alòz ameriken, blueback herring ak alewife."
+   ],
+   "calx": [
+    [
+     "Monte pou ponn",
+     "Soti fevriye rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Roanoke"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive avril · estimasyon pou rivyè sa a oswa eta a",
+     "Santee–Cooper"
+    ],
+    [
+     "Ponn",
+     "Soti fevriye rive mas · estimasyon pou rivyè sa a oswa eta a",
+     "Santee–Cooper"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive avril · fenèt rejyonal",
+     "Rivyè Altamaha"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive mas · fenèt rejyonal",
+     "Rivyè St. Marys"
+    ],
+    [
+     "Monte pou ponn",
+     "Soti desanm rive mas · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Monte pou ponn",
+     "Prentan · fenèt rejyonal",
+     "Kawolin di Nò"
+    ]
+   ],
+   "life": [
+    "Yo viv nan Oseyan Atlantik la epi yo monte rivyè yo pou fè ze nan Plèn Kotyè a.",
+    "Nan Kawolin di Sid yo fè ze soti fevriye rive kòmansman mas nan dlo dous ki gen mare: ti rivyè, marekaj ki inonde, kanal ak bra dlo trankil.",
+    "Yo manje pwason, ti krab, ensèk dlo, kalma ak ze pwason.",
+    "Rivyè Roanoke: Sezon prentan an kòmanse ak monte alòz hickory nan Weldon, apre sa bas raye. Mwa yo estime apati rapò NCWRC yo.",
+    "Santee–Cooper: Alòz hickory yo antre andedan peyi a soti desanm rive mitan avril epi yo fè ze sitou nan fevriye ak kòmansman mas. Dat yo se pou rivyè Kawolin di Sid yo an jeneral.",
+    "Rivyè Altamaha: Yo kenbe alòz hickory ansanm ak alòz ameriken. Dat ki parèt yo se dat Kawolin di Sid.",
+    "Rivyè St. Marys: Dat alòz hickory isit la soti nan etid rivyè St. Johns ki toupre a.",
+    "Rivyè St. Johns: Alòz hickory yo rive anvan desanm epi rete jiska mas. Moun pa konnen ki kote yo fè ze isit la.",
+    "Rivyè Neuse ak Tar: chak prentan alòz hickory monte rivyè Roanoke, Chowan, Neuse ak Tar; monte yo ka rive plizyè santèn mil jiska sous yo. Sou Roanoke, pi bon lapèch toupre Weldon anjeneral soti mitan mas rive kòmansman avril, nan 52–58 °F."
+   ],
+   "ident": [
+    "Gri-vèt sou do a ak anlè kote yo, ki vin ajan, ak yon ranje tach fonse sou kote yo.",
+    "Machwè anba a depase bouch la devan, epi pwent li fonse.",
+    "Anjeneral 14 a 24 pous longè epi anviwon 4 liv."
+   ]
+  },
+  "robust-redhorse": {
+   "n": "Redhorse wobis (robust redhorse)",
+   "intro": "Yon pwason souse lou, koulè bwonz, nan gwo rivyè Atlantik Sid yo. Yo te dekri yo premye fwa an 1870, men moun pa t jwenn yo ankò jiska ane 1980 yo, paske moun te toujou konfonn yo ak lòt pwason ki sanble.",
+   "status": "Estati pou konfime",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "labelNote": "Twa gwoup ki diferan jenetikman, nan rivyè Pee Dee, Savannah ak Altamaha, resevwa swen chak apa. Baraj yo bloke chemen yo pou rive nan gravye kote yo fè ze. Kite yo nan dlo a.",
+   "trig": "Ze yo fèt vè 61–75 °F.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Li ra; kite l nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a.",
+    "Ede lè ou sipòte rivyè ki koule lib ak pasaj pou pwason sou rivyè ki gen baraj."
+   ],
+   "look": [
+    "Lòt pwason redhorse sanble anpil ak yo; se poutèt sa moun pa t remake yo pandan lontan."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a",
+     "Soti fevriye rive mas · etidye nan rivyè sa a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Savannah"
+    ],
+    [
+     "Y ap monte rivyè a",
+     "Soti fevriye rive mas · estimasyon pou rivyè sa a oswa eta a",
+     "Rivyè Altamaha"
+    ],
+    [
+     "Ponn",
+     "Soti avril rive me · etidye nan rivyè sa a",
+     "Rivyè Altamaha"
+    ]
+   ],
+   "life": [
+    "Yo viv nan gwo rivyè pant Atlantik Sid la, soti rivyè Pee Dee nan Kawolin di Nò rive rivyè Altamaha nan Georgia.",
+    "Yo ka viv 27 an oswa plis.",
+    "Lè se pa sezon ze, granmoun yo rete toupre bwa ki koule nan dlo fon ak kouran sou sab. Yo fè ze sou kabann gwo gravye nan dlo ki pa twò fon.",
+    "Granmoun yo manje sitou lav ti moustik, ti kribich grenn ak paloud azyatik yo te pote a (Corbicula). Dan nan gòj yo ki tankou dan dèyè fè panse yo te konn manje kalmason ak moul natif.",
+    "Baraj yo bloke chemen yo pou rive nan gravye kote yo fè ze, epi dlo k ap koule ak labou ki soti nan konstriksyon antere kabann yo.",
+    "Rivyè Savannah: Migrasyon yo kòmanse ant fevriye ak mitan mas. Ze yo fèt soti fen avril rive fen me nan 61–75 °F, sou bank gravye tankou sa yo te obsève an me 2005 la.",
+    "Rivyè Altamaha: Pi gwo popilasyon moun konnen an viv nan Oconee. Yo te obsève ze yo soti fen avril rive nan twazyèm semèn me.",
+    "Rivyè Pee Dee: Pee Dee gen youn nan twa gwoup ki diferan jenetikman yo, nan pwent nò zòn yo."
+   ],
+   "ident": [
+    "Yon pwason souse ak kò lou, do ak kote koulè bwonz, ak tach fonse sou mitan kote a.",
+    "Jèn pwason yo gen bò wouj sou zèl yo ki vin pal ak laj.",
+    "Yo ka rive 31 pous ak 18.6 liv."
+   ]
+  },
+  "red-drum": {
+   "n": "Tanbou wouj (redfish)",
+   "intro": "Pwason wouj koulè kwiv la, pwason estyè ki pi gaye nan Florid, ak youn oswa plizyè tach fonse ki tankou je nan baz ke a.",
+   "status": "Estati pou konfime",
+   "mig": "Estyè → pas ak bouch lanmè pou fè ze",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn devan bouch yo",
+     "Soti out rive desanm · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Pi gwo moman kous la",
+     "Soti septanm rive oktòb · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ]
+   ],
+   "life": [
+    "Jèn pwason wouj yo rete toupre kòt la jiskaske yo mezire anviwon 30 pous, vè laj 4 an.",
+    "Nan livè yo jwenn yo sou zèb lanmè ak fon ki gen labou oswa sab.",
+    "Yo manje pwason ak envètebre.",
+    "Yo fè ze anviwon soti out rive desanm nan pas, bouch lanmè ak estyè lagon toutotou Florid.",
+    "Rivyè St. Johns: Gwoup ki pral fè ze yo rasanble devan bouch lanmè yo soti out rive desanm, ak pi gwo kantite a nan fen septanm–oktòb. Pwason wouj yo monte rivyè a tou pifò nan ane a."
+   ],
+   "ident": [
+    "Kò koulè kwiv-bwonz ki vin pi klè sou vant lan.",
+    "Youn oswa plizyè tach fonse ki gen yon wonn bò kote yo nan baz ke a; detanzantan yon pwason pa genyen ditou.",
+    "Yo ka rive 61 pous."
+   ]
+  },
+  "spanish-mackerel": {
+   "n": "Makwo panyòl (Spanish mackerel)",
+   "intro": "Yon makwo rapid ki naje an gwoup, ak tach jòn dore, ki swiv dlo cho a ale nan nò bò kòt la nan prentan epi tounen nan sid nan otòn.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "King mackerel: liy lateral yo desann brid sou kou anba dezyèm zèl do a. Sou makwo panyòl la, li desann dousman soti kouvèti zòrèy la rive nan ke a.",
+    "Cero: yon liy jonat sou kote yo."
+   ],
+   "calx": [
+    [
+     "Y ap pase sou kòt la",
+     "Soti mas rive me · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Y ap pase sou kòt la",
+     "Soti oktòb rive novanm · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ]
+   ],
+   "life": [
+    "Yo jwenn yo nan tout dlo Florid, toupre rivaj la, bò kòt la ak nan lanmè, souvan sou zèb lanmè ak resif.",
+    "Yo ale nan nò nan prentan epi tounen nan sid lè dlo a desann anba 70 °F. Nan livè yo pa nan dlo nò Florid yo.",
+    "Yo fè ze nan lanmè soti prentan rive ete.",
+    "Yo manje ti pwason ak envètebre.",
+    "Rivyè St. Johns: Makwo panyòl yo pase bò nòdès Florid pou ale nan nò nan prentan epi tounen lè dlo a desann anba anviwon 70 °F."
+   ],
+   "ident": [
+    "Do vèt-ble ki vin ajan sou kote yo ak sou vant lan, ak tach jòn dore ki pa regilye sou kote yo.",
+    "Yon tach nwa-ble sou devan premye zèl do a.",
+    "Jiska 36 pous."
+   ]
+  },
+  "tarpon": {
+   "n": "Tapon",
+   "intro": "Gwo tapon ajan an, ki kouvri ak gwo kal tankou yon zam, ki vale lè sou sifas dlo a epi vwayaje byen lwen nan lanmè pou fè ze.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Pechè yo lage yo pifò tan, e nan Florid yo pa vann yo. Moun pa renmen vyann yo anpil Ozetazini, men kèk moun nan Panama, Antiy yo ak Afrik konsidere li kòm yon bon bagay ki ra."
+   ],
+   "kind": [
+    "Syantis yo toujou ap etidye ki jan tapon yo refè apre yo fin kenbe yo epi lage yo.",
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Sou kòt la ak nan bouch rivyè a",
+     "Soti jen rive out · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ],
+    [
+     "Y ap pase sou kòt la",
+     "Soti septanm rive novanm · fenèt rejyonal",
+     "Rivyè St. Johns"
+    ]
+   ],
+   "life": [
+    "Yo grandi dousman epi yo pa fè ze anvan anviwon 6 oswa 7 an. Mal yo ka viv plis pase 30 an, e femèl yo ka depase 50.",
+    "Yo bezwen lè: yon blad naje ki chanje pèmèt yo vale lè sou sifas la.",
+    "Yo viv sitou nan dlo bò kòt, bè, estyè ak lagon mangwòv, epi yo ka monte rivyè yo rive nan dlo dous. Tanperati dlo a limite kote yo ale.",
+    "Granmoun yo vwayaje rive nan zòn ze nan lanmè, anjeneral soti me rive jiyè. Kouran yo pote pitit yo vin bò kòt la nan zòn kote yo grandi.",
+    "Pitit yo pase nan yon etap lav ki tankou yon riban (leptocephalus) ke sèlman kèk lòt gwoup pwason genyen tou.",
+    "Granmoun yo manje pwason ki naje nan mitan dlo a tankou milèt ak pinfish; pitit yo manje sitou zooplankton.",
+    "Rivyè St. Johns: Nan bon ane yo, tapon yo rive nan nòdès Florid nan kòmansman ete epi pase tounen nan sid nan otòn."
+   ],
+   "ident": [
+    "Kote ajan ki wo e prèske plat, ki kouvri ak gwo kal.",
+    "Tout zèl yo mou, san pikan.",
+    "Femèl yo ka depase 8 pye epi pwoche 355 liv; mal yo anjeneral pi piti."
+   ]
+  },
+  "sauger": {
+   "n": "Sauger",
+   "intro": "Yon kouzen mens e takte walleye a ki rasanble nan dlo anba gwo baraj rivyè Tennessee yo pou fè ze.",
+   "status": "Estati pou konfime",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Walleye: yo gen 19 a 22 reyon mou nan zèl do a (sauger gen 17 a 20), yon tach fonse nan baz zèl do ki gen pikan an, ak yon pwent blan sou pati anba ke a, kote pa sauger a takte."
+   ],
+   "calx": [
+    [
+     "Y ap rasanble anba baraj yo",
+     "Soti novanm rive fevriye · etidye nan rivyè sa a",
+     "Rivyè Tennessee ak Cumberland"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Rivyè Tennessee ak Cumberland"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive me · fenèt rejyonal",
+     "Rivyè Tennessee ak Cumberland"
+    ]
+   ],
+   "life": [
+    "Yo gaye toupatou nan Kanada ak nan basen rivyè Mississippi a. Nan Alabama yo viv sèlman nan sistèm rivyè Tennessee a.",
+    "Yo viv nan dlo trankil sou sab, labou oswa wòch, anjeneral nan bouch ti rivyè ki vide ladan, ak nan dlo pi fon ki gen wòch anba baraj yo.",
+    "Ti sauger yo manje ti kristase piti piti ak lav ensèk; gwo granmoun yo manje prèske sèlman pwason.",
+    "Rivyè Tennessee ak Cumberland: Swivi TWRA montre sauger yo rasanble anba gwo baraj yo pandan otòn ak livè. Yo fè ze soti mas rive me nan dlo anba Wilson, Wheeler ak Guntersville."
+   ],
+   "ident": [
+    "Yon kò won ki gen fòm yon tib, ak yon gwo bouch ak dan pwenti ki byen devlope.",
+    "Tach sou zèl do ki gen pikan an ki ka sanble ak bann.",
+    "Granmoun yo mezire 10 a 18 pous. Pifò sa yo kenbe peze 2 liv oswa mwens, menm si yo ka rive 5."
+   ]
+  },
+  "white-bass": {
+   "n": "Bas blan (white bass)",
+   "intro": "Yon bas ajan ak liy ki sanble ak yon ti bas raye kout epi ki monte rivyè a an gwo gwoup chak prentan pou fè ze anba baraj yo ak sou fon ki pa fon yo.",
+   "status": "Estati pou konfime",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "trig": "Ze yo kòmanse lè dlo a rive anviwon 53 °F (rezèvwa Center Hill, Tennessee).",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Bas raye (striped bass): bas blan an pi gwo kò, ak yon tèt pi piti epi zèl do yo pi pre youn ak lòt."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a",
+     "Soti mas rive avril · fenèt rejyonal",
+     "Rivyè Tennessee ak Cumberland"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive me · fenèt rejyonal",
+     "Rivyè Tennessee ak Cumberland"
+    ],
+    [
+     "Y ap monte rivyè a",
+     "Soti fevriye rive mas · etidye nan rivyè sa a",
+     "Rivyè Tennessee ak Cumberland"
+    ],
+    [
+     "Ponn",
+     "Soti mas rive me · etidye nan rivyè sa a",
+     "Rivyè Tennessee ak Cumberland"
+    ]
+   ],
+   "life": [
+    "Nan Florid yo viv sitou nan sistèm rivyè Apalachicola ak Ochlockonee yo.",
+    "Nan kòmansman prentan, mal yo monte rivyè a an gwo gwoup rive nan yon baraj oswa yon lòt baryè, epi femèl yo swiv yo.",
+    "Yo fè ze nan dlo k ap koule sou fon ki pa fon oswa fon ki di. Yon femèl ka ponn jiska mwatye yon milyon ze kole ki rete kole sou wòch ak gravye.",
+    "Yo manje ti pwason ak pwason manje nan dlo louvri tankou gizzard shad ak threadfin shad.",
+    "Yo sèvi ak femèl bas blan ki soti nan Panhandle Florid la pou elve sunshine bass, yon kwazman ak bas raye.",
+    "Rivyè Tennessee ak Cumberland: Nan rezèvwa Center Hill, bas blan yo te monte rivyè a nan fen fevriye–kòmansman mas lè dlo a te depase 45 °F, epi yo te fè ze depi mitan mas nan 53 °F pandan sis a uit semèn. Nan Alabama yo fè ze vè 60 °F, soti fen fevriye rive me."
+   ],
+   "ident": [
+    "Blan ajan ak senk a uit liy fonse sou kote yo. Liy ki anba liy lateral la pal epi yo ka pa egal.",
+    "Rekò Florid la se 4.69 liv."
+   ]
+  },
+  "common-snook": {
+   "n": "Bwochè lanmè (common snook)",
+   "intro": "Yon chasè twopikal ki tann prwa li an kachèt nan mangwòv, bè ak bouch lanmè sid Florid yo, epi ki rasanble chak ete nan gwo bouch lanmè yo pou fè ze.",
+   "status": "Estati pou konfime",
+   "mig": "Estyè → pas ak bouch lanmè pou fè ze",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "FWC di vyann nan pi bon lè pwason an fre epi yo kenbe l sou glas.",
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ze nan bouch lanmè ak pas",
+     "Soti avril oswa me rive septanm oswa oktòb · fenèt rejyonal",
+     "Florid"
+    ]
+   ],
+   "calGap": "Dlo kòt Gòlf la toutotou Tampa Bay poko ajoute.",
+   "life": [
+    "Yo viv sitou sou kòt sid Florid la. Limit nò yo swiv kote dlo livè a rete toupre 50 °F.",
+    "Yo vin lan nan dlo ki pi frèt pase 65 °F.",
+    "Tout snook kòmanse lavi yo kòm mal; ant anviwon 18 ak 22 pous longè, kèk ladan yo tounen femèl.",
+    "Jèn snook yo grandi nan mangwòv ki pwoteje, bayou ak rivyè ak ti rivyè dlo dous, epi yo ale nan pati anba estyè a ki pi sale lè yo vin granmoun.",
+    "Granmoun yo pa konn vwayaje byen lwen, sitou sou kòt Gòlf la, epi yo pase livè a nan pati anwo estyè a.",
+    "Yo fè ze soti avril oswa me rive septanm oswa oktòb. Kote yo konnen yo fè ze gen ladan bouch Jupiter ak Lake Worth sou kòt Atlantik la ak John's Pass ak Clearwater Pass sou kòt Gòlf la.",
+    "Yo chase an kachèt epi yo pa kouri dèyè prwa yo byen lwen."
+   ],
+   "ident": [
+    "Yon gwo bouch ak machwè anba ki depase devan, ak yon zèl do ki wo e ki separe an de.",
+    "Nan dlo Florid yo grandi rive anviwon 48 pous."
+   ]
+  },
+  "king-mackerel": {
+   "n": "Taza wa (king mackerel)",
+   "intro": "Pi gwo makwo nan Florid, yon pwason ki naje an gwoup nan dlo bò kòt ak nan lanmè, ki pase livè bò sid Florid epi ki ale nan nò nan prentan.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Makwo panyòl (Spanish mackerel): liy lateral yo desann dousman, epi yo gen yon tach fonse sou devan premye zèl do a. Sou king mackerel la, liy lan desann brid sou kou anba dezyèm zèl do a."
+   ],
+   "calx": [
+    [
+     "Pase livè nan dlo sid Florid",
+     "Livè · fenèt rejyonal",
+     "Florid"
+    ],
+    [
+     "Y ap monte nan nò bò kòt la",
+     "Prentan · fenèt rejyonal",
+     "Florid"
+    ],
+    [
+     "Ponn nan fon lanmè",
+     "Mitan ete · fenèt rejyonal",
+     "Florid"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo.",
+   "life": [
+    "Yo viv nan dlo bò kòt rive nan lanmè, souvan toupre waf, epi detanzantan nan dlo fon.",
+    "Yo manje sitou pwason, ak kalma tou.",
+    "Yo fè ze nan lanmè nan mitan ete."
+   ],
+   "ident": [
+    "Do vèt-ble ki vin ajan sou kote yo ak vant lan, san tach; jèn pwason yo ka gen tach jonat.",
+    "Pa gen tach fonse sou devan premye zèl do a.",
+    "Jiska 72 pous."
+   ]
+  },
+  "cobia": {
+   "n": "Kobya (cobia)",
+   "intro": "Yon pwason long, mens, mawon, ak yon tèt laj e plat ak yon liy fonse soti nan je rive nan ke, yo souvan jwenn bò bwe, poto ak epav.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Prentan ak kòmansman ete · fenèt rejyonal",
+     "Florid"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa, epi li pa dekri vwayaj yo; mwa nou montre yo se fason nou li sezon sa yo.",
+   "life": [
+    "Yo viv nan dlo toupre rivaj la ak bò kòt la kote ki gen bouch lanmè ak bè, souvan bò bwe, poto ak epav.",
+    "Yo manje krab, kalma ak ti pwason.",
+    "Yo fè ze nan prentan ak kòmansman ete."
+   ],
+   "ident": [
+    "Long e mens, ak yon tèt laj ki plat.",
+    "Mawon, ki vin blanchat sou vant lan, ak yon liy fonse sou kote a soti nan je rive nan ke.",
+    "Jiska 6 pye ak 150 liv; souvan 10 a 50 liv."
+   ]
+  },
+  "bluefish": {
+   "n": "Pwason ble (bluefish)",
+   "intro": "Yon chasè ki naje an gwoup, ak do ble ak kote ajan, ki swiv ti pwason yo. Popilasyon nòdès Atlantik la desann chak livè sou kòt lès Florid.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Sou kòt lès Florid pou livè",
+     "Livè · fenèt rejyonal",
+     "Kòt Atlantik Florid"
+    ],
+    [
+     "Ponn nan fon lanmè",
+     "Prentan ak ete · fenèt rejyonal",
+     "Florid"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo.",
+   "life": [
+    "Yo vwayaje an gwo gwoup pwason ki gen menm gwosè, dèyè gwoup ti pwason yo.",
+    "Jèn pwason yo rete toupre kòt la nan prentan ak ete epi ale nan lanmè jwenn granmoun yo nan otòn ak livè.",
+    "Yo fè ze nan lanmè nan prentan ak ete.",
+    "Anpil nan popilasyon nòdès Atlantik la vwayaje sou kòt lès Florid pou livè a."
+   ],
+   "ident": [
+    "Ble oswa ble-vèt sou do a, ak kote ajan.",
+    "Pifò sa yo kenbe sou kòt Gòlf la peze mwens pase 3 liv; sou kòt Atlantik la yo vin pi gwo anpil, jiska 27 liv."
+   ]
+  },
+  "atlantic-menhaden": {
+   "n": "Menhaden Atlantik (Atlantic menhaden)",
+   "intro": "Yon ti pwason ajan ki gen anpil grès, ki naje an gwoup sou kòt Atlantik la, ki filtre plankton nan dlo a epi ki bay anpil lòt bèt manje.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn nan fon lanmè",
+     "Soti desanm rive fevriye · fenèt rejyonal",
+     "Nan tout zòn li"
+    ]
+   ],
+   "life": [
+    "Yo viv nan dlo bò kòt ak estyè soti Nova Scotia rive nò Florid.",
+    "Yo ka viv 10 a 12 an.",
+    "Yo manje lè yo filtre dlo a, sitou fitoplankton ak zooplankton.",
+    "Granmoun yo fè ze nan dlo bò kòt lès la, e yo panse pi gwo moman an se soti desanm rive fevriye. Pitit yo pase anviwon yon ane nan estyè yo anvan yo ale jwenn gwoup granmoun yo.",
+    "Anpil ladan yo vwayaje sou kòt la, men lòt rete nan menm zòn nan tout ane a.",
+    "Yo se manje pou bas raye ak lòt pwason, ak pou malfini lanmè, èg ak lòt zwazo kap chase.",
+    "Chesapeake Bay: yo komen nan tout nivo sèl nan bè a, epi yo naje an gwo gwoup toupre sifas la nan prentan, ete ak otòn. Jèn yo rete anviwon yon ane anvan yo ale jwenn gwoup granmoun yo."
+   ],
+   "ident": [
+    "Ajan, ak yon tach nwa byen klè sou zepòl la, jis dèyè ouvèti zòrèy la.",
+    "Lè yo fin grandi yo rive anviwon 15 pous epi peze anviwon yon liv."
+   ]
+  },
+  "spot": {
+   "n": "Pwason tach (spot)",
+   "intro": "Yon ti pwason tanbou nan bè ak estyè Atlantik yo, ak yon tach fonse dèyè kouvèti zòrèy la, ki antre nan estyè yo chak prentan epi tounen nan lanmè pou fè ze.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Nan bè ak estyè",
+     "Soti prentan rive fen ete oswa otòn · fenèt rejyonal",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ponn nan fon lanmè",
+     "Soti otòn rive kòmansman prentan · fenèt rejyonal",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo.",
+   "life": [
+    "Yo viv nan estyè ak dlo bò kòt sou kòt Atlantik la soti Gòlf Maine rive Florid.",
+    "Yo antre nan bè ak estyè yo nan prentan epi rete jiska fen ete oswa otòn, apre sa yo ale nan lanmè pou fè ze.",
+    "Yo fè ze nan oseyan an soti otòn rive kòmansman prentan. Pitit yo antre nan estyè yo epi grandi nan ti rivyè mare ki pa twò sale.",
+    "Yo manje nan fon dlo a, sitou vè, ti kristase, molisk ak bagay k ap pouri.",
+    "Yo ka viv anviwon sis an, men pwason ki gen plis pase kat an pa komen."
+   ],
+   "ident": [
+    "Do mawon-ble ki vin koulè kwiv sou kote yo ak yon vant blan-ajan.",
+    "Yon tach fonse dèyè kouvèti zòrèy la. Se sèl pwason tanbou nan Florid ki gen ke fann an de.",
+    "Jiska 14 pous."
+   ]
+  },
+  "atlantic-croaker": {
+   "n": "Kwakè Atlantik (Atlantic croaker)",
+   "intro": "Yon pwason tanbou gri-ajan rive bwonz nan bè ak estyè nò Florid, ki pase mwa cho yo bò kòt la epi fè ze nan lanmè nan otòn.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Nan bè ak estyè",
+     "Prentan, ete ak otòn · fenèt rejyonal",
+     "Florid"
+    ],
+    [
+     "Ponn nan fon lanmè",
+     "Otòn · fenèt rejyonal",
+     "Florid"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo.",
+   "life": [
+    "Nan Florid yo jwenn yo sitou nan nò Tampa Bay sou kòt Gòlf la ak nan nò Cape Canaveral sou kòt Atlantik la.",
+    "Jèn pwason yo viv nan estyè. Pi gran yo, 2 a 3 an, pase livè nan dlo fon nan lanmè.",
+    "Yo antre nan bè ak estyè yo nan prentan, ete ak otòn.",
+    "Yo fè ze nan lanmè nan otòn.",
+    "Yo manje pwason ak envètebre."
+   ],
+   "ident": [
+    "Kò gri-ajan oswa bwonz, ki klere tankou lakansyèl sou tèt la.",
+    "Jiska 20 pous ak 4 liv."
+   ]
+  },
+  "southern-flounder": {
+   "n": "Pwason plat sid (southern flounder)",
+   "intro": "Yon pwason plat ki kouche nan fon bè dlo sale-dous ak ti rivyè mare, ak tou de je l sou bò goch, epi ki ale nan lanmè nan fen otòn pou fè ze pandan tout livè a.",
+   "status": "Estati pou konfime",
+   "mig": "Estyè → nan lanmè pou fè ze",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Gulf flounder: sèlman twa tach byen vizib ki sanble ak je.",
+    "Summer flounder: senk tach oswa plis ki sanble ak je."
+   ],
+   "calx": [
+    [
+     "Y ap ale nan gwo lanmè pou ponn",
+     "Fen otòn · fenèt rejyonal",
+     "Kawolin di Sid"
+    ],
+    [
+     "Ponn nan fon lanmè",
+     "Livè · fenèt rejyonal",
+     "Kawolin di Sid"
+    ],
+    [
+     "Tounen bò kòt la",
+     "Prentan · fenèt rejyonal",
+     "Kawolin di Sid"
+    ]
+   ],
+   "calGap": "Dat yo soti Kawolin di Sid epi yo bay yo an sezon; mwa nou montre yo se fason nou li yo. Mwa Florid yo poko ajoute.",
+   "life": [
+    "Yo viv nan bè dlo sale-dous ak estyè, pafwa jiska ti rivyè mare ak dlo dous.",
+    "Granmoun yo ale nan lanmè nan fen otòn epi fè ze la pandan tout livè a, apre sa yo tounen bò kòt la nan prentan (South Carolina DNR).",
+    "Pitit yo grandi nan ti rivyè mare ki pa fon, ak fon mou, nan pati anwo estyè yo.",
+    "Yo manje sitou ti pwason, tankou milèt, spot, mummichog ak anchwa, ak kristase tou.",
+    "Mal yo viv anviwon 5 an e femèl yo 7 oswa 8; femèl yo vin pi gwo."
+   ],
+   "ident": [
+    "Yon pwason plat ki viv nan fon dlo a, ak tou de je l sou bò goch.",
+    "Senk tach fonse oswa plis sou kò a, men tach yo pa sanble ak je.",
+    "Souvan jiska 20 pous."
+   ]
+  },
+  "skipjack-herring": {
+   "n": "Aran sotè (skipjack herring)",
+   "intro": "Yon aran mens, ajan, ki sote, nan gwo rivyè louvri yo, ki plis lakay li nan Mississippi anba bouch Ohio a.",
+   "status": "Estati pou konfime",
+   "mig": "Rasanble anba baraj yo nan dlo k ap kouri vit",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Alòz Alabama (Alabama shad): machwè anba yo apèn depase bouch la epi li gen ti pwen sou prèske tout longè l, e yo souvan gen plis pase 30 dan zòrèy sou pati anba premye ak la (skipjack souvan mwens pase 30).",
+    "Gizzard shad ak threadfin shad: dènye reyon zèl do a se yon fil long e fen, epi gen yon tach fonse dèyè ouvèti zòrèy la."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti kòmansman me rive kòmansman jiyè · fenèt rejyonal",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Moun pa konnen byen mwa ze yo; peryòd nou montre a se sezon posib sous nou an bay.",
+   "life": [
+    "Yo plis nan rivyè Mississippi anba bouch rivyè Ohio a, epi yo parèt lòt kote lè baraj pa bloke chemen yo.",
+    "Yo viv nan dlo louvri gwo rivyè yo epi souvan rasanble nan kouran rapid anba baraj yo. Sanble yo pa byen nan dlo ki toujou sal ak labou.",
+    "Zòn yo nan pati anwo Mississippi a vin pi piti, petèt akoz baraj pou navigasyon yo.",
+    "Yo manje sitou ti pwason, epi pafwa jèn alòz sou sifas la. Yo souvan sote soti nan dlo a lè y ap kouri dèyè prwa.",
+    "Moun pa konnen byen ki lè ak ki kote yo fè ze; sezon an ka soti kòmansman me rive yon ti tan apre kòmansman jiyè.",
+    "Yo prèske sèl pwason lame pou moul zòrèy elefan an, ki gen pitit ki dwe rete sou zòrèy yon pwason pandan yon ti tan. Moul la pa fè pwason an mal."
+   ],
+   "ident": [
+    "Mens e fèt pou glise nan dlo, ak yon gwo bouch; machwè anba a depase bouch la byen lwen epi li gen ti pwen sèlman toupre pwent li.",
+    "Ble oswa vèt anlè, ak reflè ajan.",
+    "Souvan 12 a 16 pous, pi plis anviwon 21 pous ak 3½ liv."
+   ]
+  },
+  "pallid-sturgeon": {
+   "n": "Estijon pal (pallid sturgeon)",
+   "intro": "Yon jeyan blan-gri ak nen tankou pèl, nan kanal fon e rapid rivyè Missouri ak Mississippi, ki ka viv 80 an oswa plis.",
+   "status": "An danje",
+   "mig": "Vwayaje 100 mil oswa plis nan rivyè a pou fè ze",
+   "labelNote": "An danje. Yo ra anpil, menm si yo gaye nan rivyè Missouri ak ba Mississippi. Si yo kenbe youn, remete l nan dlo a san fè l mal touswit.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; remete yo nan dlo a san fè yo mal.",
+   "kind": [
+    "Pa deranje fon rivyè a kote jèn pwason yo ye, soti avril rive mitan jen.",
+    "Ede lè w pran swen fòm natirèl rivyè a: pwent zile yo jan yo ye a, bò ki pa fon ki desann dousman, epi pa gen nouvo baraj."
+   ],
+   "look": [
+    "Estijon nen pèl: bouch pi kout e mwens pwenti, mwens reyon (30 a 36 nan zèl do a, kont 37 a 43), ak yon vant ki kouvri ak plak."
+   ],
+   "calx": [
+    [
+     "Jèn pwason nan rivyè a",
+     "Soti avril rive mitan jen · fenèt rejyonal",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Sous nou yo pa bay mwa ze; liy lan montre ki lè yo jwenn jèn yo.",
+   "life": [
+    "Yo viv nan gwo rivyè, sitou Missouri ak ba Mississippi, nan kanal fon ak dlo sal ki gen gwo kouran sou sab di oswa gravye.",
+    "Yo ka viv omwen 80 an, petèt plis.",
+    "Jèn estijon pal yo manje lav ensèk dlo ak ti pwason; granmoun yo manje sitou lòt pwason yo souse nan fon dlo a.",
+    "Lè yo pare pou fè ze, yo ka vwayaje 100 mil oswa plis. Mal yo vin granmoun vè 7 an; femèl yo ka pa fè ze anvan 15 a 20 an.",
+    "Se an 1905 yo te rekonèt premye fwa yo diferan de estijon nen pèl la."
+   ],
+   "ident": [
+    "Yon bouch plat tankou pèl, pi long e pi pwenti pase pa estijon nen pèl la.",
+    "Blan-gri, ak yon vant ki toutouni oswa ki gen sèlman kèk plak isit la la.",
+    "Yo ka grandi rive 6 pye longè."
+   ]
+  },
+  "shovelnose-sturgeon": {
+   "n": "Estijon nen pèl (shovelnose sturgeon)",
+   "intro": "Estijon ki pi komen nan rivyè Missouri ak Mississippi, yon ti pwason ki manje nan fon dlo, ak nen tankou pèl, ki ka vwayaje plizyè santèn mil.",
+   "status": "Ap diminye",
+   "mig": "Vwayaje lwen nan rivyè a",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Estijon pal: bouch pi long e pi pwenti, plis reyon (37 a 43 nan zèl do a, kont 30 a 36), ak yon vant toutouni oswa prèske toutouni."
+   ],
+   "calGap": "Sous nou an pa bay mwa ze.",
+   "life": [
+    "Se estijon ki plis nan rivyè Missouri ak Mississippi.",
+    "Yo viv nan kanal louvri ak kouran gwo rivyè yo sou sab oswa gravye.",
+    "Yo vwayaje lwen; yo te anrejistre kèk ki ale jiska 560 mil.",
+    "Yo manje nan fon dlo a anpil jèn ensèk dlo: lav ti moustik, caddisfly, mayfly ak stonefly.",
+    "Yo vin granmoun ant senk ak sèt an epi yo ka viv omwen 14 an, petèt plis."
+   ],
+   "ident": [
+    "Yon bouch plat tankou pèl, ak bab ki gen franj ak yon lèv anba ki gen kat pati.",
+    "Granmoun yo gen yon vant ki kouvri ak plak tankou kal.",
+    "Jiska 30 pous longè; yo raman peze plis pase 5 liv."
+   ]
+  },
+  "gulf-menhaden": {
+   "n": "Menhaden Gòlf (Gulf menhaden)",
+   "intro": "Yon ti pwason ajan pal ki gen grès, ki filtre plankton nan tout Gòlf la, e ki gen pitit ki monte byen wo nan rivyè yo anvan yo tounen nan lanmè.",
+   "status": "Estati pou konfime",
+   "mig": "Sou kòt la ak nan fon lanmè",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a: sous nou an di yo gen anpil zo ak grès, e yo sèvi kòm lak.",
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Yellowfin menhaden (lès Gòlf la) ak finescale menhaden (lwès Gòlf la): ni youn ni lòt pa gen ranje ti tach yo."
+   ],
+   "calx": [
+    [
+     "Ponn nan fon lanmè",
+     "Soti desanm rive fevriye · fenèt rejyonal",
+     "Nan tout Gòlf la"
+    ],
+    [
+     "Y ap tounen nan lanmè",
+     "Fen ete ak otòn · fenèt rejyonal",
+     "Nan tout Gòlf la"
+    ]
+   ],
+   "calGap": "Yo bay ale nan lanmè a an sezon; mwa sa yo se fason nou li yo.",
+   "life": [
+    "Yo viv toutotou Gòlf la: granmoun yo nan dlo toupre kòt la ak pati anba bè yo, pitit yo nan estyè ak rivyè dlo dous ak dlo sale-dous.",
+    "Yo kòmanse lavi yo ant desanm ak fevriye nan lanmè. Lav yo fè wout yo rive nan estyè ki pa twò sale, e rive la a enpòtan anpil pou yo siviv.",
+    "Jèn pwason yo souvan antre nan dlo dous, pafwa plis pase 30 mil monte nan rivyè yo, epi yo ale nan dlo pi sale anvan ete. Yo ale nan lanmè pita nan ete ak nan otòn.",
+    "Yo filtre plankton nan dlo a toupre sifas la ak dan zòrèy yo.",
+    "Yo viv jiska 5 e petèt 6 an, men pifò gen 1 oswa 2 an."
+   ],
+   "ident": [
+    "Ajan pal ak do vèt, ak yon gwo tach nwa dèyè kouvèti zòrèy la, swiv pa yon ranje ti tach.",
+    "Souvan jiska 8 pous, pafwa 12."
+   ]
+  },
+  "walleye": {
+   "n": "Walleye",
+   "intro": "Yon chasè lannwit sou fon ki pa fon, koulè oliv rive jòn kwiv, ak je ki klere tankou vè, ki gaye nan tout basen Mobile, e ki pami premye pwason ki fè ze chak prentan.",
+   "status": "Estati pou konfime",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "trig": "Ze yo kòmanse lè dlo a monte pi wo pase 46 °F (Missouri).",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "look": [
+    "Sauger: yo pa gen gwo tach nwa walleye a dèyè baz zèl do ki gen pikan an, epi pati anba ke yo takte olye li gen pwent blan."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti mas rive me · fenèt rejyonal",
+     "Basen Mobile"
+    ]
+   ],
+   "life": [
+    "Nan Alabama yo te anrejistre yo nan tout basen Mobile, anwo ak anba Fall Line. Yo di yo nan basen rivyè Tennessee tou, men dènye rechèch la pa jwenn okenn.",
+    "Yo viv nan gwo rivyè, ti rivyè ki vide ladan yo ak rezèvwa, epi yo renmen dlo klè, trankil sou sab, gravye oswa labou.",
+    "Yo fè ze soti mas rive me sou fon ki pa fon, nan dlo anba baraj yo sou wòch yo mete, ak nan ti rivyè ki vide nan rezèvwa yo. Ze yo rete sou wòch yo san paran yo pa okipe yo.",
+    "Yo manje sitou lannwit, yo soti nan dlo fon pou vin sou fon ki pa fon.",
+    "Jèn walleye yo manje ti kristase piti piti ak lav ensèk; pi gwo yo manje lòt pwason tankou souse, darter ak ti pwason.",
+    "Anpil viv anviwon sèt an, e kèk rive 10 a 12."
+   ],
+   "ident": [
+    "Oliv rive jòn kwiv ak anpil tach sou kote yo, ak yon vant blan oswa krèm.",
+    "Yon gwo tach nwa dèyè baz zèl do ki gen pikan an, ak yon pwent blan sou pati anba ke a.",
+    "Yon gwo bouch ak gwo dan pwenti. Yon kouch ki reflete limyè fè je a sanble ajan.",
+    "Granmoun yo mezire 12 a 31 pous."
+   ]
+  },
+  "blue-sucker": {
+   "n": "Souse ble (blue sucker)",
+   "intro": "Yon pwason souse long, gri-ble, ak yon zèl tankou kouto digo, ki viv nan kouran ki pi fò nan kanal gwo rivyè yo epi ki pa ka viv nan labou fen.",
+   "status": "Estati pou konfime",
+   "mig": "Vwayaje lwen nan rivyè a",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Prentan · fenèt rejyonal",
+     "Illinois"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo.",
+   "life": [
+    "Nan Illinois yo viv nan rivyè Mississippi, Ohio ak Wabash, nan gwo kouran kanal prensipal yo sou wòch, sab ak gravye.",
+    "Yo pa viv kote labou fen depoze.",
+    "Yo vwayaje anpil. Anvan yo te bati baraj navigasyon sou Mississippi ak Ohio, yo te konn monte rivyè a nan prentan ak otòn; baraj yo fè zòn yo vin pi piti.",
+    "Yo fè ze nan prentan. Mal yo vin granmoun a kat an e femèl yo a sis an; anpil viv anviwon 10 an.",
+    "Yo manje ensèk."
+   ],
+   "ident": [
+    "Yon kò long ak yon ti tèt, ak yon bouch devan won anlè yon bouch orizontal ki gen gwo lèv ak ti boul.",
+    "Yon ke ki fann fon an de ak yon zèl do long tankou kouto digo.",
+    "Do vèt-ble oswa gri, kote ak vant blan-ble, zèl gri-ble oswa nwa. Mal ki prè pou fè pitit ka vin nwa-ble ak ti boul blan.",
+    "Yo ka rive 16 a 24 pous."
+   ]
+  },
+  "lake-sturgeon": {
+   "n": "Estijon lak (lake sturgeon)",
+   "intro": "Yon jeyan long, ki gen zam sou kò l, ki gen fòm reken, nan gwo rivyè yo, ki ka viv 150 an, e y ap retounen yo kounye a nan rivyè Tennessee ak Cumberland.",
+   "status": "An danje",
+   "mig": "Li vwayaje jiska plizyè santèn mil anndan rivyè a pou ponn",
+   "labelNote": "Yo ra, e y ap retounen yo nan rivyè Tennessee ak Cumberland. An danje nan Missouri; paj Tennessee yo di yo an danje sou youn epi yo menase sou yon lòt. Si yo kenbe youn, lage l touswit epi fè TWRA konnen (615-781-6575).",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo ra; lage yo touswit.",
+   "kind": [
+    "Si w kenbe youn, note lè a, kote a ak longè a, lage l, epi fè TWRA konnen atravè Lake Sturgeon Angler Report Form, 615-781-6575 oswa sturgeon.reports@tn.gov."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Avril · fenèt rejyonal",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Nan Missouri ze yo pi plis nan avril; yo poko wè ze nan rivyè Tennessee yo restore yo.",
+   "life": [
+    "Malgre non yo, yo viv sitou nan gwo rivyè: nan Missouri, Mississippi ak Missouri ak pi gwo ti rivyè ki vide ladan yo, sou sab di, gravye ak wòch san labou.",
+    "Yo te konn viv nan rivyè Cumberland, Mississippi ak Tennessee nan Tennessee, men twòp lapèch, abita ki pèdi ak baraj vide dlo sa yo; dènye yo te anrejistre la anvan restorasyon an se te nan ane 1970 yo.",
+    "Depi 2000, yo lage plis pase 300,000 jèn estijon lak nan rivyè Tennessee ak Cumberland pou retounen yon popilasyon ki ka fè pitit san èd.",
+    "Yo ka viv 150 an epi yo pran anviwon 20 an pou vin granmoun. Femèl yo fè ze sèlman chak 3 a 5 an.",
+    "Nan Missouri, ze yo pi plis nan avril, epi yo vwayaje plizyè santèn mil chak ane pou fè ze.",
+    "Yo manje nan fon dlo a lav ensèk, kribich dlo dous, kalmason, ti paloud ak ti pwason."
+   ],
+   "ident": [
+    "Yon kò long, ki fèt pou glise nan dlo, tankou reken, ak ranje plak zo.",
+    "Yon bouch devan kout e won ak bab ki lis, pa tankou bouch tankou pèl lòt estijon rivyè yo.",
+    "Jèn pwason yo gen tach mawon klè ak fonse; granmoun yo mawon fonse oswa koulè adwaz ak yon vant blan.",
+    "Yo ka grandi rive 8 pye ak 300 liv."
+   ]
+  },
+  "alabama-sturgeon": {
+   "n": "Estijon Alabama (Alabama sturgeon)",
+   "intro": "Yon estijon mens, koulè lò, ak nen tankou pèl, ki viv sèlman nan basen Mobile, tèlman ra pa gen youn yo kenbe depi 2007.",
+   "status": "An danje",
+   "mig": "Li deplase anndan rivyè a pou ponn",
+   "labelNote": "An danje, e petèt prèske disparèt. Dènye a te kenbe an 2007. Si yon jou yo kenbe youn, remete l nan dlo a san fè l mal touswit.",
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo ka prèske disparèt; remete yo nan dlo a san fè yo mal.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Y ap monte pou ponn",
+     "Fen livè ak kòmansman prentan · fenèt rejyonal",
+     "Basen Mobile"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa, epi li di ze yo sèlman petèt fèt nan moman sa a; mwa nou montre yo se fason nou li yo.",
+   "life": [
+    "Yo te konn viv nan tout gwo rivyè anba Fall Line nan basen Mobile, tankou Alabama, Tombigbee ak Cahaba.",
+    "Dènye rapò yo soti sèlman nan pati anba rivyè Alabama ak pati anba rivyè Cahaba, e yo ra anpil anpil. Dènye fwa yo te kenbe youn se te 3 avril 2007, pa byolojis Alabama Department of Conservation and Natural Resources.",
+    "Yo viv nan kanal prensipal gwo rivyè Plèn Kotyè yo, sitou nan kouran mwayen rive rapid, 6 a 14 m fon, sou sab, gravye oswa labou.",
+    "Yo manje nan fon dlo a ensèk dlo, moso plant ak molisk.",
+    "Yo panse yo vin granmoun ant 5 ak 7 an. Granmoun yo souvan naje monte rivyè a pou fè ze, petèt akoz tanperati, longè jounen an ak dlo k ap monte nan fen livè ak kòmansman prentan.",
+    "Anpil gwo baraj sou rivyè basen Mobile yo ka chanje siyal ze sa yo."
+   ],
+   "ident": [
+    "Mens, ak do ak zèl mawon-zoranj, kote jòn dore ak yon vant blan krèm.",
+    "Anviwon 30 pous lè yo fin grandi, ak 2 a 3 liv."
+   ]
+  },
+  "white-perch": {
+   "n": "Pèch blan (white perch)",
+   "intro": "Yon ti kouzen ajan ak do bonbe bas raye a, ki viv nan dlo dous ak dlo sale-dous Chesapeake la epi ki monte rivyè a pou fè ze chak prentan.",
+   "status": "Estati pou konfime",
+   "mig": "Estyè → dlo dous pou fè ze",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "life": [
+    "Yo viv nan dlo dous ak dlo sale-dous nan tout Chesapeake Bay ak rivyè mare ki vide ladan l yo. Yo konn rete toupre ti rivyè kote yo te fèt la, kidonk pwason chak rivyè ka yon popilasyon apa.",
+    "Monte pou fè ze yo kòmanse lè dlo a chofe nan fen mas. Granmoun yo monte nan ti rivyè ak rivyè dlo dous oswa yon ti kras sale, epi yo desann ankò apre yo fin fè ze.",
+    "Granmoun yo manje ti pwason, ensèk, ti moso fatra ak ze ak lav pwason; jèn yo manje ti zooplankton piti piti.",
+    "Yo ka viv jiska 17 an.",
+    "Yo se fanmi pwòch bas raye a."
+   ],
+   "ident": [
+    "Yon kò ajan, gri-vèt, ak liy pal sou kote yo ak yon vant blanchat.",
+    "Yon do wo e bonbe, yon machwè anba ki depase yon ti kras, ak yon gwo antay nan zèl do a.",
+    "Anjeneral 7 a 10 pous, e raman plis pase yon liv."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Monte pou ponn",
+     "Depi fen mas · etidye nan rivyè sa a",
+     "Chesapeake Bay"
+    ]
+   ],
+   "calGap": "Sous nou an bay sèlman kòmansman monte a, nan fen mas."
+  },
+  "winter-flounder": {
+   "n": "Pwason plat livè (winter flounder)",
+   "intro": "Yon pwason plat epè e oval nan bè nòdès yo, ki vin bò kòt la nan livè pou fè ze, souvan nan menm dlo kote li te fèt la.",
+   "status": "Estati pou konfime",
+   "mig": "Lanmè → bè bò kòt la pou fè ze",
+   "labelNote": "Evalyasyon NOAA 2022: popilasyon sid New England ak mitan Atlantik la refè rive nivo yo vize a; yo pa t ka estime gwosè popilasyon Gòlf Maine nan. Yo poko tcheke eta a dlo pa dlo, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Yo viv nan estyè ak sou platfòm kontinantal la soti Gòlf Saint-Laurent rive Kawolin di Nò, e yo pi komen nan nò Delaware Bay.",
+    "Bò kòt la yo kouche sou fon labou, sab, ajil oswa gravye, souvan antere toutantye eksepte je yo.",
+    "Nan livè granmoun yo kite zòn manje yo nan lanmè pou antre nan bè ak estyè, epi yo fè ze nan livè ak prentan nan dlo ki pa fon, souvan kote yo te fèt. Lav yo ak kèk pwason ki gen yon an rete nan estyè sa yo.",
+    "Yo manje lajounen, ak je yo, ti envètebre, ti kribich, paloud ak vè; ti bouch yo limite sa yo ka manje.",
+    "Yo viv anviwon 15 a 18 an."
+   ],
+   "ident": [
+    "Oval e epè, ak tou de je sou bò dwat ak yon liy lateral dwat.",
+    "Fonse anlè, soti koulè labou rive prèske nwa selon fon an; blan anba, ak zèl do ak zèl anal souvan gen yon ti koulè woz, wouj oswa jòn.",
+    "Yo grandi plis pase 2 pye longè."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Y ap vin bò kòt la pou fè ze",
+     "Livè · fenèt rejyonal",
+     "Nan tout zòn li"
+    ],
+    [
+     "Ponn",
+     "Livè ak prentan · fenèt rejyonal",
+     "Nan tout zòn li"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo."
+  },
+  "atlantic-tomcod": {
+   "n": "Tomcod Atlantik (Atlantic tomcod)",
+   "intro": "Yon ti mori mens ki viv nan fon dlo bò kòt la, ki monte nan rivyè mare yo nan otòn ak livè pou fè ze.",
+   "status": "Estati pou konfime",
+   "mig": "Lanmè oswa bouch rivyè → dlo dous pou ponn",
+   "labelNote": "Kantite yo sot tonbe anpil nan Connecticut ak nan pifò zòn yo, pou rezon yo toujou ap etidye, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Yo viv nan fon dlo a nan dlo sale bò kòt, estyè ak rivyè ki konekte ak lanmè.",
+    "Nan Connecticut yo ka jwenn yo nan oswa toupre nenpòt ti rivyè dlo dous ki vide nan Long Island Sound, men yo pa komen oswa yo ra.",
+    "Nan otòn ak livè granmoun yo monte nan pati anwo dlo mare yo pou fè ze.",
+    "Pou rezon ki poko klè, kantite yo sot tonbe anpil nan Connecticut ak nan pifò zòn yo; chèchè yo ap etidye poukisa."
+   ],
+   "ident": [
+    "Yon kò ki fèt pou glise nan dlo, ki vin mens anpil bò ke a.",
+    "Twa zèl do, de zèl anal, ak pwolonjman tankou fil sou zèl pelvyen yo.",
+    "Mawon fonse sou do a, pi klè sou kote yo, ak yon vant blan.",
+    "Souvan 6 a 10 pous; pi gwo yo te wè nan Connecticut te mezire 14 pous."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Y ap monte pou ponn",
+     "Otòn ak livè · fenèt rejyonal",
+     "Connecticut"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo."
+  },
+  "delta-smelt": {
+   "n": "Epèlan Delta (delta smelt)",
+   "intro": "Yon ti epèlan mens ki pa viv okenn kote sou Latè eksepte estyè San Francisco, ki monte rivyè a nan livè pou fè ze nan dlo dous nan prentan.",
+   "status": "An danje",
+   "mig": "Bouch rivyè → anwo rivyè a pou ponn",
+   "labelNote": "An danje nan Kalifòni e menase nan tout peyi a. Yo pa viv okenn lòt kote pase estyè San Francisco. Kite yo nan dlo a.",
+   "life": [
+    "Yo viv sèlman nan estyè San Francisco; yo pa jwenn yo okenn lòt kote.",
+    "Nan ete ak otòn yo rete nan zòn ki pa twò sale a, kote dlo dous ak dlo sale melanje.",
+    "Yo monte rivyè a nan livè, yon ti tan anvan yo fè ze, epi yo fè ze nan dlo dous nan prentan, sitou nan kanal dlo trankil ki gen mare ak bò kanal yo.",
+    "Yo monte epi desann nan dlo a ak mare yo chak jou, sa ki kenbe yo kote manje yo rasanble.",
+    "Yo manje sitou ti kristase piti piti k ap flote: kopepod, kladosè ak anfipod."
+   ],
+   "ident": [
+    "Yon ti pwason ak kò mens, anjeneral anviwon 60–70 mm longè e pi plis anviwon 120 mm."
+   ],
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; kite yo nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a",
+     "Livè · fenèt rejyonal",
+     "Estyè San Francisco"
+    ],
+    [
+     "Ponn",
+     "Prentan · fenèt rejyonal",
+     "Estyè San Francisco"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon, pa mwa; mwa nou montre yo se fason nou li sezon sa yo."
+  },
+  "gila-trout": {
+   "n": "Twit Gila (Gila trout)",
+   "intro": "Yon twit natif ak kote koulè lò nan ti rivyè sovaj wo New Mexico yo, ki gen koulè tankou solèy k ap kouche nan dezè, e yo te sove l plizyè fwa anba dife.",
+   "status": "Menase",
+   "mig": "Li deplase anndan ti rivyè a pou ponn",
+   "labelNote": "Menase (yo te desann li soti an danje an 2006). Ti rivyè yo pa anpil, e dife kontinye boule ladan yo. Si yo kenbe youn pa aksidan, remete l nan dlo a.",
+   "life": [
+    "Kè zòn yo se zòn sovaj Gila ak Aldo Leopold nan New Mexico, nan ti rivyè frèt mòn. Lè gen sechrès yo kache nan basen dlo anba tè plen.",
+    "Yo fè ze nan kòmansman prentan, lè dlo a ap chofe.",
+    "Yo ka kwaze ak twit lakansyèl, sa ki fè zòn twit Gila pi yo vin piti anpil. Nan ane 1950 yo, lè yo te dekri yo fòmèlman premye fwa, yo te rete sèlman nan senk ti rivyè.",
+    "New Mexico ap elve yo depi ane 1920 yo, nan pepinyè Jenks Cabin nan kè Gila a.",
+    "An 2012 dife Whitewater Baldy te boule prèske mwatye ti rivyè kote yo te viv, e yo te disparèt nan sis nan uit ti rivyè ki te nan zòn ki boule a."
+   ],
+   "ident": [
+    "Kote koulè lò ki klere tankou lakansyèl, kouvèti zòrèy koulè kwiv, ak anpil ti tach sou pati anwo kò a.",
+    "Granmoun yo souvan gen yon bann woz somon ki pal, e pifò gwo pwason gen yon mak jòn anba machwè a tankou pa cutthroat la.",
+    "Yo raman depase 12 pous, men nan bon dlo yo ka rive plis pase 15."
+   ],
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo menase; remete yo nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Kòmansman prentan · fenèt rejyonal",
+     "New Mexico"
+    ]
+   ],
+   "calGap": "Sous nou an bay sezon an, pa mwa; mwa nou montre yo se fason nou li l."
+  },
+  "flannelmouth-sucker": {
+   "n": "Souse bouch flanèl (flannelmouth sucker)",
+   "intro": "Yon pwason souse gwo rivyè nan basen Colorado a ki monte ti rivyè bò kote yo chak prentan pou fè ze, ansanm ak bluehead sucker ak roundtail chub.",
+   "status": "Ap diminye",
+   "mig": "Kite gwo rivyè yo pou ale nan ti rivyè pou fè ze",
+   "labelNote": "Kounye a yo viv sèlman nan 45 a 55 pousan zòn natif yo nan pati anwo basen rivyè Colorado a, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Yo viv nan gwo rivyè ak ti rivyè ba yo nan basen rivyè Colorado a pandan pifò nan ane a.",
+    "Yo fè ze nan ti rivyè; nan fen me 2016 byolojis Colorado te filme yo k ap kite yon ti rivyè ze nan basen Roubideau Creek toupre Delta, yon ti rivyè ki vide nan rivyè Gunnison, pandan dlo a t ap bese epi vin klè.",
+    "Yo pataje rivyè yo ak pifò sik lavi yo ak bluehead sucker ak roundtail chub; Colorado rele twa yo \"twa espès yo\".",
+    "Kounye a yo viv sèlman nan 45 a 55 pousan zòn natif yo nan pati anwo basen rivyè Colorado a, apre abita ki pèdi ak pwason ki pa natif ki manje yo oswa ki fè konkirans ak yo.",
+    "Yo ka kwaze ak white sucker ak longnose sucker yo te pote."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calGap": "Sous nou an pa bay mwa ze; nan yon ti rivyè ze yo te filme pwason yo k ap kite l nan fen me."
+  },
+  "longfin-smelt": {
+   "n": "Epèlan zèl long (longfin smelt)",
+   "intro": "Yon ti epèlan ajan ki soti nan lanmè monte rivyè, ak zèl kote ki long, natif gwo rivyè kòt Lwès la, ki antre nan rivyè Nooksack Washington nan kòmansman livè.",
+   "status": "Estati pou konfime",
+   "mig": "Lanmè → rivyè pou ponn",
+   "labelNote": "Sous nou an pa bay eta popilasyon an nan Washington, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Se yon epèlan ki soti nan lanmè monte rivyè, natif gwo rivyè kòt Lwès la soti Alaska rive mitan Kalifòni.",
+    "Nan Washington yo site rivyè Nooksack pou yo; moun peche yo la ak sèk soti novanm rive desanm."
+   ],
+   "ident": [
+    "Zèl pektoral (kote) ki long.",
+    "Jiska sis pous longè.",
+    "Se yon espès diferan de eulachon ak surf smelt, menm si yo pataje kèk non komen, tankou hooligan ak candlefish."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Nan rivyè a",
+     "Soti novanm rive desanm · etidye nan rivyè sa a",
+     "Rivyè Nooksack"
+    ]
+   ],
+   "calGap": "Sous nou an bay sèlman mwa yo peche yo ak sèk nan Nooksack; li pa bay mwa ze."
+  },
+  "lost-river-sucker": {
+   "n": "Souse Lost River (Lost River sucker)",
+   "intro": "Yon gwo pwason souse ki viv lontan, ki la sèlman nan basen Upper Klamath ak Lost River, epi ki rasanble chak prentan bò sous rivaj lak la ak nan bouch rivyè yo pou fè ze.",
+   "status": "An danje",
+   "mig": "Lak → rivyè pou ponn",
+   "labelNote": "An danje depi 1988. Yo viv sèlman nan basen Upper Klamath ak Lost River. Kite yo nan dlo a.",
+   "life": [
+    "Yo viv sèlman nan basen Upper Klamath River nan Oregon ak basen Lost River nan Kalifòni.",
+    "Yo viv lontan; yo jwenn kèk ki gen plis pase 40 an.",
+    "De gwoup ze diferan pataje lak Upper Klamath: youn naje yon ti distans monte nan pati anba rivyè Williamson ak Sprague, lòt la fè ze nan sous k ap pouse dlo sou rivaj lès la anba Modoc Rim. Pifò ze yo fèt nan mas ak avril.",
+    "Yon gwoup pi piti nan rezèvwa Clear Lake, Kalifòni, naje yon ti distans monte Willow Creek pou fè ze nan kòmansman prentan.",
+    "Abita ki chanje e ki domaje ak pwason ki pa natif se kèk nan menas pou yo refè."
+   ],
+   "ident": [
+    "Pi gwo femèl yo rive anviwon 800 mm (longè jiska fouch ke a)."
+   ],
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; kite yo nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Mas ak avril · etidye nan rivyè sa a",
+     "Lak Upper Klamath"
+    ]
+   ]
+  },
+  "oregon-chub": {
+   "n": "Ti pwason Oregon (Oregon chub)",
+   "intro": "Yon ti pwason takte piti piti ki viv sèlman nan vale Willamette, nan dlo trankil bò kote, e ki te premye pwason Ozetazini ki refè apre li te an danje.",
+   "status": "Refè",
+   "mig": "Rete nan dlo trankil bò kote yo tout ane a",
+   "labelNote": "An 2014 yo te vin premye pwason Ozetazini ki refè ase pou yo soti nan lis espès an danje yo. Yo pa tcheke eta yo plis isit la, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Yo viv sèlman nan basen rivyè Willamette nan lwès Oregon, e yo pase tout lavi yo nan dlo dousman bò kote kanal prensipal la.",
+    "Yo manje ti kristase piti piti epi yo fè ze ant avril ak septanm.",
+    "Baraj ki kontwole inondasyon yo fè kanal rivyè yo rete an plas, e dig, kanal yo redrese, retire bwa nan dlo, agrikilti ak marekaj yo seche pran dlo trankil yo. Bas, bluegill ak mosquitofish yo te pote soti lòt kote fè konkirans ak yo.",
+    "Yo te deklare yo an danje an novanm 1993. Patnè yo te mete yo nan 21 nouvo kote; nan 2012 ak 2013 te gen 20 gwoup ki an sante, e an 2014 yo te ka soti nan lis la, premye pwason Ozetazini ki refè."
+   ],
+   "ident": [
+    "Yon ti pwason takte, 3 pous pi plis."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti avril rive septanm · etidye nan rivyè sa a",
+     "Rivyè Willamette"
+    ]
+   ]
+  },
+  "rio-grande-sucker": {
+   "n": "Souse Rio Grande (Rio Grande sucker)",
+   "intro": "Yon ti pwason souse takte nan ti rivyè mòn ki fre nan peyi Rio Grande a, ki grate alg sou wòch ak gravye.",
+   "status": "Estati pou konfime",
+   "mig": "Li deplase anndan ti rivyè a pou ponn",
+   "labelNote": "An 2024 U.S. Fish and Wildlife Service te jwenn yo pa an danje pou yo disparèt; Colorado konsidere yo an danje la. Yo poko tcheke eta a dlo pa dlo, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Yo viv nan sous ak ti rivyè Rio Grande nan Colorado ak New Mexico, epi tou nan rivyè Gila ak San Francisco, basen Pecos ak Mimbres, ak sis basen rivyè nan Meksik. Nan nò New Mexico yo rete sèlman nan mwens pase 20 ti rivyè nan forè nasyonal Carson ak Santa Fe.",
+    "Yo viv nan basen dlo klè ak ti rapid gravye pwòp nan ti rivyè ki pa twò an pant, ak bwa ak plant dlo pou kache, raman pi wo pase anviwon 9,000 pye.",
+    "Yo grate alg, ti moso bagay ak ti ensèk dlo sou wòch ak gravye.",
+    "Ze yo fèt anjeneral ant mas ak jiyè, depi fevriye nan pwent sid la, selon tanperati ak dlo k ap desann nan prentan. Pifò vin granmoun a 3 oswa 4 an.",
+    "Gen 32 popilasyon moun konnen. Dlo yo detounen, baraj, abita ki chanje ak pwason ki pa natif fè yo diminye."
+   ],
+   "ident": [
+    "Yon ti pwason takte ki manje nan fon dlo.",
+    "Granmoun yo anjeneral mwens pase 6.7 pous, an mwayèn 4 a 6 pous nan lanati.",
+    "Yon ti ran espesyal sou machwè a pou grate manje sou wòch."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Soti mas rive jiyè · fenèt rejyonal",
+     "Nan tout zòn li"
+    ]
+   ]
+  },
+  "sacramento-splittail": {
+   "n": "Ke fann Sacramento (Sacramento splittail)",
+   "intro": "Yon gwo ti pwason ajan nan estyè San Francisco, ak pati anwo ke li pi long, ki monte rivyè Sacramento ak San Joaquin chak ivè pou fè ze sou tè ki inonde ak bò rivyè yo.",
+   "status": "Estati pou konfime",
+   "mig": "Estyè → dlo dous pou fè ze",
+   "labelNote": "Eta popilasyon l, rivyè pa rivyè, poko verifye, kidonk nou pa bay okenn etikèt lapèch.",
+   "life": [
+    "Yo viv sèlman nan Delta Central Valley Kalifòni ak estyè bè San Francisco. Lontan yo te rive nan nò jiska Redding sou rivyè Sacramento e nan sid jiska rivyè San Joaquin toupre baraj Friant.",
+    "Jodi a yo viv sitou nan Delta a, bè ak marekaj Suisun, rivyè Napa ak Petaluma ak lòt kote nan estyè a. Yo sipòte anpil nivo sèl, tanperati ak oksijèn.",
+    "Granmoun yo monte rivyè Sacramento ak San Joaquin depi fen novanm jiska anviwon kòmansman mas. Yo fè ze nan fen ivè ak kòmansman prentan, lè inondasyon tanpèt ak nèj k ap fonn kouvri tè ba yo ak bò Delta a.",
+    "Yon femèl ka ponn plis pase 150,000 ze sou plant anba dlo; ze yo kale nan kèk jou. Lè pitit yo gen kèk santimèt, yo kite tè inonde a pou desann, e granmoun yo desann apre yo fin fè ze.",
+    "Yo vin granmoun nan de a twa an e yo viv 7 a 10 an. Yo manje anpil kalite ti envètebre ak debri."
+   ],
+   "ident": [
+    "Yon gwo ti pwason ki ka depase 400 mm (longè jiska fouch ke a).",
+    "Pati anwo ke a pi long pase pati anba a, sa ki fè yo diferan de lòt ti pwason yo.",
+    "Bouch la yon ti jan anba e li ka gen ti moustach.",
+    "Ajan rive gri fonse; granmoun ki pare pou fè ze gen najwa wouj zoranj."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Y ap monte rivyè a pou fè ze",
+     "Fen novanm rive kòmansman mas · fenèt rejyonal",
+     "Kalifòni"
+    ]
+   ],
+   "calGap": "Ze yo fèt nan fen ivè ak kòmansman prentan, lè inondasyon kouvri tè ba yo; sous nou an pa bay mwa egzak."
+  },
+  "gila-chub": {
+   "n": "Ti pwason Gila (Gila chub)",
+   "intro": "Yon ti pwason nwa, gra e kache nan ti rivyè ak sous dezè nan basen rivyè Gila, ki rete nan basen dlo fon e trankil.",
+   "status": "An danje",
+   "mig": "Rete nan basen dlo fon e trankil tout ane a",
+   "labelNote": "An danje depi 2005. An jen 2025 U.S. Fish and Wildlife Service te pwopoze retire yo nan lis espès an danje yo, paske li te jwenn yo pa yon espès apa de roundtail chub. Kite yo nan dlo a.",
+   "life": [
+    "Lontan yo te viv nan tout basen rivyè Gila, nan sidès Arizona, sidwès New Mexico ak nòdès Sonora, Meksik. Nan 2005 yo te rete nan mwens pase 15 pousan zòn sa a, nan 29 popilasyon izole.",
+    "Yo viv nan ti rivyè dousman ki seche an pati pandan sechrès sezon yo, e yo kache anpil: yo rete nan dlo trankil ki pi fon, sitou nan basen yo.",
+    "An 2005 yo te mete 160 mil ti rivyè sous ki koule tout ane a apa pou yo, nan sèt basen: Upper Verde, Agua Fria, Middle Gila, Upper Gila, Lower Santa Cruz, Lower San Pedro ak Babocomari.",
+    "Twòp bèt ki manje zèb, min, irigasyon ak anpeche dife nan fen ane 1800 yo kite domaj moun ka wè toujou. Jodi a, ponpe dlo anba tè, konstriksyon ak pwason ki pa natif menase yo.",
+    "An jen 2025 U.S. Fish and Wildlife Service pa t jwenn okenn karakteristik kò oswa jenetik ki fè yo diferan, e li di yo dwe konte yo kòm roundtail chub."
+   ],
+   "ident": [
+    "Yon ti pwason nwa e gra, kò li wo, najwa li piti.",
+    "Mal yo rive 6 pous; femèl yo ka depase 8 pous."
+   ],
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Yo an danje; kite yo nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calGap": "Sous nou yo pa bay mwa ze."
+  },
+  "olympic-mudminnow": {
+   "n": "Ti pwason labou Olympic (Olympic mudminnow)",
+   "intro": "Yon ti pwason marekaj nan lwès Washington, sèl manm jan li, ki viv nan dlo kalm ki gen labou ak plant, e ki ka viv ak trè piti oksijèn.",
+   "status": "Sansib",
+   "mig": "Rete nan marekaj trankil tout ane a",
+   "labelNote": "Washington konsidere yo kòm yon espès sansib (depi 1999). Zòn yo piti e yo depann de marekaj ki an sante. Kite yo nan dlo a.",
+   "life": [
+    "Yo viv nan basen sid ak kòt penensil Olympic, basen rivyè Chehalis, sid Puget Sound nan lwès rivyè Nisqually, ak kèk kote nan konte Snohomish ak King.",
+    "Yo bezwen fon labou, ti kras oswa pa gen kouran ak anpil plant dlo, nan ti rivyè dousman, marekaj ak letan. Yo pa ka viv nan dlo k ap kouri vit ni nan dlo sale, e yo chèche lonbraj fre lè chalè ete a.",
+    "Yo manje anpil kalite ti envètebre e yo ka sipòte trè piti oksijèn.",
+    "Anjeneral yo pa la kote gwo predatè tankou largemouth bass viv.",
+    "Pifò popilasyon yo swiv yo sanble estab, men sa yo te kenbe nan 2010 ak 2011 te pi ba anpil pase nan 1973 ak 1993. Yo estime pèt marekaj nan Washington depi kolonizasyon an a 20 jiska plis pase 50 pousan, selon zòn nan."
+   ],
+   "ident": [
+    "Yon ti pwason, 2 a 3 pous (50 a 75 mm).",
+    "Mal ak femèl pa sanble."
+   ],
+   "gap": "Se pa yon pwason pou manje nan atlas sa a. Se yon espès sansib; kite yo nan dlo a.",
+   "kind": [
+    "Si ou pran youn pa aksidan, lage l vit, pandan w ap kenbe l nan dlo a."
+   ],
+   "calGap": "Sous nou yo pa bay mwa ze."
+  },
+  "sea-run-brook-trout": {
+   "n": "Twit ti rivyè ki ale lanmè (\"salters\")",
+   "intro": "Twit ti rivyè ki kite ti rivyè kòt frèt yo pou manje e grandi nan estyè a, epi retounen nan ti rivyè a pou fè ze. Sèl twit natif Massachusetts.",
+   "status": "Estati pou konfime",
+   "mig": "Ti rivyè ⇄ estyè",
+   "labelNote": "Massachusetts konte twit ti rivyè kòm yon espès ki pi bezwen konsèvasyon. Yo poko tcheke eta pwason ki ale lanmè yo ti rivyè pa ti rivyè, kidonk pa gen etikèt lapèch.",
+   "life": [
+    "Nan Massachusetts twit ti rivyè ki ale lanmè yo viv nan ti rivyè kòt dlo frèt san baraj sou South Shore, Buzzards Bay, Cape Cod ak Martha's Vineyard, ak nan omwen yon ti rivyè sou North Shore.",
+    "Kèk pwason kòt kite ti rivyè a e pase yon pati nan lavi granmoun yo nan estyè a, epi retounen nan ti rivyè a pou fè ze. Nan Maine yo rele yo \"salters\"; moun pa byen konnen konbyen ki genyen, ni konbyen yo melanje ak twit ki pa janm ale lanmè.",
+    "Yo fè ze nan oktòb ak novanm. Femèl la fouye yon ti nich nan gravye kote dlo anba tè ap pouse; ze yo kale nan anviwon 3 a 4 mwa, san paran yo pa okipe yo.",
+    "Yo bezwen dlo frèt ak anpil oksijèn ak gravye pwòp, e yo pa ka rete lontan nan dlo ki pi cho pase 68 °F.",
+    "Baraj ak tiyo anba wout, konstriksyon sou bò ti rivyè yo, sous ki pèdi, chalè k ap monte ak polisyon se kèk nan menas yo. Pwason yo bezwen chemen louvri ant ti rivyè yo ak lanmè a."
+   ],
+   "ident": [
+    "Pwason ki ale lanmè yo souvan parèt ajan oswa delave, san koulè fò pwason ti rivyè yo.",
+    "Pwason ti rivyè yo vèt fonse oswa oliv anwo, ak mak tankou vè tè, tach wouj ak jòn souvan ak yon wonn ble, vant blan, ak rebò devan najwa anba yo blan.",
+    "Ke kare oswa yon ti jan fann. Mal k ap fè ze vin wouj oswa zoranj sou bò anba ak vant.",
+    "Pwason nan ti rivyè kòt ki gen sous e ki gen chemen pou lanmè a souvan vin pi gwo anpil pase 6 a 8 pous abityèl la."
+   ],
+   "gap": "Valè nitritif yo poko ajoute apati yon sous laboratwa.",
+   "eat": [
+    "Tcheke konsèy sou pwason depatman sante eta ou a pou dlo egzak la anvan ou manje."
+   ],
+   "kind": [
+    "Gade paj aktyèl ajans bèt sovaj eta ou a anvan ou peche."
+   ],
+   "calx": [
+    [
+     "Ponn",
+     "Oktòb ak novanm · fenèt rejyonal",
+     "Massachusetts"
+    ]
+   ]
+  }
+ },
+ "segments": {
+  "suwannee-mouth": {
+   "n": "Bouch rivyè ak estyè",
+   "river": "Rivyè Suwannee",
+   "d": "Kote Suwannee rankontre Gòlf la, bò vil Suwannee ak Cedar Keys yo."
+  },
+  "suwannee-lower": {
+   "n": "Ba Suwannee",
+   "river": "Rivyè Suwannee",
+   "d": "Depi bouch rivyè a rive nan rivyè Santa Fe, pase bò sous Fanning ak Manatee."
+  },
+  "suwannee-middle": {
+   "n": "Mitan Suwannee",
+   "river": "Rivyè Suwannee",
+   "d": "Depi rivyè Santa Fe, pase Branford ak Dowling Park, rive Ellaville."
+  },
+  "suwannee-upper": {
+   "n": "Wo Suwannee",
+   "river": "Rivyè Suwannee",
+   "d": "Depi Ellaville rive White Springs ak limit Georgia."
+  },
+  "penobscot": {
+   "n": "Rivyè Penobscot",
+   "river": "Rivyè Penobscot",
+   "d": "Rivyè Penobscot nan Maine. Li poko divize an bout."
+  },
+  "kennebec": {
+   "n": "Rivyè Kennebec",
+   "river": "Rivyè Kennebec",
+   "d": "Rivyè Kennebec nan Maine. Li poko divize an bout."
+  },
+  "androscoggin": {
+   "n": "Rivyè Androscoggin",
+   "river": "Rivyè Androscoggin",
+   "d": "Rivyè Androscoggin. Li poko divize an bout."
+  },
+  "connecticut-river": {
+   "n": "Rivyè Connecticut",
+   "river": "Rivyè Connecticut",
+   "d": "Pi long rivyè New England, depi fwontyè Kanada rive Long Island Sound. Li poko divize an bout."
+  },
+  "hudson-river": {
+   "n": "Rivyè Hudson",
+   "river": "Rivyè Hudson",
+   "d": "Hudson ak bouch li, kote lamare rive jis Troy. Li poko divize an bout."
+  },
+  "delaware-river": {
+   "n": "Rivyè Delaware",
+   "river": "Rivyè Delaware",
+   "d": "Anviwon 330 mil depi Hancock, New York, rive Delaware Bay: pi long rivyè nan lès Mississippi ki pa gen okenn baraj sou kouran prensipal li."
+  },
+  "susquehanna-river": {
+   "n": "Rivyè Susquehanna",
+   "river": "Rivyè Susquehanna",
+   "d": "Rivyè ki bay Chesapeake Bay dlo. Gen kat baraj idwoelektrik sou pati anba li, chak ak yon asansè oswa yon nechèl pou pwason."
+  },
+  "mississippi-basin": {
+   "n": "Basen rivyè Mississippi",
+   "river": "Basen rivyè Mississippi",
+   "d": "Rivyè Mississippi ak rivyè ki ba l dlo yo. Li poko divize an rivyè ki gen non."
+  },
+  "gulf-slope-rivers": {
+   "n": "Rivyè pant Gòlf la, depi Mobile Bay rive Galveston Bay",
+   "river": "Rivyè pant Gòlf la",
+   "d": "Rivyè ki koule al nan Gòlf la ant Mobile Bay nan Alabama ak Galveston Bay nan Texas. Li poko divize an rivyè ki gen non."
+  },
+  "lahontan-basin": {
+   "n": "Lak ak ti rivyè basen Lahontan",
+   "river": "Basen Lahontan",
+   "d": "Basen fèmen nan nò Nevada, nòdès Kalifòni ak sidès Oregon, ki gen ladan lak Pyramid ak lak Tahoe. Li poko divize an dlo ki gen non."
+  },
+  "white-mountains-streams": {
+   "n": "Ti rivyè White Mountains (Arizona)",
+   "river": "Ti rivyè White Mountains",
+   "d": "Ti rivyè frèt White Mountains nan Arizona, nan basen rivyè Black, White ak Little Colorado."
+  },
+  "colorado-grand-canyon": {
+   "n": "Grand Canyon (ak Little Colorado ak Havasu Creek)",
+   "river": "Rivyè Colorado",
+   "d": "Rivyè Colorado nan Grand Canyon, ak rivyè Little Colorado ak Havasu Creek."
+  },
+  "colorado-upper": {
+   "n": "Anwo lak Powell",
+   "river": "Rivyè Colorado",
+   "d": "Rivyè Colorado anwo lak Powell, ak kanyon li yo: Black Rocks, Westwater ak Cataract."
+  },
+  "green-river": {
+   "n": "Rivyè Green",
+   "river": "Rivyè Green",
+   "d": "Rivyè Green ak branch li yo nan Utah ak Colorado, ak kanyon Desolation ak Gray."
+  },
+  "san-juan-river": {
+   "n": "Rivyè San Juan",
+   "river": "Rivyè San Juan",
+   "d": "Rivyè San Juan anwo lak Powell."
+  },
+  "colorado-lower-lakes": {
+   "n": "Lak Mead, Mohave ak Havasu",
+   "river": "Ba rivyè Colorado",
+   "d": "Gwo rezèvwa ba rivyè Colorado a."
+  },
+  "rio-grande-middle": {
+   "n": "Depi baraj Cochiti rive Elephant Butte",
+   "river": "Rio Grande",
+   "d": "Rio Grande nan New Mexico, depi baraj Cochiti desann rive rezèvwa Elephant Butte."
+  },
+  "sacramento-river": {
+   "n": "Rivyè Sacramento",
+   "river": "Rivyè Sacramento",
+   "d": "Rivyè Sacramento nan Kalifòni ak dèlta li. Li poko divize an bout."
+  },
+  "san-joaquin-river": {
+   "n": "Rivyè San Joaquin",
+   "river": "Rivyè San Joaquin",
+   "d": "Rivyè San Joaquin nan Kalifòni. Li poko divize an bout."
+  },
+  "carmel-river": {
+   "n": "Rivyè Carmel",
+   "river": "Rivyè Carmel",
+   "d": "Rivyè Carmel sou kòt santral Kalifòni."
+  },
+  "columbia-river": {
+   "n": "Rivyè Columbia",
+   "river": "Rivyè Columbia",
+   "d": "Rivyè Columbia. Li poko divize an bout."
+  },
+  "snake-river": {
+   "n": "Rivyè Snake",
+   "river": "Rivyè Snake",
+   "d": "Rivyè Snake, pi gwo branch Columbia. Li poko divize an bout."
+  },
+  "ozette-lake": {
+   "n": "Lak Ozette",
+   "river": "Lak Ozette",
+   "d": "Lak Ozette ak ti rivyè li yo sou kòt Olympic nan Washington."
+  },
+  "hood-canal": {
+   "n": "Hood Canal",
+   "river": "Hood Canal",
+   "d": "Ti rivyè Hood Canal yo, yon bra Puget Sound."
+  },
+  "oregon-coast-rivers": {
+   "n": "Rivyè kòt Oregon",
+   "river": "Rivyè kòt Oregon",
+   "d": "Rivyè kòt Oregon yo, ansanm jiskaske nou ajoute chak grenn."
+  },
+  "klamath-river": {
+   "n": "Rivyè Klamath",
+   "river": "Rivyè Klamath",
+   "d": "Rivyè Klamath ak branch li, Trinity."
+  },
+  "rogue-river": {
+   "n": "Rivyè Rogue",
+   "river": "Rivyè Rogue",
+   "d": "Rivyè Rogue nan Oregon."
+  },
+  "willamette-river": {
+   "n": "Rivyè Willamette",
+   "river": "Rivyè Willamette",
+   "d": "Rivyè Willamette nan Oregon, ki kontre ak Columbia. Sous nou yo nonmen pati anwo li."
+  },
+  "puget-sound-rivers": {
+   "n": "Rivyè Puget Sound",
+   "river": "Rivyè Puget Sound",
+   "d": "Rivyè ki koule al nan Puget Sound depi rivyè Elwha ale nan lès, ki gen ladan sa Hood Canal, South Sound, North Sound ak Strait of Georgia."
+  },
+  "rio-grande-headwaters": {
+   "n": "Ti rivyè tèt dlo Rio Grande",
+   "river": "Tèt dlo Rio Grande",
+   "d": "Ti rivyè ak lak byen wo nan basen Rio Grande, Pecos ak Canadian, nan Colorado ak New Mexico."
+  },
+  "new-hampshire-coast": {
+   "n": "Great Bay ak rivyè kòt New Hampshire",
+   "river": "Rivyè kòt New Hampshire",
+   "d": "Bouch rivyè Great Bay ak rivyè kòt New Hampshire yo. Sous nou an nonmen Great Bay, men li pa nonmen okenn rivyè an patikilye."
+  },
+  "roanoke-a": {
+   "n": "Soti Albemarle Sound rive Williamston",
+   "river": "Rivyè Roanoke",
+   "d": "Pati anba rivyè a ak bra lanmè a."
+  },
+  "roanoke-b": {
+   "n": "Soti Williamston rive Weldon",
+   "river": "Rivyè Roanoke",
+   "d": "Jiska baraj Roanoke Rapids · ansyen kote striped bass ponn."
+  },
+  "cape-fear-a": {
+   "n": "Soti Wilmington rive Lock and Dam 1",
+   "river": "Rivyè Cape Fear",
+   "d": "Rivyè mare ak pati anba · kote pifò shad ponn."
+  },
+  "cape-fear-b": {
+   "n": "Soti Lock and Dam 1 rive Lock and Dam 3",
+   "river": "Rivyè Cape Fear",
+   "d": "Mitan rivyè a · yo rive la pa rapid an ak wòch yo."
+  },
+  "santee-cooper-a": {
+   "n": "Ba Santee, rivyè Cooper ak Rediversion Canal",
+   "river": "Santee–Cooper",
+   "d": "Anba baraj St. Stephen."
+  },
+  "santee-cooper-b": {
+   "n": "Asansè pwason St. Stephen",
+   "river": "Santee–Cooper",
+   "d": "Yo konte yo chak prentan · sal pou gade a louvri soti mitan mas rive avril."
+  },
+  "santee-cooper-c": {
+   "n": "Lak Marion ak Moultrie, Congaree ak Wateree",
+   "river": "Santee–Cooper",
+   "d": "Anwo asansè a."
+  },
+  "savannah-a": {
+   "n": "Soti pò Savannah rive Ebenezer Creek",
+   "river": "Rivyè Savannah",
+   "d": "Rivyè mare."
+  },
+  "savannah-b": {
+   "n": "Soti mitan rivyè a rive New Savannah Bluff Lock and Dam",
+   "river": "Rivyè Savannah",
+   "d": "Jiska km 301 rivyè a."
+  },
+  "savannah-c": {
+   "n": "Augusta Shoals",
+   "river": "Rivyè Savannah",
+   "d": "Anwo eklis ak baraj la · yo rive la sèlman nan prentan kote dlo a wo."
+  },
+  "altamaha-a": {
+   "n": "Soti Altamaha Sound rive Jesup",
+   "river": "Rivyè Altamaha",
+   "d": "Darien ak pati anba rivyè a."
+  },
+  "altamaha-b": {
+   "n": "Soti mitan Altamaha rive kote rivyè yo kontre",
+   "river": "Rivyè Altamaha",
+   "d": "Kote Ocmulgee ak Oconee kontre."
+  },
+  "altamaha-c": {
+   "n": "Rivyè Ocmulgee ak Oconee",
+   "river": "Rivyè Altamaha",
+   "d": "Jiska baraj East Juliette ak Sinclair."
+  },
+  "st-marys": {
+   "n": "Tout rivyè a",
+   "river": "Rivyè St. Marys",
+   "d": "Soti Cumberland Sound rive Okefenokee."
+  },
+  "st-johns-s1": {
+   "n": "Soti bouch la rive nan sant Jacksonville",
+   "river": "Rivyè St. Johns",
+   "d": "Estyè sale · soti Mayport rive Main Street Bridge."
+  },
+  "st-johns-s2": {
+   "n": "Soti Jacksonville rive Palatka",
+   "river": "Rivyè St. Johns",
+   "d": "Rivyè mare · Mandarin, Green Cove Springs."
+  },
+  "st-johns-s3": {
+   "n": "Soti Palatka rive lak George",
+   "river": "Rivyè St. Johns",
+   "d": "Dlo dous ki gen mare · Welaka, bouch rivyè Ocklawaha."
+  },
+  "st-johns-s4": {
+   "n": "Soti lak George rive lak Monroe",
+   "river": "Rivyè St. Johns",
+   "d": "Astor, Blue Spring, DeLand."
+  },
+  "st-johns-s5": {
+   "n": "Soti lak Monroe rive lak Harney",
+   "river": "Rivyè St. Johns",
+   "d": "Sanford · kote prensipal shad ponn."
+  },
+  "st-johns-s6": {
+   "n": "Soti lak Harney rive lak Poinsett",
+   "river": "Rivyè St. Johns",
+   "d": "Puzzle Lake, SR 50 · kote ponn ki pi wo yo."
+  },
+  "apalachicola-a": {
+   "n": "Soti bè Apalachicola rive Jim Woodruff Lock and Dam",
+   "river": "Apalachicola–Chattahoochee–Flint",
+   "d": "Kote prensipal Alabama shad ponn, anba baraj la."
+  },
+  "apalachicola-b": {
+   "n": "Lak Seminole ak rivyè Flint",
+   "river": "Apalachicola–Chattahoochee–Flint",
+   "d": "Yo rive la pa eklis la."
+  },
+  "choctawhatchee": {
+   "n": "Tout rivyè a",
+   "river": "Rivyè Choctawhatchee",
+   "d": "Soti bè Choctawhatchee rive fwontyè Alabama ak pi lwen."
+  },
+  "mobile-a": {
+   "n": "Soti delta Mobile–Tensaw rive Claiborne",
+   "river": "Basen Mobile",
+   "d": "Pati anba rivyè Alabama ak Tombigbee."
+  },
+  "mobile-b": {
+   "n": "Soti Claiborne rive Millers Ferry",
+   "river": "Basen Mobile",
+   "d": "Mitan rivyè Alabama."
+  },
+  "mobile-c": {
+   "n": "Tombigbee ak kanal Tenn-Tom",
+   "river": "Basen Mobile",
+   "d": "Pati anwo basen an."
+  },
+  "pascagoula": {
+   "n": "Basen Pascagoula",
+   "river": "Rivyè Pascagoula ak Pearl",
+   "d": "Rivyè Pascagoula, Leaf ak Chickasawhay."
+  },
+  "tennessee-cumberland-a": {
+   "n": "Dlo anba baraj ba Tennessee yo",
+   "river": "Rivyè Tennessee ak Cumberland",
+   "d": "Anba baraj Pickwick, Wilson, Wheeler ak Guntersville."
+  },
+  "tennessee-cumberland-b": {
+   "n": "Rezèvwa wo Tennessee yo",
+   "river": "Rivyè Tennessee ak Cumberland",
+   "d": "Chickamauga, Watts Bar, Fort Loudoun."
+  },
+  "tennessee-cumberland-c": {
+   "n": "Rivyè Cumberland",
+   "river": "Rivyè Tennessee ak Cumberland",
+   "d": "Old Hickory, Cordell Hull, Center Hill."
+  },
+  "ne-florida-coast": {
+   "n": "Kòt ak bouch nòdès Florid",
+   "river": "Kòt Atlantik nòdès Florid",
+   "d": "Rivaj Atlantik la ak bouch yo kote rivyè St. Johns antre nan lanmè, bò Mayport."
+  },
+  "big-bend-gulf-coast": {
+   "n": "Kòt Gòlf Big Bend",
+   "river": "Kòt Gòlf Florid",
+   "d": "Rivaj Gòlf la ak bè yo devan bouch rivyè Suwannee, bò Suwannee Sound ak Cedar Keys."
+  },
+  "south-florida-keys": {
+   "n": "Bouch lanmè sidès Florid, Biscayne Bay, Florida Bay ak Keys yo",
+   "river": "Kòt sid Florid ak Keys yo",
+   "d": "Bouch lanmè Atlantik sidès Florid soti Jupiter desann nan sid, Biscayne Bay, Florida Bay ak dlo Florida Keys yo."
+  },
+  "lower-mississippi": {
+   "n": "Rivyè Mississippi anba rivyè Ohio",
+   "river": "Ba rivyè Mississippi",
+   "d": "Kanal prensipal rivyè Mississippi a soti bouch rivyè Ohio desann."
+  },
+  "neuse": {
+   "n": "Rivyè Neuse",
+   "river": "Rivyè Neuse",
+   "d": "Rivyè Neuse nan lès Kawolin di Nò, soti Pamlico Sound monte."
+  },
+  "tar-pamlico": {
+   "n": "Rivyè Tar–Pamlico",
+   "river": "Rivyè Tar–Pamlico",
+   "d": "Rivyè Tar nan lès Kawolin di Nò ak estyè rivyè Pamlico li tounen an."
+  },
+  "ogeechee": {
+   "n": "Rivyè Ogeechee",
+   "river": "Rivyè Ogeechee",
+   "d": "Rivyè Ogeechee sou kòt Georgia, nan sid Savannah."
+  },
+  "satilla": {
+   "n": "Rivyè Satilla",
+   "river": "Rivyè Satilla",
+   "d": "Rivyè Satilla nan sidès Georgia, ant Altamaha ak St. Marys."
+  },
+  "pee-dee-waccamaw": {
+   "n": "Rivyè Pee Dee ak Waccamaw",
+   "river": "Pee Dee–Waccamaw",
+   "d": "Rivyè Great Pee Dee ak Waccamaw nan Kawolin di Sid, ki kontre nan Winyah Bay."
+  },
+  "edisto": {
+   "n": "Rivyè Edisto",
+   "river": "Rivyè Edisto",
+   "d": "Rivyè Edisto nan Kawolin di Sid, ki rive nan lanmè nan St. Helena Sound ansanm ak Ashepoo ak Combahee."
+  },
+  "escambia": {
+   "n": "Rivyè Escambia",
+   "river": "Rivyè Escambia",
+   "d": "Rivyè Escambia nan lwès Panhandle Florid, ki vide nan Escambia Bay toupre Pensacola."
+  },
+  "yellow-blackwater": {
+   "n": "Rivyè Yellow ak Blackwater",
+   "river": "Yellow–Blackwater",
+   "d": "Rivyè Yellow ak Blackwater nan lwès Panhandle Florid, ki vide nan Blackwater Bay."
+  },
+  "chesapeake-bay": {
+   "n": "Chesapeake Bay ak rivyè mare li yo",
+   "river": "Chesapeake Bay",
+   "d": "Chesapeake Bay ak pati mare rivyè ki vide ladan l yo."
+  },
+  "ma-coastal-rivers": {
+   "n": "Rivyè bò lanmè Massachusetts",
+   "river": "Rivyè bò lanmè Massachusetts",
+   "d": "Ti rivyè bò lanmè lès Massachusetts kote aran monte, pami yo rivyè Parker, Mystic, Charles, Back, Nemasket ak Monument ak Town Brook."
+  },
+  "long-island-sound": {
+   "n": "Long Island Sound ak ti rivyè Connecticut",
+   "river": "Long Island Sound",
+   "d": "Long Island Sound ak ti rivyè dlo dous Connecticut ki vide ladan l."
+  },
+  "san-francisco-estuary": {
+   "n": "Estyè San Francisco ak Delta a",
+   "river": "Estyè San Francisco",
+   "d": "Bè San Francisco ak Delta Sacramento–San Joaquin, kote de rivyè yo kontre ak lanmè a."
+  },
+  "california-north-coast": {
+   "n": "Ti rivyè somon bò lanmè Kalifòni",
+   "river": "Ti rivyè bò lanmè Kalifòni",
+   "d": "Rivyè ak ti rivyè bò lanmè Kalifòni soti rivyè Smith toupre Oregon desann rive rivyè San Lorenzo."
+  },
+  "gila-headwaters": {
+   "n": "Sous rivyè Gila",
+   "river": "Rivyè Gila",
+   "d": "Ti rivyè frèt mòn nan pati anwo rivyè Gila, nan zòn sovaj Gila ak Aldo Leopold nan New Mexico."
+  },
+  "cowlitz-river": {
+   "n": "Rivyè Cowlitz",
+   "river": "Rivyè Cowlitz",
+   "d": "Rivyè Cowlitz nan sidwès Washington, ki kontre ak pati anba Columbia a."
+  },
+  "tieton-river": {
+   "n": "Rivyè Tieton (basen Yakima)",
+   "river": "Rivyè Tieton",
+   "d": "Rivyè Tieton nan konte Yakima, Washington, nan basen rivyè Yakima ki vide nan Columbia."
+  },
+  "nooksack-river": {
+   "n": "Rivyè Nooksack",
+   "river": "Rivyè Nooksack",
+   "d": "Rivyè Nooksack nan nòdwès Washington, ki vide nan Bellingham Bay."
+  },
+  "upper-klamath-lake": {
+   "n": "Lak Upper Klamath ak rivyè li yo",
+   "river": "Lak Upper Klamath",
+   "d": "Lak Upper Klamath nan sid Oregon, ak rivyè Williamson ak Sprague ki vide ladan l."
+  },
+  "merrimack-river": {
+   "n": "Rivyè Merrimack",
+   "river": "Rivyè Merrimack",
+   "d": "Rivyè Merrimack nan New Hampshire ak Massachusetts, katriyèm pi gwo basen nan New England. Baraj Essex nan Lawrence se premye baraj sou rivyè a."
+  },
+  "ma-salter-streams": {
+   "n": "Ti rivyè Cape Cod, Buzzards Bay ak South Shore",
+   "river": "Ti rivyè kòt dlo frèt Massachusetts",
+   "d": "Ti rivyè kòt dlo frèt san baraj nan sidès Massachusetts ak Martha's Vineyard."
+  },
+  "chehalis-river": {
+   "n": "Basen rivyè Chehalis",
+   "river": "Rivyè Chehalis",
+   "d": "Rivyè Chehalis ak ti rivyè ak marekaj ba li yo nan sidwès Washington."
+  }
+ }
+}

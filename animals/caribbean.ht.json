@@ -1,0 +1,2573 @@
+{
+ "meta": {
+  "seasonsText": "Zile yo pa gen prentan, ete, otòn ak ivè. Mwa ki pi sèk yo se anjeneral desanm rive mas, lapli tonbe pi regilyèman soti avril rive novanm, epi sezon siklòn lan ale soti 1ye jen rive 30 novanm. Nan El Yunque, lapli tonbe tout ane a.",
+  "ancList": "Poko gen anyen ki ajoute pase non moun itilize yo. Konesans Tayino ak lòt pèp Karayib yo ap soti sèlman nan sous ki pibliye epi ki gen non, epi n ap bay pèp la kredi.",
+  "ancEntry": "Poko gen anyen ki ajoute.",
+  "checked": "Verifye 24 novanm 2026.",
+  "warnNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "ancNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "firstSet": "Premye gwoup.",
+  "contentNote": "Se sèlman tèks prezantasyon yo ki tradui; detay yo toujou an anglè.",
+  "about": "Bèt natif natal sou tè nan Pòtoriko ak Zile Vyèj Etazini yo. Pa gen sèf, lous oswa ekirèy natif isit: sèl mamifè natif sou tè se chovsourit, epi zetwal yo se krapo, zwazo ak reptil ki pa egziste okenn lòt kote.",
+  "pilot": "Swasannsèt fich: senkant zwazo, sèt zandolit, twa tòti lanmè, twa fich chovsourit, de koulèv, koki a ak krapo krèt la. Kalandriye mwa pa mwa ak foto ap vini. Pa gen youn nan bèt sa yo moun chase pou manje.",
+  "kindTitle": "Kijan pou ede",
+  "foot": "Se pou edikasyon sèlman. Gade bèt sovaj yo de lwen epi pa janm manyen yo ni ba yo manje. Nou pa janm montre kote egzak nich, kote yo dòmi ak twou bèt ra yo."
+ },
+ "entries": {
+  "common-coqui": {
+   "intro": "Ti krapo pyebwa a ki chante de nòt lannwit lan se son Pòtoriko. «Soy de aquí, como el coquí.»",
+   "status": "Komen toupatou nan Pòtoriko. Kèk nan sè l yo ra epi yo viv nan yon sèl ti kote. Koute yo; kite yo kote yo ye.",
+   "kind": "Krapo",
+   "facts": [
+    [
+     "Konbyen kalite",
+     "17 espès koki natif viv nan Pòtoriko; 13 nan El Yunque, e 11 ladan yo pa viv okenn lòt kote sou latè"
+    ],
+    [
+     "Kiyès ki chante ko-ki",
+     "Se sèlman de espès, koki komen ak koki mòn, ki fè chante popilè a"
+    ],
+    [
+     "Ki lè",
+     "Mal yo chante depi solèy kouche jiska jou kase"
+    ],
+    [
+     "Yon sèl forè",
+     "Koki duende viv sèlman nan forè nwaj El Yunque"
+    ]
+   ],
+   "kindly": [
+    "Pa pote koki nan lòt zile oswa lòt peyi; lwen lakay yo, yo pran plas bèt lokal yo."
+   ]
+  },
+  "puerto-rican-parrot": {
+   "intro": "Iguaca se non Tayino li. Yon jakò vèt klere ki viv sèlman nan Pòtoriko, youn nan zwazo ki pi ra sou latè.",
+   "status": "An danje. Anviwon 250 te viv nan lanati an 2022, nan twa forè, ak anviwon 469 lòt nan kalòj elvaj yo.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "El Yunque, forè Río Abajo ak forè Maricao"
+    ],
+    [
+     "Siklòn María, 2017",
+     "Tout bann sovaj El Yunque te pèdi e Río Abajo te pèdi 40 pousan zwazo sovaj li; yo rebati tou de ak zwazo yo lage"
+    ],
+    [
+     "Nich",
+     "Li fè nich nan twou gwo vye pyebwa, e gad yo veye chak nich aktif pandan sezon repwodiksyon an"
+    ],
+    [
+     "Mwa nich",
+     "Poko ajoute nan yon sous ki gen non"
+    ]
+   ],
+   "kindly": [
+    "Si ou gen chans wè youn, rete trankil epi rete lwen, sitou toupre yon nich.",
+    "Pwoteje vye forè ak pyebwa ki gen twou se sa ki fè zwazo sa a tounen."
+   ],
+   "anc": [
+    "Iguaca se non Taíno yo te bay jako sa a; li sonnen tankou rèl rèk zwazo a. Kaj elvaj Río Abajo a pote non Iguaca kounye a."
+   ]
+  },
+  "puerto-rican-boa": {
+   "intro": "Pi gwo koulèv Pòtoriko, li pa danjere pou moun, li konnen pou l pann nan antre gwòt lè solèy ap kouche pou l kenbe chovsourit nan lè.",
+   "status": "Li viv sèlman nan Pòtoriko, epi rechèch nou itilize yo di li an danje. Kite l trankil.",
+   "kind": "Koulèv",
+   "facts": [
+    [
+     "Gwosè ak pwazon",
+     "Anviwon 1 a 2 mèt long, san pwazon"
+    ],
+    [
+     "Lachas chovsourit",
+     "Boa yo pran plas yo nan antre gwòt la vè 5:30 p.m. epi yo kenbe pi fò chovsourit yo ant 7 p.m. ak minwi"
+    ],
+    [
+     "Ansanm nan gwòt",
+     "Anjeneral yo poukont yo, men plizyè douzèn ka rasanble nan yon sèl gwòt"
+    ],
+    [
+     "Apre siklòn yo",
+     "Tanpèt te rache lyann boa yo pann ladan yo; lè yo mete lyann atifisyèl nan yon gwòt, sa te mennen anviwon twa koulèv anplis chak lannwit"
+    ]
+   ],
+   "kindly": [
+    "Pwoteje yon gwòt chovsourit ak forè ki antoure l pwoteje boa yo tou."
+   ],
+   "warn": [
+    "Li pa venen. Pa touye yon gwo koulèv paske ou pè l; fè bak epi kite l ale."
+   ]
+  },
+  "puerto-rican-crested-toad": {
+   "intro": "Sèl krapo natif natal Pòtoriko, ak yon nen ki leve. Li pase mwa sèk yo kache nan twou kalkè, epi li soti pou fè pitit sèlman apre gwo lapli.",
+   "status": "An danje. Sèl gwo popilasyon sovaj li viv nan forè sèk Guánica.",
+   "kind": "Krapo",
+   "facts": [
+    [
+     "Ki lè li fè pitit",
+     "Nan Guánica, sèlman apre lapli plis pase kat pous ki ranpli basen repwodiksyon yo"
+    ],
+    [
+     "Li ka tann plizyè ane",
+     "De ane te pase apre siklòn María anvan yo wè l fè pitit ankò, apre tanpèt twopikal Karen an 2019"
+    ],
+    [
+     "Mal yo nan sezon",
+     "Mal yo vin jòn sou kòt yo lè y ap fè pitit"
+    ]
+   ],
+   "kindly": [
+    "Gwo krapo kann envazif la sanble l e li toupatou. Si ou pa ka di ki krapo li ye, kite l trankil.",
+    "Pa janm seche ni ranpli basen sezonye forè sèk la."
+   ]
+  },
+  "puerto-rico-bats": {
+   "intro": "Sèl mamifè natif natal sou tè ki toujou viv nan Pòtoriko. Trèz kalite, ki manje ensèk, fwi, nektà e menm pwason.",
+   "status": "Plizyè espès rasanble an gwo kantite nan kèk gwòt cho, kidonk si yon gwòt domaje, anpil chovsourit soufri.",
+   "kind": "Chovsourit",
+   "facts": [
+    [
+     "Sa yo manje",
+     "Sèt kalite manje ensèk, kat manje fwi, youn bwè nektà e youn kenbe pwason"
+    ],
+    [
+     "Gwòt cho",
+     "Kèk gwòt kenbe dizèn oswa santèn milye chovsourit plizyè espès ansanm"
+    ],
+    [
+     "Konte yo",
+     "Anvan yon etid 2023 sou nèf gwòt cho, se sèlman de gwòt sou zile a yo te janm konte"
+    ],
+    [
+     "Yon menas nan pòt la",
+     "Chat ki mache lib kenbe chovsourit nan antre gwòt"
+    ]
+   ],
+   "kindly": [
+    "Pa antre nan gwòt chovsourit; chalè ak lè anndan gwòt cho yo di pou moun tou.",
+    "Kenbe chat anndan kay, sitou toupre gwòt."
+   ],
+   "warn": [
+    "Pa janm manyen yon chovsouri. Si youn mòde w oswa grafouyen w, lave blesi a epi al wè yon doktè menm jou a."
+   ],
+   "anc": [
+    "Chovsouri gen yon plas nan lavi sakre Taíno. Tankou tout bagay sakre nan atlas sa yo, nou nonmen l isit la, nou pa dekri l."
+   ]
+  },
+  "virgin-islands-tree-boa": {
+   "intro": "Yon koulèv lannwit mens ki pa danjere, ki chase zandolit k ap dòmi nan forè sèk bò lanmè.",
+   "status": "An danje. Se sèlman kat ti popilasyon natirèl yo konnen: lès Sentomas, Culebra ak de ti kote nan Pòtoriko.",
+   "kind": "Koulèv",
+   "facts": [
+    [
+     "Gwosè",
+     "Souvan youn a de pye long e pa pi gwo pase yon dwèt sou Sentomas; jiska 3 a 4 pye"
+    ],
+    [
+     "Lajounen",
+     "Li repoze anba fatra, nan vye nich poudbwa, twou wòch ak tèt pyebwa ki mele"
+    ],
+    [
+     "Poukisa li ra",
+     "Forè yo debwaze, chat, rat ak moun ki touye koulèv"
+    ]
+   ],
+   "cal": [
+    [
+     "Akoupleman",
+     "Fevriye rive me",
+     "Pibliye pou espès la"
+    ],
+    [
+     "Pitit fèt",
+     "Pitit vivan nan out ak septanm",
+     "Pibliye pou espès la"
+    ]
+   ],
+   "kindly": [
+    "Kite kèk forè sèk ak pyebwa mele kanpe lè y ap debwaze yon tè."
+   ],
+   "warn": [
+    "Li pa gen venen. Si ou jwenn youn, kite l oswa rele Division of Fish and Wildlife; pa touye l."
+   ]
+  },
+  "st-croix-ground-lizard": {
+   "intro": "Yon ti zandolit ak bann ki pa egziste okenn lòt kote pase nan dlo Sentkwa, epi li disparèt sou Sentkwa menm depi plis pase yon syèk.",
+   "status": "An danje. Li siviv sèlman sou kat ti zile bò Sentkwa.",
+   "kind": "Zandolit",
+   "facts": [
+    [
+     "Sa ki te pase",
+     "Apre yo te mennen mangous sou Sentkwa an 1884 epi debwaze tè pou fèm, zandolit la te disparèt nan 99.97 pousan kote li te viv"
+    ],
+    [
+     "Retounen lakay",
+     "Yo restore abita sou Sentkwa an 2025 kòm yon etap pou mennen l tounen sou gran zile a"
+    ],
+    [
+     "Yon èd",
+     "Lè l fouye, li lage tè a epi ba l lè"
+    ]
+   ],
+   "kindly": [
+    "Sou ti zile kote li viv yo, rete sou chemen epi pa janm mennen bèt kay.",
+    "Rat detwi fèy sèch li viv ladan yo; kenbe rat lwen ti zile yo kenbe zandolit la vivan."
+   ]
+  },
+  "puerto-rican-tody": {
+   "intro": "Yon ti zwazo vèt ak gòj wouj ki rete trankil ak bèk li leve, k ap veye ensèk. Li viv sèlman sou gran zile Pòtoriko a.",
+   "status": "Komen nan forè tout zile a.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Nich la",
+     "Koup la fouye yon tinèl etwat e koube 25 a 35 cm long nan yon bit tè, ak nich la nan bout; fouye a pran anviwon uit semèn"
+    ],
+    [
+     "Ki kote",
+     "Nenpòt forè ki gen raje ak lyann, depi gen bit tè oswa bò wout pou fouye"
+    ],
+    [
+     "Pataje",
+     "Koki souvan antre nan ansyen twou yo kite"
+    ]
+   ],
+   "cal": [
+    [
+     "Fouye twou nich",
+     "Anjeneral fevriye rive me; chak koup fouye yon nouvo twou chak ane",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Nan prentan, kite bit tè ak bò wout ki gen ti twou won trankil; se petèt nich."
+   ]
+  },
+  "puerto-rican-spindalis": {
+   "intro": "Mal la vèt, kou ak lestomak li zoranj, tèt li nwa ak bann. Anpil moun rele l zwazo nasyonal Pòtoriko.",
+   "status": "Komen epi gaye sou tout gran zile a.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "Sou tout gran zile a, tout kote gen fwi mi; raman pi wo pase 1,000 m"
+    ],
+    [
+     "Li plante forè",
+     "Li vwayaje lwen pou jwenn fwi mi epi li gaye grenn plant forè yo"
+    ],
+    [
+     "Pa sou ti zile yo",
+     "Pa gen okenn rapò sou zile deyò Pòtoriko yo"
+    ]
+   ],
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Janvye rive jen",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Pye fwi ak ti pye bwa natif nan yon lakou nouri reina mora epi ede yo gaye forè a."
+   ]
+  },
+  "elfin-woods-warbler": {
+   "intro": "Yon ti zwazo nwa ak blan nan forè wo Pòtoriko, yo dekri l sèlman nan ane 1970 yo.",
+   "status": "Menase. Kounye a li viv sèlman nan El Yunque ak nan forè Maricao ak alantou l; anvan li te gaye plis sou zile a.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Konbyen",
+     "Anviwon 2,000 nan forè Maricao ak anviwon 700 nan El Yunque, dapre estimasyon sou abita"
+    ],
+    [
+     "El Yunque",
+     "Yo panse li bese la; yo jwenn li vè 600 a 900 m e li toujou depann de forè palo colorado"
+    ],
+    [
+     "Maricao",
+     "Popilasyon toupre Maricao sanble estab"
+    ],
+    [
+     "Jaden kafe",
+     "Kafe ki pouse anba lonbraj pyebwa natif se bon abita pou li"
+    ]
+   ],
+   "kindly": [
+    "Kafe lonbraj ki soti nan mòn lwès Pòtoriko ede kenbe forè zwazo sa a kanpe."
+   ]
+  },
+  "puerto-rican-nightjar": {
+   "intro": "Yon zwazo lannwit nan forè sèk sidwès la, li sanble fèy sèch, li kenbe papiyon lannwit ak skarabe nan fènwa.",
+   "status": "An danje. Yo te kwè li te disparèt jiskaske yo jwenn youn nan forè Guánica an 1961.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "Forè sèk sidwès yo: Guánica, Susúa ak ti mòn Guayanilla; yo jwenn li fè nich nan forè Maricao premye fwa an 2005"
+    ],
+    [
+     "Konbyen ti kras",
+     "An 1962 yo te estime mwens pase 100 koup k ap fè pitit"
+    ],
+    [
+     "Lakay li",
+     "Sitou forè sèk ki fèmen sou kalkè ak anpil fèy sèch atè"
+    ],
+    [
+     "Manje",
+     "Li vole soti sou yon branch pou kenbe gwo ensèk, sitou papiyon lannwit ak skarabe"
+    ],
+    [
+     "Poukisa li frajil",
+     "Li rete yon sèl kote epi fè nich atè, kidonk li depann de forè sèk ki gran"
+    ]
+   ],
+   "kindly": [
+    "Nan forè sèk la, rete sou chemen yo: guabairo fè nich atè nan fèy sèch.",
+    "Kenbe forè sèk ki gran kanpe, sou tè piblik ak prive, se sa zwazo sa a bezwen plis."
+   ]
+  },
+  "yellow-shouldered-blackbird": {
+   "intro": "Yon zwazo nwa klere ak yon tach jòn vif sou chak zèl, ki viv sèlman nan Pòtoriko ak sou Mona ak Monito.",
+   "status": "An danje. Yo te estime anviwon 600 a 700 nan tout Pòtoriko an 2023.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "Sidwès Pòtoriko, Ceiba nan lès, ak zile Mona ak Monito"
+    ],
+    [
+     "Pi gwo menas la",
+     "Zwazo vach klere a, ki te rive Pòtoriko vè 1955, ponn ze l nan nich mariquita; an 1976 prèske tout nich mariquita sou gran zile a te gen ze zwazo vach"
+    ],
+    [
+     "Piyajè nich",
+     "Rat, mangous ak chat, moun te mennen yo tout, manje ze l"
+    ],
+    [
+     "Èd",
+     "Yo mete nich atifisyèl kote li fè nich"
+    ],
+    [
+     "Ki kote pou wè l",
+     "Refij bèt sovaj Cabo Rojo ak Laguna Cartagena"
+    ]
+   ],
+   "kindly": [
+    "Kenbe chat anndan kay epi kenbe rès manje lwen kòt la, kote rat ak mangous rasanble.",
+    "Gade de lwen epi kite bwat nich ak estrikti yo trankil."
+   ]
+  },
+  "puerto-rican-woodpecker": {
+   "intro": "Nwa anwo, ak gòj ak lestomak wouj vif ak fwon blan. Sèl pik bwa ki viv tout ane nan Pòtoriko.",
+   "status": "Komen nan forè ak bwa toupatou sou gran zile a; li sou Vieques tou.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Manje",
+     "Li manje ni bèt ni fwi: ensèk, arenyen, vè, menm koki, ansanm ak fig ak lòt fwi"
+    ],
+    [
+     "Kote li pi byen",
+     "Li pi anpil nan jaden kafe lonbraj pase nan forè natif, e li pi komen nan forè sèk Guánica pase nan El Yunque"
+    ],
+    [
+     "Nich",
+     "Li fouye twou 3.5 a 6 m wotè nan pyebwa ak palmis vivan oswa mouri, pafwa nan poto kouran"
+    ],
+    [
+     "Kay pou lòt",
+     "Lòt zwazo antre nan ansyen twou nich li"
+    ],
+    [
+     "Lontan sou Sentkwa",
+     "Li te konn viv sou Sentkwa ak Zile Vyèj yo, men yo pa jwenn li la ankò"
+    ]
+   ],
+   "cal": [
+    [
+     "Fouye twou nich",
+     "Pi souvan kòmanse an janvye oswa fevriye",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Kote li pa danjere, kite pyebwa mouri ak tij palmis kanpe; pik bwa ak zwazo ki swiv yo fè nich ladan yo."
+   ]
+  },
+  "puerto-rican-broad-winged-hawk": {
+   "intro": "Fòm ki pi fonse nan malfini zèl laj la, ak ke ki gen bann nwa ak blan ak lestomak wouj, ki viv sèlman nan forè mòn Pòtoriko.",
+   "status": "An danje. Yo te estime anviwon 125 sou tout zile a an 1994.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "Forè mòn Cordillera Central, Sierra de Cayey ak Sierra de Luquillo, ak forè mouye kast la toupre Río Abajo"
+    ],
+    [
+     "Fò yo",
+     "Prèske twa forè: Río Abajo, Carite ak El Yunque; pi gwo kantite nan dènye etid yo te nan Río Abajo"
+    ],
+    [
+     "Kalite forè",
+     "Forè tinen, forè palmis sierra ak tabonuco, kafe lonbraj ak forè segondè ki gran"
+    ],
+    [
+     "Teritwa",
+     "Granmoun yo swiv ak radyo nan Río Abajo te itilize anviwon 213 ekta an mwayèn sou yon ane"
+    ]
+   ],
+   "kindly": [
+    "Kenbe forè mòn ki gran kanpe epi rete lwen nenpòt malfini k ap vire e rele anwo ou; li ka ap veye yon nich."
+   ]
+  },
+  "puerto-rican-lizard-cuckoo": {
+   "intro": "Yon kouku gri ak mawon ak ke long ak yon wonn wouj otou je l, ki rale kò l nan lyann pou chase zandolit. Ou tande l pi plis pase ou wè l.",
+   "status": "Li toupatou sou zile a, sitou anba 900 m.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Manje",
+     "Zandolit, sitou anolis, petèt twa ka nan sa li manje; li manje gwo arenyen ak ensèk tou"
+    ],
+    [
+     "Zwazo lapli",
+     "Yo rele l pájaro de lluvia oswa pájaro de agua paske moun kwè chante l anonse lapli"
+    ],
+    [
+     "Abita",
+     "Raje, forè ak jaden kafe lonbraj, tankou forè sèk Guánica"
+    ],
+    [
+     "Nich",
+     "Yon platfòm branch ki pa sere nan yon pyebwa oswa yon touf, ak de oswa twa ze; yo prèske pa konnen anyen sou ki lè li fè pitit"
+    ]
+   ],
+   "kindly": [
+    "Lyann, raje ak zandolit se tout mond li; kite kèk raje mele lè w ap debwaze."
+   ]
+  },
+  "bananaquit": {
+   "intro": "Yon ti zwazo fonse ak lestomak jòn vif ak yon liy blan sou je l, ki souse nektà nan tout jaden. Zwazo ofisyèl Zile Vyèj Etazini yo.",
+   "status": "Komen nan tout Antiy yo.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Zwazo teritwa a",
+     "Yo nonmen l zwazo ofisyèl Zile Vyèj Etazini yo an 1970"
+    ],
+    [
+     "Poukisa yo chwazi l",
+     "Paske li toupatou, paske li zanmitay, e pou vye lyen li ak ekonomi sik la: lontan yo te konn antre pa santèn nan faktori sik yo pou manje sik"
+    ],
+    [
+     "Ki kote",
+     "Ti pye bwa, bò forè, kote ki ouvè ak jaden"
+    ],
+    [
+     "Fòm zile yo",
+     "Pòtoriko ak Zile Vyèj yo chak gen pwòp fòm espès la ki gen non"
+    ]
+   ],
+   "kindly": [
+    "Ti pye bwa natif ki fleri nouri yellow breast pi byen pase sik; bòl sik ak manjwa atire yo men se pa bon manje."
+   ]
+  },
+  "bridled-quail-dove": {
+   "intro": "Yon toutrèl ki timid, ki mache atè nan forè fonse ki gran, ak yon liy blan anba je l; ou tande gwo vwa l pi souvan pase ou wè l.",
+   "status": "Li ra sou Sen Jan e li disparèt sou kèk zile. Nan Pòtoriko, li klase premye priyorite konsèvasyon teritwa a.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Abita",
+     "Forè mòn ak anpil ti plant anba ak yon kouch fèy sèch epè"
+    ],
+    [
+     "Sen Jan",
+     "Lye ak forè ki gran nan etid pak nasyonal Zile Vyèj yo"
+    ],
+    [
+     "Nich",
+     "Yon platfòm ti branch nan lyann, touf oswa pyebwa, ak youn oswa de ze"
+    ],
+    [
+     "Natif",
+     "Yo note l kòm natif e prezan nan pak nasyonal Zile Vyèj yo"
+    ]
+   ],
+   "kindly": [
+    "Li manje atè nan forè a: kenbe chen nan lès e kite chat lakay sou chemen forè yo."
+   ]
+  },
+  "green-throated-carib": {
+   "intro": "Pi gwo nan de wanganègès ki rete nan Zile Vyèj yo, ak gòj vèt ak yon reflè ble sou lestomak.",
+   "status": "Komen sou Sen Jan ak nan Zile Vyèj yo; li nan Pòtoriko ak Ti Antiy yo tou.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Polinizatè",
+     "Yon polinizatè enpòtan pou plant ki fleri"
+    ],
+    [
+     "Ti kouzen li",
+     "Wanganègès ak krèt la se pi piti wanganègès Zile Vyèj yo e youn nan kèk ki gen krèt"
+    ]
+   ],
+   "kindly": [
+    "Plante ti pye bwa ak pyebwa natif ki fleri; wanganègès pote polèn soti nan yon flè rive nan yon lòt lè y ap manje."
+   ]
+  },
+  "puerto-rican-owl": {
+   "intro": "Yon ti koukou mawon oswa wouj ak pye toutouni, li kache nan fèy epè lajounen epi li chante dousman lannwit. Sèl koukou natif natal nan pyebwa Pòtoriko.",
+   "status": "Komen epi gaye sou gran zile a; yo panse kantite l ap bese. Li te konn viv sou Vieques, Culebra ak Zile Vyèj yo, kote yo pa jwenn li ankò malgre plizyè ane rechèch.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "Forè, kòt ak vil sou tout zile a; li bezwen pyebwa bwa di ki gen twou pou fè nich ak fèy epè pou kache lajounen"
+    ],
+    [
+     "Manje",
+     "Sitou gwo ensèk tankou ravèt ak krikèt"
+    ],
+    [
+     "Tandans",
+     "Yo panse popilasyon an ap bese; yo pa konnen kantite total la"
+    ],
+    [
+     "Fòm Zile Vyèj yo",
+     "Yon fòm Zile Vyèj yo, yo rele cuckoo bird la, yo pa jwenn li ankò"
+    ]
+   ],
+   "cal": [
+    [
+     "Nich",
+     "Avril rive jen, nan twou natirèl pyebwa, anjeneral youn oswa de ze",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Kite vye pyebwa ki gen twou kanpe; koukou pa gen lòt kote pou fè nich."
+   ],
+   "anc": [
+    "Múcaro soti nan mo Taíno múcuru, yo bay sans li kòm \"malfini lannwit\"."
+   ]
+  },
+  "puerto-rican-sharp-shinned-hawk": {
+   "intro": "Yon ti malfini rapid nan mòn ki pi wo Pòtoriko, ki chase ti zwazo nan mitan pyebwa yo.",
+   "status": "An danje, e li prèt pou disparèt. Siklòn María an 2017 te diminye kantite l anpil; kounye a yo leve pitit yo alamen pou eseye sove l.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Ki kote",
+     "Forè mòn ki gran ak forè segondè ki fin vye, ak jaden kafe lonbraj"
+    ],
+    [
+     "Forè mòn",
+     "Yo jwenn zwazo k ap fè pitit nan forè Maricao, Toro Negro, Guilarte ak Carite ak El Yunque"
+    ],
+    [
+     "Sa ki touye pitit yo",
+     "Lav mouch parazit antre nan ti zwazo yo e yo ka touye yo"
+    ],
+    [
+     "Leve alamen",
+     "Premye ane elvaj an kaptivite, yo leve sis pitit epi lage yo, pandan koup sovaj yo te leve de"
+    ],
+    [
+     "Manje",
+     "Ti zwazo, soti gwosè yon tanagra rive desann nan wanganègès"
+    ]
+   ],
+   "kindly": [
+    "Rete byen lwen nenpòt malfini k ap rele fò toupre ou nan mòn; deranje nich la koute pitit."
+   ]
+  },
+  "puerto-rican-bullfinch": {
+   "intro": "Yon zwazo nwa gwo kò ak zoranj anwo je l, nan gòj li ak anba ke l, ki viv nan forè epè.",
+   "status": "Komen nan forè epè tout Pòtoriko, eksepte nan pwent lès zile a.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Manje",
+     "Grenn, fwi, ensèk ak arenyen"
+    ],
+    [
+     "Nich",
+     "Yon boul materyèl plant ak yon pòt sou kote; anjeneral twa ze vèt pal"
+    ],
+    [
+     "Gwosè",
+     "17 a 19 cm long"
+    ]
+   ],
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Yo panse sitou mas rive jen",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Li bezwen forè epè; kenbe moso forè yo konekte pèmèt li deplase ant yo."
+   ]
+  },
+  "puerto-rican-vireo": {
+   "intro": "Yon ti zwazo chantè ak tèt gri ak vant jòn, ki pote non chante l: «bien-te-veo», mwen wè w byen.",
+   "status": "Li te bese san rete nan forè Guánica soti 1973 rive 1996, e petèt lòt kote tou.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Chante a",
+     "Li chante plizyè vèsyon tout jounen an, pi souvan bonè nan maten"
+    ],
+    [
+     "Poukisa li bese",
+     "Piyajè nich ak zwazo vach klere a, ki ponn ze l nan nich viréo"
+    ],
+    [
+     "Se pa pipirit la",
+     "Li pa gen okenn rapò ak gwo kiskidi a, yo rele tou bien-te-veo nan lòt peyi"
+    ]
+   ],
+   "kindly": [
+    "Kenbe chat anndan kay; piyajè nich se yon pati nan rezon zwazo sa a ap pèdi teren."
+   ]
+  },
+  "puerto-rican-emerald": {
+   "intro": "Ti wanganègès vèt pa Pòtoriko a, li pi komen nan lwès zile a.",
+   "status": "Ti wanganègès abityèl la sou pi fò Pòtoriko.",
+   "kind": "Zwazo",
+   "facts": [
+    [
+     "Kote li pa ye",
+     "Sou kòt nòdès la, Culebra ak Vieques, wanganègès ak krèt la pran plas li"
+    ],
+    [
+     "Manje",
+     "Li pran nektà nan anpil plant ak pyebwa ki fleri, sitou nan ba ak mitan forè a"
+    ]
+   ],
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Nenpòt ki lè nan ane a, men sitou fevriye rive me, anvan gwo lapli yo",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Ti pye bwa ak pyebwa natif ki fleri nouri wanganègès tout ane."
+   ]
+  },
+  "mona-iguana": {
+   "intro": "Yon igwàn wòch gri, lou ak kòn, jiska anviwon 1.2 m long, ki viv sèlman sou zile Mona. Pi gwo zandolit natif natal sou tè nan Pòtoriko.",
+   "status": "An danje. Yo estime 4 000 a 5 000; trè kèk pitit rive granmoun.",
+   "kind": "Zandolit",
+   "facts": [
+    [
+     "Manje",
+     "Sitou plant: fwi (sitou rakèt), fèy ak flè, ak kèk cheni"
+    ],
+    [
+     "Mache pou nich",
+     "Femèl yo vwayaje 0.3 a 12.8 km pou jwenn kote pou ponn; yo ponn ze anviwon yon mwa apre akoupleman"
+    ],
+    [
+     "Sa ki menase l",
+     "Chat, rat, kabrit ak kochon moun te mennen; kochon fouye kote li ponn e yo ka manje tout ze yo. Inondasyon frape nich yo tou"
+    ],
+    [
+     "Jadinye Mona",
+     "Kòm pi gwo bèt ki manje plant sou zile a, li gaye grenn sou tout Mona"
+    ],
+    [
+     "Ede pitit yo",
+     "Yo leve ti igwàn nan sekirite epi yo lage yo"
+    ]
+   ],
+   "cal": [
+    [
+     "Akoupleman",
+     "Jen",
+     "Zile Mona"
+    ]
+   ],
+   "kindly": [
+    "Sou Mona, kenbe manje fèmen epi pa janm mennen bèt kay: rat, chat ak kochon se sa ki fè igwàn sa a ra.",
+    "Gade de lwen; pa bay igwàn manje."
+   ]
+  },
+  "puerto-rican-giant-anole": {
+   "intro": "Yon gwo zandolit vèt nan pyebwa ki viv sèlman nan Pòtoriko, anjeneral wo nan pyebwa yo.",
+   "status": "Li viv sèlman nan Pòtoriko; li komen nan forè Toro Negro.",
+   "kind": "Zandolit",
+   "facts": [
+    [
+     "Non",
+     "Lagarto verde oswa lagarto chipojo an panyòl; giant anole oswa Cuvier's anole an anglè"
+    ],
+    [
+     "Ki kote pou wè l",
+     "Komen nan forè leta Toro Negro"
+    ],
+    [
+     "Manje",
+     "Li manje ensèk tankou skarabe"
+    ]
+   ],
+   "kindly": [
+    "Gwo vye pyebwa se kay li; kite yo kanpe."
+   ]
+  },
+  "crested-anole": {
+   "intro": "Zandolit mawon an k ap souke tèt li epi louvri fanal gòj li sou chak mi ak chak pye bwa.",
+   "status": "Li komen anpil nan Pòtoriko ak Zile Vyèj yo.",
+   "kind": "Zandolit",
+   "facts": [
+    [
+     "Ki kote",
+     "Prèske tout abita, soti nan jaden ouvè rive nan forè twopikal, eksepte kèk forè tinen ki wo"
+    ],
+    [
+     "Kote li natif",
+     "Pòtoriko ak Vieques ak Culebra, ak Zile Vyèj yo, tankou Sen Jan ak Sentomas"
+    ],
+    [
+     "Nan vil",
+     "Pi souvan sou mi, lantouraj ak bilding pase lòt anolis nan vil"
+    ],
+    [
+     "Ze",
+     "Femèl yo ponn youn oswa de ze anba bout bwa ak wòch apeprè chak de semèn, mwens nan mwa fre ak sèk"
+    ]
+   ],
+   "kindly": [
+    "Zandolit manje ensèk nan jaden an; evite pwodui pou ensèk lè ou kapab."
+   ]
+  },
+  "greater-bulldog-bat": {
+   "intro": "Yon gwo chovsourit ki pase sou basen, larivyè ak lanmè lannwit pou kenbe pwason ak gwo pye grif li.",
+   "status": "Komen nan tout Antiy yo; li petèt disparèt sou zile Mona, kote yo konnen l pa fosil.",
+   "kind": "Chovsourit",
+   "facts": [
+    [
+     "Zouti pou peche",
+     "Pye dèyè trè long ak gwo pye ak grif tankou zen"
+    ],
+    [
+     "Yon manje sipriz",
+     "Nan gwòt nòdwès Pòtoriko (Amador nan Camuy; Ventana ak Matos nan Arecibo) li manje lòt chovsourit tou, ansanm ak pwason ak ensèk"
+    ],
+    [
+     "Kote li dòmi",
+     "Gwòt, fant wòch ak pyebwa ki gen twou; yo rapòte kote ki gen plizyè santèn"
+    ],
+    [
+     "Zile Vyèj",
+     "Yo jwenn li sou Sentomas ak Sen Jan"
+    ]
+   ],
+   "kindly": [
+    "Lannwit, etenn limyè sou basen ak bò lanmè lè ou kapab; chovsourit pechè chase nan fènwa."
+   ],
+   "warn": [
+    "Pa janm manyen yon chovsouri. Si youn mòde w oswa grafouyen w, lave blesi a epi al wè yon doktè menm jou a."
+   ]
+  },
+  "virgin-islands-bats": {
+   "intro": "Sèl mamifè natif natal sou tè nan Zile Vyèj yo: twa ki manje fwi, youn ki manje ensèk ak youn ki peche.",
+   "status": "Yo pa etidye yo anpil. Chovsourit gwòt antiyè a se sa ki pi enkyete byolojis teritwa a paske gwòt yo ra; chovsourit wouj ki manje fig la pa parèt sou Sen Jan depi 2016.",
+   "kind": "Chovsourit",
+   "facts": [
+    [
+     "Senk kalite",
+     "Twa ki manje fwi, youn ki manje ensèk ak youn ki manje pwason"
+    ],
+    [
+     "Chovsourit gwòt",
+     "Chovsourit gwòt antiyè dòmi nan gwòt ak fant wòch e yo pami chovsourit ki pi fè bri; si ou tande yon bri pike lè solèy kouche, se petèt yo"
+    ],
+    [
+     "Ti kras gwòt",
+     "Sen Jan pa gen anpil gwòt; chovsourit dòmi sitou lòt kote, anpil sou bò sid la"
+    ],
+    [
+     "Vye bilding",
+     "Pi gwo koloni yo konnen sou Sentkwa viv nan yon ansyen faktori wonm; yon lòt koloni Sentkwa viv nan yon vye tou pi yo kenbe pou yo"
+    ],
+    [
+     "Apre siklòn",
+     "Kèk gwòt te vid apre tanpèt 2017 yo epi yo te plen ankò pita"
+    ]
+   ],
+   "kindly": [
+    "Si chovsourit viv nan do kay ou, mande Division of Fish and Wildlife kijan pou fè yo soti san fè yo mal, deyò sezon pitit yo fèt.",
+    "Kite vye mazi ak tou ki loje chovsourit kanpe."
+   ],
+   "warn": [
+    "Pa janm manyen yon chovsouri. Si youn mòde w oswa grafouyen w, lave blesi a epi al wè yon doktè menm jou a."
+   ]
+  },
+  "puerto-rican-flycatcher": {
+   "intro": "Yon ti zwazo kenbe mouch mawon oliv, ak krèt fonse ak lestomak gri, k ap rele anwo tèt pyebwa nan forè sèk, mangwòv ak jaden kafe.",
+   "status": "Komen nan Pòtoriko; li pa komen sou Sen Jan e li ra sou Sentomas. Yo panse kantite l ap bese, menm si pa gen okenn konte.",
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Fevriye rive jiyè",
+     "Pòtoriko"
+    ]
+   ],
+   "facts": [
+    [
+     "Gwosè",
+     "16 a 18 cm long"
+    ],
+    [
+     "Ki kote",
+     "Forè sèk ak forè pen, mangwòv, jaden kafe ak raje sèk, soti nivo lanmè rive 800 m; toupatou nan Pòtoriko, Vieques ak Culebra"
+    ],
+    [
+     "Manje",
+     "Sitou ensèk, fwi ak grenn, pafwa kalmason ak zandolit, anwo nan pyebwa yo"
+    ],
+    [
+     "Nich",
+     "Nan twou pyebwa oswa bwat nich, ak plant mou, cheve ak plim; twa a sis ze krèm ak mak gri vyolèt"
+    ],
+    [
+     "Pote nouvèl",
+     "Nan tradisyon Pòtoriko, yo di juí a pote nouvèl, bon oswa move"
+    ]
+   ],
+   "kindly": [
+    "Li fè nich nan twou pyebwa ak bwat nich; kite vye pyebwa ki gen twou kanpe, oswa mete yon bwat."
+   ],
+   "kind": "Zwazo"
+  },
+  "puerto-rican-tanager": {
+   "intro": "Yon zwazo mòn mawon oliv ak gòj blan ak yon tach blan sou chak zèl. Non li, llorosa, vle di «sa k ap kriye a».",
+   "status": "Li viv sèlman nan Pòtoriko e yo klase l vilnerab (UICN). Debwazman koupe l an moso: li te konn viv sou tout Cordillera Central e kounye a li limite nan rezèv forè ak tèt mòn ki wo.",
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Janvye rive fen jiyè; kèk fè pitit lòt lè",
+     "Pòtoriko"
+    ]
+   ],
+   "facts": [
+    [
+     "Gwosè",
+     "18 a 20 cm long"
+    ],
+    [
+     "Ki kote",
+     "Forè mòn soti 300 rive 1,350 m, gran oswa k ap repouse; sitou lès ak lwès Cordillera Central, El Yunque ak forè Maricao"
+    ],
+    [
+     "Manje",
+     "Arenyen, ensèk, milpat ak kalmason, fwi (sitou Cecropia ak Clusia) ak koki"
+    ],
+    [
+     "Chèf bann",
+     "Souvan se li ki nan mitan bann zwazo melanje k ap manje ansanm, sitou nan sezon fredi"
+    ],
+    [
+     "Nich",
+     "Yon gode 2 a 10 m wotè, ak de oswa twa ze blan ak tach mawon wouj"
+    ],
+    [
+     "Kiyès ki chase l",
+     "Dòmi an gwoup fè l fasil pou koukou Pòtoriko ak ti malfini Pòtoriko kenbe"
+    ]
+   ],
+   "kindly": [
+    "Li bezwen forè mòn ki pa koupe; konekte moso forè yo se sa ki pèmèt li gaye ankò."
+   ],
+   "kind": "Zwazo"
+  },
+  "puerto-rican-oriole": {
+   "intro": "Yon zwazo nwa ak jòn sou zepòl ak anba vant, ki trese yon nich ki pandye anba yon fèy palmis.",
+   "status": "Li viv sèlman nan Pòtoriko. Yo klase l preyokipasyon minè (UICN), men zwazo vach klere a ponn ze l nan nich calandria, sitou bò lanmè.",
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Sitou fevriye rive jiyè",
+     "Pòtoriko"
+    ]
+   ],
+   "facts": [
+    [
+     "Ki kote",
+     "Forè twopikal, mangwòv ak plantasyon; sous la pa nonmen okenn zòn presi"
+    ],
+    [
+     "Manje",
+     "Fwi, ensèk, zandolit, nwa ak grenn, li chèche nan fèy epè"
+    ],
+    [
+     "Nich",
+     "Yon panyen trese ak fib palmis, pandye anba yon fèy palmis; anviwon twa ze blan ble ak ti pwen"
+    ],
+    [
+     "Pitit yo",
+     "Pitit yo koulè mawon klè ak dèyè oliv; nwa ak jòn la vini ak laj"
+    ]
+   ],
+   "kindly": [
+    "Palmis se pyebwa li fè nich ladan yo; kite palmis kanpe kote calandria viv."
+   ],
+   "kind": "Zwazo"
+  },
+  "green-mango": {
+   "intro": "Yon gwo wanganègès vèt emwòd ak ke ble nwa, ki viv sèlman sou gran zile Pòtoriko a, sitou nan mòn.",
+   "status": "Komen nan mòn, e li byen nan jaden kafe; ra bò lanmè. Nou pa konnen gwosè ni tandans popilasyon an.",
+   "cal": [
+    [
+     "Nich",
+     "Oktòb rive me",
+     "Pòtoriko"
+    ]
+   ],
+   "facts": [
+    [
+     "Gwosè",
+     "11 a 14 cm long, anviwon 7 g"
+    ],
+    [
+     "Ki kote",
+     "Forè ak plantasyon nan mòn santral ak lwès, pi komen ant 800 ak 1,200 m; li monte desann mòn yo selon pyebwa k ap fleri"
+    ],
+    [
+     "Manje",
+     "Nektà anpil pyebwa, ti pye bwa ak lyann, plis ensèk li kenbe nan lè ak arenyen; mal yo defann pyebwa ki fleri"
+    ],
+    [
+     "Nich",
+     "Yon gode mou kouvri ak lichen sou yon branch kanpe, anjeneral 8 m oswa plis wotè; de ze"
+    ],
+    [
+     "Fè diferans ant mango yo",
+     "Ke mango vèt la ble; ke mango Pòtoriko a vyolèt"
+    ]
+   ],
+   "kindly": [
+    "Kafe lonbraj ak pyebwa natif ki fleri nan mòn yo nouri wanganègès sa a."
+   ],
+   "kind": "Zwazo"
+  },
+  "puerto-rican-mango": {
+   "intro": "Gwo wanganègès vèt bwonz nan jaden ak bò forè nan ba tè. Lontan yo te mete l ansanm ak yon zwazo Ispanyola anba non «mango antiyè»; yo rekonèt li kòm pwòp espès an 2022.",
+   "status": "Anjeneral komen bò lanmè. Yo klase l preyokipasyon minè (UICN), men yo panse l ap bese, e li disparèt sou Vieques ak kèk ti zile.",
+   "facts": [
+    [
+     "Gwosè",
+     "11 a 12 cm long"
+    ],
+    [
+     "Ki kote",
+     "Pòtoriko, Culebra ak Zile Vyèj yo, prèske toujou anba 250 m; jaden ak bò forè"
+    ],
+    [
+     "Non",
+     "Zumbador dorado oswa colibrí dorado, «wanganègès dore»"
+    ],
+    [
+     "Manje",
+     "Nektà anpil flè, plis ensèk li kenbe nan lè ak arenyen sou fèy ak ekòs"
+    ],
+    [
+     "Nich",
+     "Yon gode fib plant ak fil arenyen kouvri ak lichen ak ekòs; de ze. Nan Pòtoriko yo jwenn nich menm sou fil kouran, antèn ak lantouraj"
+    ],
+    [
+     "Ki lè li fè nich",
+     "Yo pa etidye sa; yo panse li fè nich nenpòt ki lè nan ane a, petèt de fwa pa ane nan Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Ti pye bwa natif ki fleri nan yon lakou nouri zumbador dorado; evite pwodui pou ensèk pou l ka kenbe ensèk tou."
+   ],
+   "kind": "Zwazo"
+  },
+  "adelaides-warbler": {
+   "intro": "Yon ti zwazo gri ak jòn, ak yon liy jòn anwo je l ak yon ti lalin blan anba l, k ap chante nan forè sèk sid la.",
+   "status": "Li viv sèlman sou gran zile Pòtoriko a ak sou Vieques. Yo klase l preyokipasyon minè (UICN).",
+   "facts": [
+    [
+     "Gwosè",
+     "Anviwon 12 cm ak 7 g"
+    ],
+    [
+     "Ki kote",
+     "Sitou forè sèk sid la, tankou Guánica; kèk fwa yo wè l nan forè mouye nò a ak nan Cordillera Central"
+    ],
+    [
+     "Manje",
+     "Sitou ensèk li ranmase nan mitan ak anwo forè a; pafwa arenyen ak ti koki. Souvan li vwayaje nan bann melanje"
+    ],
+    [
+     "Nich",
+     "1 a 7 m wotè; de a kat ze blan ak ti tach mawon"
+    ],
+    [
+     "Ki lè li fè nich",
+     "Poko ajoute nan yon sous ki gen non"
+    ]
+   ],
+   "kindly": [
+    "Kenbe forè sèk sid la kanpe kenbe zwazo sa a; rete sou chemen yo nan Guánica."
+   ],
+   "kind": "Zwazo"
+  },
+  "puerto-rican-euphonia": {
+   "intro": "Yon ti bijou: mal la gen yon kalòt ble syèl, tèt vyolèt fonse ak vant jòn klere. Li viv prèske sèlman sou grenn gi (misletò).",
+   "status": "Li viv sèlman nan Pòtoriko; yo nonmen l diznevyèm zwazo andemik zile a an 2023, lè yo separe l ak jilguero antiyè a. Yo klase l preyokipasyon minè (UICN) e yo panse li estab, men vil k ap gaye ak forè ki koupe an moso ap pran kay li.",
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Tout ane, sitou mas rive jen",
+     "Pòtoriko"
+    ]
+   ],
+   "facts": [
+    [
+     "Gwosè",
+     "10 a 12 cm long"
+    ],
+    [
+     "Ki kote",
+     "Anndan ak bò forè, soti nivo lanmè rive anviwon 1,300 m, kote gen anpil gi; komen nan El Yunque"
+    ],
+    [
+     "Zòn enpòtan pou zwazo",
+     "Yo nonmen l pou El Yunque, Carite, Cordillera Central, Maricao ak Susúa, kast nò ak sid, Caño Tiburones, Humacao, Bè Jobos ak Laguna Cartagena, pami lòt"
+    ],
+    [
+     "Manje",
+     "Sitou fwi gi, plis lòt ti fwi ak ti ensèk, anwo nan pyebwa"
+    ],
+    [
+     "Nich",
+     "Yon boul ak pòt sou kote, fèt ak lichen, kous, ekòs ak fil arenyen, kache nan kous oswa plant lè 3 a 20 m wotè; de a kat ze"
+    ],
+    [
+     "Sa ki fè l mal",
+     "Vil k ap gaye ak forè ki koupe an moso"
+    ]
+   ],
+   "kindly": [
+    "Gi sou yon pyebwa se manje l; kite l kote jilguero yo manje."
+   ],
+   "kind": "Zwazo"
+  },
+  "american-kestrel": {
+   "intro": "Pi piti malfini Amerik di Nò, ki rete kanpe nan lè anwo ti mòn raje anvan l plonje sou zandolit. Nan Zile Vyèj yo, yo ba l non selon rèl pike li.",
+   "status": "Yon rezidan komen tout ane; zwazo Zile Vyèj yo pa imigre.",
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Fevriye rive me",
+     "Sentkwa (ansyen rapò)"
+    ]
+   ],
+   "facts": [
+    [
+     "Manje",
+     "Ensèk, ti rat ak zandolit"
+    ],
+    [
+     "Chasè zandolit",
+     "Nan Zile Vyèj yo li souvan manje anolis, kòmanse ak tèt la; mal yo pote zandolit bay femèl yo kòm kado"
+    ],
+    [
+     "Fòm zile yo",
+     "Youn nan twa fòm Karayib; sa a viv nan Pòtoriko, Zile Vyèj yo ak Ti Antiy yo jiska Grenad"
+    ],
+    [
+     "Nich",
+     "Nan twou pyebwa"
+    ]
+   ],
+   "kindly": [
+    "Li fè nich nan twou pyebwa; kite vye pyebwa ki gen twou kanpe."
+   ],
+   "kind": "Zwazo"
+  },
+  "zenaida-dove": {
+   "intro": "Yon toutrèl mawon ak yon reflè vyolèt sou kou l ak tach blan sou zèl li lè l pliye yo, li toupatou, menm nan lakou.",
+   "status": "Yon rezidan pèmanan komen nan Zile Vyèj yo.",
+   "cal": [
+    [
+     "Repwodiksyon",
+     "Me rive out",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Se pa toutrèl kontinan an",
+     "Toutrèl kontinan an (mourning dove) pa viv isit; toutrèl zenaida se pa zile yo"
+    ],
+    [
+     "Pandan ane a",
+     "Kantite yo monte nan prentan anvan nich epi bese lè pitit yo fin vole"
+    ],
+    [
+     "Sou ti zile yo",
+     "Souvan gen plis nich sou ti zile yo pase sou gwo zile yo; krab tè se te prensipal piyajè nich sou ti zile bò Sentomas"
+    ]
+   ],
+   "kindly": [
+    "Chat kenbe toutrèl k ap manje atè; kenbe chat anndan kay."
+   ],
+   "kind": "Zwazo"
+  },
+  "scaly-naped-pigeon": {
+   "intro": "Yon gwo pijon gri ble ak kou wouj vyolèt ak yon wonn otou je l. Chante l sanble «who-are-you?»",
+   "status": "Rezidan pèmanan nan tout Karayib la; komen sou Sen Jan.",
+   "facts": [
+    [
+     "Chante",
+     "Sanble «who-are-you?» («kiyès ou ye?»)"
+    ],
+    [
+     "Sou ti zile yo",
+     "Yo etidye nich li sou kat ti zile bò Sentkwa, kote te gen rat sou de"
+    ]
+   ],
+   "kindly": [
+    "Kenbe rat lwen ti zile yo pwoteje nich pijon ak toutrèl."
+   ],
+   "kind": "Zwazo"
+  },
+  "common-ground-dove": {
+   "intro": "Yon ti toutrèl piti piti koulè sab mawon, ak tach fonse sou zèl ak bèk woz wouj, k ap mache sou chemen ak nan lakou.",
+   "status": "Komen sou Sen Jan. Fòm ki isit la viv sèlman nan Pòtoriko ak Zile Vyèj yo.",
+   "facts": [
+    [
+     "Aparans",
+     "Mal yo gen yon koulè woz sou tèt ak lestomak ak yon kalòt ble; tou de sèks gen bèk woz wouj ak pwent fonse"
+    ],
+    [
+     "Pwòp fòm li",
+     "Yon sou-espès ki viv sèlman nan Pòtoriko ak Zile Vyèj yo"
+    ]
+   ],
+   "kindly": [
+    "Li manje atè; kenbe chat anndan kay."
+   ],
+   "kind": "Zwazo"
+  },
+  "pearly-eyed-thrasher": {
+   "intro": "Yon kouzen mawon ki gen kouraj nan fanmi rosiyòl, ak je klè, ki chante tout lannwit lè lalin plen.",
+   "status": "Li viv nan Pòtoriko, Zile Vyèj yo ak kèk zile Ti Antiy.",
+   "facts": [
+    [
+     "Kouraj",
+     "Li menase lòt bèt ki pwoche nich li, menm anplwaye pak la"
+    ],
+    [
+     "Chantè lannwit",
+     "Li fè anpil bri; li chante tout lannwit lè lalin plen"
+    ],
+    [
+     "Non",
+     "Sou Sen Jan yo rele l thrusie"
+    ]
+   ],
+   "kindly": [
+    "Bay thrusie k ap fè nich espas; y ap fè w konnen lè w twò pre."
+   ],
+   "kind": "Zwazo"
+  },
+  "brown-pelican": {
+   "intro": "Gwo zwazo lanmè mawon ki sou prèske chak plaj, k ap plonje ak bèk louvri nan bann ti pwason.",
+   "status": "Pi fò popilasyon li yo refè, men koup k ap fè nich nan Zile Vyèj Etazini yo bese soti anviwon 300 a 350 an 2000 rive 105 an 2018.",
+   "facts": [
+    [
+     "Kijan li manje",
+     "Li frape dlo a ak bèk louvri, ranmase dlo ak pwason, kite dlo a koule, epi vale pwason yo"
+    ],
+    [
+     "Koup k ap fè nich",
+     "Zile Vyèj Etazini: 300 a 350 (2000), 158 (2016), 147 (2017), 105 (2018)"
+    ],
+    [
+     "Ti zile pou nich",
+     "Pami zwazo ki fè nich sou Ti Zile Nòdwès yo bò Sentomas"
+    ],
+    [
+     "Nich",
+     "Youn a twa ze nan yon nich ti branch nan pyebwa oswa ti plant ba; li ka fè nich nenpòt mwa"
+    ]
+   ],
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "kind": "Zwazo",
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "brown-booby": {
+   "intro": "Yon zwazo lanmè mens, prèske tout mawon, ki vole ba sou vag yo oswa pwofite lè dèyè bato, epi plonje pou yon sèl pwason.",
+   "status": "Ap bese. Koup k ap fè nich nan Zile Vyèj Etazini yo bese soti 670 an 2000 rive 160 an 2018.",
+   "facts": [
+    [
+     "Fou ki pi komen",
+     "Fou ki pi komen nan Zile Vyèj yo"
+    ],
+    [
+     "Koup k ap fè nich",
+     "Zile Vyèj Etazini: 670 (2000), 242 (2013), 109 (2016), 173 (2017), 160 (2018)"
+    ],
+    [
+     "Kouzen li yo",
+     "Fou mask la prèt pou disparèt (17 koup an 2018) e fou pye wouj la pa fè nich isit ankò"
+    ],
+    [
+     "Ti zile pou nich",
+     "Ti Zile Nòdwès yo bò Sentomas; sou Cockroach Cay, fòk yo rache alamen zèb ki kouvri kote nich yo"
+    ],
+    [
+     "Manje",
+     "Pwason ak kalma"
+    ]
+   ],
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "kind": "Zwazo",
+   "cal": [
+    [
+     "Nich",
+     "Sitou otòn ak sezon fredi",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "magnificent-frigatebird": {
+   "intro": "Yon gwo zwazo lanmè ak ke tankou sizo, ki monte sou lè cho wo anwo zile yo.",
+   "status": "Yo wè l k ap plane bò kòt yo; sous nou itilize yo pa bay konbyen koup ki fè nich nan Zile Vyèj Etazini yo.",
+   "facts": [
+    [
+     "Li pa flote",
+     "Li pa gen pwoteksyon kont dlo lòt zwazo lanmè genyen, kidonk li pa ka chita sou dlo"
+    ],
+    [
+     "Manje",
+     "Li pran manje sou sifas dlo a ak bèk kwochi li, oswa li vòlè l nan men lòt zwazo"
+    ],
+    [
+     "Non an",
+     "Man-of-war bird (zwazo lagè), pou abitid pirat li genyen pou vòlè lòt zwazo"
+    ],
+    [
+     "Vòl",
+     "Li vwayaje gwo distans sou lè cho anba nwaj yo"
+    ],
+    [
+     "Ti zile pou nich",
+     "Yon ze nan yon nich ti branch sou ti pye bwa, sou Congo, Whistling ak Dutchcap Cay, Mary's Point sou Sen Jan ak Buck Island bò Sentkwa; ti koloni sou Hans Lollick, Inner Brass ak Thatch Cay"
+    ],
+    [
+     "Fil lapèch",
+     "Souvan li pran nan ain lè l rapouye pwason pechè jete"
+    ]
+   ],
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "kind": "Zwazo",
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "red-billed-tropicbird": {
+   "intro": "Yon zwazo gwo lanmè ki vin atè sèlman pou fè nich sou ti zile ki lwen; long plim ke l kanpe di sou nich la.",
+   "status": "Ti zile li yo nan pak nasyonal Zile Vyèj yo te gen gwo koloni; gen rat, ki manje ze ak pitit, sou pi fò ti zile nan pak la.",
+   "cal": [
+    [
+     "Pi gwo sezon nich",
+     "Desanm rive mas; kèk koup fè nich prèske nenpòt mwa",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Pi gwo koloni",
+     "Cockroach Cay, bò Sentomas, gen pi gwo koloni nich nan Zile Vyèj yo"
+    ],
+    [
+     "Ki lè li fè nich",
+     "Sitou desanm rive mas, men yon koup ka fè nich prèske nenpòt lè, selon tanperati lanmè a ak pwason"
+    ],
+    [
+     "Rat",
+     "Rat nwa sou pi fò ti zile nan pak nasyonal la"
+    ],
+    [
+     "Èd k ap fèt",
+     "Y ap travay pou restore ti zile nich yo nan pak nasyonal la"
+    ],
+    [
+     "Nich",
+     "Yon ze mawon vyolèt nan fant wòch oswa anba plant epè, sou Cockroach, Dutchcap, Kalkun, Inner Brass, Hans Lollick, Congo, Mingo, Grass, Carval Rock ak lòt ti zile"
+    ]
+   ],
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo.",
+    "Pa janm pote manje oswa anyen ki ka pote rat sou yon ti zile."
+   ],
+   "kind": "Zwazo",
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "roseate-tern": {
+   "intro": "Yon zwazo lanmè ete ki soti Amerik di Sid ak Amerik Santral pou fè nich sou ti zile wòch.",
+   "status": "Ap bese. Koup k ap fè nich nan Zile Vyèj Etazini yo bese soti 1,143 an 2016 rive 472 an 2019.",
+   "cal": [
+    [
+     "Sezon nich sou ti zile yo",
+     "Avril rive mitan novanm, lè yo kite ti zile yo pou zwazo yo",
+     "Zile Vyèj Etazini"
+    ],
+    [
+     "Repwodiksyon",
+     "Me rive jiyè",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Koup k ap fè nich",
+     "Zile Vyèj Etazini: 1,143 (2016), 750 (2017), 836 (2018), 472 (2019)"
+    ],
+    [
+     "Ki kote li fè nich",
+     "Ti zile wòch ki pa gen anpil plant"
+    ],
+    [
+     "Rat",
+     "Rat lakòz tout nich echwe nan ti koloni yo"
+    ],
+    [
+     "Lòt sterne ete",
+     "Sterne wayal ak sterne Sandwich fè nich isit tou, e tou de bese"
+    ],
+    [
+     "Non lokal",
+     "Pilinki bird ak bonito bird"
+    ],
+    [
+     "Ti zile pou nich",
+     "Shark, Kalkun, Flanagan, Leduck, Saba, Flat, Pelican, Rata ak Two Brothers"
+    ]
+   ],
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "kind": "Zwazo",
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "audubons-shearwater": {
+   "intro": "Yon ti zwazo lanmè, mawon fonse anwo e blan anba, ki viv byen lwen nan lanmè e ki vizite nich kache li yo sèlman lannwit.",
+   "status": "Nich li yo difisil pou jwenn, kidonk yo pa konnen konbyen ki genyen. Deranjman ka fè tout yon koloni ale.",
+   "cal": [
+    [
+     "Nich",
+     "Desanm rive jen, lannwit",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ti zile pou nich",
+     "Saba, Frenchcap, Flat, Cockroach ak lòt ti zile"
+    ],
+    [
+     "Pitit",
+     "Yo sanble ti boul koton gri"
+    ],
+    [
+     "Nan lanmè",
+     "Granmoun yo rete byen lwen nan lanmè lè yo pa nan nich la"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "masked-booby": {
+   "intro": "Yon fou blan ak plim vole ak ke fonse ak bèk jòn, ki fè nich sou de ti zile sèlman.",
+   "status": "Prèt pou disparèt. Koup k ap fè nich nan Zile Vyèj Etazini yo bese soti 105 an 2000 rive 17 an 2018.",
+   "cal": [
+    [
+     "Nich",
+     "Sitou sezon fredi ak prentan",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Sèl koloni",
+     "Cockroach Cay ak Sula Cay, bò Sentomas, se sèl kote fou mask fè nich nan Zile Vyèj yo"
+    ],
+    [
+     "Koup k ap fè nich",
+     "105 (2000), 19 (2013), 14 (2016), 17 (2017), 17 (2018)"
+    ],
+    [
+     "Aparans",
+     "Mal ak femèl sanble"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "white-tailed-tropicbird": {
+   "intro": "Yon zwazo lanmè blan ak plim ke trè long, bann nwa sou zèl ak bèk jòn zoranj, ki fè nich nan fant falèz.",
+   "status": "Li fè nich sou kèk falèz ak ti zile sèlman; sous nou itilize yo pa bay konbyen koup ki genyen.",
+   "cal": [
+    [
+     "Nich",
+     "Sitou mas rive out",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ki kote li fè nich",
+     "Fant nan falèz izole ak ti zile lwen: sitou Water Island, Congo ak Hans Lollick, ak kèk koup sou falèz bò sid Sentkwa"
+    ],
+    [
+     "Manje",
+     "Kalma ak pwason"
+    ],
+    [
+     "Fè lakou",
+     "Koup yo fè lakou ak demonstrasyon nan lè"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "royal-tern": {
+   "intro": "Yon gwo sterne blan ak bèk zoranj ak ke kout fann, ki fè nich an koloni sere ansanm ak sterne Sandwich.",
+   "status": "Ap bese. Anviwon 116 a 124 koup te fè nich nan Zile Vyèj Etazini soti 2016 rive 2018; li pa fè nich nan Zile Vyèj Britanik yo ankò.",
+   "cal": [
+    [
+     "Nich",
+     "Avril rive jiyè",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ti zile pou nich",
+     "Dog, Turtledove ak Pelican Cay, pafwa Flat Cay ak Little Hans Lollick"
+    ],
+    [
+     "Ze",
+     "Yon gwo ze ak tach nan zèb ba oswa sab"
+    ],
+    [
+     "Pitit",
+     "Pitit yo rasanble an gwoup, tankou yon gadri"
+    ],
+    [
+     "Koup k ap fè nich",
+     "124 (2016), 116 (2017), 118 (2018)"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "sandwich-tern": {
+   "intro": "Yon sterne pal ak pye nwa, bèk nwa ak pwent jòn ak yon krèt nwa ebouriffe lè l ap fè nich.",
+   "status": "Ap bese yon ti jan. Koup k ap fè nich nan Zile Vyèj Etazini yo te 455 an 2016 ak 342 an 2018.",
+   "facts": [
+    [
+     "Ti zile pou nich",
+     "Koloni sere sou Dog, Turtledove ak Pelican Cay, pafwa Flat Cay ak Little Hans Lollick"
+    ],
+    [
+     "Ze",
+     "Yon ze ak tach"
+    ],
+    [
+     "Pitit",
+     "Pitit yo rasanble an gwoup sere"
+    ],
+    [
+     "Koup k ap fè nich",
+     "455 (2016), 299 (2017), 342 (2018)"
+    ],
+    [
+     "Ki lè li fè nich",
+     "Sous nou itilize yo pa di"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "laughing-gull": {
+   "intro": "Sèl goelan ki fè nich nan Zile Vyèj yo: tèt fonse, zèl gri ak bèk wouj fonse nan sezon nich. Li rive nan prentan e li ale nan otòn.",
+   "status": "Yon rezidan ete ki fè nich sou anpil ti zile; sous nou itilize yo pa bay konbyen koup ki genyen.",
+   "cal": [
+    [
+     "Isit",
+     "Avril rive septanm",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ti zile pou nich",
+     "Gwo koloni sou Saba, Turtledove, Flat, Dog, Flanagan, Little Hans Lollick ak Buck Island (Sentomas), ak ti koloni sou anpil lòt ti zile"
+    ],
+    [
+     "Manje",
+     "Li manje sou sifas dlo a, souvan bò kote pelikan"
+    ],
+    [
+     "Mande manje",
+     "Li mande moun manje tou, sa ki pa bon pou li"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo.",
+    "Pa bay goelan manje; manje moun pa bon pou yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "sooty-tern": {
+   "intro": "Yon sterne ak kalòt nwa ak yon V blan sou fwon, ki fè nich sou plaj ak salin Sentkwa. Yo rele l booby bird la, menm si se pa yon fou.",
+   "status": "Li fè nich nan kèk kote nan Sentkwa; sous nou itilize yo pa bay konbyen koup ki genyen.",
+   "cal": [
+    [
+     "Nich",
+     "Avril rive jiyè",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ki kote li fè nich",
+     "Ruth Cay, Buck Island (Sentkwa) ak plis pase 14 kote sou Sentkwa menm: plaj, salin, e pafwa tè, gravye ak teren endistriyèl"
+    ],
+    [
+     "Non",
+     "Yo rele l booby bird; anpil pechè konfonn sterne, noddy ak fou"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo.",
+    "Plaj ak salin Sentkwa ka gen nich sterne soti avril rive jiyè; fè wonn pou evite zwazo k ap kouve."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "brown-noddy": {
+   "intro": "Yon sterne mawon fonse ak kalòt blan ajante, ki ponn ze l sou bò falèz ak anba wòch.",
+   "status": "Li fè nich sou plizyè ti zile; sous nou itilize yo pa bay konbyen koup ki genyen.",
+   "cal": [
+    [
+     "Nich",
+     "Me rive out",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ti zile pou nich",
+     "Sitou Saba, Turtledove, Flat, Frenchcap, Kalkun, Cricket ak Carval Rock"
+    ],
+    [
+     "Ze",
+     "Yon ze ak ti tach sou bò yon falèz oswa anba wòch"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "bridled-tern": {
+   "intro": "Yon sterne mawon fonse anwo e blan anba, ak ke fann bòde ak blan, ki veye yon sèl ze kache anba plant oswa wòch.",
+   "status": "Li fè nich sou kèk ti zile; sous nou itilize yo pa bay konbyen koup ki genyen.",
+   "cal": [
+    [
+     "Nich",
+     "Avril rive out",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Ti zile pou nich",
+     "Saba, Turtledove, Flat ak Frenchcap"
+    ],
+    [
+     "Ze",
+     "Yon ze atè anba plant"
+    ]
+   ],
+   "kind": "Zwazo",
+   "kindly": [
+    "DPNR mande moun pa debake sou ti zile teritwa a soti avril rive mitan novanm, pandan zwazo lanmè ap fè nich. Zwazo ki pè e ki kouri kite nich yo ka kraze ze ak pitit yo."
+   ],
+   "warn": [
+    "Si w kwoke yon zwazo lanmè, pa koupe liy lan. Ralanti oswa kanpe bato a epi rale zwazo a dousman. Kenbe kò li epi pa janm fèmen bèk li, sinon li ka toufe. Pouse pwent zen an travèse po a, koupe li, retire zen an pa dèyè epi retire tout liy lan. Pwoteje je w: zwazo lanmè fò epi bèk yo file. Mennen yon zwazo ki blese kay yon veterinè oswa rele Division of Fish and Wildlife: 340-775-6762 (St. Thomas) oswa 340-772-1955 (St. Croix)."
+   ]
+  },
+  "smooth-billed-ani": {
+   "intro": "Yon kouku tout nwa ak ke long ak gwo bèk tankou jakò, ki plane soti nan yon touf rive nan yon lòt an bann ki fè bri.",
+   "status": "Yo wè l nan pak nasyonal Zile Vyèj yo; sous nou itilize yo pa bay kantite.",
+   "facts": [
+    [
+     "Bann",
+     "Souvan an bann 5 a 12 zwazo k ap plane youn dèyè lòt"
+    ],
+    [
+     "Rèl",
+     "Yon «wei-ik» fò ki kriye"
+    ],
+    [
+     "Fanmi",
+     "Li fè pati fanmi kouku yo"
+    ]
+   ],
+   "kindly": [
+    "Kite bò raje kote bann yo manje."
+   ],
+   "kind": "Zwazo"
+  },
+  "lesser-antillean-bullfinch": {
+   "intro": "Yon ti zwazo nwa ak manton ak gòj wouj ak yon ti wouj devan je l.",
+   "status": "Komen nan tout Ti Antiy yo ak Zile Vyèj yo.",
+   "facts": [
+    [
+     "Aparans",
+     "Piti e nwa, ak manton ak gòj wouj"
+    ],
+    [
+     "Kote li viv",
+     "Ti Antiy yo ak Zile Vyèj yo"
+    ]
+   ],
+   "kindly": [
+    "Ti pye bwa natif ki gen grenn ak fwi nouri l; kenbe chat anndan kay."
+   ],
+   "kind": "Zwazo"
+  },
+  "antillean-crested-hummingbird": {
+   "intro": "Pi piti wanganègès nan Zile Vyèj yo, e youn nan kèk wanganègès sou latè ki gen krèt.",
+   "status": "Li viv nan Ti Antiy yo, Zile Vyèj yo ak Pòtoriko.",
+   "facts": [
+    [
+     "Krèt",
+     "Mal yo gen krèt; krèt femèl la pi piti anpil"
+    ],
+    [
+     "Pi piti",
+     "Pi piti wanganègès nan Zile Vyèj yo"
+    ],
+    [
+     "Nan Pòtoriko",
+     "Li pran plas ti wanganègès Pòtoriko a sou kòt nòdès, Culebra ak Vieques"
+    ]
+   ],
+   "kindly": [
+    "Plante ti pye bwa natif ki fleri; wanganègès pote polèn soti nan yon flè rive nan yon lòt."
+   ],
+   "kind": "Zwazo"
+  },
+  "mangrove-cuckoo": {
+   "intro": "Yon kouku ki kache, ak yon tach nwa sou zòrèy, vant koulè krèm ak ke long, ou tande l pi plis pase ou wè l.",
+   "status": "Li viv nan pak nasyonal Zile Vyèj yo; sous nou itilize yo pa bay kantite.",
+   "facts": [
+    [
+     "Ki kote",
+     "Malgre non li, li pi komen nan forè sèk pase nan mangwòv"
+    ],
+    [
+     "Manje",
+     "Ensèk baton, ti krikèt fèy ak cheni, li jwenn ak bon je l"
+    ],
+    [
+     "Rèl",
+     "Yon «gah-gah-gah» epè nan gòj"
+    ],
+    [
+     "Nan Pòtoriko",
+     "Yo rele l pájaro bobo menor; li byen komen men li difisil pou wè, epi li fè nich sou zile a"
+    ]
+   ],
+   "kindly": [
+    "Kenbe forè sèk la kanpe kenbe kouku sa a."
+   ],
+   "kind": "Zwazo"
+  },
+  "gray-kingbird": {
+   "intro": "Yon pipirit gri ak yon mask fonse nan je, k ap chante «pipiri pipiri» anwo tèt pyebwa.",
+   "status": "Li nan pyebwa ak raje toupatou sou Sen Jan; youn nan zwazo yo wè plis sou Sentkwa ak Buck Island.",
+   "facts": [
+    [
+     "Aparans",
+     "Gri anwo, blanchat anba, zèl ak ke mawon, yon liy jòn kache sou tèt ak yon mask fonse"
+    ],
+    [
+     "Manje",
+     "Yon gwo chasè ensèk"
+    ],
+    [
+     "Rèl",
+     "Yon long «pipiri pipiri» k ap woule"
+    ],
+    [
+     "Nan Pòtoriko",
+     "Yo rele l pitirre; youn nan zwazo ki pi komen nan Pòtoriko, epi yon pwovèb di «cada guaraguao tiene su pitirre» (chak malfini gen pitirre pa l)"
+    ]
+   ],
+   "kindly": [
+    "Evite pwodui pou ensèk; pipirit kenbe ensèk k ap vole tout jounen."
+   ],
+   "kind": "Zwazo"
+  },
+  "yellow-warbler": {
+   "intro": "Yon ti zwazo chantè jòn, e sèl ti zwazo sa a ki viv sou Sen Jan tout ane.",
+   "status": "Rezidan pèmanan sou Sen Jan.",
+   "facts": [
+    [
+     "Tout ane",
+     "Sèl warbler ki viv sou Sen Jan tout ane"
+    ],
+    [
+     "Gaye anpil",
+     "Youn nan warbler ki pi gaye sou latè"
+    ],
+    [
+     "Sentkwa",
+     "Yo wè l nan Refij Bèt Sovaj Sandy Point"
+    ]
+   ],
+   "kindly": [
+    "Kite pyebwa ak ti pye bwa natif kanpe kote li chante."
+   ],
+   "kind": "Zwazo"
+  },
+  "least-tern": {
+   "intro": "Yon ti sterne pal ki fè nich dirèkteman sou plaj sab ouvè, ak ze ki fasil pou moun pile.",
+   "status": "Yo klase l menase kote li viv. Sou plaj ouvè, deranjman moun ka fè granmoun yo kite ze oswa pitit yo.",
+   "cal": [
+    [
+     "Nich",
+     "Me rive out",
+     "Buck Island ak Sentkwa"
+    ]
+   ],
+   "facts": [
+    [
+     "Ki kote li fè nich",
+     "Plaj sab ouvè, tankou Buck Island ak Sandy Point"
+    ],
+    [
+     "Poukisa deranjman konte",
+     "Ze ak pitit ki rete poukont yo chofe twòp nan solèy e predatè pran yo"
+    ]
+   ],
+   "kindly": [
+    "Soti me rive out, fè wonn koloni yo sou sab ouvè; si granmoun yo ap vire e rele anwo tèt ou, ou twò pre."
+   ],
+   "kind": "Zwazo"
+  },
+  "st-croix-anole": {
+   "intro": "Yon zandolit pyebwa koulè beyij a oliv, ak fanal gòj jòn zoranj, ki pa viv okenn lòt kote pase Sentkwa ak ti zile li yo.",
+   "status": "Li viv sèlman sou Sentkwa, Buck Island, Protestant Cay ak Green Cay.",
+   "facts": [
+    [
+     "Ki kote",
+     "Sentkwa ak ti zile Buck Island, Protestant Cay ak Green Cay"
+    ],
+    [
+     "Buck Island",
+     "Buck Island se yon abita trè enpòtan pou li"
+    ],
+    [
+     "Gwosè",
+     "Mal anviwon 67 mm e femèl anviwon 49 mm soti nan bout nen rive nan dèyè"
+    ],
+    [
+     "Yon nouvo menas",
+     "Zandolit tè Pòtoriko a, ki rive Sentkwa ak machandiz, manje ze l"
+    ]
+   ],
+   "kindly": [
+    "Tcheke plant ak machandiz ki soti lòt zile pou okenn zandolit kache pa rive Sentkwa."
+   ],
+   "kind": "Zandolit"
+  },
+  "cotton-ginner": {
+   "intro": "Yon ti gekko anviwon yon pous ki viv nan fèy sèch atè nan forè, e youn nan bèt sou tè ki pi anpil sou latè.",
+   "status": "Natif Zile Vyèj yo ak Culebra; komen nan fèy sèch.",
+   "facts": [
+    [
+     "Anpil anpil",
+     "Yo mezire 21,367 pa akr, vètebre sou tè ki pi sere yo konnen"
+    ],
+    [
+     "Ki kote",
+     "Fèy sèch atè nan forè; yo dekri l premye fwa sou Sentkwa an 1859"
+    ],
+    [
+     "Non",
+     "Cotton ginner; kèk moun rele l wood slave"
+    ],
+    [
+     "Natif",
+     "Yon zandolit natif; anpil lòt gekko te rive isit sou bato a vwal"
+    ]
+   ],
+   "kindly": [
+    "Kite fèy sèch anba pyebwa yo; se la ti gekko yo viv."
+   ],
+   "kind": "Zandolit"
+  },
+  "puerto-rican-ground-lizard": {
+   "intro": "Yon gwo zandolit tè rapid ak kò tankou koulèv, ki travèse lakou ak chemen. Nan Zile Vyèj yo souvan yo rele l skink, menm si se pa sa li ye.",
+   "status": "Natif Pòtoriko, nò Zile Vyèj Etazini ak Zile Vyèj Britanik yo. Sou Sentkwa li se yon nouvo vini ki fè zandolit natif yo mal.",
+   "facts": [
+    [
+     "Aparans",
+     "Pi gwo e pi lou pase anolis yo, ak kò tankou koulèv"
+    ],
+    [
+     "Manje",
+     "Li manje ti bèt ak ensèk"
+    ],
+    [
+     "Sou Sentkwa",
+     "Yo jwenn li la premye fwa an 2006, li te vini ak machandiz; li manje ti gekko ak ze zandolit Sentkwa e li ka fè konkirans ak zandolit tè Sentkwa"
+    ]
+   ],
+   "kindly": [
+    "Pa deplase zandolit soti nan yon zile rive nan yon lòt, menm san fè espre nan plant oswa kago."
+   ],
+   "kind": "Zandolit"
+  },
+  "leatherback-sea-turtle": {
+   "intro": "Pi gwo tòti lanmè: pa gen karapas di, sèlman yon po nwa tankou kui ak sèt ren, jiska 6 pye ak 2,000 liv.",
+   "status": "An danje. Sandy Point sou Sentkwa se prensipal plaj kote tòti kui ponn nan nò Karayib la; 18 a 55 femèl te ponn la chak ane.",
+   "cal": [
+    [
+     "Pi gwo sezon ponn",
+     "Me rive jiyè",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Manje",
+     "Sitou méduz ak lòt bèt ki gen kò mou"
+    ],
+    [
+     "Nich",
+     "Nan mitan plaj sou sab laj ki pa apik; 60 a 110 ze pa nich, 4 a 11 nich pa sezon"
+    ],
+    [
+     "Sove nich",
+     "Deplase nich yo soti nan sab k ap manje a fè pèt nich nan Sandy Point desann anba 5 pousan pa ane"
+    ],
+    [
+     "Mak",
+     "Chak gen pwòp tach woz li sou fwon"
+    ]
+   ],
+   "kind": "Tòti lanmè",
+   "kindly": [
+    "Bay tòti k ap ponn ak ti tòti yo espas ak silans. Yon femèl yo deranje lè l ap rive sou plaj la ka tounen nan lanmè san l pa ponn.",
+    "Sandy Point sou Sentkwa fèmen pou vizitè soti 1ye avril rive 1ye septanm pou pwoteje tòti k ap ponn."
+   ]
+  },
+  "hawksbill-sea-turtle": {
+   "intro": "Yon tòti resif ak bèk tankou malfini ak plak karapas mawon, lò ak akajou youn sou lòt, ki ponn nan forè bò plaj anwo sab la.",
+   "status": "An danje. Buck Island ak plaj lès Sentkwa yo gen de ti gwoup ki rete, 20 a 40 femèl ki ponn chak sezon; mwens ponn sou Sen Jan ak Sentomas.",
+   "cal": [
+    [
+     "Pi gwo sezon ponn",
+     "Jiyè rive novanm",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Manje",
+     "Li grate eponj ak lòt bèt sou resif koray"
+    ],
+    [
+     "Nich",
+     "Nan forè bò plaj dèyè ti mòn sab la; 120 a 160 ze pa nich, 1 a 5 nich pa sezon"
+    ],
+    [
+     "Retou",
+     "Femèl yo retounen ponn chak 2 a 4 ane"
+    ],
+    [
+     "Gwosè",
+     "Jiska 3 pye ak 200 liv"
+    ]
+   ],
+   "kind": "Tòti lanmè",
+   "kindly": [
+    "Bay tòti k ap ponn ak ti tòti yo espas ak silans. Yon femèl yo deranje lè l ap rive sou plaj la ka tounen nan lanmè san l pa ponn.",
+    "Karèt ponn nan raje anwo plaj la; pa debwaze forè bò plaj la."
+   ]
+  },
+  "green-sea-turtle": {
+   "intro": "Yon tòti ki gen fòm kè, ki manje zèb lanmè lè l granmoun; tòti ki pi komen nan dlo Zile Vyèj yo.",
+   "status": "Menase. Zile Vyèj yo enpòtan sitou kòm kote jèn tòti vèt manje; Sentkwa se sèl zile kote yo ponn regilyèman.",
+   "cal": [
+    [
+     "Pi gwo sezon ponn",
+     "Out rive oktòb",
+     "Zile Vyèj Etazini"
+    ]
+   ],
+   "facts": [
+    [
+     "Manje",
+     "Jèn yo manje ze pwason ak ti bèt; granmoun yo manje sitou zèb lanmè"
+    ],
+    [
+     "Nich",
+     "Nan mitan plaj sou sab; 100 a 140 ze pa nich, 2 a 6 nich pa sezon"
+    ],
+    [
+     "Sen Jan",
+     "Piyaj nich ak moun ki pran ze te fè yo sispann ponn sou Sen Jan pandan plizyè ane; premye nich yo dokimante la dènye tan yo te jwenn an 2017"
+    ],
+    [
+     "Sentkwa",
+     "Anviwon 100 nich pa ane sou Sentkwa (1980 a 1990); 8 a 10 pa ane sou Buck Island"
+    ]
+   ],
+   "kind": "Tòti lanmè",
+   "kindly": [
+    "Bay tòti k ap ponn ak ti tòti yo espas ak silans. Yon femèl yo deranje lè l ap rive sou plaj la ka tounen nan lanmè san l pa ponn."
+   ]
+  },
+  "rare-coquis": {
+   "n": "Koki ra Pòtoriko yo",
+   "intro": "Pifò koki Pòtoriko viv nan ti zòn piti piti. Kèk ladan yo se pami krapo ki pi ra nan mond lan.",
+   "status": "Koki llanero viv nan yon sèl marekaj, guajón nan kèk mòn nan sidès, epi yo pa wè koki dorado depi 1981.",
+   "facts": [
+    [
+     "Koki llanero",
+     "Koki ki pi piti a, gwosè yon pyès dis santim; li viv sèlman nan marekaj dlo dous Sabana Seca, nan Toa Baja"
+    ],
+    [
+     "Ze llanero",
+     "Li ponn sèlman youn a senk ze nan baz fèy yon plant marekaj; ti krapo yo fèt apeprè twa semèn apre"
+    ],
+    [
+     "Koki guajón",
+     "Li viv nan twou ak fant wòch (guajonales) nan sidès, soti San Lorenzo ak Juncos rive Maunabo ak Patillas"
+    ],
+    [
+     "Papa guajón",
+     "Mal yo veye ze yo, kenbe yo mouye epi pwoteje yo; chante l ba e dous, prèske tankou yon eko"
+    ],
+    [
+     "Koki dorado",
+     "Koulè lò oliv; li te viv nan bromelya anwo nan Sierra de Cayey epi se te sèl koki yo konnen ki te fè pitit vivan; dènye fwa yo te wè l se an 1981"
+    ],
+    [
+     "Koki mòn",
+     "Trèz espès koki viv nan El Yunque; Siklòn María te devaste 53 pousan forè a an 2017"
+    ],
+    [
+     "Menas",
+     "Pèt abita, espès anvayisan, chalè k ap monte ak yon chanpiyon ki rele kitrid"
+    ]
+   ],
+   "kindly": [
+    "Pa seche, ranpli oswa jete fatra nan marekaj.",
+    "Kite bromelya, wòch ak fant yo jan ou jwenn yo.",
+    "Gade l, pran foto l, epi kite l kontinye jounen l; pa kenbe l ni fè l tounen bèt kay."
+   ],
+   "kind": "Krapo"
+  },
+  "barred-anole": {
+   "n": "Zandolit takte",
+   "intro": "Yon ti zandolit gri nan pyebwa ak tach klè tankou sablye sou do l; li komen soti nan pye bwa rive anwo nèt.",
+   "status": "Komen toupatou nan Pòtoriko ak Zile Vyèj yo, eksepte St. Croix.",
+   "facts": [
+    [
+     "Non",
+     "Lagartijo manchado an panyòl; barred, spotted oswa saddled anole an angle"
+    ],
+    [
+     "Gwosè",
+     "Mal yo mezire anviwon 4 a 4.4 cm soti nan bouch rive nan dèyè"
+    ],
+    [
+     "Kote",
+     "Pye bwa ak tèt pyebwa; nan El Yunque li viv 10 a 20 m wotè; soti nivo lanmè rive anviwon 945 m"
+    ],
+    [
+     "Zile",
+     "Pòtoriko, Vieques, Culebra, St. Thomas, St. John, Water Island ak anpil ti zile, men pa St. Croix"
+    ],
+    [
+     "Manje",
+     "Sitou foumi, ak skarabe, mouch, kalmason ak areye"
+    ]
+   ],
+   "kindly": [
+    "Gwo pyebwa ak bòdi forè yo se kay li; kite yo kanpe."
+   ],
+   "kind": "Zandolit"
+  },
+  "grass-anole": {
+   "n": "Zandolit zèb",
+   "intro": "Yon zandolit mens jòn mawon nan zèb ak ti raje; mal yo montre yon gòj vyolèt ak wouj fonse.",
+   "status": "Youn nan zandolit ki pi komen nan Pòtoriko.",
+   "facts": [
+    [
+     "Non",
+     "Puerto Rican anole, bush anole oswa snake anole an angle"
+    ],
+    [
+     "Gwosè",
+     "Anviwon 3.5 a 4.3 cm soti nan bouch rive nan dèyè"
+    ],
+    [
+     "Kote",
+     "Ti raje ak zèb"
+    ],
+    [
+     "Zile",
+     "Pòtoriko, Vieques, Culebra ak Zile Vyèj yo eksepte St. Croix"
+    ]
+   ],
+   "kindly": [
+    "Kite yon ti zèb wo ak raje san koupe; se la li viv."
+   ],
+   "kind": "Zandolit"
+  },
+  "emerald-anole": {
+   "n": "Zandolit emwod",
+   "intro": "Yon zandolit pyebwa vèt emwod nan forè mouye mòn Pòtoriko yo, ak yon gòj jòn.",
+   "status": "Li viv sèlman nan Pòtoriko, nan mòn Luquillo ak Cordillera Central.",
+   "facts": [
+    [
+     "Aparans",
+     "Vèt klere; li vin mawon fonse lè li eksite; mal kou femèl gen gòj jòn"
+    ],
+    [
+     "Gwosè",
+     "Mal jiska anviwon 7 cm soti nan bouch rive nan dèyè; femèl anviwon 4.5 cm"
+    ],
+    [
+     "Kote",
+     "Forè mouye, sou pyebwa, wòch ak banbou, ak jaden kafe bò forè, tankou El Yunque"
+    ],
+    [
+     "Manje",
+     "Sitou ti ensèk; yo wè l bwè nekta flè tou"
+    ],
+    [
+     "Ze",
+     "Femèl yo kouve sitou soti avril rive septanm epi yo kache ze yo"
+    ]
+   ],
+   "kindly": [
+    "Gwo pyebwa ak bòdi forè yo se kay li; kite yo kanpe."
+   ],
+   "kind": "Zandolit"
+  },
+  "yellow-chinned-anole": {
+   "n": "Zandolit manton jòn",
+   "intro": "Yon zandolit mawon ak je ble ki viv atè nan lonbraj ak sou ba pye bwa nan forè lapli Luquillo.",
+   "status": "Li viv sèlman nan Pòtoriko, anndan forè lapli Mòn Luquillo.",
+   "facts": [
+    [
+     "Aparans",
+     "Mawon oswa mawon oliv ak tach, je ble ak yon gòj jòn mawon; mal yo gen krèt sou ke yo"
+    ],
+    [
+     "Gwosè",
+     "Mal yo an mwayèn 6.8 cm soti nan bouch rive nan dèyè; femèl 4.5 cm"
+    ],
+    [
+     "Kote",
+     "Forè lapli mòn ki gen lonbraj, ant 244 ak 1,158 m; li prèske pa janm monte plis pase 5 m sou pye bwa"
+    ],
+    [
+     "Manje",
+     "Ensèk ak lòt ti bèt, menm lòt zandolit ak ti krapo"
+    ],
+    [
+     "Lannwit",
+     "Chak swa li retounen dòmi sou menm fèy la"
+    ]
+   ],
+   "kindly": [
+    "Gwo pyebwa ak bòdi forè yo se kay li; kite yo kanpe."
+   ],
+   "kind": "Zandolit"
+  },
+  "krugs-anole": {
+   "n": "Zandolit Krug",
+   "intro": "Yon zandolit forè mens ak yon ke ki plis pase de fwa longè kò l.",
+   "status": "Li viv sèlman nan Pòtoriko, soti nivo lanmè rive 1,200 m.",
+   "facts": [
+    [
+     "Non",
+     "Krug's anole, olive bush anole oswa orange dewlap anole an angle"
+    ],
+    [
+     "Gwosè",
+     "Anviwon 17 cm long ak ke a"
+    ],
+    [
+     "Kote",
+     "Forè, soti nivo lanmè rive 1,200 m"
+    ],
+    [
+     "Manje",
+     "Ti envètebre"
+    ]
+   ],
+   "kindly": [
+    "Gwo pyebwa ak bòdi forè yo se kay li; kite yo kanpe."
+   ],
+   "kind": "Zandolit"
+  },
+  "twig-anole": {
+   "n": "Ti zandolit branch",
+   "intro": "Pi piti zandolit Pòtoriko, gri ak tach, ki kache sou ti branch ak lyann anwo pyebwa.",
+   "status": "Li viv sèlman nan Pòtoriko, sitou nan Cordillera Central, soti Sierra de Cayey rive Maricao.",
+   "facts": [
+    [
+     "Gwosè",
+     "3.4 a 4.2 cm soti nan bouch rive nan dèyè; pi piti zandolit Pòtoriko"
+    ],
+    [
+     "Kote",
+     "Ti branch ak lyann bò twou nan tèt pyebwa, soti anviwon 65 rive 1,326 m"
+    ],
+    [
+     "Manje",
+     "Ti ensèk, ak nekta boujon flè"
+    ],
+    [
+     "Dòmi",
+     "Li dòmi sou ti branch fen ak ke l vlope sou li; koup yo souvan dòmi kole"
+    ],
+    [
+     "Dekri",
+     "Williams ak Rivero te ba l non an 1965"
+    ]
+   ],
+   "kindly": [
+    "Gwo pyebwa ak bòdi forè yo se kay li; kite yo kanpe."
+   ],
+   "kind": "Zandolit"
+  },
+  "cooks-anole": {
+   "n": "Zandolit Cook",
+   "intro": "Yon zandolit pal nan ba tè kòt sèk sidwès Pòtoriko.",
+   "status": "An danje; li viv sèlman nan sidwès Pòtoriko, tankou ti zile Caja de Muertos.",
+   "facts": [
+    [
+     "Estati",
+     "An danje sou Lis Wouj UICN (2021)"
+    ],
+    [
+     "Kote",
+     "Forè soti nivo lanmè rive 100 m nan sidwès, tankou Caja de Muertos"
+    ],
+    [
+     "Gwosè",
+     "Mal anviwon 7 cm soti nan bouch rive nan dèyè; femèl anviwon 6 cm"
+    ],
+    [
+     "Non",
+     "Yo ba l non botanis Melville Thurston Cook"
+    ]
+   ],
+   "kindly": [
+    "Kite forè sèk bò lanmè a kanpe; li pa viv okenn lòt kote.",
+    "Gade l, pran foto l, epi kite l kontinye jounen l; pa kenbe l ni fè l tounen bèt kay."
+   ],
+   "kind": "Zandolit"
+  },
+  "puerto-rican-racer": {
+   "n": "Koulèv kourè Pòtoriko",
+   "intro": "Yon koulèv mawon mens ki chase zandolit lajounen. Lè yo anmède l, li louvri yon kapichon etwat, tankou yon ti kobra.",
+   "status": "Pa twò menase; li viv nan Pòtoriko ak Zile Vyèj yo.",
+   "facts": [
+    [
+     "Non",
+     "Culebra corredora an panyòl; Puerto Rican racer an angle"
+    ],
+    [
+     "Non an",
+     "Jan li, Borikenophis, soti nan Borikén, non Tayino pou Pòtoriko"
+    ],
+    [
+     "Gwosè ak aparans",
+     "Jiska anviwon 3 pye; mawon, chak kal gen yon bò pi fonse"
+    ],
+    [
+     "Kote",
+     "Forè tankou Toro Negro ak El Yunque"
+    ],
+    [
+     "Manje",
+     "Li chase lajounen epi li ka viv sèlman sou zandolit"
+    ]
+   ],
+   "kindly": [
+    "Gade l, pran foto l, epi kite l kontinye jounen l; pa kenbe l ni fè l tounen bèt kay."
+   ],
+   "kind": "Koulèv",
+   "warn": [
+    "Mòde li yon ti jan venen: li ka bay anflamasyon ak gwo pèt sansasyon ki ka dire rive yon mwa, men yo pa rapòte okenn moun ki mouri. Pa ranmase l ni fèmen l nan yon kwen; fè bak epi kite l ale."
+   ]
+  },
+  "mona-reptiles": {
+   "n": "Reptil Mona yo",
+   "intro": "Zile Mona, ant Pòtoriko ak Ispayola, gen pwòp koulèv ak zandolit li bò kote igwàn Mona.",
+   "status": "Plizyè pa viv okenn lòt kote. Koulèv kourè Mona prèske menase.",
+   "facts": [
+    [
+     "Koulèv kourè Mona",
+     "Li viv sèlman sou Mona; prèske menase"
+    ],
+    [
+     "Zandolit Mona",
+     "Li viv sou Mona; pa twò menase"
+    ],
+    [
+     "Amevya Mona",
+     "Yon zandolit atè ki viv sèlman sou Mona"
+    ],
+    [
+     "Boa Mona",
+     "Li viv sou Mona ak Cayo Diablo; boa konstriktè anvayisan ka manje l"
+    ],
+    [
+     "Koki Mona",
+     "Mona gen pwòp koki li tou, Eleutherodactylus monensis"
+    ]
+   ],
+   "kindly": [
+    "Sou Mona, kite bèt yo kote ou jwenn yo epi pa pote anyen ale.",
+    "Pa janm lage koulèv oswa zandolit bèt kay; boa anvayisan deja ap menase sa ki natif yo."
+   ],
+   "kind": "Reptil"
+  },
+  "worm-lizards": {
+   "n": "Koulèv de tèt",
+   "intro": "Yon bèt ki fouye tè san pat, wòz mawon, ki sanble yon gwo vè tè. Se yon zandolit, pa yon koulèv.",
+   "status": "Gaye nan mòn santral Pòtoriko; yo jwenn li sou Vieques, Culebra ak nan Zile Vyèj yo tou.",
+   "facts": [
+    [
+     "Non",
+     "Culebra de dos cabezas (koulèv de tèt), paske tèt li ak ke li sanble"
+    ],
+    [
+     "Gwosè",
+     "Jiska anviwon 25 cm"
+    ],
+    [
+     "Aparans",
+     "Gen bag tankou yon vè tè, 214 a 237 bag ak ti je piti piti"
+    ],
+    [
+     "Kote",
+     "Anba bwa tonbe, wòch ak chouk, nan tè ak nan nich poudbwa ak foumi, jiska anviwon 670 m"
+    ],
+    [
+     "Fanmi",
+     "Pòtoriko gen yon lòt gwo espès, Amphisbaena bakeri"
+    ]
+   ],
+   "kindly": [
+    "Li pa fè mal; si ou fouye youn, kouvri l ankò ak tè."
+   ],
+   "kind": "Zandolit"
+  },
+  "plain-pigeon": {
+   "n": "Pijon savann Pòtoriko",
+   "intro": "Yon gwo pijon gri ble ak yon ton koulè diven, je klè ak yon bò blan sou zèl; li viv nan mòn sant-lès Pòtoriko.",
+   "status": "An danje depi 1970. Ekspè estime se sèlman 55 a 200 ki rete nan lanati.",
+   "facts": [
+    [
+     "Non",
+     "Paloma sabanera"
+    ],
+    [
+     "Menas",
+     "Pèt abita ak lachas"
+    ],
+    [
+     "Sove sou bò twou a",
+     "Yo te kwè li te prèske disparèt nan ane 1930 yo; an 1963 yo jwenn 52 zwazo nan Cidra"
+    ],
+    [
+     "Kote",
+     "Sitou nan Cidra ak Comerío, Caguas, Cayey, Aibonito ak San Lorenzo"
+    ],
+    [
+     "Konbyen",
+     "Ekspè estime 55 a 200 zwazo nan lanati"
+    ],
+    [
+     "Aparans",
+     "38 a 41 cm; gri ble pal ak ton diven, bò blan sou zèl ak je jòn pal"
+    ]
+   ],
+   "kindly": [
+    "Kite gwo pyebwa ak moso forè kanpe nan mòn Cidra ak Cayey.",
+    "Pa chase pijon nan zòn li; lachas se youn nan menas espès sa a."
+   ],
+   "kind": "Zwazo"
+  },
+  "west-indian-whistling-duck": {
+   "n": "Kanna siflè Karayib",
+   "intro": "Yon gwo kanna fonse ak pat long ki sifle pwòp non l. Li dòmi nan mangwov lajounen epi li manje lannwit.",
+   "status": "Prèske menase. Dènye kont yo montre gen plis nan Pòtoriko pase jan yo te kwè.",
+   "facts": [
+    [
+     "Non",
+     "Chiriría; sifle l sonnen tankou non an"
+    ],
+    [
+     "Kote nan Pòtoriko",
+     "Marekaj tankou rezèv Humacao, Laguna Cartagena ak Laguna Kiani sou Vieques"
+    ],
+    [
+     "Ekip lannwit",
+     "Kanna yo dòmi nan mangwov Boquerón lajounen epi yo vole al manje nan Laguna Cartagena lannwit; kont yo la te fè anviwon 132 an mwayèn"
+    ],
+    [
+     "Manje",
+     "Plant, tankou fwi palmis wayal"
+    ],
+    [
+     "Menas",
+     "Lachas, pran ze ak pèt marekaj ak mangwov"
+    ]
+   ],
+   "kindly": [
+    "Kite mangwov ak bòdi marekaj yo kanpe.",
+    "Kite kanna yo ak ze yo anrepo."
+   ],
+   "kind": "Zwazo"
+  },
+  "white-cheeked-pintail": {
+   "n": "Kanna machwè blan",
+   "intro": "Yon kanna mawon ak machwè blan klere ak yon bèk ki wouj nan baz, k ap manje nan ma dlo sale ak lagon mangwov.",
+   "status": "Pa twò menase; li viv nan salin Vieques ak nan ma dlo sale Zile Vyèj yo.",
+   "facts": [
+    [
+     "Kote",
+     "Nan salin Vieques"
+    ],
+    [
+     "Zile Vyèj",
+     "Youn nan zwazo ma dlo sale Zile Vyèj yo"
+    ],
+    [
+     "Abita",
+     "Lak dlo saumat, estyè ak mangwov, ak ma dlo dous tou"
+    ],
+    [
+     "Manje",
+     "Plant dlo, grenn, alg ak ti bèt dlo"
+    ],
+    [
+     "Nich",
+     "Atè, anba plant, bò dlo"
+    ]
+   ],
+   "kindly": [
+    "Kenbe chen lwen bòdi ma yo kote kanna yo fè nich atè."
+   ],
+   "kind": "Zwazo"
+  },
+  "red-legged-thrush": {
+   "n": "Gwotèt pye wouj",
+   "intro": "Yon zwazo gri adwaz ak pye, bèk ak sèk je wouj zoranj klere.",
+   "status": "Rekonèt kòm pwòp espès li an 2025; li viv sou Ispayola, Pòtoriko ak Dominik.",
+   "facts": [
+    [
+     "Non",
+     "Zorzal de patas coloradas nan Pòtoriko"
+    ],
+    [
+     "Pwòp espès li",
+     "Separe ak red-legged thrush an 2025"
+    ],
+    [
+     "Zòn",
+     "Ispayola, Pòtoriko ak Dominik"
+    ],
+    [
+     "Manje",
+     "Sitou fwi; anviwon yon tyè se ensèk, ak kèk kalmason, krapo oswa zandolit"
+    ],
+    [
+     "Kote",
+     "Forè sèk ak mouye, soti ba tè rive nan mòn, menm tè yo koupe anpil"
+    ]
+   ],
+   "kindly": [
+    "Plante pyebwa fwi natif; zwazo sa yo simen grenn yo."
+   ],
+   "kind": "Zwazo"
+  },
+  "black-necked-stilt": {
+   "n": "Echas kou nwa",
+   "intro": "Yon zwazo bò lanmè nwa ak blan sou pat wòz byen long, k ap mache nan ma dlo sale ak marekaj ki pa fon.",
+   "status": "Pa twò menase; li viv nan tout Antiy yo.",
+   "facts": [
+    [
+     "Gwosè",
+     "35 a 39 cm, ak pat long wòz ak yon bèk nwa fen"
+    ],
+    [
+     "Kote",
+     "Ma dlo sale, estyè ak marekaj saumat ki pa fon"
+    ],
+    [
+     "Manje",
+     "Chevrèt ak lòt ti bèt dlo, ti pwason ak tetar"
+    ],
+    [
+     "Nich",
+     "An koloni lach sou labou; vwazen yo defann koloni a ansanm, epi pitit yo ka naje de èdtan apre yo fèt"
+    ],
+    [
+     "Isit",
+     "Sou lis zwazo Pòtoriko epi yo wè l nan ma dlo sale Zile Vyèj yo"
+    ]
+   ],
+   "kindly": [
+    "Kenbe chen nan lès sou bòdi ma yo."
+   ],
+   "kind": "Zwazo",
+   "warn": [
+    "Si zwazo pye long yo vire anlè w epi yo rele fò, ou toupre nich yo oswa pitit yo; fè bak ak prekosyon epi gade kote w ap mete pye w."
+   ]
+  },
+  "caribbean-elaenia": {
+   "n": "Elenya Karayib",
+   "intro": "Yon ti gobmouch oliv senp ak yon krèt touf, ki manje ensèk ak fwi nan raje, jaden ak mangwov.",
+   "status": "Pa twò menase; komen nan pifò abita ba tè.",
+   "facts": [
+    [
+     "Isit",
+     "Ti espès riisii a viv nan Pòtoriko, ti zile bò kote l ak Zile Vyèj yo"
+    ],
+    [
+     "Gwosè",
+     "14 a 18 cm"
+    ],
+    [
+     "Chante",
+     "Yon «jui-up, wit-churr» li repete"
+    ],
+    [
+     "Manje",
+     "Ensèk ak fwi, li pran yo kanpe oswa an vòl sou plas"
+    ],
+    [
+     "Kote",
+     "Bòdi forè, bwa sèk, raje, pak, jaden ak mangwov bò lanmè"
+    ]
+   ],
+   "kindly": [
+    "Plante ti pyebwa fwi natif epi pa simen pwazon ensèk."
+   ],
+   "kind": "Zwazo"
+  },
+  "antillean-nighthawk": {
+   "n": "Kerekeke",
+   "intro": "Yon zwazo zèl long ki parèt lè solèy kouche, ki rele «pikadik» anlè pandan l ap chase ensèk sou teren louvri.",
+   "status": "Li elve pitit li sou zile yo, epi li ale; yo pa konnen kote li pase sezon fredi.",
+   "facts": [
+    [
+     "Non",
+     "Querequequé nan Pòtoriko, yon non ki soti nan lang Tayino epi ki imite chante l"
+    ],
+    [
+     "Chante",
+     "Yon ti «pikadik» kout, anjeneral anlè"
+    ],
+    [
+     "San nich",
+     "De ze ponn dirèkteman sou tè toutouni, oswa pafwa sou do kay gravye; pitit yo vole vè 20 jou"
+    ],
+    [
+     "Kote",
+     "Teren louvri: tè netwaye, ayewopò, jaden kann ak savann"
+    ],
+    [
+     "Sezon fredi",
+     "Li ale apre kouvezon; yo pa konnen ki kote"
+    ]
+   ],
+   "kindly": [
+    "Mache ak atansyon nan teren louvri; ze yo kouche atè menm."
+   ],
+   "kind": "Zwazo"
+  }
+ }
+}

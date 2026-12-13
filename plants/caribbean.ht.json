@@ -1,0 +1,1484 @@
+{
+ "meta": {
+  "seasonsText": "Zile yo pa gen prentan, ete, otòn ak ivè. Mwa ki pi sèk yo se anjeneral desanm rive mas, lapli tonbe pi regilyèman soti avril rive novanm, epi sezon siklòn lan ale soti 1ye jen rive 30 novanm. Nan El Yunque, lapli tonbe tout ane a.",
+  "ancList": "Poko gen anyen ki ajoute pase non moun itilize yo. Konesans Tayino ak lòt pèp Karayib yo ap soti sèlman nan sous ki pibliye epi ki gen non, epi n ap bay pèp la kredi.",
+  "ancEntry": "Poko gen anyen ki ajoute.",
+  "checked": "Verifye 24 novanm 2026.",
+  "warnNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "ancNote": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+  "firstSet": "Premye gwoup.",
+  "contentNote": "Se sèlman tèks prezantasyon yo ki tradui; detay yo toujou an anglè.",
+  "about": "Plant pou manje ak plant remèd natif natal Pòtoriko ak Zile Vyèj Etazini yo. Kèk ladan yo pouse tou nan sid Florid; pi fò yo se pwòp mond twopikal pa yo.",
+  "pilot": "Trannsenk plant: manje, te raje ak remèd, ak plant pou konnen epi pa janm manyen. Foto yo ap vini pita.",
+  "foot": "Pou edikasyon sèlman. Sa a se pa konsèy medikal. Pa janm manje yon plant sovaj si ou pa sèten sa li ye. Mande yon doktè oswa yon famasyen anvan ou sèvi ak nenpòt plant kòm remèd.",
+  "anc": [
+   "Grenn lanmidon ki rete sou ansyen zouti ak dan montre moun Puerto Rico anvan kolonizasyon, Taíno yo ak moun ki te la anvan yo, te konn plante epi manje mayi, piman, aroutou, patat dous ak lòt manje rasin."
+  ]
+ },
+ "entries": {
+  "mamey": {
+   "intro": "Yon gwo bèl pyebwa ak fwi mawon prèske won, 3 a 10 pous lajè, ak chè zoranj dous.",
+   "status": "Natif natal Antiy yo e sanble natif natal forè mouye bò lanmè Pòtoriko; komen bò wout ak bò lantouraj. Nan Zile Vyèj yo, se yon pyebwa moun plante.",
+   "kind": "Pye fwi",
+   "facts": [
+    [
+     "Lòt itilizasyon pase fwi a",
+     "Lonbraj ak pare van; nan zile franse yo, yo fè yon likè ak flè yo"
+    ],
+    [
+     "Nan jaden",
+     "Nan Pòtoriko, yo vlope fèy mamey otou ti pye tomat pou anpeche kriket tè ak vè koupe pwoche"
+    ],
+    [
+     "Pou 100 g kri: enèji",
+     "51 kcal"
+    ],
+    [
+     "Pou 100 g kri: lòt",
+     "Pwoteyin 0.5 g · grès 0.5 g · idrat kabòn 12.5 g · fib 3.0 g · potasyòm 47 mg · sodyòm 15 mg"
+    ],
+    [
+     "Yon fwi antye",
+     "Anviwon 846 g chè ki ka manje, ak anviwon 118 mg vitamin C"
+    ],
+    [
+     "Rejyon",
+     "Little & Wadsworth di li sanble natif nan forè mouye bò lanmè Puerto Rico epi moun plante li nan St. Croix, St. Thomas ak St. John; yo pa nonmen okenn rejyon presi nan Puerto Rico."
+    ],
+    [
+     "Plant ki sanble",
+     "Se pa menm bagay ak mamey sapote (Pouteria sapota), yon fwi ki pa fanmi li ki sanble avè l epi yo rele mamey tou; pafwa yo rele sa a mamey jòn pou distenge yo."
+    ],
+    [
+     "Plante",
+     "Grenn yo jèmen nan 1 a 4 mwa, epi ti plan yo pare pou plante deyò 3 a 5 mwa apre ou simen yo. Pyebwa yo se mal oswa femèl, kidonk yo pito grefe pou evite leve pyebwa mal epi pou jwenn fwi pi vit; pyebwa ki soti nan grenn bay premye fwi nan 8 a 13 ane."
+    ]
+   ],
+   "cal": [
+    [
+     "Flè",
+     "Me rive oktòb nan Antiy yo",
+     "Antiy yo"
+    ],
+    [
+     "Fwi mi",
+     "Jiyè rive fevriye; yon fwi ka pran jiska yon ane pou l mi",
+     "Antiy yo"
+    ]
+   ],
+   "kindly": [
+    "Ranmase fwi ki tonbe oswa ki mi; mande anvan ou keyi sou yon pyebwa ki sou tè yon moun."
+   ],
+   "warn": [
+    "Manje sèlman chè mi a. Yo sèvi ak fèy yo ak lòt pati yo pou chase ensèk, yo pa manje."
+   ],
+   "anc": [
+    "Mamey se yon mo ki antre nan lang panyòl soti nan lang taíno a."
+   ]
+  },
+  "acerola": {
+   "intro": "Yon ti pye bwa 2 a 3 mèt wo ak seriz wouj vif, si e dous, ki konnen pou vitamin C yo.",
+   "status": "Natif natal Pòtoriko e moun renmen l nan jaden lakay toupatou sou zile a.",
+   "kind": "Ti pye fwi",
+   "facts": [
+    [
+     "Vitamin C",
+     "Liv syans yo dekri l kòm sous natirèl vitamin C ki pi rich yo konnen"
+    ],
+    [
+     "Fwi",
+     "Li fleri kèlkeswa longè jounen an, kidonk li ka bay plizyè rekòt pa ane"
+    ],
+    [
+     "Tan",
+     "Li reziste gwo sechrès men li pa sipòte tè ki twò mouye"
+    ],
+    [
+     "Pou 100 g kri: enèji",
+     "32 kcal"
+    ],
+    [
+     "Pou 100 g kri: vitamin C",
+     "1,677.6 mg"
+    ],
+    [
+     "Pou 100 g kri: lòt",
+     "Pwoteyin 0.4 g · grès 0.3 g · idrat kabòn 7.69 g · fib 1.1 g · vitamin A 38 µg RAE · mayezyòm 18 mg · kalsyòm 12 mg · fè 0.2 mg"
+    ],
+    [
+     "Rejyon",
+     "Li natif nan Puerto Rico epi moun plante li nan lakou nan tout zile a; okenn sous nou li pa mete li nan rejyon presi (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Bouti bay plan ki menm jan ak manman an, epi se metòd yo te chwazi pou seleksyon Puerto Rico ki gen plis vitamin; ou ka grefe li tou. Yo plante yo 3 a 4 m youn ak lòt."
+    ]
+   ],
+   "kindly": [
+    "Fasil pou plante lakay; plante youn pito pou ou pa dezabiye ti pye sovaj yo. Zwazo manje fwi yo tou."
+   ],
+   "cal": [
+    [
+     "Flè ak fwi",
+     "Li ka fè flè ak fwi nan nenpòt mwa, an sik ki suiv lapli; fwi a mi 3 a 4 semèn apre li fin fè flè",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  "bay-rum-tree": {
+   "intro": "Yon pyebwa toujou vèt ak fèy di ki santi epis fò. Lwil fèy li te fè fameu bay rum Zile Vyèj yo.",
+   "status": "Natif natal Pòtoriko. Sou Sen Jan li komen nan forè mouye e moun te plante l anpil; botanis yo pa sèten si li natif natal la.",
+   "kind": "Fèy pou sant ak epis",
+   "facts": [
+    [
+     "Bay rum",
+     "Yo te distile fèy yo ak wonm pou fè yon losyon dous pou po ak cheve, petèt premye fwa nan Zile Vyèj yo"
+    ],
+    [
+     "Ki kote sou Sen Jan",
+     "Yo jwenn li nan Bordeaux ak Gift Hill"
+    ],
+    [
+     "Fwi",
+     "Ti grenn won ki pase soti vèt rive nwa"
+    ],
+    [
+     "Pandan ane a",
+     "Dosye Flora of Saba a bay fwi nan mwa mas; nou pa jwenn okenn dosye mwa pou Puerto Rico ni Zile Vyèj yo (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Pwav dyamayik (Pimenta dioica) sanble avè l; fèy pye bay rum lan pi won nan pwent."
+    ],
+    [
+     "Plante",
+     "Yo plante li sitou ak grenn yo simen depi fwi a mi; bouti ak lòt fason yo pa sèvi ak yo anpil epi yo pa mache osi byen."
+    ]
+   ],
+   "kindly": [
+    "Keyi fèy, pa branch, epi pa janm dezabiye yon pyebwa."
+   ],
+   "warn": [
+    "Bay rum ak lwil bay se pou po ak cheve. Pa bwè yo, epi kenbe yo lwen timoun."
+   ]
+  },
+  "sea-grape": {
+   "intro": "Pyebwa fèy laj e won ki sou chak plaj, ak grap fwi vyolèt, prèske tout grenn anba yon ti po si e dous.",
+   "status": "Natif natal e komen sou kòt Pòtoriko ak sou tout Zile Vyèj yo.",
+   "kind": "Ti pye fwi bò lanmè",
+   "facts": [
+    [
+     "Non",
+     "Uva de playa, uva de mar ak uvero nan Pòtoriko; tou senpleman «grape» nan Zile Vyèj yo"
+    ],
+    [
+     "Nan Zile Vyèj yo",
+     "Sèvis pak la di li bay fwi nan fen ete, ki mi soti vèt rive vyolèt; lè li bay fwi chanje selon kote ak ane"
+    ],
+    [
+     "Ki kote",
+     "Bò lanmè ak plaj sab, epi tou anndan tè nan forè sèk; li sou tout Zile Vyèj yo"
+    ],
+    [
+     "Pou manje",
+     "Kri, oswa kwit an jele ak konfiti"
+    ],
+    [
+     "Pyebwa mal ak femèl",
+     "Fwi fòme sèlman sou pyebwa femèl, e sèlman si gen yon pyebwa mal toupre"
+    ],
+    [
+     "Nitriman",
+     "Pa jwenn fich USDA"
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Yo plante li ak bouti oswa ak grenn. Plant yo se mal oswa femèl epi se sèlman femèl ki bay fwi, kidonk pou fwi pran bouti nan yon plant femèl. Grenn yo pa siviv lè yo sere, kidonk simen yo fre."
+    ]
+   ],
+   "cal": [
+    [
+     "Pi bon fwi",
+     "Ka gen fwi tout ane; pi bon rekòt la vini nan mas ak avril, nan fen ti sezon sèk la",
+     "Karayib"
+    ]
+   ],
+   "kindly": [
+    "Rezen lanmè kenbe sab plaj la an plas epi pwoteje nich tòti kont limyè bilding. Keyi fwi; pa janm koupe ni dezabiye pyebwa yo."
+   ]
+  },
+  "cocoplum": {
+   "intro": "Yon ti pye bwa bò lanmè sab blan ak prin ki vin woz oswa vyolèt fonse lè yo mi, yo fè dous ak konfiti avè l.",
+   "status": "Natif natal Pòtoriko, kote li anpil toupre kòt yo, e yo jwenn li sou Sentomas, Sen Jan ak Sentkwa.",
+   "kind": "Ti pye fwi",
+   "facts": [
+    [
+     "Fwi a",
+     "Chè dous ak mou, moun itilize lontan pou fè dous ak konfiti"
+    ],
+    [
+     "Grenn nan",
+     "Grenn anndan nwayo di a ka manje tou, e li bay lwil"
+    ],
+    [
+     "Ki kote",
+     "Ba altitid toupre kòt, sitou zòn sab blan nan plèn kòt nò a"
+    ],
+    [
+     "Gwosè",
+     "Yon ti pye bwa jiska 5 m"
+    ],
+    [
+     "Nitriman",
+     "Pa jwenn fich USDA"
+    ],
+    [
+     "Pandan ane a",
+     "Li fè flè de tanzantan pandan tout ane a, sitou nan fen prentan. Sa a dekri plant lan an jeneral; nou pa jwenn okenn dosye mwa pou Puerto Rico ni Zile Vyèj yo (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Yo plante li ak grenn, bouti oswa mawkotaj. Gen yon fòm bò lanmè ki ba epi ki gaye, ak yon fòm andedan tè ki pi wo epi ki grandi pi vit."
+    ]
+   ],
+   "kindly": [
+    "Pran fwi sou pye ki gen anpil; zwazo ak lòt bèt manje yo tou."
+   ]
+  },
+  "genipap": {
+   "intro": "Yon gwo pyebwa ak gwo fwi mawon. Lè l mi, yo fè bwason ak konfiti; lè l vèt, ji li fè po vin ble nwa.",
+   "status": "Natif natal soti Kiba rive Zile Vyèj yo; nan Pòtoriko li pouse nan bwa, plèn ak ti mòn nan zòn mouye ak sou Vieques.",
+   "kind": "Pye fwi ak tenti",
+   "facts": [
+    [
+     "Manje",
+     "Yo fè bwason fre, konfiti ak konsèv ak fwi mi a"
+    ],
+    [
+     "Tenti a",
+     "Ji fwi vèt la vin yon tach ble fonse ki dire, yo te itilize pou pentire ak tatoure kò a e pou chase ensèk"
+    ],
+    [
+     "Konbyen tan tach la dire",
+     "Koulè a vin pi fonse pandan plizyè jou epi li efase pandan po a renouvle, souvan nan youn a de semèn"
+    ],
+    [
+     "Myèl",
+     "Yon plant myèl renmen"
+    ],
+    [
+     "Nitriman",
+     "Poko ajoute"
+    ],
+    [
+     "Pandan ane a",
+     "Nan pifò basen Amazon an li fè flè soti me rive septanm epi li bay fwi soti septanm rive avril, epi yon fwi pran jiska yon ane pou li mi; nou pa jwenn okenn dosye mwa pou Puerto Rico ni Zile Vyèj yo (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Yo plante li ak grenn, ki kenbe byen lè yo sere. Pyebwa a pa bezwen anpil swen; pou fwi, yo plante pyebwa yo anviwon 10 sou 15 m."
+    ]
+   ],
+   "kindly": [
+    "Ranmase fwi mi ki tonbe; mande anvan ou keyi sou pyebwa yon moun."
+   ],
+   "warn": [
+    "Ji fwi vèt la tache po, rad ak men an ble-nwa, epi li pa soti lè ou lave. Mete gan pou manyen fwi vèt ki koupe, epi kenbe li lwen men ak figi timoun."
+   ]
+  },
+  "leren": {
+   "intro": "Yon plant fèy ak ti tibèkil tankou ti pòmdetè ki rete kwokan lè yo kwit. Non li se yon mo Tayino.",
+   "status": "Natif natal Pòtoriko. Yo pa vann li anpil nan mache kounye a, ou pi souvan jwenn li k ap pouse nan bwa.",
+   "kind": "Rasin pou manje",
+   "facts": [
+    [
+     "Natif",
+     "Natif natal Pòtoriko"
+    ],
+    [
+     "Kwit",
+     "Anjeneral bouyi 15 a 60 minit; li rete kwokan"
+    ],
+    [
+     "Plante",
+     "Li pouse nan lonbraj oswa mwatye lonbraj, oswa nan solèy si li gen ase dlo"
+    ],
+    [
+     "Nitriman",
+     "Pa jwenn fich USDA"
+    ],
+    [
+     "Pandan ane a",
+     "Li pouse ak premye lapli yo epi li grandi vit; yo fouye tibèkil yo lè fèy yo kòmanse seche, uit oswa nèf mwa apre li pouse. Yo pa bay mwa nan kalandriye a."
+    ],
+    [
+     "Rejyon",
+     "Li natif nan Puerto Rico (Acevedo-Rodríguez & Strong 2005, dapre USDA GRIN); okenn sous nou li pa mete li nan rejyon presi (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Lerén ap disparèt nan jaden yo. Plante l lakay, ak tibèkil, kenbe l vivan."
+   ],
+   "warn": [
+    "Kwit tibèkil yo anvan ou manje yo."
+   ],
+   "anc": [
+    "Taíno yo te konn plante lerén nan Puerto Rico, epi non lerén nan soti nan lang taíno a."
+   ]
+  },
+  "lignum-vitae": {
+   "intro": "Yon pyebwa forè sèk ki grandi dousman, ak flè ble ak youn nan bwa ki pi di. Non li vle di «bwa lavi» paske yo te itilize l kòm remèd.",
+   "status": "An danje. Moun koupe l pandan plizyè syèk pou bwa l ak remèd li; li disparèt oswa prèske disparèt sou plizyè zile Karayib.",
+   "kind": "Pye bwa remèd",
+   "facts": [
+    [
+     "Ki kote nan Pòtoriko",
+     "Sid ak sidwès ki sèk, sou plèn ak ti mòn ba, ak sou Vieques ak Culebra"
+    ],
+    [
+     "Nan Zile Vyèj yo",
+     "Yo jwenn li sou Sen Jan, Sentomas ak Sentkwa"
+    ],
+    [
+     "Remèd",
+     "Yo te itilize bwa ak rezin li kont anpil maladi, se pou sa yo te koupe l twòp"
+    ],
+    [
+     "L ap tounen",
+     "Depatman resous natirèl Pòtoriko ak Conservation Trust plante l pou replante"
+    ]
+   ],
+   "cal": [
+    [
+     "Flè",
+     "Anviwon yon mwa flè, soti kòmansman prentan rive otòn",
+     "Pòtoriko"
+    ]
+   ],
+   "kindly": [
+    "Kite pyebwa sovaj yo antye. Si ou vle youn, plante yon pyebwa ki soti nan pepinyè."
+   ],
+   "warn": [
+    "Pa sèvi ak bwa oswa rezin guayacán kòm remèd san konsèy yon doktè."
+   ]
+  },
+  "hog-plum": {
+   "intro": "Yon gwo pyebwa nan forè mouye ak bò guts, ak ti prin jòn si e dous moun ranmase atè.",
+   "status": "Natif natal Antiy yo ak Sen Jan; anvan yo te plante l bò wout nan Zile Vyèj yo, sitou sou Sentkwa.",
+   "kind": "Pye fwi",
+   "facts": [
+    [
+     "Fwi a",
+     "3 a 4 cm long, jòn oswa zoranj pal, ak yon sèl grenn"
+    ],
+    [
+     "Pou manje",
+     "Kri; fanmi mango, ak gou si e dous"
+    ],
+    [
+     "Yon siy sezon",
+     "Nan tradisyon Zile Vyèj yo, lè se sezon hog plum, sa vle di ete ap fini"
+    ],
+    [
+     "Ki kote",
+     "Forè mouye sou Sen Jan; bò ti larivyè ak guts nan tout Zile Vyèj yo"
+    ],
+    [
+     "Non an",
+     "Lontan yo te bay kochon fwi a pou angrese yo"
+    ],
+    [
+     "Plant ki sanble",
+     "Prin vyolèt ak prin septanm se kouzen yo plante nan lakou, yo pa sovaj"
+    ],
+    [
+     "Nitriman",
+     "Poko ajoute"
+    ],
+    [
+     "Plante",
+     "Li pouse ak grenn, epi bouti prèske toujou pran, paske ekòs la li menm fè manje ak limyè solèy; se pou sa moun konn plante li kòm kloti vivan."
+    ]
+   ],
+   "kindly": [
+    "Fwi ki tonbe nouri moun, zwazo ak lòt bèt; pran sa ou pral manje."
+   ],
+   "cal": [
+    [
+     "Flè",
+     "Soti mas rive jen, pafwa nan desanm",
+     "West Indies"
+    ],
+    [
+     "Fwi mi",
+     "Soti avril rive out, pafwa nan desanm",
+     "West Indies"
+    ]
+   ]
+  },
+  "dillen-prickly-pear": {
+   "intro": "Yon kaktis pikan nan raje sèk bò lanmè, ak flè jòn ak fwi wouj ki gen fòm pwa.",
+   "status": "Natif natal, e youn nan rakèt ki pi komen nan raje sèk bò lanmè Sen Jan.",
+   "kind": "Fwi ak fèy rakèt",
+   "facts": [
+    [
+     "Manje",
+     "Ni fwi wouj la ni fèy rakèt yo ka manje"
+    ],
+    [
+     "Flè",
+     "Jòn, 2 a 3 pous lajè"
+    ],
+    [
+     "Pa menm ak sa ki sou kontinan an",
+     "Yon lòt espès pase rakèt lès ki nan lis Sidès la"
+    ],
+    [
+     "Nitriman",
+     "Poko ajoute"
+    ],
+    [
+     "Miss Blyden",
+     "Yon bwason Nwèl ki te komen nan kote sèk tankou East End, Sen Jan: fwi a tranpe nan wonm ak sik, souvan antere pou l vyeyi e detere pou Nwèl"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Rakèt yo fè rasin fasil. Koupe yon rakèt ki gen omwen sis mwa, kite koupi a seche pandan youn oswa de semèn, epi plante li kanpe anviwon yon pous fon nan tè sab nan plen solèy, epi pa wouze li pandan anviwon yon mwa."
+    ]
+   ],
+   "kindly": [
+    "Pran kèk fwi oswa fèy sou yon gwo plant; kite ti plant yo antye."
+   ],
+   "warn": [
+    "Fwi a ak rakèt yo gen ti pikan fen tankou cheve (glochid) ki antre nan po ak nan bouch. Manyen yo ak pens oswa gan epè epi boule oswa kale pikan yo anvan ou manje."
+   ]
+  },
+  "worrywine": {
+   "intro": "Yon zèb ki trennen bò wout ak long grap ti flè ble, moun itilize nan te fèy Zile Vyèj yo.",
+   "status": "Natif natal tout Karayib la. Inivèsite Zile Vyèj yo plante l sou Sentkwa kòm zèb remèd lokal.",
+   "kind": "Fèy pou te",
+   "facts": [
+    [
+     "Te fèy",
+     "Yo mete fèy fre yo nan te fèy kòm yon tonik «rafrechi»"
+    ],
+    [
+     "Nan jaden",
+     "Inivèsite Zile Vyèj yo teste worrywine ansanm ak inflammation bush ak japana nan esè zèb sou ti fèm Sentkwa"
+    ],
+    [
+     "Ki kote li pouse",
+     "Bò wout, din ak tè yo deranje"
+    ],
+    [
+     "Plant ki sanble",
+     "Yon fanmi pwòch, Stachytarpheta cayennensis, moun souvan konfonn ak li"
+    ],
+    [
+     "Pandan ane a",
+     "Li fleri plis oswa mwens tout ane a (sous Florid; nou pa jwenn kalandriye Il Vyèj yo, tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Li pouse ak grenn oswa bouti tij; bouti yo fè rasin nan dlo oswa nan tè. Plen solèy oswa mwatye lonbraj, tè ki drene byen. Yon plant viv anviwon 5 an."
+    ]
+   ],
+   "kindly": [
+    "Keyi fèy sou pye ki gen anpil, epi kite grap flè yo pou papiyon."
+   ],
+   "warn": [
+    "Pa sèvi ak li pandan gwosès: dosye tradisyonèl yo di se yon plant moun te konn sèvi pou fè gwosès tonbe.",
+    "Nan tès sou bèt, te li a te fè tansyon bese epi li te bay yon ti toksisite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou pran medikaman pou tansyon."
+   ]
+  },
+  "guavaberry": {
+   "intro": "Yon ti pyebwa ak ekòs lis ki gen ti grenn jòn zoranj oswa vyolèt fonse, ki bay wonm guavaberry, bwason Nwèl Zile Vyèj yo.",
+   "status": "Natif forè soti Kiba rive Matinik e soti sid Meksik rive Brezil; yo jwenn li sou Sen Jan, Sentomas ak Sentkwa. Li pi difisil pou jwenn pase anpil pye fwi.",
+   "cal": [
+    [
+     "Flè",
+     "Prentan, apre premye gwo lapli ki fini sezon sèk la",
+     "Sen Jan"
+    ],
+    [
+     "Grenn mi",
+     "Soti fen septanm, si lapli kontinye pandan ete",
+     "Sen Jan"
+    ],
+    [
+     "Wonm guavaberry",
+     "Nwèl",
+     "Zile Vyèj"
+    ]
+   ],
+   "facts": [
+    [
+     "De koulè",
+     "Grenn jòn zoranj ak vyolèt fonse; lè yo goute san gade, pa gen diferans gou, men vyolèt yo bay tat ak wonm pi bèl koulè"
+    ],
+    [
+     "Wonm guavaberry",
+     "Wonm, guavaberry ak sik ki rete nan gwo boutèy vè vèt jiska Nwèl, oswa pi bon, jiska desanm apre a; anpil resèt fanmi mete epis tankou miskad ak kannèl"
+    ],
+    [
+     "Chante Nwèl",
+     "Gwoup yo te pase kay an kay depi douvanjou jou Nwèl, e yo te ba yo wonm guavaberry, pen dous ak gato; yo toujou chante «Guavaberry Song» Bill La Motta a"
+    ],
+    [
+     "Lòt itilizasyon",
+     "Konfiti, tat ak diven; moun souvan mete ti grenn yo nan frizè jiskaske yo gen ase"
+    ],
+    [
+     "Fanmi",
+     "Sen Jan gen 20 plant natif nan fanmi mit, plizyè ak fwi ki ka manje; okenn pa itilize otan ke guavaberry"
+    ],
+    [
+     "Nitriman",
+     "Poko ajoute"
+    ],
+    [
+     "Se pa menm bagay",
+     "Guavaberry pa gwayav. Li se yon fanmi pwòch camu camu."
+    ],
+    [
+     "Plante",
+     "Yo plante li ak grenn. Pyebwa a grandi dousman epi li ka rive 12 a 20 mèt; li byen nan kote sèk oswa imid epi yo ka kenbe li piti."
+    ]
+   ],
+   "kindly": [
+    "Bwa a fò e branch yo difisil pou souke; keyi alamen e pa kase branch.",
+    "Kite kèk grenn pou zwazo yo."
+   ],
+   "kind": "Pye fwi"
+  },
+  "black-wattle": {
+   "intro": "Yon ti pye bwa lonbraj nan fanmi pwav ki gen fèy oval ak sant fò ki bay yon bon te fèy gou.",
+   "status": "Komen nan ba tè ki gen lonbraj sou prèske tout kòt nò Sen Jan.",
+   "facts": [
+    [
+     "Te fèy",
+     "Yo itilize fèy yo, souvan sèch, pou fè te"
+    ],
+    [
+     "Remèd pou tous",
+     "Melanje ak lòt fèy, yo te itilize l nan yon remèd pou tous; sous la pa nonmen lòt fèy yo"
+    ],
+    [
+     "Non",
+     "Black wattle, soot-soot, crab wood"
+    ],
+    [
+     "Bwa",
+     "Li nan lis plant Sen Jan yo itilize pou bwa tou"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Puerto Rico gen plis pase dis kalite Piper. Sa a gen fèy ki lis oswa ki gen ti pwal fen anba, epi flè an zepi 3 cm oswa plis sou yon ti tij gwo, ak fwi ki gen fòm ze ak yon ti pwent ou ka wè."
+    ],
+    [
+     "Plante",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Pran kèk fèy sou chak plant e kite pye a kanpe."
+   ],
+   "kind": "Fèy pou te",
+   "warn": [
+    "Pou edikasyon sèlman: sous sa yo pa bay dòz ni tès sekirite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou ansent oswa si ou pran medikaman."
+   ]
+  },
+  "manchineel": {
+   "intro": "Yon pyebwa bò lanmè ak fèy klere ak ti fwi vèt tankou pòm. Tout pati li pwazon; aprann rekonèt li anvan ou mache sou nenpòt plaj Karayib.",
+   "status": "Natif Karayib la. Nan Pòtoriko li pouse sèlman nan plèn bò lanmè; nan Zile Vyèj yo li pouse toupre plaj, menm nan pak nasyonal Zile Vyèj yo, Buck Island ak Salt River Bay.",
+   "facts": [
+    [
+     "Kijan pou rekonèt li",
+     "Fèy klere fòm kè ak venn jòn; ti fwi vèt tankou ti pòm; kèk pyebwa gen bag wouj pentire oswa pankat avètisman"
+    ],
+    [
+     "Ki kote",
+     "Sou plaj ak toupre plaj, ak nan marekaj saumat nan mitan mangwòv"
+    ],
+    [
+     "Non",
+     "Manzanillo, «ti pòm» an panyòl; moun Kristòf Kolon yo te rele fwi a pòm lanmò"
+    ],
+    [
+     "Pou plaj la",
+     "Rasin li kenbe sab la e li kase van, sa ki ralanti ewozyon"
+    ],
+    [
+     "Pou bèt yo",
+     "Li bay kèk zwazo abri ak kote pou fè nich"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Aprann timoun rekonèt li e montre vizitè li. Kite pyebwa a kanpe; li kenbe plaj la."
+   ],
+   "kind": "Pyebwa pwazon",
+   "pill": "Pa manje ni touche",
+   "warn": [
+    "Pa janm manje fwi a: manje li ka touye moun. Si yon moun manje nenpòt pati pyebwa a, chache èd ijans touswit.",
+    "Pa manyen okenn pati, epi pa janm kanpe anba li lè lapli ap tonbe: lèt ki nan tout pati li boule po epi fè glòb, epi dlo lapli k ap koule sou fèy yo pote li.",
+    "Lèt la nan je ka fè moun pa wè pou yon ti tan. Lave po a ak savon ak dlo epi chache swen medikal pou je yo oswa pou yon move reyaksyon."
+   ]
+  },
+  "christmas-bush": {
+   "intro": "Yon ti pye bwa natif ak fèy fonse tankou ou ki vin wouj, bò chemen. Touche l ka bay yon gratèl tankou ivè pwazon.",
+   "status": "Natif Karayib la e li toupatou sou Sen Jan.",
+   "facts": [
+    [
+     "Kijan pou rekonèt li",
+     "Ti pye bwa ak fèy vèt fonse ki ka parèt wouj e sanble ou, nan kote ouvè ak bò chemen"
+    ],
+    [
+     "Non an",
+     "Melanj ti fèy wouj ak vèt li yo petèt ba l non Christmas bush"
+    ],
+    [
+     "Lòt non",
+     "Poison ash"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen e kenbe timoun ak bèt kay lwen li."
+   ],
+   "kind": "Ti pye bwa pwazon",
+   "pill": "Pa manje ni touche",
+   "warn": [
+    "Pa manyen li. Kontak la bay boule, gratèl, anflamasyon ak yon bouton sou po ki ka dire plizyè semèn; krèm kont gratèl ka ede, epi wè yon doktè si li grav oswa toupre je yo."
+   ]
+  },
+  "mabi": {
+   "n": "Pye mabi",
+   "intro": "Yon ti pyebwa ak ekòs lis ki dekale. Yo bouyi ekòs la epi fè l fèmante ak sik pou fè mabi, yon bwason dous, fre, ki gen kim.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS). Nan Pòtoriko li pouse sitou nan sidwès.",
+   "facts": [
+    [
+     "Yon bwason byen ansyen",
+     "Mabi te deja yon bwason popilè nan Pòtoriko nan 16yèm syèk la"
+    ],
+    [
+     "Kijan yo fè l",
+     "Yo bouyi ekòs la, koule l, melanje l ak dlo sik wouj ak yon ti kras nan dènye pòsyon an (\"pie\"), kite l anviwon 48 èdtan epi sèvi l frèt"
+    ],
+    [
+     "Sa l ye",
+     "Yon fèmantasyon natirèl bakteri ak leven: asid, byen dous, ak ti kras alkòl"
+    ],
+    [
+     "Pyebwa a",
+     "Anviwon 10 a 15 pye wotè nan Pòtoriko, sitou nan sidwès"
+    ],
+    [
+     "Poukisa soldierwood",
+     "Fwi mi l, gwosè yon grenn pwav, eklate epi tire grenn yo ak yon bri tankou fizi"
+    ],
+    [
+     "Pandan ane a",
+     "Li fleri tout ane a, ak fwi ki soti zoranj rive wouj (sous Florid; nou pa jwenn kalandriye Puerto Rico, tcheke 28 novanm 2026)."
+    ],
+    [
+     "Nitriman",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Colubrina arborescens se yon plant ki sanble ak li."
+    ],
+    [
+     "Plante",
+     "Yo plante li ak grenn. Plen solèy oswa yon pati solèy, sou sab oswa wòch kalkè ki gen pH wo; li sipòte yon ti van sale men pa sèl ki tonbe dirèkteman sou li."
+    ]
+   ],
+   "kindly": [
+    "Pran ekòs an ti bann sou plizyè pyebwa, pa janm fè yon wonn tout otou pye a; sa touye pyebwa a."
+   ],
+   "kind": "Ekòs pou bwason",
+   "warn": [
+    "Mabí fèmante epi li gen yon ti alkòl; sonje sa pou timoun ak pou moun ki pa bwè alkòl."
+   ]
+  },
+  "ausubo": {
+   "n": "Ausubo",
+   "intro": "Yon jeyan nan forè mouye, ak bwa wouj byen di ak ti fwi dous.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); yon pyebwa wo nan forè Luquillo ki ka viv 300 a 400 ane.",
+   "facts": [
+    [
+     "Kote",
+     "Forè mouye bò lanmè ak sou kalkè ak forè ba nan mòn, soti prèske nivo lanmè rive anviwon 2,000 pye"
+    ],
+    [
+     "Gwosè ak laj",
+     "Jiska anviwon 100 pye wotè ak 4 pye lajè; li ka viv 300 a 400 ane"
+    ],
+    [
+     "Fwi",
+     "Yon ti bè anviwon yon pous ak chè dous pou manje otou yon grenn nwa; li tonbe sitou nan sezon fredi ak kòmansman prentan"
+    ],
+    [
+     "Bwa",
+     "Petèt pi enpòtan pyebwa bwa nan Pòtoriko: byen di, fò epi poudbwa pa manje l"
+    ],
+    [
+     "Lèt",
+     "Lè yo koupe ekòs la, yon lèt blan koule, balatá; twòp koupe ka touye pyebwa a"
+    ],
+    [
+     "Nitriman",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Plizyè fanmi pwòch Manilkara nan Amerik Santral ak Amerik di Sid konn konfonn ak ausubo. Zapote de costa (Manilkara pleeana) pouse nan forè kotyè imid nan Puerto Rico, Vieques, St. John ak Tortola."
+    ],
+    [
+     "Plante",
+     "Grenn yo pouse yon jan inegal, gen ladan yo ki pa pouse jouk dezyèm ane a, epi grenn yo konsève pèdi fòs pou yo pouse. Pi bon fason se simen fwi a kote pyebwa a pral rete, oswa sèvi ak ti plant nan po. Ti plant nan plen solèy te grandi anviwon de fwa pi wo pase sa ki te nan lonbraj nan 10 mwa."
+    ]
+   ],
+   "kindly": [
+    "Ranmase fwi ki tonbe; pa koupe ni blese pye a."
+   ],
+   "kind": "Pyebwa forè ak fwi pou manje",
+   "cal": [
+    [
+     "Flè",
+     "Sitou soti me rive fen out, pafwa ankò nan fen otòn; fwi yo tonbe sitou nan sezon fredi ak kòmansman prentan",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  "uvilla": {
+   "n": "Uvilla",
+   "intro": "Yon kouzen rezen lanmè ak ti branch ki gen bag, fèy won di, ak fwi wouj fonse oswa vyolèt ou ka manje.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); li viv nan forè kalkè mouye ak sèk Pòtoriko, Mona ak Vieques.",
+   "facts": [
+    [
+     "Fwi",
+     "Gen chè, ou ka manje l, wouj fonse oswa vyolèt; yo fè jele ak chè a"
+    ],
+    [
+     "Kote",
+     "Forè kalkè mouye ak sèk Pòtoriko, Mona ak Vieques"
+    ],
+    [
+     "Gwosè",
+     "Yon pyebwa toujou vèt anviwon 30 pye"
+    ],
+    [
+     "Lòt itilizasyon",
+     "Myèl renmen l; yo sèvi ak bwa l pou poto kloti"
+    ],
+    [
+     "Fò",
+     "Li reziste van, sèl ak sechrès"
+    ],
+    [
+     "Pandan ane a",
+     "Li fleri tout ane a, men sitou nan prentan ak ete; fwi a mi nan fen otòn ak nan sezon fredi (sous Florid; nou pa jwenn kalandriye Puerto Rico, tcheke 28 novanm 2026)."
+    ],
+    [
+     "Nitriman",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Yo plante li ak grenn; plen solèy oswa yon pati solèy."
+    ]
+   ],
+   "kindly": [
+    "Keyi fwi ki mi epi kite anpil pou zwazo yo."
+   ],
+   "kind": "Pye fwi"
+  },
+  "guacima": {
+   "n": "Guácima",
+   "intro": "Yon ti pyebwa louvri nan savann, ak fwi bwa ki gen ti boul, gou dous lejè, tankou siwo myèl oswa granola.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); komen nan savann ak forè yo deranje.",
+   "facts": [
+    [
+     "Non",
+     "Yo konnen l kòm guácima nan Pòtoriko"
+    ],
+    [
+     "Fwi",
+     "Fwi bwa krokan an ak grenn li ka manje kri oswa kwit, ak yon gou dous lejè"
+    ],
+    [
+     "Pou bèt",
+     "Nan Pòtoriko jèn fwi ak fèy li nouri bèt, epi fwi a nouri kochon"
+    ],
+    [
+     "Sezon",
+     "Nan Pòtoriko li fleri soti mas rive oktòb epi li bay grenn tout ane a"
+    ],
+    [
+     "Remèd fèy",
+     "Yon bwason ak grenn kraze tranpe yo sèvi pou dyare, grip ak tous"
+    ],
+    [
+     "Nitriman",
+     "Fwi vèt cheche ki soti Amerik Santral, pou 100 g: 8.4 g imidite, 7.9 g pwoteyin, 3.5 g grès, 30.4 g fib brit, 5.0 g sann. Nou pa jwenn valè vitamin oswa mineral (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Gen twa kalite Guazuma, tout natif Amerik twopikal. Okenn sous nou li pa di kijan pou distenge yo pa fwi a (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Yon kouch tankou jele sou grenn nan anpeche li pouse: se sèlman 5 sou 100 grenn ki pa trete ki te pouse, men 87 sou 100 te pouse apre yo te tranpe yo 30 segonn nan dlo bouyi. Li pouse tou ak bouti, epi souch yo repouse tèlman fasil li difisil pou retire li nan patiraj."
+    ]
+   ],
+   "kindly": [
+    "Kite pye gwasim kanpe nan savann; yo bay lonbraj ak manje pou bèt."
+   ],
+   "kind": "Pye fwi ak manje bèt",
+   "warn": [
+    "Pou edikasyon sèlman: sous sa yo pa bay dòz ni tès sekirite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou ansent oswa si ou pran medikaman."
+   ],
+   "cal": [
+    [
+     "Flè",
+     "Iregilye, anjeneral soti avril rive oktòb",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  "sea-purslane": {
+   "n": "Verdolaga de playa",
+   "intro": "Yon plant bò lanmè ki trennen atè, ak fèy gra ak ti flè wòz, ki pouse nan sab, labou ak bò marekaj sale.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Kote",
+     "Kòt ak mangwov, sou sab oswa ajil, plèn mare ak marekaj sale"
+    ],
+    [
+     "Aparans",
+     "Tij jiska 1 m, fèy gra klere 1 a 7 cm, flè wòz a vyolèt ki fèmen lannwit"
+    ],
+    [
+     "Kòm manje",
+     "Yo manje l nan Filipin, sitou konfi nan vinèg"
+    ],
+    [
+     "Pandan ane a",
+     "Ti flè woz parèt pandan tout ane a, chak flè louvri sèlman kèk èdtan pa jou."
+    ],
+    [
+     "Nitriman",
+     "Fèy, pou 100 g pati ki manjab: 25 kcal, 92.1 g dlo, 1.8 g pwoteyin, 0.4 g grès, 3.6 g idrat kabòn, 2.7 g fib, 16 mg kalsyòm, 1.7 mg fè, 113 mg potasyòm, 225 mg sodyòm, 2926 µg beta-karotèn, 0 mg vitamin C (tablo manje Filipin)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Li pouse ak grenn oswa bouti tij. Li fasil anpil nan tè sab nan plen solèy, epi li sipòte ni sechrès ni inondasyon."
+    ]
+   ],
+   "kindly": [
+    "Koupe pwent yo epi kite rasin yo; li kenbe bò lanmè a."
+   ],
+   "kind": "Fèy bò lanmè",
+   "warn": [
+    "Ranmase sèlman sou rivaj pwòp, lwen kanal dlo sal, pò ak wout."
+   ]
+  },
+  "palma-real": {
+   "n": "Palmis wayal Pòtoriko",
+   "intro": "Yon palmis wo, lis e gri, 40 a 60 pye, kote yo sèvi ak fèy, tach ak ekòs li lontan pou bati.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); natif Ispayola, Pòtoriko (ak Vieques), St. Croix ak St. John.",
+   "facts": [
+    [
+     "Non",
+     "Palma real puertorriqueña, palma de yagua"
+    ],
+    [
+     "Gwosè",
+     "Anjeneral 40 a 60 pye; rekò a se 87 pye"
+    ],
+    [
+     "Pou bati",
+     "Fèy pou kouvri kay, tach pou mi ak ekòs pye a pou kouvri"
+    ],
+    [
+     "Fwi",
+     "Ti fwi ak yon grenn ke zwazo, bèt ak kochon manje; pijon kouwòn blan simen grenn yo"
+    ],
+    [
+     "Kote",
+     "Nan Pòtoriko, anba anviwon 300 m kote 1,250 a 2,500 mm lapli tonbe chak ane"
+    ],
+    [
+     "Pandan ane a",
+     "Li ka fleri pandan tout ane a; pyebwa yo ka kòmanse fleri vè laj sèt an."
+    ]
+   ],
+   "kindly": [
+    "Ranmase fèy ak tach ki tonbe; pa janm koupe tèt la, sa touye palmis la."
+   ],
+   "kind": "Palmis natif"
+  },
+  "maricao": {
+   "n": "Maricao",
+   "intro": "Yon bèl pyebwa mwayen nan forè mouye segondè, epi se pyebwa ki bay vil Maricao non l.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Non",
+     "Maricao, doncella, bois tan, golden spoon"
+    ],
+    [
+     "Kote",
+     "Forè mouye, sitou forè segondè, nan Antiy yo ak nò Amerik di Sid"
+    ],
+    [
+     "Pyebwa yon vil",
+     "Pyebwa ki bay non ak anblèm flè Maricao, Pòtoriko, epi li sou blazon vil la"
+    ],
+    [
+     "Pandan ane a",
+     "Chak pyebwa fleri yon fwa pa ane, men gen pyebwa ki an flè pandan pi fò nan ane a; fwi a mi anviwon 5 mwa apre flè yo."
+    ]
+   ],
+   "kindly": [
+    "Kite l kanpe; se yon pyebwa ki bay yon vil Pòtoriko non l."
+   ],
+   "kind": "Pyebwa natif"
+  },
+  "anamu": {
+   "n": "Anamú",
+   "intro": "Yon ti zèb ba ak pikèt ti flè blan ak yon gwo sant lay. Rasin li se yon remèd fèy byen koni nan Pòtoriko.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); li pouse pou kont li nan wotè mwayen Pòtoriko.",
+   "facts": [
+    [
+     "Kote",
+     "Pou kont li nan wotè mwayen Pòtoriko; tou nan Antiy yo ak Amerik twopikal"
+    ],
+    [
+     "Remèd fèy",
+     "Yon te rasin yo sèvi pou kranp, enflamasyon vesi ak jwenti, ak opresyon"
+    ],
+    [
+     "Sant",
+     "Tout plant lan santi lay anpil"
+    ],
+    [
+     "Vwayajè",
+     "Grenn li ak zen kole sou plim bèt ak sou rad"
+    ],
+    [
+     "Pandan ane a",
+     "Li fleri tout ane a nan sid zòn li, epi soti prentan rive otòn pi nan nò."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Li fè rasin byen ak moso tij yo plante nan tè; moso nan mitan tij la te fè rasin epi pouse pi byen, epi sab te mache pi byen pase tè komèsyal."
+    ]
+   ],
+   "kindly": [
+    "Pran sèlman sa ou bezwen, epi kite plant yo fè grenn."
+   ],
+   "kind": "Fèy remèd",
+   "warn": [
+    "Pou edikasyon sèlman: sous sa yo pa bay dòz ni tès sekirite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou ansent oswa si ou pran medikaman."
+   ]
+  },
+  "curia": {
+   "n": "Curía",
+   "intro": "Yon ti zèb ki gen fèy ak flè ak yon sant espesyal; nan Pòtoriko yo fè te ak li pou tous.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Remèd fèy",
+     "Yo sèvi ak yon te plant lan pou fè flèm soti ak pou bese tansyon"
+    ],
+    [
+     "Sant",
+     "Fèy ak flè li gen yon sant espesyal"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Rejyon",
+     "Okenn sous nou li pa mete li nan rejyon presi (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Li grandi pi byen nan plen solèy ak wouzaj regilye; li rete anviwon 2 pye wotè kòm kouvri tè oswa li rive anviwon 5 pye kòm ti pyebwa, epi li pa ka siviv jele."
+    ]
+   ],
+   "kindly": [
+    "Keyi kèk tij sou chak touf."
+   ],
+   "kind": "Fèy remèd",
+   "warn": [
+    "Pou edikasyon sèlman: sous sa yo pa bay dòz ni tès sekirite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou ansent oswa si ou pran medikaman.",
+    "Si ou pran medikaman pou tansyon, mande doktè ou anvan; tradisyon an di li fè tansyon bese."
+   ]
+  },
+  "almacigo": {
+   "n": "Almácigo",
+   "intro": "Yon pyebwa ak ekòs wouj klere ki dekale; an angle yo rele l tourist tree paske ekòs la sanble po ki boule nan solèy.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Non",
+     "Almácigo, gumbo limbo, turpentine tree, naked Indian, tourist tree"
+    ],
+    [
+     "Remèd fèy",
+     "Yo fè te medsin ak fèy li; nan tès sou bèt, ekstrè fèy yo te diminye enflamasyon"
+    ],
+    [
+     "Rezin",
+     "Yo sèvi ak li kòm lakòl, vèni ak lansan"
+    ],
+    [
+     "Lizyè vivan",
+     "Yo plante l kòm kloti vivan ak pou kase van pou jaden ak wout"
+    ],
+    [
+     "Pou zwazo",
+     "Fwi li se yon manje enpòtan pou anpil zwazo"
+    ],
+    [
+     "Rejyon",
+     "Sitou nan ba altitid toupre kòt la, ak nan forè sèk sou ti mòn kalkè yo; yo nonmen gwoup pyebwa nan Cambalache ak Guánica."
+    ],
+    [
+     "Pandan ane a",
+     "Flè yo konn parèt ak nouvo fèy yo nan fen sezon sèk la; grenn yo mi nan mitan oswa nan fen sezon sèk la. Sa varye selon kote."
+    ],
+    [
+     "Plant ki sanble",
+     "Yo pa nonmen okenn plant ki sanble. Koulè ekòs la ak fòm pyebwa a varye tèlman kèk botanis panse gen plis pase yon espès (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Li fasil ak bouti: branch ki rive 10 cm epesè ap fè rasin lè yo fonse yon bout nan tè a. Anviwon 40 grenn sou 100 ka pouse nan 20 jou, men de esè nan Puerto Rico pa t reyisi."
+    ]
+   ],
+   "kindly": [
+    "Pran fèy, pa ekòs; retire ekòs blese pyebwa a."
+   ],
+   "kind": "Pye bwa remèd",
+   "warn": [
+    "Pou edikasyon sèlman: sous sa yo pa bay dòz ni tès sekirite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou ansent oswa si ou pran medikaman."
+   ]
+  },
+  "tuatua": {
+   "n": "Tuatúa",
+   "intro": "Yon ti pyebwa twa pye ak grap flè vyolèt. Fèy li se yon remèd fèy; grenn li se pwazon.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); li pouse pou kont li sou mòn ba ak mwayen Pòtoriko.",
+   "facts": [
+    [
+     "Non",
+     "Tuatúa, higuereta cimarrona"
+    ],
+    [
+     "Kote",
+     "Pou kont li sou mòn ba ak mwayen Pòtoriko"
+    ],
+    [
+     "Remèd fèy",
+     "Yo sèvi ak fèy li pou soulaje grip ak ilsè nan vant"
+    ],
+    [
+     "Danje",
+     "Grenn yo se pwazon pou moun"
+    ],
+    [
+     "Pandan ane a",
+     "Li fleri pandan tout ane a kote ki gen ase imidite ak chalè, sitou nan fen ete ak nan otòn."
+    ],
+    [
+     "Rejyon",
+     "Okenn sous nou li pa mete li nan rejyon presi (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plant ki sanble",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Plante",
+     "Yo konsidere li kòm yon move zèb ki fè domaj nan Puerto Rico. Nou pa jwenn gid pou plante li (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Kenbe l lwen kote timoun jwe."
+   ],
+   "kind": "Ti pyebwa remèd",
+   "warn": [
+    "Pa janm manje grenn yo; yo pwazon. Kenbe yo lwen timoun.",
+    "Pou edikasyon sèlman: sous sa yo pa bay dòz ni tès sekirite. Mande yon doktè oswa yon famasyen anvan ou sèvi ak li, sitou si ou ansent oswa si ou pran medikaman."
+   ]
+  },
+  "carrasco": {
+   "n": "Carrasco",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon ti pyebwa fanmi pwazon lyann (poison ivy), ak fèy ki gen pikan sou bò yo ki irite po.",
+   "status": "Natif Pòtoriko (USDA PLANTS); li nan lis plant pwazon El Yunque yo.",
+   "facts": [
+    [
+     "Lòt non",
+     "Chicharrón, guao, maíz tostado"
+    ],
+    [
+     "Mal",
+     "Fèy pikan li yo irite po"
+    ],
+    [
+     "Kote",
+     "Li nan lis plant pwazon El Yunque yo"
+    ],
+    [
+     "Fanmi",
+     "Fanmi pre Christmas bush St. John (Comocladia dodonaea)"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Ti pye bwa pwazon",
+   "warn": [
+    "Pa manyen li. Si ou manyen li, lave po a ak savon ak dlo, epi wè yon doktè si reyaksyon an grav oswa toupre je yo."
+   ]
+  },
+  "papayo": {
+   "n": "Papayo",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon pyebwa ki gen lèt ki boule po, fanmi pwazon lyann.",
+   "status": "Natif Pòtoriko (USDA PLANTS).",
+   "facts": [
+    [
+     "Lòt non",
+     "Cedro prieto, almendrón; poisonwood an angle"
+    ],
+    [
+     "Mal",
+     "Lèt li irite po"
+    ],
+    [
+     "Rejyon",
+     "Yo ranmase li sou Il Mona, kote li se youn nan pi gwo pyebwa sou plato a, ak nan raje kotyè ki gen wòch nan Guayanilla."
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Pyebwa pwazon",
+   "warn": [
+    "Pa manyen ekòs la, fèy yo oswa lèt la. Si ou manyen li, lave po a ak savon ak dlo, epi wè yon doktè si reyaksyon an grav oswa toupre je yo."
+   ]
+  },
+  "ortiga-brava": {
+   "n": "Ortiga brava",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon ti pyebwa jiska 5 m, kouvri ak pikan ak ti cheve ki pike, ak gwo fèy ki gen dan.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); li nan lis plant pwazon El Yunque yo.",
+   "facts": [
+    [
+     "Mal",
+     "Kouvri ak pikan ak ti cheve ki pike"
+    ],
+    [
+     "Kote",
+     "Li nan lis plant pwazon El Yunque yo, ansanm ak ortiga (Urera chlorocarpa)"
+    ],
+    [
+     "Pou zwazo",
+     "Fwi ji li se pami premye ki mi apre yon siklòn, yon manje enpòtan pou zwazo"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Ti pyebwa ki pike",
+   "warn": [
+    "Pa fwote kò ou sou li; pwal yo pike. Si ou manyen li, lave po a ak savon ak dlo, epi wè yon doktè si reyaksyon an grav oswa toupre je yo."
+   ]
+  },
+  "tabaiba": {
+   "n": "Tabaiba",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon pyebwa forè ki lage anpil lèt blan lè yo koupe l.",
+   "status": "Natif Pòtoriko (USDA PLANTS); li nan lis plant pwazon El Yunque yo.",
+   "facts": [
+    [
+     "Non",
+     "Tabaiba, hinchahuevos"
+    ],
+    [
+     "Lèt",
+     "Li lage anpil lèt blan"
+    ],
+    [
+     "Kote",
+     "Bòdi forè ak bò wout, soti mòn kalkè yo rive Cerro de Punta, Maricao ak El Yunque"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Pyebwa ak lèt ki irite",
+   "warn": [
+    "Kenbe lèt li lwen po ou ak je ou. Si ou manyen li, lave po a ak savon ak dlo, epi wè yon doktè si reyaksyon an grav oswa toupre je yo."
+   ]
+  },
+  "pica-pica": {
+   "n": "Pica-pica",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon lyann ki monte ak grap flè vyolèt ak gous kouvri ak ti cheve zoranj ki bay yon gratèl fò.",
+   "status": "USDA di li natif Pòtoriko ak Zile Vyèj yo; lòt sous di li soti Afrik ak Azi.",
+   "facts": [
+    [
+     "Mal",
+     "Ti cheve gous yo gen serotonin ak mukunayin epi yo bay gratèl fò ak bouton wouj anfle"
+    ],
+    [
+     "Je",
+     "Grate gaye gratèl la; nan je li ka fè moun pa wè"
+    ],
+    [
+     "Grenn",
+     "Grenn kri gen L-DOPA epi yo ka bay kè plen, vomisman ak kè ki bat iregilye"
+    ],
+    [
+     "Kote",
+     "Li nan lis plant pwazon El Yunque yo"
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Lyann ki grate",
+   "warn": [
+    "Pa manyen gous yo, epi pa janm fwote je ou apre ou manyen lyann lan. Lave ak savon ak dlo, epi wè yon doktè si li rive nan je ou."
+   ],
+   "cal": [
+    [
+     "Flè",
+     "Yo ranmase li an flè soti out rive avril",
+     "Puerto Rico and Virgin Islands"
+    ],
+    [
+     "Gous ki grate",
+     "Yo ranmase li ak fwi soti oktòb rive janvye: se pwal gous yo ki grate",
+     "Puerto Rico and Virgin Islands"
+    ]
+   ]
+  },
+  "dumbcane": {
+   "n": "Rábano",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon plant tankou kann ak gwo fèy vèt, ki pouse pou kont li nan forè Pòtoriko epi ki komen kòm plant kay.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS); li nan lis plant pwazon El Yunque yo.",
+   "facts": [
+    [
+     "Non",
+     "Rábano nan Pòtoriko; dumbcane an angle"
+    ],
+    [
+     "Mal",
+     "Tout pati li, ak lèt li, se pwazon; li plen kristal oksalat kalsyòm"
+    ],
+    [
+     "Si yo manje l",
+     "Efè yo ka grav, jiska respirasyon ki kanpe"
+    ],
+    [
+     "Gwosè",
+     "Jiska anviwon 10 pye"
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Plant pwazon",
+   "warn": [
+    "Pa janm moulen ni manje okenn pati, epi kenbe li lwen timoun ak bèt kay. Si yon moun manje ladan l, chache èd medikal touswit."
+   ]
+  },
+  "indio-desnudo": {
+   "n": "Indio desnudo",
+   "pill": "Pa manje ni touche",
+   "intro": "Yon plant fanmi lètchat ki gen lèt blan ki irite po.",
+   "status": "Natif Pòtoriko ak Zile Vyèj Ameriken yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Non",
+     "Rascaso, manchineel berry, broad-leaved spurge"
+    ],
+    [
+     "Mal",
+     "Lèt li irite po; si yo manje l, li irite vant ak trip"
+    ],
+    [
+     "Rejyon",
+     "Yon echantiyon èbye soti Il Mona; nou pa jwenn lòt rejyon (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Ti pye bwa pwazon",
+   "warn": [
+    "Kenbe lèt la lwen po ou epi pa janm manje okenn pati. Si ou manyen li, lave po a ak savon ak dlo, epi wè yon doktè si reyaksyon an grav oswa toupre je yo."
+   ]
+  },
+  "st-john-trail-plants": {
+   "n": "Plant chemen ki pike ak pikan",
+   "pill": "Pa manje ni touche",
+   "intro": "De plant natif sou chemen St. John ki fè mal lè ou touche yo: yon lyann ki pike ak yon pyebwa pikan.",
+   "status": "Toude natif Pòtoriko ak Zile Vyèj yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Fireman (lòtji)",
+     "Yon lyann ki monte ak ti cheve ki pike tankou lòtji; li bay doulè ak boule touswit, bouton epi pafwa zanpoud"
+    ],
+    [
+     "Casha",
+     "Yon pyebwa pikan ki fè twou fon, anflamasyon ki fè mal ak enfeksyon"
+    ],
+    [
+     "Swen pou pikèt",
+     "Krèm kont gratèl ka ede"
+    ],
+    [
+     "Swen pou twou",
+     "Netwaye blesi a, epi wè yon doktè si li enfekte"
+    ],
+    [
+     "Pandan ane a",
+     "Fireman fleri epi bay fwi prèske tout ane a, epi kapsil grenn li yo kouvri ak pwal ki pike tou. Nou pa jwenn kalandriye pou casha (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Rete sou chemen yo epi kenbe timoun ak bèt lwen li."
+   ],
+   "kind": "Plant ki pike ak pikan",
+   "warn": [
+    "Rete sou santye a epi gade kote ou mete men ou. Netwaye nenpòt blesi pikan epi wè yon doktè si li vin wouj, cho oswa anfle."
+   ]
+  },
+  "introduced-poison-plants": {
+   "n": "Plant pwazon ki soti lòt kote",
+   "pill": "Pa manje ni touche",
+   "intro": "Kat plant komen yo te pote soti lòt kote epi ki se pwazon. Yo pa natif; yo la pou moun ka konnen yo epi evite yo.",
+   "status": "Tout kat yo sou lis kòm plant ki soti lòt kote nan Pòtoriko ak Zile Vyèj yo (USDA PLANTS).",
+   "facts": [
+    [
+     "Higuereta",
+     "Grenn li gen risin; kraze kat a uit grenn konsidere mòtèl pou yon granmoun"
+    ],
+    [
+     "Tártago",
+     "Grenn ak lwil la se pwazon epi yo bay gwo vomisman ak dyare; an 2023 dis timoun te malad apre yo te manje grenn"
+    ],
+    [
+     "Algodón de seda",
+     "Lèt blan li gen pwazon pou kè; timoun blese je yo apre yo te touche lèt la epi fwote je yo"
+    ],
+    [
+     "Jimson weed",
+     "Pwazon anpil; flè blan tankou twonpèt bò wout ak sou tè yo deranje"
+    ],
+    [
+     "Rejyon",
+     "Okenn sous nou li pa mete li nan rejyon presi (tcheke 28 novanm 2026)."
+    ],
+    [
+     "Pandan ane a",
+     "Poko jwenn nan yon sous ki gen non (tcheke 28 novanm 2026)."
+    ]
+   ],
+   "kindly": [
+    "Pa plante yo kote timoun jwe."
+   ],
+   "kind": "Plant pwazon ki soti lòt kote",
+   "warn": [
+    "Pa janm manje okenn pati plant sa yo, epi aprann timoun pa fè sa. Si yon moun vale grenn oswa fèy, chache èd medikal touswit.",
+    "Kenbe lèt yo lwen po ou ak je ou."
+   ]
+  }
+ }
+}

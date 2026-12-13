@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nervous System Program</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1a1420">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Movement Therapy">
+</head>
+<body>
+<script src="homebar.js"></script>
+<main>
+  <div class="top"><button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="appnav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="mdot" id="mdot" hidden></span></button></div>
+  <nav class="nav" id="appnav" aria-label="Sections" hidden>
+    <a class="tab" href="#me" data-view="me" id="home-tab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span class="tl">My home</span></a>
+    <a class="tab" href="#saved" data-view="saved" id="saved-tab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="tl">My saved</span></a>
+    <a class="tab" href="#identify" data-view="identify" id="identify-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span class="tl">Identify a plant</span></a>
+    <a class="tab" href="#today" data-view="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg><span class="tl">Build</span></a>
+    <a class="tab" href="#breath" data-view="breath"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7" opacity=".55"/><circle cx="12" cy="12" r="10.4" opacity=".3"/></svg><span class="tl">Train the breath</span></a>
+    <a class="tab" href="#mine" data-view="mine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M3.5 6l1 1 1.5-2M3.5 12l1 1 1.5-2M3.5 18l1 1 1.5-2"/></svg><span class="tl">My workouts</span></a>
+    <a class="tab" href="#account" data-view="account" id="acct-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="tl">Sign in</span></a>
+    <a class="tab" href="#admin" data-view="admin" id="admin-tab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="tl">Admin</span></a>
+  </nav>
+  <p class="notebar" id="notebar" hidden></p>
+  <div class="card y pendingbox" id="pendingbox" hidden></div>
+  <div id="flash" role="status" aria-live="polite"></div>
+  <section id="view-today" class="intro">
+    <div class="intro">
+      <h1 data-txt="title">Build your workout</h1>
+    </div>
+    <div class="intro"><span class="lab" id="lvl-l" data-txt="level_label">Level</span><div class="chips seg" id="levels" role="group" aria-labelledby="lvl-l"></div></div>
+    <div class="intro"><span class="lab" id="eq-l" data-txt="equipment_label">What do you have today?</span><div id="eqs" role="group" aria-labelledby="eq-l"></div></div>
+    <div class="intro"><span class="lab" id="dy-l" data-txt="day_label">Day</span><div class="days" id="days" role="group" aria-labelledby="dy-l"></div></div>
+    <div class="intro"><span class="lab" id="tm-l" data-txt="time_label">How much time do you have?</span><div class="chips seg" id="times" role="group" aria-labelledby="tm-l"></div></div>
+    <div id="menu" class="intro"></div>
+    <section id="built" class="intro" aria-live="polite"></section>
+    <div id="actionbar"></div>
+  </section>
+  <section id="view-me" class="intro" hidden></section>
+  <section id="view-breath" class="intro" hidden></section>
+  <section id="view-saved" class="intro" hidden></section>
+  <section id="view-identify" class="intro" hidden></section>
+  <section id="view-mine" class="intro" hidden></section>
+  <section id="view-log" class="intro" hidden></section>
+  <section id="view-account" class="intro" hidden></section>
+  <section id="view-admin" class="intro admin" hidden></section>
+  <p class="note" data-txt="safety">Stop and rest if you feel dizzy, chest pain or sharp joint pain. Pain is a signal, not a challenge. Drink water with salt before and after every session.</p>
+</main>
+<dialog class="info-dlg" id="info" aria-labelledby="info-title">
+  <button class="ix" id="info-x" type="button" aria-label="Close">×</button>
+  <div id="info-body"></div>
+</dialog>
+<div class="timer" id="timer" role="dialog" aria-modal="true" aria-label="Workout">
+  <div class="th">
+    <div class="thl"><span class="tel" id="tel" aria-label="Time so far">0:00</span><span class="tprog" id="tprog"></span></div>
+    <button class="tb sm" id="tback" type="button">Back</button>
+    <button class="tb sm" id="tstop" type="button">End</button>
+  </div>
+  <div class="tlist" id="tlist"></div>
+  <div class="tdone" id="tdone" hidden></div>
+</div>
+<script src="vendor/supabase.js"></script>
+<script src="progress.js"></script>
+<script src="builder.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="admin.js"></script>
+<script src="community.js"></script>
+<script src="breath.js"></script>
+</body>
+</html>

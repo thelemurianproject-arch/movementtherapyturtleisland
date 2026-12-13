@@ -1,0 +1,626 @@
+{
+ "about": "The native river fish of Puerto Rico and the U.S. Virgin Islands. Every one of them needs both the rivers and the sea, so a river cut off from the sea loses its fish.",
+ "pilot": "Six fish and the guts of the Virgin Islands. Run timing by river, photos, nutrition and health advice by water come next.",
+ "foot": "For education only. Ask the local health department about eating fish from any river or gut, and ask a doctor about fish during pregnancy or for children.",
+ "live": [
+  [
+   "USGS real-time rivers: Puerto Rico and the Virgin Islands",
+   "https://www.usgs.gov/centers/cfwsc/science/real-time-data-links"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "sirajo-goby",
+   "n": "Sirajo goby",
+   "local": "Cetí · Olivo",
+   "sci": "Sicydium spp.",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Sea ↔ river",
+   "pill": [
+    "Fish with care",
+    "y"
+   ],
+   "intro": "A small, colorful goby with a sucker on their belly for climbing fast water. The young, called cetí, swim in from the sea in huge runs; adults, called olivo, live under river rocks.",
+   "status": "The cetí run is still large where they have been measured, and the catch there is a small share of it. Dams and blocked river mouths are the bigger danger. Take little.",
+   "cal": [
+    [
+     "Cetí running upriver",
+     [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      0
+     ],
+     "Schools enter river mouths around the last-quarter moon of each cycle, June to January",
+     "Studied in Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "How big the run is",
+     "At the Río Grande de Arecibo, one run was estimated at 7.3 to 9.4 million young fish (about 926 to 1,184 kg)",
+     "USGS 2021"
+    ],
+    [
+     "How much is caught",
+     "About 6 to 7 percent of that run",
+     "USGS 2021"
+    ],
+    [
+     "Where people fish for cetí",
+     "At river mouths along the west and north coasts of Puerto Rico, monthly, with simple hand gear",
+     "Ecological Society of America 2016"
+    ],
+    [
+     "In the Virgin Islands",
+     "Gobies live in the freshwater pools of the guts",
+     "St. Thomas Source 2010"
+    ],
+    [
+     "St. Thomas guts",
+     "Found in Neltjeberg and Dorothea guts, up to six in a pool; males in breeding colors were seen in Dorothea in September 2006",
+     "University of the Virgin Islands: Freshwater fauna in St. Thomas gut streams (2007)"
+    ],
+    [
+     "Four species",
+     "What was once called one goby, Sicydium plumieri, is a group of species; four have been proposed for Puerto Rico, including S. gilberti",
+     "U.S. Fish and Wildlife Service: Peces de agua dulce del Caribe; Engman et al. 2019: Puerto Rico Sicydium goby diversity (USGS)"
+    ]
+   ],
+   "warn": [
+    "River mouths have strong currents and sudden floods after rain upstream. Keep children close and stay out when the river is rising."
+   ],
+   "kindly": [
+    "The run feeds the whole river: the young fish carry food from the sea upstream. Leave most of it.",
+    "Fish need an open path from sea to mountain. Support removing or opening old dams and blocked river mouths."
+   ],
+   "src": [
+    [
+     "USGS: Recruitment timing of Caribbean amphidromous fishes (Engman, Kwak & Fischer 2017)",
+     "https://www.usgs.gov/publications/recruitment-phenology-and-pelagic-larval-duration-caribbean-amphidromous-fishes"
+    ],
+    [
+     "USGS: Big runs of little fish (Engman, Kwak & Fischer 2021)",
+     "https://www.usgs.gov/publications/big-runs-little-fish-first-estimates-run-size-and-exploitation-amphidromous-postlarvae"
+    ],
+    [
+     "Ecological Society of America 2016: Harvest in a Caribbean postlarvae goby fishery",
+     "https://eco.confex.com/eco/2016/webprogram/Paper61420.html"
+    ],
+    [
+     "American Fisheries Society Fishionary: Cetí",
+     "https://fishionary.fisheries.org/?p=770"
+    ],
+    [
+     "USFWS: Caribbean Fish and Aquatic Conservation Initiative",
+     "https://www.fws.gov/sites/default/files/documents/caribbean-fish-and-aquatic-conservation-initiative.pdf"
+    ],
+    [
+     "St. Thomas Source: Be good to your guts (2010)",
+     "https://stthomassource.com/content/2010/04/15/be-good-your-guts-dpnr-campaign-reminds/"
+    ],
+    [
+     "University of the Virgin Islands: Freshwater fauna in St. Thomas gut streams (2007)",
+     "https://archive.uvi.edu/files/documents/Research_and_Public_Service/WRRI/diversity_freshwater.pdf"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Peces de agua dulce del Caribe",
+     "https://www.fws.gov/rivers/sites/default/files/documents/caribbean-fish-spanish.pdf"
+    ],
+    [
+     "Engman et al. 2019: Puerto Rico Sicydium goby diversity (USGS)",
+     "https://www.usgs.gov/publications/puerto-rico-sicydium-goby-diversity-species-specific-insights-population-structures"
+    ]
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-west",
+    "vi-st-thomas"
+   ]
+  },
+  {
+   "id": "mountain-mullet",
+   "n": "Mountain mullet",
+   "local": "Dajao",
+   "sci": "Dajaus monticola",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Sea ↔ river",
+   "pill": [
+    "Fishing status to confirm",
+    ""
+   ],
+   "intro": "A fast silver fish of clear mountain streams, valued by river fishers.",
+   "status": "How well their populations are doing has not been confirmed here yet.",
+   "facts": [
+    [
+     "After Hurricane María",
+     "Their numbers shifted in a studied river the year after the hurricane",
+     "NC State thesis"
+    ],
+    [
+     "Trouble from a newcomer",
+     "A non-native cichlid, the red devil, changes where dajao stay and how they behave",
+     "NC State thesis"
+    ],
+    [
+     "In the Virgin Islands",
+     "Lives in the freshwater pools of the guts",
+     "St. Thomas Source 2010"
+    ],
+    [
+     "Contaminants",
+     "At an urban river site, mountain mullet carried PCBs above the EPA guideline for one meal a month",
+     "USGS (Buttermore et al. 2018)"
+    ],
+    [
+     "St. Thomas guts",
+     "Found in Neltjeberg gut and Turpentine Run, in groups of up to six per pool; the largest were under 12 cm",
+     "University of the Virgin Islands: Freshwater fauna in St. Thomas gut streams (2007)"
+    ]
+   ],
+   "warn": [
+    "Do not eat dajao from rivers that run through towns and cities: at an urban site they carried PCBs above the EPA guideline for one meal a month. Ask the health department about other rivers."
+   ],
+   "kindly": [
+    "Never release aquarium or pond fish into a river or gut. Non-native fish have pushed native fish out of whole stretches of river."
+   ],
+   "src": [
+    [
+     "NC State thesis (Myers): extreme flows and non-native fish in Puerto Rico",
+     "https://repository.lib.ncsu.edu/server/api/core/bitstreams/b335ff0c-a0ac-4af3-bbcf-544d17539fa2/content"
+    ],
+    [
+     "Kwak et al. 2018: American eel in the Caribbean (ASMFC)",
+     "https://archive.asmfc.org/files/AmEel/2018AFS/04%20Kwak%20et%20al%20AFS%202018%20Carib%20Am%20Eel.pdf"
+    ],
+    [
+     "St. Thomas Source: Be good to your guts (2010)",
+     "https://stthomassource.com/content/2010/04/15/be-good-your-guts-dpnr-campaign-reminds/"
+    ],
+    [
+     "USGS / American Fisheries Society: Freshwater and Diadromous Fishes of Puerto Rico",
+     "https://www.usgs.gov/publications/freshwater-and-diadromous-fishes-puerto-rico"
+    ],
+    [
+     "USGS (Buttermore et al. 2018): Contaminants in tropical island streams and their biota",
+     "https://pubs.usgs.gov/publication/70197460"
+    ],
+    [
+     "University of the Virgin Islands: Freshwater fauna in St. Thomas gut streams (2007)",
+     "https://archive.uvi.edu/files/documents/Research_and_Public_Service/WRRI/diversity_freshwater.pdf"
+    ]
+   ],
+   "rg": [
+    "vi-st-thomas"
+   ]
+  },
+  {
+   "id": "bigmouth-sleeper",
+   "n": "Bigmouth sleeper",
+   "local": "Guavina",
+   "sci": "Gobiomorus dormitor",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Sea ↔ river",
+   "pill": [
+    "Fishing status to confirm",
+    ""
+   ],
+   "intro": "A large-mouthed, bottom-resting predator of Puerto Rico's rivers.",
+   "status": "How well their populations are doing has not been confirmed here yet.",
+   "facts": [
+    [
+     "One of nine",
+     "Puerto Rico has nine native freshwater fish, and all of them need the sea at some stage of life",
+     "Neotropical Biodiversity 2020"
+    ],
+    [
+     "Eating",
+     "Their lean flesh held few chemical contaminants; researchers called them possibly the best river fish to eat across the island",
+     "USGS (Buttermore et al. 2018)"
+    ],
+    [
+     "Mercury",
+     "At one urban site their mercury was above the EPA guideline of three meals a month",
+     "USGS (Buttermore et al. 2018)"
+    ]
+   ],
+   "warn": [
+    "From rivers in towns and cities, eat guavina no more than three times a month; anyone pregnant and young children should choose fish from rivers away from towns."
+   ],
+   "kindly": [
+    "Keep the river open to the sea."
+   ],
+   "src": [
+    [
+     "Kwak et al. 2018: American eel in the Caribbean (ASMFC)",
+     "https://archive.asmfc.org/files/AmEel/2018AFS/04%20Kwak%20et%20al%20AFS%202018%20Carib%20Am%20Eel.pdf"
+    ],
+    [
+     "Neotropical Biodiversity (2020): Puerto Rico's native freshwater fishes",
+     "https://informahealthcare.com/doi/abs/10.1080/23766808.2020.1729303"
+    ],
+    [
+     "USGS / American Fisheries Society: Freshwater and Diadromous Fishes of Puerto Rico",
+     "https://www.usgs.gov/publications/freshwater-and-diadromous-fishes-puerto-rico"
+    ],
+    [
+     "USGS (Buttermore et al. 2018): Contaminants in tropical island streams and their biota",
+     "https://pubs.usgs.gov/publication/70197460"
+    ]
+   ],
+   "rg": []
+  },
+  {
+   "id": "river-goby",
+   "n": "River goby",
+   "local": "Saga",
+   "sci": "Awaous banana",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Sea ↔ river",
+   "pill": [
+    "Fishing status to confirm",
+    ""
+   ],
+   "intro": "A sand-colored goby of river bottoms.",
+   "status": "How well their populations are doing has not been confirmed here yet.",
+   "facts": [
+    [
+     "Life between river and sea",
+     "Their young come in from the sea with the other river fish",
+     "USGS 2017"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep the river open to the sea."
+   ],
+   "src": [
+    [
+     "Kwak et al. 2018: American eel in the Caribbean (ASMFC)",
+     "https://archive.asmfc.org/files/AmEel/2018AFS/04%20Kwak%20et%20al%20AFS%202018%20Carib%20Am%20Eel.pdf"
+    ],
+    [
+     "USGS: Recruitment timing of Caribbean amphidromous fishes (Engman, Kwak & Fischer 2017)",
+     "https://www.usgs.gov/publications/recruitment-phenology-and-pelagic-larval-duration-caribbean-amphidromous-fishes"
+    ],
+    [
+     "USGS / American Fisheries Society: Freshwater and Diadromous Fishes of Puerto Rico",
+     "https://www.usgs.gov/publications/freshwater-and-diadromous-fishes-puerto-rico"
+    ]
+   ],
+   "rg": []
+  },
+  {
+   "id": "spinycheek-sleeper",
+   "n": "Smallscaled spinycheek sleeper",
+   "local": "Morón",
+   "sci": "Eleotris perniger",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Sea ↔ river",
+   "pill": [
+    "Fishing status to confirm",
+    ""
+   ],
+   "intro": "A dark, quiet fish of lowland rivers and river mouths.",
+   "status": "How well their populations are doing has not been confirmed here yet.",
+   "facts": [
+    [
+     "Native to Puerto Rico's rivers",
+     "One of the island's native sea-and-river fish",
+     "Kwak et al. 2018"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Keep the river open to the sea."
+   ],
+   "src": [
+    [
+     "Kwak et al. 2018: American eel in the Caribbean (ASMFC)",
+     "https://archive.asmfc.org/files/AmEel/2018AFS/04%20Kwak%20et%20al%20AFS%202018%20Carib%20Am%20Eel.pdf"
+    ],
+    [
+     "USGS / American Fisheries Society: Freshwater and Diadromous Fishes of Puerto Rico",
+     "https://www.usgs.gov/publications/freshwater-and-diadromous-fishes-puerto-rico"
+    ]
+   ],
+   "rg": []
+  },
+  {
+   "id": "fat-sleeper",
+   "n": "Fat sleeper",
+   "local": "",
+   "sci": "Dormitator maculatus",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Sea ↔ river",
+   "pill": [
+    "Least Concern",
+    ""
+   ],
+   "rg": [
+    "pr-west"
+   ],
+   "intro": "A thick-bodied sleeper with a flat head and a blue spot behind the gills. They rest on soft mud in river mouths, lagoons and mangroves.",
+   "status": "Listed as Least Concern because they live across a wide range. Losing mangroves and marshes, and barriers in rivers, are the dangers.",
+   "facts": [
+    [
+     "Native here",
+     "One of three native sleepers named for Puerto Rico and the U.S. Virgin Islands",
+     "U.S. Fish and Wildlife Service: Peces de agua dulce del Caribe"
+    ],
+    [
+     "Found in Puerto Rico",
+     "Collected in a freshwater stream at Córcega Beach on the west coast",
+     "Texas Natural History Collections: fat sleeper specimens from Córcega Beach, Puerto Rico (1972)"
+    ],
+    [
+     "Size",
+     "Up to about 15 cm",
+     "University of the West Indies: Online Guide to the Animals of Trinidad and Tobago, Fat sleeper (Boodhu 2016)"
+    ],
+    [
+     "Where they live",
+     "Fresh to salt water: coastal rivers, ponds, mangroves and ditches, on soft mud and in crab burrows",
+     "University of the West Indies: Online Guide to the Animals of Trinidad and Tobago, Fat sleeper (Boodhu 2016)"
+    ],
+    [
+     "Life cycle",
+     "Eggs are laid in river mouths and lagoons; the larvae drift out to sea, and the young come back upstream",
+     "University of the West Indies: Online Guide to the Animals of Trinidad and Tobago, Fat sleeper (Boodhu 2016)"
+    ],
+    [
+     "Food",
+     "Eats water plants, mud, small animals and dead matter",
+     "University of the West Indies: Online Guide to the Animals of Trinidad and Tobago, Fat sleeper (Boodhu 2016)"
+    ],
+    [
+     "Hiding",
+     "When frightened they bury themselves in soft mud",
+     "University of the West Indies: Online Guide to the Animals of Trinidad and Tobago, Fat sleeper (Boodhu 2016)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave mangroves and marsh edges standing; they are their nursery.",
+    "Keep the river open to the sea."
+   ],
+   "src": [
+    [
+     "U.S. Fish and Wildlife Service: Peces de agua dulce del Caribe",
+     "https://www.fws.gov/rivers/sites/default/files/documents/caribbean-fish-spanish.pdf"
+    ],
+    [
+     "Texas Natural History Collections: fat sleeper specimens from Córcega Beach, Puerto Rico (1972)",
+     "https://fishesoftexas.org/specimen/TNHCi_28603"
+    ],
+    [
+     "University of the West Indies: Online Guide to the Animals of Trinidad and Tobago, Fat sleeper (Boodhu 2016)",
+     "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dormitator_maculatus%20-%20Fat%20Sleeper.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "american-eel",
+   "n": "American eel",
+   "local": "Anguila",
+   "sci": "Anguilla rostrata",
+   "isl": [
+    "pr"
+   ],
+   "kind": "River → sea to spawn",
+   "pill": [
+    "Fish with care",
+    "y"
+   ],
+   "intro": "The same eel as on the mainland: born in the Sargasso Sea, grown in island rivers, gone back to sea to spawn once.",
+   "status": "Declining across their range and a conservation priority in the Caribbean. Take few, if any.",
+   "facts": [
+    [
+     "Where eels are in a river",
+     "More eels live near the river mouth; the ones far upstream are bigger",
+     "NC State thesis"
+    ],
+    [
+     "Females and males",
+     "Females averaged 463 mm long, males 260 mm",
+     "NC State thesis"
+    ],
+    [
+     "In the Virgin Islands",
+     "Not yet confirmed from a named source",
+     "Searched 24 Nov 2026"
+    ],
+    [
+     "Contaminants",
+     "At an urban river site, eels carried PCBs above the EPA guideline for one meal a month, and the pesticide dieldrin above EPA's highest guideline",
+     "USGS (Buttermore et al. 2018)"
+    ]
+   ],
+   "warn": [
+    "Do not eat eels from rivers below towns and cities, and children and anyone pregnant should not eat them at all until the health department says otherwise: urban eels carried PCBs and the pesticide dieldrin above EPA guidelines.",
+    "Cook eel all the way through."
+   ],
+   "kindly": [
+    "Dams stop young eels going up and adults coming down. Open rivers bring them back."
+   ],
+   "src": [
+    [
+     "NC State thesis: American eel in Puerto Rico rivers",
+     "https://repository.lib.ncsu.edu/bitstream/handle/1840.20/40193/etd.pdf?sequence=1"
+    ],
+    [
+     "Kwak et al. 2018: American eel in the Caribbean (ASMFC)",
+     "https://archive.asmfc.org/files/AmEel/2018AFS/04%20Kwak%20et%20al%20AFS%202018%20Carib%20Am%20Eel.pdf"
+    ],
+    [
+     "USFWS: Caribbean Fish and Aquatic Conservation Initiative",
+     "https://www.fws.gov/sites/default/files/documents/caribbean-fish-and-aquatic-conservation-initiative.pdf"
+    ],
+    [
+     "USGS (Buttermore et al. 2018): Contaminants in tropical island streams and their biota",
+     "https://pubs.usgs.gov/publication/70197460"
+    ]
+   ],
+   "rg": []
+  },
+  {
+   "id": "vi-guts",
+   "n": "Guts of the Virgin Islands",
+   "local": "Guts",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Waters",
+   "pill": [
+    "Declining",
+    "y"
+   ],
+   "intro": "Virgin Islanders call their streams guts: steep channels that carry rain from the hills to the sea. Many once ran all year.",
+   "status": "Year-round flow has dropped a great deal in recent decades.",
+   "facts": [
+    [
+     "What lives there",
+     "A survey of 59 sites found 7,336 animals and every native freshwater fish and shrimp known from the islands",
+     "Clemson thesis"
+    ],
+    [
+     "Shrimp",
+     "Five kinds of native shrimp live in St. Thomas guts; the largest grow as big as young lobsters",
+     "St. Thomas Source 2010"
+    ],
+    [
+     "Where gut meets sea",
+     "The brackish mouths are nurseries for young mullet, snook and tarpon",
+     "Univ. of the Virgin Islands 2007"
+    ],
+    [
+     "Newcomers",
+     "Tilapia and guppies have been released into guts",
+     "Univ. of the Virgin Islands 2007"
+    ],
+    [
+     "Cleaner guts, more natives",
+     "On St. Thomas, the least-developed gut studied (Neltjeberg) held seven native species and no newcomers; Turpentine Run, the most developed, held four natives plus guppies and tilapia",
+     "University of the Virgin Islands: Freshwater fauna in St. Thomas gut streams (2007)"
+    ],
+    [
+     "St. Croix gobies",
+     "Four species of Sicydium gobies live in St. Croix's inland waters",
+     "Smith-Vaniz & Jelks 2014, Marine and inland fishes of St. Croix (Zootaxa)"
+    ]
+   ],
+   "warn": [
+    "Guts flood fast after rain. Stay out of them in a storm."
+   ],
+   "kindly": [
+    "Whatever goes into a gut at the top of the hill reaches the sea. Keep trash, oil and soap out.",
+    "Gut animals must reach the sea to finish their lives. Keep guts open, not filled or piped."
+   ],
+   "src": [
+    [
+     "Clemson thesis: freshwater fauna of U.S. Virgin Islands guts",
+     "https://open.clemson.edu/all_theses/4696"
+    ],
+    [
+     "Society for Freshwater Science 2025: USVI gut survey",
+     "https://sfs-2025.p.asnevents.com.au/days/2025-05-19/abstract/118914"
+    ],
+    [
+     "St. Thomas Source: Be good to your guts (2010)",
+     "https://stthomassource.com/content/2010/04/15/be-good-your-guts-dpnr-campaign-reminds/"
+    ],
+    [
+     "University of the Virgin Islands: Freshwater fauna in St. Thomas gut streams (2007)",
+     "https://archive.uvi.edu/files/documents/Research_and_Public_Service/WRRI/diversity_freshwater.pdf"
+    ],
+    [
+     "Smith-Vaniz & Jelks 2014, Marine and inland fishes of St. Croix (Zootaxa)",
+     "https://www.usgs.gov/index.php/publications/marine-and-inland-fishes-st-croix-u-s-virgin-islands-annotated-checklist"
+    ]
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ]
+  }
+ ],
+ "anc": [
+  [
+   "Spanish accounts record that the Taíno fished with hook and line, basket traps, nets and weirs, barriers that hold fish in at low tide.",
+   "Florida Museum",
+   [
+    "Florida Museum: Catch of the day (Taíno fishing)",
+    "https://www.floridamuseum.ufl.edu/science/catch-of-the-day/"
+   ]
+  ]
+ ],
+ "ancSrc": [
+  [
+   "Florida Museum: Catch of the day (Taíno fishing)",
+   "https://www.floridamuseum.ufl.edu/science/catch-of-the-day/"
+  ]
+ ],
+ "healthTitle": "Before you eat river fish",
+ "health": [
+  [
+   "No current fish-eating advice for Puerto Rico's or the Virgin Islands' rivers, guts or reservoirs was found from their health or environment agencies (searched 24 November 2026). That does not mean the fish are clean. Ask Puerto Rico's Departamento de Salud or the Virgin Islands' Department of Planning and Natural Resources before eating fish you catch.",
+   "EPA list of state and territory fish advisory contacts"
+  ],
+  [
+   "A study of 13 Puerto Rico rivers found the streams generally not badly polluted, because floods flush them often. Rivers running through towns and cities carried more PCBs, pesticides and mercury, and some fish there were above EPA guidelines for how often they can be eaten.",
+   "USGS (Buttermore et al. 2018)"
+  ],
+  [
+   "Leptospirosis, an illness spread by animal urine in water and mud, is always present in Puerto Rico and surges after floods; 156 people fell ill in the 15 weeks after Hurricane Fiona. Do not drink, swim or wash in rivers and streams after heavy rain or floods, and see a doctor if you get a fever after being in river water.",
+   "CDC · Departamento de Salud"
+  ],
+  [
+   "Near the coast: barracuda and other large reef predators can carry ciguatera, a fish poison. St. Thomas and St. John are among the places it is most common. Ask local fishers which fish and places to avoid.",
+   "NOAA"
+  ]
+ ],
+ "healthSrc": [
+  [
+   "EPA: Fish and shellfish advisories, with state and territory contacts",
+   "https://www.epa.gov/choose-fish-and-shellfish-wisely/fish-and-shellfish-advisories-and-safe-eating-guidelines"
+  ],
+  [
+   "USGS (Buttermore et al. 2018): Contaminants in tropical island streams and their biota",
+   "https://pubs.usgs.gov/publication/70197460"
+  ],
+  [
+   "CDC MMWR: Leptospirosis outbreak after Hurricane Fiona, Puerto Rico 2022",
+   "https://www.cdc.gov/mmwr/volumes/73/wr/mm7335a2.htm"
+  ],
+  [
+   "Departamento de Salud de Puerto Rico: Salud alerta sobre riesgos por leptospirosis (2022)",
+   "https://www.salud.pr.gov/menuInst/download/1386"
+  ],
+  [
+   "NOAA: Ciguatoxin in four commercial fish species, U.S. Virgin Islands",
+   "https://repository.library.noaa.gov/view/noaa/59571"
+  ]
+ ],
+ "kindTitle": "Fish kindly"
+}

@@ -1,0 +1,2083 @@
+{
+ "notice": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+ "rivers": {
+  "hudson-river": {
+   "n": "Fleuve Hudson",
+   "where": "Est de l'État de New York, du lac Tear of the Clouds dans les Adirondacks jusqu'au port de New York",
+   "facts": [
+    [
+     "Longueur",
+     "315 miles ; les 153 miles inférieurs, de Troy au port de New York, forment un estuaire à marées"
+    ],
+    [
+     "Bassin versant",
+     "Près de 13,400 miles carrés"
+    ],
+    [
+     "Eau potable",
+     "L'estuaire est la source d'eau potable de plus de 100,000 personnes dans sept villes et bourgs, dont Poughkeepsie, Hyde Park et Rhinebeck"
+    ]
+   ],
+   "notes": [
+    "De nombreuses communautés du bassin versant tirent leur eau potable de ses cours d'eau ; 50 ont des plans en cours ou achevés pour préserver ces sources (DEC, 2021–2025)."
+   ]
+  },
+  "delaware-river": {
+   "n": "Fleuve Delaware",
+   "where": "New York, Pennsylvanie, New Jersey et Delaware, de Hancock (New York) à la baie du Delaware",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 330 miles, sans aucun barrage sur son cours principal"
+    ],
+    [
+     "Bassin",
+     "13,539 miles carrés dans quatre États"
+    ],
+    [
+     "Eau potable",
+     "Environ 14.2 millions de personnes dépendent de l'eau de son bassin (données de 2020), dont environ la moitié de l'approvisionnement de la ville de New York"
+    ],
+    [
+     "Prélèvements",
+     "Environ 6.1 milliards de gallons d'eau souterraine et de surface par jour (2022)"
+    ]
+   ],
+   "notes": [
+    "Les réservoirs de ses affluents relâchent de l'eau pendant les périodes sèches pour maintenir le débit du fleuve et tenir l'eau salée de l'estuaire à l'écart des prises d'eau potable.",
+    "La montée des mers menace de pousser le sel plus loin vers l'amont, vers les prises d'eau potable."
+   ]
+  },
+  "connecticut-river": {
+   "n": "Fleuve Connecticut",
+   "where": "New Hampshire, Vermont, Massachusetts et Connecticut, du lac Fourth Connecticut à Long Island Sound",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 410 miles, le plus long fleuve de la Nouvelle-Angleterre"
+    ],
+    [
+     "Bassin versant",
+     "Environ 11,000 miles carrés dans quatre États"
+    ],
+    [
+     "Poissons",
+     "Plus de 142 sortes de poissons, dont 14 migrateurs"
+    ],
+    [
+     "Long Island Sound",
+     "Fournit près de 70 pour cent de l'eau douce qui se jette dans le Sound"
+    ]
+   ],
+   "notes": [
+    "Des échelles à poissons sur plusieurs barrages rouvrent d'anciennes frayères aux poissons venus de la mer."
+   ],
+   "care": "U.S. Fish & Wildlife Service (le Silvio O. Conte National Fish and Wildlife Refuge couvre tout le bassin versant)"
+  },
+  "columbia-river": {
+   "n": "Fleuve Columbia",
+   "where": "Du lac Columbia en Colombie-Britannique, à travers l'État de Washington et le long de la limite de l'Oregon, jusqu'au Pacifique",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 1,243 miles"
+    ],
+    [
+     "Bassin",
+     "Environ 259,000 miles carrés dans sept États et en Colombie-Britannique, à peu près la taille de la France"
+    ],
+    [
+     "Barrages",
+     "14 barrages sur le cours principal, de Bonneville à Mica, et plus de 450 dans le bassin ; avec les barrages de la rivière Snake, ils produisent la moitié de l'électricité utilisée dans le Nord-Ouest"
+    ]
+   ],
+   "notes": [
+    "Ses réservoirs alimentent de vastes réseaux d'irrigation sur le plateau du Columbia."
+   ],
+   "care": "Northwest Power and Conservation Council ; agences fédérales chargées des barrages"
+  },
+  "rio-grande": {
+   "n": "Rio Grande",
+   "where": "Des monts San Juan du Colorado, à travers le Nouveau-Mexique et le long de la frontière entre le Texas et le Mexique, jusqu'au Golfe",
+   "facts": [
+    [
+     "Longueur",
+     "Près de 1,900 miles ; environ 1,250 miles forment la frontière entre les États-Unis et le Mexique"
+    ],
+    [
+     "Qui il dessert",
+     "Près de 6 millions de personnes, et environ 2 millions d'acres de terres irriguées"
+    ],
+    [
+     "Agriculture",
+     "Environ les trois quarts de son débit sont prélevés pour l'agriculture"
+    ],
+    [
+     "À sec",
+     "À Fort Quitman, au Texas, un rapport de l'USGS de 2021 a relevé un débit inférieur d'environ 95% à l'état naturel du fleuve"
+    ]
+   ],
+   "notes": [
+    "Albuquerque et El Paso traitent l'eau du Rio Grande pour une partie de leur eau potable.",
+    "La demande sur le fleuve peut parfois dépasser ce qu'il fournit."
+   ],
+   "care": "Partagé entre des États, deux nations et des groupes autochtones"
+  },
+  "colorado-river": {
+   "n": "Fleuve Colorado",
+   "where": "À travers sept États et 30 nations tribales, des montagnes Rocheuses au Mexique",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 1,450 miles"
+    ],
+    [
+     "Qui il dessert",
+     "Environ 40 millions de personnes, environ 5 millions d'acres de terres agricoles, et de l'hydroélectricité pour des millions de gens"
+    ],
+    [
+     "Agriculture",
+     "Environ 70% de son eau irrigue des terres agricoles"
+    ],
+    [
+     "Plus utilisé qu'il ne donne",
+     "Depuis 25 ans, l'usage dépasse l'apport annuel du fleuve, en moyenne d'environ un million d'acres-pieds"
+    ]
+   ],
+   "notes": [
+    "Ses grands barrages comprennent Hoover, Glen Canyon, Flaming Gorge, Navajo, Davis et Parker."
+   ],
+   "care": "U.S. Bureau of Reclamation, avec les sept États du bassin, les tribus et le Mexique"
+  },
+  "chattahoochee-river": {
+   "n": "Rivière Chattahoochee",
+   "where": "Nord de la Géorgie, par le lac Lanier et la région d'Atlanta, puis vers le sud jusqu'à la limite de la Floride",
+   "facts": [
+    [
+     "Eau potable",
+     "Fournit environ 70% de l'eau potable de l'agglomération d'Atlanta, plus de 300 millions de gallons par jour"
+    ],
+    [
+     "Pourquoi le fleuve compte tant",
+     "L'agglomération d'Atlanta a peu d'eau souterraine à cause du granite qui se trouve dessous ; la rivière et deux réservoirs fournissent environ 80% de l'approvisionnement de la région"
+    ],
+    [
+     "Petites sources d'amont",
+     "Seulement six pour cent environ de son bassin se trouvent en amont de Lake Lanier, si bien que le lac se remplit lentement"
+    ],
+    [
+     "Ce qui a été trouvé",
+     "Une étude de l'USGS a trouvé de nombreux composés d'origine humaine dans l'eau de la rivière à la prise d'eau d'Atlanta en 2004–05, dont certains encore présents après traitement"
+    ]
+   ],
+   "notes": [
+    "Des gardiens de la rivière ont signalé une eau du robinet au goût de moisi autour de Lake Lanier et dans l'agglomération d'Atlanta."
+   ],
+   "safe": [
+    "Consultez les relevés de bactéries affichés pour la rivière avant de vous baigner ou d'y marcher."
+   ]
+  },
+  "mississippi-river": {
+   "n": "Fleuve Mississippi",
+   "where": "Du lac Itasca au Minnesota, à travers dix États, jusqu'au Golfe en aval de La Nouvelle-Orléans",
+   "facts": [
+    [
+     "Longueur",
+     "Les agences diffèrent : l'USGS donne 2,300 miles, l'EPA 2,320, le secteur du National Park Service 2,350"
+    ],
+    [
+     "Bassin",
+     "Environ 1.2 million de miles carrés, tout ou partie de 31 États et de deux provinces canadiennes, environ 40% des 48 États contigus"
+    ],
+    [
+     "Eau potable",
+     "Près de 20 millions de personnes en dépendent comme source d'eau"
+    ],
+    [
+     "Vitesse",
+     "Environ 1.2 mile à l'heure à la source et environ 3 à La Nouvelle-Orléans"
+    ]
+   ],
+   "notes": [
+    "Les communautés le long de la rivière y puisent de l'eau douce et y rejettent aussi leurs déchets urbains et industriels.",
+    "Le chiffre souvent cité de 18 millions d'usagers vient d'une étude de 1982 ; les décomptes plus récents approchent 20 millions."
+   ],
+   "care": "National Park Service (Mississippi National River and Recreation Area) ; de nombreux réseaux d'eau d'États et de villes"
+  },
+  "tennessee-river": {
+   "n": "Rivière Tennessee",
+   "where": "De Knoxville, à travers le Tennessee et le nord de l'Alabama, de nouveau par le Tennessee, jusqu'à la rivière Ohio à Paducah (Kentucky)",
+   "facts": [
+    [
+     "Longueur",
+     "652 miles, avec 13 écluses sur son cours"
+    ],
+    [
+     "Eau potable",
+     "Quelque 5 millions de personnes tirent chaque jour leur eau de la rivière et de ses affluents"
+    ],
+    [
+     "Prélèvements",
+     "Plus de 10 milliards de gallons par jour, prélevés par environ 700 prises d'eau de villes et d'usines"
+    ],
+    [
+     "Barrages",
+     "29 barrages hydroélectriques sur le réseau fluvial ; 34 barrages sont exploités pour retenir les crues"
+    ]
+   ],
+   "notes": [
+    "La rivière refroidit aussi des centrales au charbon et des centrales nucléaires."
+   ]
+  },
+  "savannah-river": {
+   "n": "Fleuve Savannah",
+   "where": "Le long de presque toute la limite entre la Géorgie et la Caroline du Sud, des rivières Seneca et Tugaloo jusqu'à la côte à Savannah",
+   "facts": [
+    [
+     "Eau potable",
+     "Plus de 1.5 million de personnes dépendent de la rivière et de ses réservoirs, dont celles de Beaufort et de Hilton Head, en Caroline du Sud"
+    ],
+    [
+     "Ce qui a été trouvé",
+     "Les planificateurs de Géorgie citent le manque d'oxygène dans la rivière et le port comme une préoccupation majeure"
+    ]
+   ],
+   "care": "Géorgie et Caroline du Sud ; réservoirs de l'U.S. Army Corps of Engineers"
+  },
+  "potomac-river": {
+   "n": "Fleuve Potomac",
+   "where": "Maryland, Virginie, Virginie-Occidentale, Pennsylvanie et Washington, D.C., jusqu'à la baie de Chesapeake",
+   "facts": [
+    [
+     "Eau potable",
+     "Fournit environ les trois quarts de l'eau de la région de Washington, D.C., pour quelque cinq millions de personnes"
+    ],
+    [
+     "Seule source",
+     "La seule source d'eau potable de Washington, D.C., et du comté d'Arlington"
+    ],
+    [
+     "Réserve en cas de sécheresse",
+     "Deux réservoirs en amont, Jennings Randolph et Little Seneca, peuvent relâcher de l'eau quand la rivière est basse"
+    ],
+    [
+     "Regard vers l'avenir",
+     "L'étude de 2025 trouve de l'eau en abondance la plupart des années, mais un risque croissant de pénurie d'ici 2050 ; les centres de données pourraient utiliser jusqu'à 80 millions de gallons les jours de pointe"
+    ]
+   ]
+  },
+  "snake-river": {
+   "n": "Rivière Snake",
+   "where": "Du Wyoming, à travers le sud de l'Idaho et le long de la limite entre l'Idaho et l'Oregon, jusqu'au Columbia dans l'État de Washington",
+   "facts": [
+    [
+     "Longueur",
+     "1,078 miles, avec une descente de plus de 9,400 pieds"
+    ],
+    [
+     "Bassin",
+     "92,960 miles carrés, environ 36% du bassin du Columbia, et surtout un pays sec"
+    ],
+    [
+     "Irrigation",
+     "En amont de Milner Dam, près de Burley, dans l'Idaho, presque tout le débit est pompé ou dérivé"
+    ],
+    [
+     "Terres agricoles",
+     "Plus de 2.5 millions d'acres irrigués dans la partie du bassin située en Idaho (chiffre de 1964)"
+    ]
+   ],
+   "care": "Northwest Power and Conservation Council ; exploitants de barrages fédéraux et privés"
+  },
+  "sacramento-river": {
+   "n": "Fleuve Sacramento",
+   "where": "Des monts Klamath, près du mont Shasta, vers le sud par la vallée de Sacramento jusqu'au Delta et à la baie de San Francisco",
+   "facts": [
+    [
+     "Taille",
+     "Le plus grand fleuve de Californie, avec environ un tiers du ruissellement de l'État"
+    ],
+    [
+     "Approvisionnement en eau",
+     "Avec ses affluents, environ 35% de l'approvisionnement en eau aménagé de la Californie"
+    ],
+    [
+     "Où va l'eau",
+     "Jusqu'à environ 6 millions d'acres-pieds par an quittent le bassin, surtout vers le sud de la Californie"
+    ],
+    [
+     "Eau souterraine",
+     "Fournit environ 22% de l'eau de la vallée ; par endroits, là où les sols sont très perméables, elle peut être souillée par le nitrate"
+    ]
+   ],
+   "notes": [
+    "Les sources donnent sa longueur à 327, 400 ou 447 miles, selon l'endroit où elles le font commencer."
+   ],
+   "care": "Le State Water Project de Californie et le Central Valley Project fédéral"
+  },
+  "cumberland-river": {
+   "n": "Rivière Cumberland",
+   "where": "Des contreforts des Appalaches à Harlan (Kentucky), par Nashville et Clarksville (Tennessee), jusqu'à la rivière Ohio à Smithland (Kentucky)",
+   "facts": [
+    [
+     "Longueur",
+     "688 miles"
+    ],
+    [
+     "Bassin",
+     "Plus de 18,000 miles carrés à travers le Tennessee et le Kentucky"
+    ],
+    [
+     "Eau potable",
+     "Ses réservoirs alimentent plus de 70 systèmes de traitement d'eau de villes et d'usines qui desservent des millions de personnes"
+    ],
+    [
+     "Barrages",
+     "10 barrages servent à la maîtrise des crues, à la navigation, à l'énergie et à l'approvisionnement en eau ; neuf produisent de l'électricité. Wolf Creek Dam, à Lake Cumberland, est le plus grand de six réservoirs de maîtrise des crues"
+    ]
+   ]
+  },
+  "mobile-river-basin": {
+   "n": "Bassin du fleuve Mobile (rivières Alabama et Tombigbee)",
+   "where": "Alabama, Géorgie, Mississippi et Tennessee ; elles se rejoignent pour former le fleuve Mobile en amont de la baie de Mobile",
+   "facts": [
+    [
+     "Taille",
+     "44,000 miles carrés, dont près des deux tiers en Alabama ; le sixième bassin fluvial des États-Unis par la taille et le quatrième par le débit"
+    ],
+    [
+     "Vie",
+     "L'un des écosystèmes aquatiques les plus riches du monde, peut-être celui qui compte le plus de sortes de poissons et la plus grande variété de moules, d'escargots d'eau et d'écrevisses"
+    ],
+    [
+     "Eau potable",
+     "Les réservoirs des rivières Alabama et Tombigbee et de leurs affluents servent à l'eau potable"
+    ],
+    [
+     "Poissons en danger",
+     "Dix poissons du réseau de la rivière Alabama, dont sept qu'on ne trouve nulle part ailleurs, sont en danger, et les spécialistes en comptent au moins 28 autres comme vulnérables"
+    ]
+   ]
+  },
+  "susquehanna-river": {
+   "n": "Fleuve Susquehanna",
+   "where": "Du lac Otsego à Cooperstown (New York), à travers la Pennsylvanie, jusqu'à la baie de Chesapeake à Havre de Grace (Maryland)",
+   "facts": [
+    [
+     "Longueur",
+     "444 miles, le plus grand fleuve entièrement situé aux États-Unis qui se jette dans l'Atlantique"
+    ],
+    [
+     "Bassin",
+     "27,510 miles carrés, la moitié de la Pennsylvanie plus des parties de New York et du Maryland, avec plus de 49,000 miles de cours d'eau"
+    ],
+    [
+     "Baie de Chesapeake",
+     "Fournit environ la moitié de l'eau douce de la baie"
+    ],
+    [
+     "Eau potable",
+     "Plus de 6.1 millions de personnes tirent leur eau potable du bassin"
+    ],
+    [
+     "Santé",
+     "En amélioration dans l'ensemble ; moins de 14% de ses miles de cours d'eau étaient dégradés pour la vie aquatique (2013)"
+    ]
+   ]
+  },
+  "willamette-river": {
+   "n": "Rivière Willamette",
+   "where": "Nord-ouest de l'Oregon, vers le nord par Eugene, Salem et Portland jusqu'au Columbia",
+   "facts": [
+    [
+     "Longueur",
+     "Cours principal d'environ 187 miles"
+    ],
+    [
+     "Population",
+     "Le bassin abrite 70% des habitants de l'Oregon"
+    ],
+    [
+     "Eau potable",
+     "Son eau est la source d'eau potable de deux millions de personnes, et arrose les fermes de toute la vallée"
+    ],
+    [
+     "Poissons",
+     "Habitat de 34 espèces de poissons indigènes"
+    ],
+    [
+     "Débit",
+     "Rapporté à sa superficie, il en sort plus d'eau que de tout autre grand bassin fluvial des États-Unis"
+    ]
+   ]
+  },
+  "san-joaquin-river": {
+   "n": "Rivière San Joaquin",
+   "where": "Du sud de la Sierra Nevada, par la vallée de San Joaquin, jusqu'au Delta",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 366 miles"
+    ],
+    [
+     "À sec",
+     "Après la construction de Friant Dam dans les années 1940, environ 60 miles du lit de la rivière étaient à sec la plupart des années"
+    ],
+    [
+     "Saumon",
+     "Le saumon chinook de printemps a disparu de la zone de restauration pendant plus de 60 ans après la dérivation de l'eau pour l'agriculture"
+    ],
+    [
+     "De retour",
+     "Les lâchers d'eau de restauration depuis Friant Dam ont commencé en 2009, et de jeunes saumons d'écloserie sont relâchés chaque année depuis 2011, le long de 150 miles de rivière"
+    ]
+   ],
+   "notes": [
+    "Il fournit de l'eau d'irrigation aux fermes de la vallée et de l'eau potable à certaines villes de la vallée."
+   ],
+   "care": "San Joaquin River Restoration Program (U.S. Bureau of Reclamation, U.S. Fish & Wildlife Service et partenaires)"
+  },
+  "merrimack-river": {
+   "n": "Fleuve Merrimack",
+   "where": "Du nord du New Hampshire, par Manchester, Nashua, Lowell et Lawrence, jusqu'à l'Atlantique à Newburyport (Massachusetts)",
+   "facts": [
+    [
+     "Eau potable",
+     "La source d'eau potable d'environ 600,000 personnes dans le New Hampshire et le Massachusetts ; cinq villes du Massachusetts (Lowell, Methuen, Andover, Tewksbury et Lawrence) en dépendent"
+    ],
+    [
+     "Ce qui s'y déverse",
+     "Il reçoit aussi des eaux usées traitées, des eaux pluviales et, par temps de pluie, les débordements d'égouts unitaires"
+    ],
+    [
+     "Vieux égouts",
+     "Six réseaux d'égouts, tous en amont de prises d'eau potable, ont encore de très vieux égouts unitaires qui rejettent des eaux usées non traitées lors de fortes pluies ; les six ont convenu avec l'EPA de mettre fin à ces débordements"
+    ]
+   ],
+   "care": "U.S. EPA New England ; agences environnementales des États",
+   "safe": [
+    "Après de fortes pluies, des eaux usées non traitées peuvent atteindre la rivière. Consultez les avis locaux avant de vous baigner, de naviguer ou de pêcher."
+   ]
+  },
+  "klamath-river": {
+   "n": "Fleuve Klamath",
+   "where": "Du sud de l'Oregon, à travers le nord de la Californie, jusqu'au Pacifique",
+   "facts": [
+    [
+     "Barrages retirés",
+     "Quatre barrages hydroélectriques (Iron Gate, Copco 1 et 2, et J.C. Boyle) ont été entièrement retirés au 2 octobre 2024, le plus grand démantèlement de barrages de l'histoire des États-Unis"
+    ],
+    [
+     "Habitat du saumon",
+     "Le saumon peut de nouveau atteindre environ 400 miles d'habitat bloqué pendant des décennies"
+    ],
+    [
+     "Ce qu'il était",
+     "Autrefois le troisième fleuve producteur de saumon de la côte ouest"
+    ],
+    [
+     "Premiers retours",
+     "En octobre 2024, un saumon chinook d'automne a été vu dans un affluent de l'Oregon, le premier à y revenir depuis 1916"
+    ]
+   ],
+   "notes": [
+    "Restaurer les 2,200 acres de terres qui se trouvaient sous les réservoirs prendra encore plusieurs années."
+   ],
+   "care": "Klamath River Renewal Corporation ; NOAA Fisheries ; nations tribales du bassin"
+  },
+  "pecos-river": {
+   "n": "Rivière Pecos",
+   "where": "Du nord du Nouveau-Mexique vers le sud, par l'est du Nouveau-Mexique et l'ouest du Texas, jusqu'au Rio Grande",
+   "facts": [
+    [
+     "Longueur",
+     "926 miles, le plus grand affluent du Rio Grande"
+    ],
+    [
+     "Sel",
+     "La salinité croissante est une préoccupation majeure ; elle grimpe entre Acme et Artesia, au Nouveau-Mexique, et entre Orla et Grandfalls, au Texas"
+    ],
+    [
+     "Quelle salinité",
+     "En 1991–2000, la salinité était en moyenne d'environ 3,500 mg par litre à Malaga, au Nouveau-Mexique, et de plus de 12,000 à Girvin, au Texas"
+    ],
+    [
+     "Pourquoi",
+     "De la saumure qui s'infiltre à Malaga Bend et à Bottomless Lakes, et bien moins de débit depuis la fin des années 1930 pour la diluer"
+    ]
+   ],
+   "care": "USGS avec la New Mexico Interstate Stream Commission et les agences de l'eau du Texas"
+  },
+  "apalachicola-river": {
+   "n": "Fleuve Apalachicola",
+   "where": "De la limite de la Géorgie à Chattahoochee (Floride), vers le sud jusqu'à la baie d'Apalachicola",
+   "facts": [
+    [
+     "Débit",
+     "Le plus grand fleuve de Floride par le débit ; plus de 80% de son eau vient des rivières Chattahoochee et Flint"
+    ],
+    [
+     "Bassin",
+     "Le bassin Apalachicola–Chattahoochee–Flint couvre environ 20,000 miles carrés dans trois États et abrite plus de 7 millions de personnes, dont beaucoup à Atlanta"
+    ],
+    [
+     "Huîtres",
+     "Les débarquements d'huîtres dans la baie ont chuté après août 2012, pendant des débits faibles de la rivière"
+    ],
+    [
+     "Pourquoi",
+     "Les études de l'effondrement mettent en cause le faible débit de la rivière, de nombreux prédateurs, trop peu de coquilles où les jeunes huîtres puissent se fixer, et une faible survie des jeunes huîtres"
+    ]
+   ]
+  },
+  "penobscot-river": {
+   "n": "Fleuve Penobscot",
+   "where": "Des North Woods du Maine à la baie de Penobscot",
+   "facts": [
+    [
+     "Taille",
+     "Le deuxième réseau fluvial de la Nouvelle-Angleterre par la taille ; son bassin couvre 8,570 miles carrés"
+    ],
+    [
+     "Barrages",
+     "Plus de 100 barrages ont été construits en deux siècles, bloquant saumons, aloses, anguilles et gaspareaux"
+    ],
+    [
+     "Rouvert",
+     "Great Works Dam a été retiré en 2012 et Veazie Dam en 2013, et une passe à poissons a été construite autour de Howland Dam, reconnectant près de 1,000 miles d'habitat"
+    ],
+    [
+     "Poissons de retour",
+     "En 2016, plus de 1.7 million de harengs de rivière sont passés en amont des barrages retirés, contre seulement quelques milliers auparavant"
+    ]
+   ],
+   "notes": [
+    "Il a la plus grande remontée de saumon atlantique qui subsiste aux États-Unis (voir l'Atlas des migrations de poissons)."
+   ],
+   "care": "Partenaires du Penobscot River Restoration Trust ; U.S. Fish & Wildlife Service"
+  },
+  "gila-river": {
+   "n": "Rivière Gila",
+   "where": "De la Gila Wilderness du Nouveau-Mexique, à travers l'Arizona, vers le fleuve Colorado à Yuma",
+   "facts": [
+    [
+     "Bassin",
+     "Près de 60,000 miles carrés, environ la moitié de l'Arizona ; presque toutes les grandes rivières de l'État s'y jettent"
+    ],
+    [
+     "À sec",
+     "À Ashurst-Hayden Dam, tout le débit est prélevé pour l'irrigation agricole ; en aval, la rivière est à sec sauf lors des grosses tempêtes"
+    ],
+    [
+     "À travers Phoenix",
+     "Le chenal est du sable sec la plus grande partie de l'année et n'atteint le Colorado qu'en période de crue"
+    ],
+    [
+     "De l'eau à nouveau",
+     "À l'ouest de Phoenix, des eaux usées traitées rendues à la rivière Salt coulent vers la Gila, où des partenaires restaurent le corridor fluvial"
+    ]
+   ],
+   "care": "Partagé entre de nombreux usagers ; le Lower Gila River Collaborative travaille sur le tronçon à l'ouest de Phoenix"
+  },
+  "yakima-river": {
+   "n": "Rivière Yakima",
+   "where": "Des Cascades, par le centre de l'État de Washington, jusqu'au Columbia",
+   "facts": [
+    [
+     "Sécheresse",
+     "2026 est la quatrième année de sécheresse d'affilée dans le bassin ; l'État a déclaré une urgence sécheresse le 8 avril"
+    ],
+    [
+     "La neige compte",
+     "Seulement 15% du bassin s'écoule par un réservoir ; il dépend du manteau neigeux pour plus de 60% de sa demande"
+    ],
+    [
+     "2025",
+     "Les réservoirs se sont épuisés le 6 octobre 2025 et sont tombés à 8% de remplissage, environ un quart de la normale pour cette période"
+    ],
+    [
+     "2026",
+     "L'eau est répartie par ordre de priorité depuis le 21 mai ; le 1 août, les réservoirs étaient remplis à 57%"
+    ]
+   ],
+   "notes": [
+    "L'usage de l'eau est réduit en période de pénurie presque chaque année, même les années sans sécheresse."
+   ],
+   "care": "U.S. Bureau of Reclamation (cinq réservoirs) ; Washington Department of Ecology"
+  },
+  "pearl-river": {
+   "n": "Fleuve Pearl",
+   "where": "Du comté de Neshoba (Mississippi), par Jackson, jusqu'au Golfe ; il forme le bas de la limite entre le Mississippi et la Louisiane",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 490 miles ; bassin de 8,760 miles carrés"
+    ],
+    [
+     "Population",
+     "Près d'un million de personnes vivent dans le bassin, plus d'un tiers du Mississippi"
+    ],
+    [
+     "Eau potable",
+     "Le bassin abrite le Ross Barnett Reservoir, la plus grande source d'eau potable de surface du Mississippi ; la Pearl est la seule source publique d'eau potable pour les 150,000 habitants de Jackson"
+    ],
+    [
+     "2022",
+     "Quand l'une des deux usines de traitement de Jackson est tombée en panne, les habitants sont restés des mois sans eau potable propre"
+    ]
+   ]
+  },
+  "kennebec-river": {
+   "n": "Fleuve Kennebec",
+   "where": "Du pays du lac Moosehead, dans les North Woods du Maine, vers le sud par Augusta jusqu'au golfe du Maine",
+   "facts": [
+    [
+     "Edwards Dam",
+     "Construit en 1837 à Augusta et démonté le 1 juillet 1999, après que le gouvernement fédéral a ordonné son retrait"
+    ],
+    [
+     "Habitat retrouvé",
+     "Le retrait a rouvert 17 miles d'habitat de frai et de croissance des jeunes"
+    ],
+    [
+     "Poissons de retour",
+     "En moins d'un an, plus d'un million de poissons venus de la mer ont atteint la rivière Sebasticook, un affluent de la Kennebec ; des remontées ultérieures ont dépassé 5 millions, la plus grande remontée de gaspareaux des États-Unis"
+    ],
+    [
+     "Encore bloqué",
+     "Le rétablissement du saumon, de l'alose, de l'alose d'été et de la lamproie marine sur le cours principal a pris du retard, surtout faute de passes à poissons vers l'amont aux barrages situés au-dessus de Waterville"
+    ]
+   ]
+  },
+  "salt-river": {
+   "n": "Rivière Salt",
+   "where": "Des White Mountains de l'Arizona vers l'ouest, jusqu'à sa rencontre avec la rivière Verde à l'est de Phoenix",
+   "facts": [
+    [
+     "Réservoirs",
+     "Quatre réservoirs de stockage sur la Salt forment une chaîne de lacs longue de près de 60 miles"
+    ],
+    [
+     "D'où il vient",
+     "Alimenté par la neige d'hiver au-dessus du Mogollon Rim ; les feux, les moussons et les tempêtes d'hiver changent la quantité d'eau qui arrive et sa propreté"
+    ],
+    [
+     "Roosevelt Lake",
+     "Contient jusqu'à 1.6 million d'acres-pieds et fournit plus de la moitié de l'approvisionnement annuel en eau de la Vallée"
+    ],
+    [
+     "Population",
+     "Les réservoirs de la Salt et de la Verde fournissent de l'eau à environ 2 millions de personnes dans l'agglomération de Phoenix"
+    ],
+    [
+     "En période de sécheresse",
+     "Quand les réservoirs baissent après plusieurs années sèches, on pompe davantage d'eau souterraine pour combler l'écart"
+    ]
+   ]
+  },
+  "spokane-river": {
+   "n": "Rivière Spokane",
+   "where": "Du lac Coeur d'Alene (Idaho), vers l'ouest par Spokane, jusqu'au Columbia au lac Roosevelt",
+   "facts": [
+    [
+     "Poissons",
+     "Les poissons de la rivière Spokane contiennent des PCB et des PBDE (retardateurs de flamme), nocifs si l'on en mange plus que les quantités conseillées"
+    ],
+    [
+     "Tronçon sous avis",
+     "L'avis de consommation s'étend de Long Lake Dam à la frontière de l'Idaho ; on y a trouvé des PCB, des PBDE et du plomb"
+    ],
+    [
+     "Sous la rivière",
+     "La rivière est liée au Spokane Valley–Rathdrum Prairie Aquifer : elle alimente l'aquifère et reprend une grande partie de son eau"
+    ],
+    [
+     "Eau potable",
+     "Cet aquifère est la seule source d'eau potable de plus de 400,000 personnes dans le comté de Spokane, dans l'État de Washington, et dans les comtés de Bonner et de Kootenai, dans l'Idaho"
+    ]
+   ],
+   "safe": [
+    "Avant de manger du poisson de la rivière Spokane, lisez l'avis du Washington State Department of Health pour ce tronçon. Il conseille de manger des poissons plus jeunes et plus petits, de les cuire sur une grille pour que la graisse s'égoutte, et de ne pas manger la tête, les viscères, la graisse ni la peau.",
+    "Les femmes enceintes ou susceptibles de le devenir, les mères qui allaitent et les jeunes enfants doivent porter une attention particulière à l'avis."
+   ]
+  },
+  "st-johns-river": {
+   "n": "Fleuve St. Johns",
+   "where": "Des marais à marisque du comté d'Indian River, vers le nord, jusqu'à l'Atlantique à Mayport (Jacksonville)",
+   "facts": [
+    [
+     "Longueur",
+     "Environ 310 miles, le plus long fleuve de Floride, qui coule vers le nord"
+    ],
+    [
+     "Dénivelé",
+     "Il descend de moins de 30 pieds en tout, environ un pouce par mile, l'un des fleuves les plus lents du monde"
+    ],
+    [
+     "Marées",
+     "Les marées inversent son cours deux fois par jour, si bien que le courant a du mal à évacuer naturellement les polluants"
+    ],
+    [
+     "Couleur",
+     "Les tanins des plantes en décomposition donnent à l'eau sa couleur de thé"
+    ]
+   ],
+   "notes": [
+    "En chemin, il s'élargit pour former les lacs Harney, Jesup, Monroe et George."
+   ]
+  }
+ },
+ "springs": {
+  "manatee-spring": {
+   "n": "Source Manatee",
+   "facts": [
+    [
+     "Débit",
+     "Environ 140 pieds cubes par seconde (91 millions de gallons par jour) vers un chenal de source long de 1,200 pieds"
+    ],
+    [
+     "Nitrate",
+     "En hausse : les mesures en continu ont montré une montée du nitrate de 2014 à 2025"
+    ],
+    [
+     "Objectif de santé",
+     "Au-dessus de l'objectif de nitrate de 0.35 mg/L fixé pour la Suwannee et ses sources"
+    ],
+    [
+     "Suivi",
+     "L'USGS a cessé les mesures en continu du nitrate ici le 1 juillet 2025"
+    ]
+   ],
+   "notes": [
+    "Les lamantins utilisent l'eau tiède de la source comme refuge d'hiver.",
+    "Quand la rivière est en crue, son eau sombre peut refluer dans la source et l'aquifère."
+   ]
+  },
+  "fanning-springs": {
+   "n": "Sources Fanning",
+   "facts": [
+    [
+     "Nitrate",
+     "L'une de sept sources de la Suwannee qui ont trop de nitrate pour une source saine"
+    ],
+    [
+     "Objectif de santé",
+     "0.35 mg/L de nitrate, moyenne mensuelle"
+    ]
+   ],
+   "notes": [
+    "Partage un même bassin d'alimentation (les terres qui s'y drainent) avec Manatee Spring."
+   ]
+  },
+  "troy-spring": {
+   "n": "Source Troy",
+   "facts": [
+    [
+     "Nitrate",
+     "L'une de sept sources de la Suwannee qui ont trop de nitrate pour une source saine"
+    ],
+    [
+     "Objectif de santé",
+     "0.35 mg/L de nitrate, moyenne mensuelle"
+    ]
+   ]
+  },
+  "lafayette-blue-spring": {
+   "n": "Source Lafayette Blue",
+   "facts": [
+    [
+     "Nitrate",
+     "L'une de sept sources de la Suwannee qui ont trop de nitrate pour une source saine"
+    ],
+    [
+     "Objectif de santé",
+     "0.35 mg/L de nitrate, moyenne mensuelle"
+    ]
+   ]
+  },
+  "peacock-springs": {
+   "n": "Sources Peacock",
+   "facts": [
+    [
+     "Nitrate",
+     "L'une de sept sources de la Suwannee qui ont trop de nitrate pour une source saine"
+    ],
+    [
+     "Objectif de santé",
+     "0.35 mg/L de nitrate, moyenne mensuelle"
+    ]
+   ],
+   "notes": [
+    "L'une des rares sources de Floride où les anguilles d'Amérique ont été étudiées (voir l'Atlas des poissons).",
+    "Ses grottes sous-marines attirent les plongeurs spéléologues. N'entrez jamais dans une grotte sous-marine sans une formation complète à la plongée souterraine."
+   ]
+  },
+  "falmouth-spring": {
+   "n": "Source Falmouth",
+   "facts": [
+    [
+     "Nitrate",
+     "L'une de sept sources de la Suwannee qui ont trop de nitrate pour une source saine"
+    ],
+    [
+     "Objectif de santé",
+     "0.35 mg/L de nitrate, moyenne mensuelle"
+    ]
+   ],
+   "care": "Pas encore confirmé"
+  },
+  "madison-blue-spring": {
+   "n": "Source Madison Blue",
+   "facts": [
+    [
+     "Nitrate",
+     "L'une de sept sources de la Suwannee qui ont trop de nitrate pour une source saine"
+    ],
+    [
+     "Objectif de santé",
+     "0.35 mg/L de nitrate, moyenne mensuelle"
+    ]
+   ],
+   "trib": "Sur la rivière Withlacoochee, qui rejoint la Suwannee à Ellaville"
+  },
+  "silver-springs": {
+   "n": "Sources Silver",
+   "where": "Comté de Marion, Floride · tête de la rivière Silver",
+   "facts": [
+    [
+     "Taille",
+     "Autrefois la plus grande source intérieure de Floride par le débit, avec en moyenne 820 pieds cubes par seconde"
+    ],
+    [
+     "Moins d'eau",
+     "Le débit a baissé d'environ 32% depuis les années 1930. Le district l'attribue surtout à des années de faibles pluies et aux plantes aquatiques qui encombrent la rivière en aval de la source, et pour une part moindre au pompage d'eau souterraine"
+    ],
+    [
+     "Nitrate",
+     "Le nitrate dans la source est passé d'un niveau naturel d'environ 0.05 mg/L à plus de 1 mg/L"
+    ],
+    [
+     "Objectif de santé",
+     "La Floride a fixé un objectif de nitrate de 0.35 mg/L pour la source ; en 2014, elle a dit que l'atteindre demanderait une baisse de 79% du nitrate"
+    ]
+   ],
+   "notes": [
+    "La source donne naissance à la rivière Silver."
+   ],
+   "aqn": "système aquifère Floridan"
+  },
+  "wakulla-springs": {
+   "n": "Sources Wakulla",
+   "where": "Comté de Wakulla, Floride · tête de la rivière Wakulla",
+   "facts": [
+    [
+     "Taille",
+     "L'une des 31 sources de première magnitude de Floride, avec en moyenne environ 623 pieds cubes par seconde, soit à peu près 400 millions de gallons par jour"
+    ],
+    [
+     "La rivière",
+     "La plus grande partie de l'eau de la rivière Wakulla vient de la source"
+    ],
+    [
+     "Clarté",
+     "L'eau est devenue si trouble que les promenades en bateau à fond de verre n'ont plus lieu régulièrement"
+    ]
+   ],
+   "notes": [
+    "Comme son eau reste presque à la même température toute l'année, les lamantins s'abritent ici en hiver.",
+    "Les tanins des feuilles sont entraînés dans des ruisseaux qui se perdent dans des dolines et ressortent à la source, ce qui peut teinter l'eau en sombre comme du thé."
+   ],
+   "aqn": "système aquifère Floridan"
+  },
+  "comal-springs": {
+   "n": "Sources Comal",
+   "where": "New Braunfels, Texas · tête de la rivière Comal",
+   "facts": [
+    [
+     "Taille",
+     "Les plus grandes sources du sud-ouest des États-Unis"
+    ],
+    [
+     "Débit",
+     "En moyenne environ 286 pieds cubes par seconde"
+    ],
+    [
+     "Asséché",
+     "N'a pas coulé pendant 144 jours à l'été 1956, à la fin de la sécheresse des années 1950"
+    ],
+    [
+     "Plus bas niveau",
+     "Le 17 août 1956, l'aquifère a atteint son plus bas niveau enregistré, 612.5 pieds, au puits J-17 de San Antonio"
+    ]
+   ],
+   "notes": [
+    "De nombreuses sources jaillissent ici, dont plusieurs sous Landa Lake."
+   ],
+   "care": "L'Edwards Aquifer Authority surveille son débit",
+   "aqn": "aquifère Edwards"
+  },
+  "thousand-springs": {
+   "n": "Thousand Springs (Mille Sources)",
+   "where": "Canyon de la rivière Snake, Idaho",
+   "facts": [
+    [
+     "Box Canyon Springs",
+     "Environ 180,000 gallons par minute"
+    ],
+    [
+     "Niagara Springs",
+     "Environ 250 pieds cubes par seconde"
+    ],
+    [
+     "Le parc",
+     "Ses unités comprennent Billingsley Creek, Kelton Trail, Box Canyon, Crystal Springs, Malad Gorge, Niagara Springs et Ritter Island"
+    ]
+   ],
+   "notes": [
+    "L'aquifère Snake River Plain revient à la surface ici, à Thousand Springs près de Twin Falls (USGS Ground Water Atlas)."
+   ],
+   "aqn": "système aquifère Snake River Plain",
+   "safe": [
+    "Les routes qui descendent vers Niagara Springs et Ritter Island sont étroites et raides ; laissez camping-cars et remorques en haut.",
+    "Tenez les animaux en laisse de 6 pieds."
+   ]
+  },
+  "ichetucknee-springs": {
+   "n": "Sources Ichetucknee",
+   "where": "Comtés de Columbia et de Suwannee, Floride · tête de la rivière Ichetucknee",
+   "facts": [
+    [
+     "Les sources",
+     "Huit grandes sources, et de nombreux suintements, alimentent la rivière Ichetucknee ; la première est l'Ichetucknee Headspring"
+    ],
+    [
+     "La rivière",
+     "Le parc préserve 3.5 miles de la rivière, qui coule encore quelques miles avant de rejoindre la Santa Fe, sombre et chargée de tanins"
+    ],
+    [
+     "Température",
+     "72°F toute l'année"
+    ],
+    [
+     "Protéger la source",
+     "L'Ichetucknee Trace voisin a été mis à part pour écarter la menace de l'exploitation minière et de la pollution des eaux souterraines le long de ce que l'on pense être un grand chemin souterrain vers les sources"
+    ]
+   ],
+   "notes": [
+    "Les herbes-rubans qui ondulent dans le courant sont un élément clé de la vie sous-marine de la rivière.",
+    "Des castors, des loutres, des lépisostés, des tortues à carapace molle, des dindons sauvages, des canards branchus et des courlans vivent dans le parc."
+   ],
+   "aqn": "système aquifère Floridan",
+   "safe": [
+    "Tout le monde doit avoir quitté la rivière à 6 h du soir."
+   ]
+  },
+  "rainbow-springs": {
+   "n": "Sources Rainbow",
+   "where": "Comté de Marion, Floride, près de Dunnellon · tête de la rivière Rainbow",
+   "facts": [
+    [
+     "Taille",
+     "L'un des 33 systèmes de sources de première magnitude de Floride, avec en moyenne 763 pieds cubes par seconde, environ 493 millions de gallons par jour"
+    ],
+    [
+     "La rivière",
+     "Coule sur environ 5.7 miles jusqu'à la rivière Withlacoochee"
+    ],
+    [
+     "Nitrate",
+     "Le nitrate dans les sources est plus élevé qu'autrefois. L'objectif du district est de rester sous 0.35 mg/L ; ses propres mesures à Rainbow Springs sont passées d'environ 1.6 mg/L au milieu des années 2000 à près de 3 mg/L ces dernières années"
+    ],
+    [
+     "Débit",
+     "Le district indique que la rivière garde environ 99% de son débit naturel"
+    ],
+    [
+     "Clarté",
+     "L'eau du cours supérieur est d'une clarté exceptionnelle, plus de 200 pieds"
+    ]
+   ],
+   "notes": [
+    "Du phosphate de roche dure a été découvert ici en 1890 et exploité, surtout le long du cours inférieur."
+   ],
+   "aqn": "système aquifère Floridan"
+  },
+  "san-marcos-springs": {
+   "n": "Sources San Marcos (Spring Lake)",
+   "where": "San Marcos, Texas · tête de la rivière San Marcos",
+   "facts": [
+    [
+     "Taille",
+     "Le deuxième système de sources du Texas par la taille ; plus de 200 sources jaillissent de trois grandes fissures et de nombreuses ouvertures plus petites dans Spring Lake"
+    ],
+    [
+     "Jamais à sec",
+     "Elles n'ont jamais cessé de couler de mémoire écrite"
+    ],
+    [
+     "Débit",
+     "En moyenne environ 152 pieds cubes par seconde ; le plus faible débit enregistré, 46, date de 1956"
+    ],
+    [
+     "Vie rare",
+     "Huit espèces menacées ou en danger vivent dans les sources et la rivière, dont le riz sauvage du Texas, qui ne pousse nulle part ailleurs, le fountain darter et la salamandre aveugle du Texas"
+    ],
+    [
+     "Eau partagée",
+     "Le même aquifère Edwards fournit de l'eau potable à plus d'un million de personnes dans le centre du Texas"
+    ]
+   ],
+   "notes": [
+    "Les archéologues comptent les terres autour des sources parmi les lieux habités le plus longtemps en Amérique du Nord."
+   ],
+   "aqn": "aquifère Edwards"
+  },
+  "montezuma-well": {
+   "n": "Montezuma Well (puits de Montezuma)",
+   "where": "Vallée Verde, Arizona (monument national Montezuma Castle)",
+   "facts": [
+    [
+     "Comment il s'est formé",
+     "L'eau de source a creusé une caverne souterraine jusqu'à l'effondrement de son plafond, laissant la doline visible aujourd'hui"
+    ],
+    [
+     "Débit",
+     "Environ 1.5 million de gallons d'eau nouvelle chaque jour"
+    ],
+    [
+     "Une vie qu'on ne trouve nulle part ailleurs",
+     "Un amphipode, une sangsue, un scorpion d'eau et un escargot vivent ici et nulle part ailleurs dans le monde ; les sangsues mangent des amphipodes au lieu de sucer du sang"
+    ],
+    [
+     "Eau",
+     "Un taux élevé d'arsenic limite les autres formes de vie aquatique qui peuvent vivre ici ; l'eau qui en sort emporte près de 600 livres de minéraux dissous par jour"
+    ]
+   ],
+   "notes": [
+    "Des habitations troglodytiques occupent des corniches le long du rebord. Les peuples Hohokam, Sinagua, puis Yavapai et Apache ont vécu à the Well (fiche de Northern Arizona University)."
+   ],
+   "safe": [
+    "Ne buvez pas cette eau : elle contient un taux élevé d'arsenic (NPS).",
+    "Les animaux d'ici ne vivent nulle part ailleurs. Restez sur le sentier et ne dérangez pas l'eau."
+   ]
+  },
+  "metolius-springs": {
+   "n": "Sources Metolius",
+   "where": "Au pied de Black Butte, près de Camp Sherman, Oregon (forêt nationale Deschutes)",
+   "facts": [
+    [
+     "Une rivière née d'une source",
+     "Deux sources au pied de Black Butte se rejoignent pour former la rivière Metolius, avec un débit de 67 à 130 pieds cubes par seconde"
+    ],
+    [
+     "D'où vient l'eau",
+     "L'eau s'infiltre dans la montagne volcanique par des fractures de la roche et passe sous Black Butte jusqu'aux sources"
+    ],
+    [
+     "Stable",
+     "Comme la rivière est alimentée par des sources, sa température moyenne reste proche de 48°F toute l'année"
+    ],
+    [
+     "En baisse",
+     "Les sources d'amont continuent de couler près de leurs plus bas niveaux historiques malgré plusieurs années de manteau neigeux proche de la moyenne ; l'agence de l'eau de l'Oregon dit qu'ici les précipitations totales comptent plus que le manteau neigeux"
+    ]
+   ],
+   "notes": [
+    "L'Oregon Encyclopedia cite la rivière comme un lieu sacré pour les peuples Wasco, Warm Springs et Northern Paiute des Confederated Tribes of Warm Springs. Cet atlas la nomme et ne la décrit pas.",
+    "On atteint la source par un court sentier sur des terres que la famille de Sam Johnson a données au Service des forêts dans les années 1960."
+   ]
+  },
+  "ash-meadows-springs": {
+   "n": "Sources d'Ash Meadows",
+   "where": "Vallée d'Amargosa, comté de Nye, Nevada (refuge faunique national Ash Meadows)",
+   "facts": [
+    [
+     "L'eau",
+     "De l'eau fossile venue d'anciens aquifères souterrains jaillit à raison de milliers de gallons par minute, réchauffée par la terre"
+    ],
+    [
+     "Crystal Spring",
+     "Environ 2,800 gallons par minute, à peu près 15 pieds de profondeur, et 87°F constants"
+    ],
+    [
+     "Sources",
+     "Sept grandes sources débitent plus de 500 gallons par minute, avec au moins 25 plus petites"
+    ],
+    [
+     "Une vie qu'on ne trouve nulle part ailleurs",
+     "La deuxième plus forte concentration d'espèces endémiques d'Amérique du Nord ; dans ses sources vivent deux sortes de pupfish, un naseux moucheté, dix escargots de source, deux punaises d'eau et un coléoptère des rapides"
+    ],
+    [
+     "Devils Hole",
+     "Une caverne remplie d'eau à l'intérieur du refuge, où vit le pupfish de Devils Hole, le plus petit et le plus rare du monde"
+    ]
+   ],
+   "notes": [
+    "Le niveau de l'eau à Devils Hole a un jour commencé à baisser ; la sauvegarde de son pupfish a aidé à sauver l'oasis, et le refuge a été créé le 18 juin 1984 (U.S. Fish & Wildlife Service)."
+   ],
+   "care": "U.S. Fish & Wildlife Service ; Devils Hole par le National Park Service (Death Valley)",
+   "aqn": "aquifère carbonaté sous la réserve (personnel de la réserve, PBS)",
+   "safe": [
+    "Ces bassins abritent des poissons et des escargots qui ne vivent nulle part ailleurs. Restez sur les passerelles et les sentiers et n'entrez pas dans l'eau.",
+    "C'est l'un des endroits les plus chauds et les plus secs du pays : emportez beaucoup d'eau."
+   ]
+  },
+  "saratoga-springs": {
+   "n": "Sources minérales de Saratoga Spa",
+   "where": "Parc d'État Saratoga Spa, Saratoga Springs, New York",
+   "facts": [
+    [
+     "Les sources",
+     "Plus de dix sources nommées dans le parc, des sources douces et non gazeuses State Seal et Ferndell jusqu'à Hathorn #3, la plus salée et la plus riche en minéraux"
+    ],
+    [
+     "Sources jaillissantes",
+     "Des sources minérales qui jaillissent naturellement le long de Geyser Creek ; Island Spouter a édifié sous elle un monticule de tuf, une croûte minérale"
+    ],
+    [
+     "Ce que contient Hathorn #3",
+     "Par litre : environ 2,690 mg de sodium, 6,470 mg de chlorure et 17,000 mg de solides dissous"
+    ],
+    [
+     "Pompé",
+     "On pompait autrefois du gaz carbonique dans des puits ici, ce qui a arrêté l'écoulement de nombreuses sources"
+    ],
+    [
+     "D'où il vient",
+     "Les sources remontent par des fissures le long de la Saratoga Fault, qui court sur environ 65 miles de Whitehall à Albany"
+    ]
+   ],
+   "notes": [
+    "Les Mohawk sont venus sur cette terre pour ses terrains de chasse et, selon les mots du parc, ils ont vite découvert les eaux minérales qui bouillonnaient par des fissures du sol (NY State Parks)."
+   ],
+   "safe": [
+    "Plusieurs sources sont très salées : Hathorn #3 contient environ 2,690 mg de sodium par litre (NY State Parks). Si vous devez surveiller le sel, consultez le tableau du parc avant de boire.",
+    "Le guide du parc ne donne aucun autre conseil de santé sur l'eau à boire. Goûtez-la à petites gorgées."
+   ]
+  },
+  "giant-springs": {
+   "n": "Giant Springs",
+   "where": "Parc d'État Giant Springs, tout près de Great Falls, Montana",
+   "facts": [
+    [
+     "Débit",
+     "Plus de 156 millions de gallons d'eau par jour"
+    ],
+    [
+     "La Roe River",
+     "L'eau des sources s'écoule dans la Roe River, autrefois inscrite au Guinness Book of World Records comme la rivière la plus courte du monde"
+    ],
+    [
+     "Première mention écrite",
+     "L'expédition Lewis et Clark a consigné les sources en 1805"
+    ],
+    [
+     "Écloserie",
+     "La Giant Springs Fish Hatchery fait partie du parc ; les visiteurs peuvent nourrir les poissons dans le bassin de présentation"
+    ],
+    [
+     "Pas encore ajouté",
+     "Notre source ne donne ni la température de l'eau, ni son aquifère d'origine, ni son âge"
+    ]
+   ],
+   "notes": [
+    "Un parc ouvert en journée, sans camping (Montana State Parks)."
+   ],
+   "safe": [
+    "La page du parc ne dit rien sur le fait de boire l'eau de la source ou de s'y baigner. Traitez-la comme toute eau de surface non traitée : ne la buvez pas sauf si le parc dit que c'est possible."
+   ]
+  },
+  "boiling-springs-pa": {
+   "n": "Boiling Springs (sources « bouillonnantes »)",
+   "where": "Boiling Springs, comté de Cumberland, Pennsylvanie",
+   "facts": [
+    [
+     "Les sources",
+     "30 sources naturelles ; la plus grande est connue sous le nom de the Bubble"
+    ],
+    [
+     "Débit",
+     "Environ 22 millions de gallons américains par jour en tout"
+    ],
+    [
+     "Température",
+     "Environ 55.5 à 55.8 °F toute l'année. 'Boiling' décrit l'eau qui pousse vers le haut, pas la chaleur : elle reste fraîche"
+    ],
+    [
+     "D'où il vient",
+     "La pluie qui ruisselle sur South Mountain devient de l'eau souterraine. Deux parois de diabase, une roche dure, en retiennent une partie dans un V souterrain, et la pression la fait remonter"
+    ],
+    [
+     "Où elle va",
+     "Les sources alimentent Children's Lake, qui se déverse dans Yellow Breeches Creek"
+    ],
+    [
+     "Pas encore ajouté",
+     "Notre source ne donne ni ce qui a été mesuré dans l'eau, ni qui s'occupe des sources, ni de conseil sur sa consommation"
+    ]
+   ],
+   "notes": [
+    "Cette page repose sur un seul article d'encyclopédie. Il faut encore une source d'agence ou d'étude ; la page de la Pennsylvania Fish and Boat Commission n'a pas pu être récupérée."
+   ],
+   "care": "Non nommé par notre source",
+   "safe": [
+    "Une grande partie de l'eau souterraine d'ici est acide, selon notre source, qui ne donne aucun conseil sur le fait de la boire. Ne buvez pas aux sources ni au lac sur la foi de cette page ; demandez au fournisseur d'eau local ou à l'État."
+   ]
+  }
+ },
+ "aquifers": {
+  "floridan-aquifer-system": {
+   "n": "Système aquifère Floridan",
+   "rock": "Calcaire et dolomie",
+   "intro": "L'un des aquifères les plus productifs du pays, sous toute la Floride et une partie de trois autres États.",
+   "pts": [
+    [
+     "Où",
+     "Sous environ 100,000 miles carrés : toute la Floride, le sud de l'Alabama, le sud-est de la Géorgie et le sud de la Caroline du Sud"
+    ],
+    [
+     "La roche",
+     "Calcaire et dolomie épais, d'environ 250 pieds d'épaisseur dans le centre-sud de la Géorgie et d'environ 3,000 pieds dans le sud de la Floride"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 3 milliards de gallons d'eau douce par jour"
+    ],
+    [
+     "Qui la boit",
+     "Savannah, Brunswick, Jacksonville, Tallahassee, Orlando et St. Petersburg, entre autres, ainsi que des fermes et l'industrie"
+    ],
+    [
+     "Sources",
+     "La Floride compte 27 des 78 plus grandes sources (de première magnitude) du pays, et toutes jaillissent de l'aquifère Upper Floridan"
+    ],
+    [
+     "Niveaux en baisse",
+     "La pression de l'eau avait baissé de plus de 10 pieds dans trois régions"
+    ],
+    [
+     "Eau salée",
+     "En 1986, l'eau salée n'avait pénétré que dans quelques zones locales"
+    ],
+    [
+     "Dolines",
+     "Elles se forment là où l'eau dissout le calcaire, et un pompage intense peut déclencher un effondrement"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par le service de santé de votre comté."
+   ]
+  },
+  "biscayne-aquifer": {
+   "n": "Aquifère Biscayne",
+   "rock": "Calcaire très poreux",
+   "intro": "L'aquifère calcaire peu profond sous Miami et Fort Lauderdale, et la seule source d'eau potable pour des millions de personnes.",
+   "pts": [
+    [
+     "Où",
+     "Sous environ 4,000 miles carrés du sud de la Floride : les comtés de Dade et de Broward et le sud-est du comté de Palm Beach"
+    ],
+    [
+     "La roche",
+     "Surtout du calcaire très poreux, épais de quelques pieds à sa bordure ouest et d'environ 240 pieds près de la côte"
+    ],
+    [
+     "Qui la boit",
+     "Miami, Fort Lauderdale et Hialeah ; les Keys de Floride reçoivent son eau par canalisation. C'était la seule source d'eau potable d'environ 3 millions de personnes"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 786 millions de gallons par jour, à peu près 70 pour cent pour l'approvisionnement public"
+    ],
+    [
+     "Facilement polluée",
+     "Il est peu profond, proche de la surface et très poreux, si bien que ce qui est répandu au sol l'atteint vite"
+    ],
+    [
+     "Eau salée",
+     "Les canaux de drainage et les champs de puits abaissent l'eau douce et laissent l'eau salée avancer vers l'intérieur ; des ouvrages de contrôle sur la côte aident à la retenir"
+    ],
+    [
+     "Canaux",
+     "Les canaux communiquent directement avec l'aquifère, si bien qu'une pollution dans un canal peut se répandre vite"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par le service de santé de votre comté.",
+    "Comme cet aquifère se pollue très facilement, ce qui tombe au sol ou part dans un égout pluvial compte. Apportez l'huile usagée, la peinture et les produits chimiques à un point de collecte."
+   ]
+  },
+  "sand-and-gravel-aquifer": {
+   "n": "Aquifère de sable et de gravier",
+   "rock": "Sable et gravier avec des lits d'argile",
+   "intro": "L'aquifère peu profond de l'ouest du Panhandle de Floride et du sud-ouest de l'Alabama.",
+   "pts": [
+    [
+     "Où",
+     "Environ 6,500 miles carrés du sud-ouest de l'Alabama et de l'extrême ouest du Panhandle de Floride"
+    ],
+    [
+     "Le sol",
+     "Des couches de sable et de gravier avec des lits d'argile, s'épaississant jusqu'à environ 1,400 pieds dans le sud-ouest de l'Alabama"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 150 millions de gallons par jour, dont 44 pour cent pour l'approvisionnement public"
+    ],
+    [
+     "Facilement polluée",
+     "Les aquifères peu profonds comme celui-ci se polluent facilement. Sa zone supérieure a été contaminée en plusieurs endroits des trois comtés les plus à l'ouest de la Floride, notamment par des déchets de créosote d'une usine de traitement du bois près de Pensacola"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par le service de santé de votre comté."
+   ]
+  },
+  "southeastern-coastal-plain-aquifer-system": {
+   "n": "Système aquifère de la plaine côtière du Sud-Est",
+   "rock": "Sable, gravier, limon et argile",
+   "intro": "Aquifères sableux sous la plaine côtière de l'Alabama, de la Géorgie, de la Caroline du Sud et du Mississippi.",
+   "pts": [
+    [
+     "Où",
+     "Alabama, Géorgie et Caroline du Sud, s'avançant un peu dans le nord de la Floride et vers l'ouest à travers une grande partie du Mississippi"
+    ],
+    [
+     "Le sol",
+     "Sable, gravier, limon et argile ; une craie épaisse en scelle des parties en Alabama et au Mississippi"
+    ],
+    [
+     "Ses aquifères",
+     "Ils portent des noms de rivières : les aquifères Chickasawhay River, Pearl River, Chattahoochee River et Black Warrior River"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 574 millions de gallons par jour ; l'approvisionnement public est le premier usage"
+    ],
+    [
+     "Sel",
+     "L'eau devient plus salée vers la côte. Environ un tiers de l'aquifère Black Warrior River contient une eau trop salée pour être bue sans traitement"
+    ],
+    [
+     "Fer",
+     "Le fer dissous est élevé dans des bandes qui longent les zones où les aquifères affleurent"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par le service de santé de votre comté."
+   ]
+  },
+  "piedmont-and-blue-ridge-aquifers": {
+   "n": "Aquifères du Piedmont et du Blue Ridge",
+   "rock": "Roche cristalline dure",
+   "intro": "Eau retenue dans le sol altéré et les fissures de la roche du Piedmont et du Blue Ridge.",
+   "pts": [
+    [
+     "Où",
+     "Centre-est de l'Alabama, nord-ouest de la Géorgie et ouest de la Caroline du Sud"
+    ],
+    [
+     "La roche",
+     "Gneiss, schiste, quartzite, marbre, granite et autres roches dures"
+    ],
+    [
+     "Où se trouve l'eau",
+     "La plus grande partie est retenue dans la couche altérée au-dessus du socle rocheux ; le socle lui-même retient l'eau surtout dans des fissures"
+    ],
+    [
+     "Puits",
+     "Un puits type donne environ 15 à 20 gallons par minute"
+    ],
+    [
+     "Qui l'utilise",
+     "Environ 100 millions de gallons par jour, surtout par des foyers et de petites entreprises ayant leurs propres puits"
+    ],
+    [
+     "Qualité",
+     "Généralement bonne à boire, bien que le fluorure, le fer, le manganèse et parfois le sulfate puissent être élevés. Le fer et le manganèse peuvent en général être traités"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par le service de santé de votre comté.",
+    "La plus grande partie de l'eau ici vient de puits privés. Si vous en avez un, c'est à vous de le faire analyser : au moins une fois par an."
+   ]
+  },
+  "cape-cod-aquifer": {
+   "n": "Aquifère glaciaire de Cape Cod",
+   "rock": "Sable et gravier glaciaires",
+   "intro": "Le sable et le gravier laissés par la calotte de glace, qui contiennent toute l'eau douce souterraine de Cape Cod.",
+   "pts": [
+    [
+     "Le sol",
+     "Surtout du sable grossier et du gravier lessivés par la fonte des glaces, avec des couches d'argile, de limon et de till. Les dépôts glaciaires ont de 100 à environ 1,000 pieds d'épaisseur"
+    ],
+    [
+     "Combien on en tire",
+     "16 millions de gallons par jour, surtout pour les foyers et les entreprises"
+    ],
+    [
+     "Qualité",
+     "Généralement bonne pour la plupart des usages, avec par endroits du fer, du manganèse et du sulfure d'hydrogène"
+    ],
+    [
+     "Ce qui le menace",
+     "Azote venant des eaux usées, des fosses septiques, du carburant et des engrais ; sel de voirie ; décharges ; et eau salée qui avance"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Sur le Cape, l'azote des fosses septiques et des engrais atteint l'eau potable. Utilisez peu d'engrais et gardez votre fosse septique en bon état."
+   ]
+  },
+  "long-island-aquifers": {
+   "n": "Aquifères de Long Island",
+   "rock": "Sable et gravier en couches",
+   "intro": "Les aquifères superposés de sable et de gravier qui sont presque la seule source d'eau de Long Island.",
+   "pts": [
+    [
+     "Où",
+     "Long Island, New York : comtés de Kings, Queens, Nassau et Suffolk"
+    ],
+    [
+     "Les couches",
+     "Sable et gravier glaciaires au-dessus (jusqu'à environ 600 pieds), puis le sable Magothy (jusqu'à 1,000 pieds) et le sable et gravier Lloyd (jusqu'à 500 pieds)"
+    ],
+    [
+     "Qui la boit",
+     "Environ 2.8 millions de personnes ; l'eau souterraine était presque leur seule ressource"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 469 millions de gallons par jour, dont 71 pour cent pour l'approvisionnement public"
+    ],
+    [
+     "Eau salée",
+     "L'eau salée a pénétré et a rendu imbuvable une grande partie de l'eau souterraine de Kings et de Queens"
+    ],
+    [
+     "Pollution",
+     "Les fosses septiques, les déversements de pétrole et d'essence et les pesticides ont contaminé l'aquifère glaciaire supérieur à Nassau et dans l'ouest de Suffolk"
+    ],
+    [
+     "Eau corrosive",
+     "L'eau est souvent acide (pH inférieur à 6), ce qui la rend corrosive pour les tuyaux, et riche en fer par endroits"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Cette eau est corrosive pour les tuyaux. Si votre maison a une vieille plomberie, demandez à votre fournisseur d'eau quelles analyses faire."
+   ]
+  },
+  "northeast-carbonate-rock-aquifers": {
+   "n": "Aquifères de roches carbonatées de New York et de la Nouvelle-Angleterre",
+   "rock": "Calcaire, dolomie et marbre",
+   "intro": "Aquifères de calcaire et de marbre dans l'ouest de l'État de New York et les vallées de l'ouest de la Nouvelle-Angleterre.",
+   "pts": [
+    [
+     "Où",
+     "Des parties de l'ouest de New York (le bassin Lake Erie–Niagara River) et de l'ouest du Massachusetts (le haut bassin de la rivière Housatonic), entre autres zones"
+    ],
+    [
+     "Où se trouve l'eau",
+     "Dans les fissures et les plans de stratification de la roche, et dans des ouvertures élargies à mesure que l'eau la dissout"
+    ],
+    [
+     "Puits",
+     "La plupart des puits dans le calcaire près de Lake Erie donnent environ 30 gallons par minute ; dans le bassin de la Housatonic, la valeur médiane est d'environ 9"
+    ],
+    [
+     "Qualité",
+     "Eau très dure. Près de Lake Erie, le sulfate et le chlorure sont souvent élevés et l'eau se dégrade avec la profondeur"
+    ],
+    [
+     "Pas encore ajouté",
+     "Notre source ne donne ni la quantité prélevée ni qui l'utilise"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "mid-atlantic-valley-fill-aquifers": {
+   "n": "Aquifères de remplissage de vallée de Pennsylvanie, du New Jersey et de Virginie-Occidentale",
+   "rock": "Sable et gravier dans les vallées fluviales",
+   "intro": "Des poches séparées de sable et de gravier le long des grandes vallées fluviales, laissées par les glaciers et les cours d'eau.",
+   "pts": [
+    [
+     "Où",
+     "Des parties de la Pennsylvanie, du New Jersey et de la Virginie-Occidentale, surtout le long des rivières Allegheny, Ohio, Susquehanna, Kanawha et Monongahela"
+    ],
+    [
+     "Le sol",
+     "Sable et gravier déposés par les eaux de fonte glaciaire et les cours d'eau, dans des remplissages de vallée qui, pour la plupart, ne communiquent pas entre eux"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 320 millions de gallons par jour ; les foyers et les entreprises en utilisent le plus, puis l'approvisionnement public"
+    ],
+    [
+     "Qualité",
+     "Généralement bonne pour l'alimentation des villes mais dure, avec du fer, du chlorure, du sulfate et du nitrate élevés par endroits. Le nitrate vient de la surface du sol"
+    ],
+    [
+     "Facilement polluée",
+     "Les aquifères peu profonds comme ceux-ci sont exposés à la contamination venue d'en haut"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "northern-piedmont-and-blue-ridge-aquifers": {
+   "n": "Aquifères du Piedmont et du Blue Ridge (Mid-Atlantic)",
+   "rock": "Roche cristalline, sédimentaire et carbonatée",
+   "intro": "Eau dans le sol altéré et le socle fissuré du Piedmont et du Blue Ridge, de la Pennsylvanie à la Caroline du Nord.",
+   "pts": [
+    [
+     "Où",
+     "Le Piedmont et le Blue Ridge dans des parties de la Pennsylvanie, du New Jersey, du Maryland, de la Virginie et de la Caroline du Nord"
+    ],
+    [
+     "Où se trouve l'eau",
+     "La plus grande partie est stockée dans la couche altérée au-dessus du socle rocheux ; le socle la retient dans des fissures, et le calcaire dans des ouvertures dissoutes"
+    ],
+    [
+     "Puits",
+     "Les puits dans la roche cristalline donnent en moyenne 18 gallons par minute ; ceux dans le grès environ 80, dans le schiste argileux environ 12"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 634 millions de gallons par jour en tout"
+    ],
+    [
+     "Qualité",
+     "Le fer, le manganèse et le sulfate sont gênants par endroits, et les puits profonds des anciens bassins peuvent être salés"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "basin-and-range-aquifers-az-ut-nm": {
+   "n": "Aquifères du Basin and Range (Arizona, Utah, Nouveau-Mexique)",
+   "rock": "Sable et gravier remplissant des bassins désertiques",
+   "intro": "Eau retenue dans le gravier et le sable qui remplissent environ 120 bassins désertiques entre des chaînes de montagnes.",
+   "pts": [
+    [
+     "Où",
+     "Sud de l'Arizona, ouest de l'Utah et sud-ouest du Nouveau-Mexique"
+    ],
+    [
+     "Qui l'utilise",
+     "Surtout des fermes, avec une part croissante pour les villes. Le pompage est le plus fort près de Phoenix, Tucson, Salt Lake City et Provo"
+    ],
+    [
+     "Eau en baisse",
+     "En 1980, les niveaux d'eau avaient baissé de plus de 450 pieds dans des parties de l'Arizona, et de plus de 70 pieds dans des parties de l'Utah"
+    ],
+    [
+     "Terre qui s'affaisse",
+     "Environ 3,000 miles carrés de l'Arizona s'étaient affaissés, par endroits de plus de 15 pieds, et des fentes appelées fissures de terrain s'étaient ouvertes"
+    ],
+    [
+     "Qualité",
+     "La plus grande partie de l'eau est douce, mais elle est salée au centre de certains bassins, et le fluorure dans des parties de l'Arizona atteint jusqu'à cinq fois le seuil fixé pour l'eau potable"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Les niveaux d'eau ont baissé ici là où le pompage est intense. L'eau économisée à la maison reste dans l'aquifère.",
+    "Là où le fluorure est naturellement élevé, les propriétaires de puits privés devraient interroger leur service de santé sur les analyses, surtout pour l'eau que boivent les enfants."
+   ]
+  },
+  "basin-and-range-aquifers-nv-ca": {
+   "n": "Aquifères du Basin and Range (déserts du Nevada et de Californie)",
+   "rock": "Remplissage de bassin, calcaire et roche volcanique",
+   "intro": "Les aquifères désertiques sous la plus grande partie du Nevada et l'est et le sud arides de la Californie.",
+   "pts": [
+    [
+     "Où",
+     "La plus grande partie du Nevada et des parties de l'est et du sud de la Californie, débordant sur les États voisins"
+    ],
+    [
+     "La roche",
+     "Remplissage de bassin en sable et gravier, calcaire et dolomie, et roche volcanique"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 1,760,000 acres-pieds par an : environ 77 pour cent pour les fermes irriguées et 18 pour cent pour l'approvisionnement public"
+    ],
+    [
+     "Eau en baisse",
+     "Fortes baisses dans l'Antelope Valley, en Californie ; environ 100 pieds dans la Pahrump Valley ; près de 80 pieds près de Palm Springs entre 1936 et 1967"
+    ],
+    [
+     "Sel",
+     "L'eau sous les lits de lacs asséchés peut être saumâtre, et dans des cuvettes comme Death Valley elle peut être plus salée que la mer"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Les niveaux d'eau ont baissé ici là où le pompage est intense. L'eau économisée à la maison reste dans l'aquifère."
+   ]
+  },
+  "rio-grande-aquifer-system": {
+   "n": "Système aquifère du Rio Grande",
+   "rock": "Remplissage de bassin de sable et de gravier",
+   "intro": "L'aquifère le long du Rio Grande où puisent Albuquerque, Santa Fe et Las Cruces.",
+   "pts": [
+    [
+     "Où",
+     "Environ 70,000 miles carrés du sud du Colorado, du centre du Nouveau-Mexique et de l'ouest du Texas"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 1,200,000 acres-pieds d'eau douce par an : 77 pour cent pour les fermes et 15 pour cent pour l'approvisionnement public, surtout Albuquerque, Las Cruces et Santa Fe"
+    ],
+    [
+     "Eau en baisse",
+     "Environ 60 pieds près d'Albuquerque (1907–1979), environ 100 pieds près de Santa Fe (1947–1982), et plus de 80 pieds dans le bassin d'Animas"
+    ],
+    [
+     "Sel",
+     "Là où la nappe est peu profonde, l'évaporation concentre les sels. L'irrigation a laissé une couche légèrement salée au sommet de l'aquifère près de Las Cruces"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Les niveaux d'eau ont baissé ici là où le pompage est intense. L'eau économisée à la maison reste dans l'aquifère."
+   ]
+  },
+  "colorado-plateaus-aquifers": {
+   "n": "Aquifères des plateaux du Colorado",
+   "rock": "Grès et autres roches en couches",
+   "intro": "Quatre aquifères rocheux sous le pays des canyons où se rencontrent le Colorado, l'Utah, l'Arizona et le Nouveau-Mexique.",
+   "pts": [
+    [
+     "Où",
+     "Environ 110,000 miles carrés de l'ouest du Colorado, de l'est de l'Utah, du nord-est de l'Arizona et du nord-ouest du Nouveau-Mexique"
+    ],
+    [
+     "Ses aquifères",
+     "L'Uinta-Animas, le Mesaverde, le système Dakota-Glen Canyon et le Coconino-De Chelly"
+    ],
+    [
+     "Sources du Grand Canyon",
+     "Les sources qui jaillissent du Redwall Limestone dans le Grand Canyon sont alimentées en partie par l'aquifère Coconino-De Chelly"
+    ],
+    [
+     "Qualité",
+     "Assez bonne pour les fermes et les foyers dans une grande partie de la région, mais très salée dans des parties des aquifères Mesaverde et Glen Canyon"
+    ],
+    [
+     "Ce qui le menace",
+     "La saumure qui remonte par des fissures, des forages d'essai pétroliers mal bouchés et des puits d'injection qui fuient a gâté une partie de l'eau ; les effets de l'exploitation minière sur l'aquifère Mesaverde inquiètent"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Les niveaux d'eau ont baissé ici là où le pompage est intense. L'eau économisée à la maison reste dans l'aquifère."
+   ]
+  },
+  "south-platte-valley-aquifer": {
+   "n": "Aquifère de la vallée de la rivière South Platte",
+   "rock": "Gravier, sable, limon et argile de rivière",
+   "intro": "Un ruban de gravier de rivière sous la vallée de la South Platte, dans l'est du Colorado.",
+   "pts": [
+    [
+     "Où",
+     "Le long de la rivière South Platte sur environ 200 miles, de la région de Denver vers la limite du Nebraska"
+    ],
+    [
+     "Le sol",
+     "Gravier meuble, sable, limon et argile, de 20 à 200 pieds d'épaisseur"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 847,000 acres-pieds par an, dont environ 94 pour cent pour l'irrigation"
+    ],
+    [
+     "Eau en baisse",
+     "Jusqu'à 35 pieds par endroits entre 1947 et 1970"
+    ],
+    [
+     "Qualité",
+     "Très dure et riche en minéraux, davantage en aval vers Sterling, avec par endroits du fer, du nitrate ou du chlorure qui altèrent son goût et sa potabilité"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "central-valley-aquifer-system": {
+   "n": "Système aquifère de la Vallée centrale",
+   "rock": "Sable et gravier mêlés de limon et d'argile",
+   "intro": "L'aquifère sous la Vallée centrale de Californie, pompé surtout pour arroser les cultures.",
+   "pts": [
+    [
+     "Où",
+     "Remplit la Vallée centrale, une dépression longue d'environ 400 miles"
+    ],
+    [
+     "Combien on en tire",
+     "10.1 millions d'acres-pieds en 1985, surtout pour arroser les cultures ; le maximum a été de 15 millions en 1977"
+    ],
+    [
+     "Eau en baisse",
+     "Jusqu'à 400 pieds par endroits dans les années 1960 et 1970, surtout dans la San Joaquin Valley"
+    ],
+    [
+     "Terre qui s'affaisse",
+     "En 1977, environ 5,200 miles carrés s'étaient affaissés d'au moins un pied. Au sud-ouest de Mendota, le sol a baissé de près de 30 pieds"
+    ],
+    [
+     "Nouvel affaissement",
+     "Le sol s'est de nouveau affaissé quand l'eau des rivières a manqué et que le pompage a augmenté : en 1976–77, 1986–92, 2007–09 et 2012–2015. Un nouvel affaissement a été constaté près de Madera"
+    ],
+    [
+     "Ce que coûte l'affaissement",
+     "Le pompage depuis les années 1920 environ a comprimé l'aquifère au point qu'il ne pourra plus jamais contenir autant d'eau. L'affaissement a réduit la capacité du Delta-Mendota Canal et du California Aqueduct"
+    ],
+    [
+     "Qualité",
+     "Le sélénium est très élevé dans l'eau souterraine peu profonde du côté ouest de la San Joaquin Valley, et l'on trouve du bore, du nitrate et le pesticide DBCP dans des parties du système"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Si vous buvez l'eau d'un puits privé en région agricole, renseignez-vous auprès de votre comté sur l'analyse du nitrate, surtout si un bébé boit du lait en poudre préparé avec cette eau."
+   ]
+  },
+  "high-plains-aquifer-southern": {
+   "n": "Aquifère des Hautes Plaines (Ogallala), Texas et Oklahoma",
+   "rock": "Gravier, sable, limon et argile",
+   "intro": "L'extrémité sud du grand aquifère sous les Plaines, dont le niveau a baissé surtout à cause de l'arrosage des cultures.",
+   "pts": [
+    [
+     "Où",
+     "Les panhandles du Texas et de l'Oklahoma ; partie d'un aquifère bien plus vaste au nord"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 4.5 milliards de gallons par jour, surtout pour l'irrigation des cultures"
+    ],
+    [
+     "Eau en baisse",
+     "Les niveaux ont baissé de 50 à plus de 100 pieds dans la partie nord des Southern High Plains du Texas et de 10 à 50 pieds dans la plupart des autres endroits ; en quelques-uns ils ont monté"
+    ],
+    [
+     "Sources",
+     "Il se vidange naturellement par des suintements et des sources le long de sa bordure est et de la rivière Canadian"
+    ],
+    [
+     "Qualité",
+     "Surtout douce, de plus en plus riche en minéraux vers le sud"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Les niveaux d'eau ont baissé ici là où le pompage est intense. L'eau économisée à la maison reste dans l'aquifère."
+   ]
+  },
+  "edwards-trinity-aquifer-system": {
+   "n": "Système aquifère Edwards-Trinity",
+   "rock": "Calcaire, grès et schiste argileux",
+   "intro": "Les aquifères calcaires du centre du Texas, source de l'eau de San Antonio et des sources Comal et San Marcos.",
+   "pts": [
+    [
+     "Où",
+     "Environ 77,000 miles carrés de l'ouest du Texas au sud-est de l'Oklahoma, en trois parties : les aquifères Edwards-Trinity, Edwards et Trinity"
+    ],
+    [
+     "Qui la boit",
+     "San Antonio tirait toute son eau de l'Edwards ; Austin, Dallas–Fort Worth et Waco dépendent aussi de ces aquifères"
+    ],
+    [
+     "Combien on en tire",
+     "Environ 794 millions de gallons par jour, dont plus de la moitié de l'Edwards"
+    ],
+    [
+     "Sources",
+     "Comal Springs et San Marcos Springs jaillissent de l'Edwards. Comanche Springs, à Fort Stockton, a cessé de couler à cause du pompage"
+    ],
+    [
+     "Eau en baisse",
+     "Plus de 700 pieds près de Waco (1900–1988) et plus de 550 pieds dans l'est du comté de Tarrant (1955–1976)"
+    ],
+    [
+     "Sel",
+     "L'eau douce de l'Edwards devient salée de l'autre côté d'une limite appelée la ligne de mauvaise eau, et la sécheresse fait craindre que l'eau salée n'avance"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Les niveaux d'eau ont baissé ici là où le pompage est intense. L'eau économisée à la maison reste dans l'aquifère."
+   ]
+  },
+  "snake-river-plain-aquifer": {
+   "n": "Système aquifère de la plaine de la rivière Snake",
+   "rock": "Lave basaltique et dépôts de rivière",
+   "intro": "L'aquifère sous la plaine de lave du sud de l'Idaho, qui revient à la surface dans de très grandes sources.",
+   "pts": [
+    [
+     "Où",
+     "Sud de l'Idaho, des environs de Yellowstone à la limite de l'Oregon"
+    ],
+    [
+     "La roche",
+     "Surtout de la lave basaltique avec des couches de sédiments sous la plaine de l'est ; surtout des dépôts fluviaux meubles sous la plaine de l'ouest"
+    ],
+    [
+     "Qui l'utilise",
+     "Environ 5,300 puits arrosaient environ un million d'acres de terres agricoles ; il alimente aussi des villes, des foyers, l'industrie et des piscicultures"
+    ],
+    [
+     "Sources",
+     "Elle revient à la surface dans la région d'American Falls (environ 1.1 million de gallons par minute) et à Thousand Springs, près de Twin Falls"
+    ],
+    [
+     "Hausses et baisses",
+     "Près de Twin Falls, la nappe a monté jusqu'à 200 pieds à mesure que l'eau d'irrigation s'infiltrait. Entre Twin Falls et la rivière Raft, elle a baissé au point qu'il a fallu limiter le pompage"
+    ],
+    [
+     "Qualité",
+     "Certains puits dans des dépôts à grain fin dégagent du sulfure d'hydrogène et du méthane"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "northwest-sand-and-gravel-aquifers": {
+   "n": "Aquifères de sable et de gravier de l'Idaho, de l'Oregon et de Washington",
+   "rock": "Sable et gravier",
+   "intro": "Les aquifères de sable et de gravier des vallées fluviales et des bassins du Nord-Ouest, dont ceux sous le pays de Puget Sound et la vallée de Spokane.",
+   "pts": [
+    [
+     "Où",
+     "Le long des vallées de cours d'eau et dans des bassins à travers l'Idaho, l'Oregon et l'État de Washington"
+    ],
+    [
+     "Le sol",
+     "Surtout du sable et du gravier, jusqu'à environ 5,500 pieds d'épaisseur dans certains bassins ; les 500 pieds supérieurs laissent en général passer l'eau le plus facilement"
+    ],
+    [
+     "Puits puissants",
+     "Des puits dans les dépôts d'épandage glaciaire de la région du Puget Sound et de la Spokane Valley donneraient jusqu'à 10,000 et 19,000 gallons par minute"
+    ],
+    [
+     "Qui l'utilise",
+     "Villes, foyers, entreprises, industrie et fermes"
+    ],
+    [
+     "Eau salée",
+     "On trouve de l'eau salée dans des bassins fermés du centre-sud de l'Oregon, et sur la côte là où un pompage intense attire l'eau de mer. Réduire le pompage peut limiter les dégâts"
+    ],
+    [
+     "Pas encore ajouté",
+     "Notre source ne donne ni la quantité prélevée ni l'évolution des niveaux d'eau"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "northwest-volcanic-rock-aquifers": {
+   "n": "Aquifères de roches volcaniques de l'Idaho, de l'Oregon et de Washington",
+   "rock": "Basalte et autres roches volcaniques",
+   "intro": "Eau retenue dans la lave, la cendre et les scories à l'est des Cascades et dans tout le sud de l'Idaho.",
+   "pts": [
+    [
+     "Où",
+     "Basalte à l'est de la chaîne des Cascades dans l'Oregon et l'État de Washington ; autres roches volcaniques dans le sud de l'Idaho et le sud-est de l'Oregon"
+    ],
+    [
+     "Qui l'utilise",
+     "Environ la moitié va aux fermes, surtout pour l'irrigation, environ 30 pour cent à l'approvisionnement public et environ 20 pour cent aux foyers et aux entreprises"
+    ],
+    [
+     "Eau chaude",
+     "Des puits profonds à Boise atteignent une eau naturellement chaude dans ces roches, là où de grandes failles les traversent"
+    ],
+    [
+     "Sources",
+     "De grandes sources jaillissent de la roche volcanique dans le nord-est de l'Idaho"
+    ],
+    [
+     "Qualité",
+     "Généralement douce, salée par endroits"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "northern-great-plains-aquifer-system": {
+   "n": "Système aquifère du nord des Grandes Plaines",
+   "rock": "Grès et calcaire",
+   "intro": "Aquifères profonds de grès et de calcaire sous les Dakotas et une partie du Montana et du Wyoming.",
+   "pts": [
+    [
+     "Où",
+     "Sous la plus grande partie du Dakota du Nord et du Dakota du Sud et des parties du Montana et du Wyoming"
+    ],
+    [
+     "La roche",
+     "Des grès et des calcaires, dont le Dakota Sandstone et le Madison Limestone"
+    ],
+    [
+     "Qui l'utilise",
+     "Irrigation, foyers et bétail, et villes"
+    ],
+    [
+     "Qualité",
+     "Là où les aquifères sont profondément enfouis, l'eau est salée ou c'est une saumure. L'eau chaude venue des profondeurs contient souvent plus de sodium, de sulfate, de chlorure et de fer que ne l'admettent les seuils pour l'eau potable"
+    ],
+    [
+     "Niveaux d'eau",
+     "Aucune baisse générale n'est signalée, seulement des creux locaux"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "L'eau des puits profonds peut être riche en minéraux ici. Faites analyser un puits privé avant d'en boire l'eau."
+   ]
+  },
+  "columbia-plateau-aquifer-system": {
+   "n": "Système aquifère du plateau du Columbia",
+   "rock": "Lave basaltique, avec des dépôts meubles au-dessus",
+   "intro": "L'aquifère des grandes coulées de lave de l'intérieur du Nord-Ouest, utilisé pour arroser les cultures et alimenter les villes.",
+   "pts": [
+    [
+     "Où",
+     "Environ 50,600 miles carrés du nord de l'Idaho, du nord-est de l'Oregon et du sud-est de l'État de Washington"
+    ],
+    [
+     "La roche",
+     "Surtout de la lave basaltique épaisse de jusqu'à 15,000 pieds. Les dépôts meubles au-dessus ont souvent plus de 200 pieds d'épaisseur"
+    ],
+    [
+     "Qui l'utilise",
+     "Environ 3,500 puits arrosaient environ 500,000 acres en 1984 ; il alimente aussi des villes, des foyers et l'industrie"
+    ],
+    [
+     "Hausses et baisses",
+     "Les niveaux d'eau ont monté jusqu'à 300 pieds dans des parties de l'État de Washington. Ils ont baissé jusqu'à 300 pieds dans l'Oregon et 150 pieds dans l'État de Washington. Près de Pendleton, dans l'Oregon, ils ont baissé de 2 à 5 pieds par an à partir de 1966"
+    ],
+    [
+     "Pas encore ajouté",
+     "Notre source ne traite pas de la qualité de l'eau, et les niveaux d'eau actuels restent à ajouter"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé."
+   ]
+  },
+  "puget-willamette-trough-aquifer-system": {
+   "n": "Système aquifère de la dépression Puget-Willamette",
+   "rock": "Sable et gravier glaciaires et fluviaux, avec du basalte",
+   "intro": "L'aquifère sous la longue plaine basse qui va de Puget Sound à la vallée de la Willamette.",
+   "pts": [
+    [
+     "Où",
+     "Un long bassin allant des environs de la frontière canadienne, dans l'État de Washington, vers le sud jusqu'au centre de l'Oregon"
+    ],
+    [
+     "La roche",
+     "Des dépôts glaciaires d'environ 3,000 pieds d'épaisseur près de Seattle ; plus de 800 pieds de dépôts meubles près de Portland ; environ 200 pieds près de Salem et moins épais vers le sud"
+    ],
+    [
+     "Ce que donnent les puits",
+     "1,000 à 9,000 gallons par minute près de Tacoma, et jusqu'à 10,000 pour certains puits à Portland"
+    ],
+    [
+     "Eau salée",
+     "L'eau de mer qui pénètre dans les puits est un problème dans les San Juan Islands. Les puits profonds du côté ouest de la Willamette Valley donnent en général de l'eau salée"
+    ],
+    [
+     "Eau en baisse",
+     "Les niveaux ont beaucoup baissé à Cooper-Bull Mountain et à Salem Heights, dans l'Oregon ; la source ne donne pas d'années"
+    ]
+   ],
+   "care": [
+    "Cette page décrit l'aquifère dans son ensemble, pas l'eau de votre robinet ou de votre puits. Demandez à votre service des eaux son rapport annuel, ou faites analyser un puits privé par votre service de santé.",
+    "Sur les îles et près du rivage, un puits dont l'eau commence à avoir un goût salé doit être analysé ; adressez-vous au service de santé de votre comté."
+   ]
+  }
+ },
+ "tops": {
+  "upper-floridan-aquifer": {
+   "n": "Aquifère Upper Floridan",
+   "rock": "Calcaire plein de trous et de conduits (karst)",
+   "pts": [
+    [
+     "Principale source d'eau potable",
+     "L'aquifère Floridan fournit la plus grande partie de l'eau potable de la région de la Suwannee."
+    ],
+    [
+     "Les sources sont des fenêtres sur lui",
+     "La qualité de l'eau d'une source reflète l'état de l'aquifère d'où elle jaillit."
+    ],
+    [
+     "Rivière et aquifère échangent de l'eau",
+     "À bas débit, les sources et les suintements alimentent la rivière. En crue, la rivière repousse de l'eau dans l'aquifère."
+    ],
+    [
+     "Inversions lors des crues",
+     "Quand la rivière monte plus vite que l'aquifère, les sources coulent à l'envers et l'eau sombre et tannique de la rivière les remplit. Ces épisodes semblent se produire plus souvent, et un relevé de 2026 portant sur 62 sources de la Suwannee et de la Santa Fe a constaté la perte de plantes sous-marines là où ils sont fréquents."
+    ],
+    [
+     "Nitrate",
+     "Le nitrate augmente depuis des décennies dans beaucoup de grandes sources de Floride ; une étude de l'USGS portant sur 12 grandes sources a trouvé de 0.50 à 4.2 mg/L d'azote sous forme de nitrate."
+    ]
+   ]
+  },
+  "river": {
+   "pts": [
+    [
+     "Trop de nitrate",
+     "La basse et la moyenne Suwannee transportent plus de nitrate que l'objectif de 0.35 mg/L fixé pour la rivière et ses sources. Un plan de réduction de l'azote a été adopté en 2018 et mis à jour en juin 2025."
+    ],
+    [
+     "Par où entre le nitrate",
+     "Sur un tronçon de 33 miles en aval de Dowling Park, les sources ont apporté environ la moitié du nitrate ajouté et d'autres eaux souterraines le reste."
+    ],
+    [
+     "Mercure dans les poissons",
+     "Plusieurs poissons du réseau de la Suwannee font l'objet d'avis sur le mercure. Consultez les conseils du Florida Department of Health pour le plan d'eau exact avant d'en manger (voir l'Atlas des poissons)."
+    ],
+    [
+     "Sur la liste de surveillance nationale",
+     "American Rivers a classé la Suwannee parmi les America's Most Endangered Rivers de 2026, en citant la pollution azotée de la rivière et des sources."
+    ]
+   ]
+  },
+  "well": {
+   "pts": [
+    "Les données publiques sur l'eau ne décrivent pas votre propre puits. Si vous avez un puits privé, c'est à vous de le faire analyser.",
+    "Le Florida Department of Health recommande de faire analyser un puits privé au moins une fois par an pour les bactéries et le nitrate, et de demander au service de santé de votre comté quoi d'autre analyser.",
+    "Refaites l'analyse des bactéries après toute inondation ou réparation du puits.",
+    "Le nitrate compte surtout pour les bébés : si un nourrisson boit du lait en poudre préparé avec l'eau du puits, faites analyser le nitrate.",
+    "Utilisez un laboratoire certifié par l'État ; de nombreux services de santé de comté acceptent les échantillons."
+   ]
+  }
+ },
+ "segments": {
+  "suwannee-mouth": {
+   "n": "Embouchure et estuaire",
+   "d": "Là où la Suwannee rejoint le Golfe, autour de la ville de Suwannee et des Cedar Keys."
+  },
+  "suwannee-lower": {
+   "n": "Basse Suwannee",
+   "d": "De l'estuaire vers l'amont jusqu'à la rivière Santa Fe, en passant par Fanning Springs et Manatee Springs."
+  },
+  "suwannee-middle": {
+   "n": "Moyenne Suwannee",
+   "d": "De la rivière Santa Fe vers l'amont, en passant par Branford et Dowling Park, jusqu'à Ellaville."
+  },
+  "suwannee-upper": {
+   "n": "Haute Suwannee",
+   "d": "D'Ellaville vers l'amont jusqu'à White Springs et la limite de la Géorgie."
+  }
+ }
+}

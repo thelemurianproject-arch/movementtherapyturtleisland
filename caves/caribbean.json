@@ -1,0 +1,1049 @@
+{
+ "about": "The high ground and the hollow ground of Puerto Rico and the U.S. Virgin Islands: cloud-forest peaks, a limestone north full of caves, and small steep islands.",
+ "pilot": "Seven mountain areas, the northern karst, five Puerto Rico cave sites, Mona Island and the Virgin Islands' caves and bat roosts. Photos come next.",
+ "foot": "This atlas is for learning, not a guide to entering caves or climbing. Get training, the owner's OK and current conditions before you go.",
+ "live": [
+  [
+   "El Yunque National Forest: alerts",
+   "https://www.fs.usda.gov/elyunque"
+  ],
+  [
+   "National Weather Service San Juan",
+   "https://www.weather.gov/sju/"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "cordillera-central",
+   "n": "Cordillera Central",
+   "local": "Cordillera Central",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Mountains",
+   "pill": [
+    "Highest ground",
+    "c"
+   ],
+   "intro": "The mountain spine that runs the length of Puerto Rico and splits the wet north from the dry south.",
+   "facts": [
+    [
+     "Highest point",
+     "Cerro de Punta, 4,389 ft (1,338 m), the highest summit in Puerto Rico",
+     "US Forest Service"
+    ],
+    [
+     "Shape of the island",
+     "The land averages under 500 ft on the coastal lowlands, about 1,000 ft in the foothills and about 3,000 ft in the mountains",
+     "US Forest Service"
+    ],
+    [
+     "Rain shadow",
+     "The range blocks the trade-wind rain, which is why the south coast and the Guánica forest are dry",
+     "Published guide"
+    ]
+   ],
+   "warn": [
+    "Mountain roads are steep and narrow, and heavy rain brings landslides and flash floods. Check the forecast and never cross a flooded road or river."
+   ],
+   "src": [
+    [
+     "US Forest Service: Ecological subregions, Puerto Rico",
+     "https://www.fs.usda.gov/land/pubs/ecoregions/ch51.html"
+    ],
+    [
+     "Puerto Rico field guide (MSU)",
+     "https://herba.msu.ru/shipunov/school/biol_330/prguide/index.htm"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ]
+  },
+  {
+   "id": "sierra-de-luquillo",
+   "n": "Sierra de Luquillo and El Yunque",
+   "local": "Sierra de Luquillo · El Yunque",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Mountains",
+   "pill": [
+    "Rainforest",
+    "g"
+   ],
+   "intro": "The first mountains the trade winds meet, and the only tropical rainforest in the U.S. National Forest System.",
+   "facts": [
+    [
+     "Height",
+     "From about 330 ft to 3,533 ft; the highest peak is El Toro",
+     "US Forest Service"
+    ],
+    [
+     "Rain",
+     "About 120 inches a year on average, up to 250 recorded",
+     "US Forest Service"
+    ],
+    [
+     "Life by elevation: lowest",
+     "Tabonuco forest, below about 2,000 ft: tall trees, the warmest zone",
+     "US Forest Service"
+    ],
+    [
+     "Life by elevation: middle",
+     "Palo colorado forest, above about 2,000 ft, on wet soils; sierra palm forest on steep slopes and stream banks",
+     "US Forest Service"
+    ],
+    [
+     "Life by elevation: top",
+     "Cloud (dwarf) forest on the peaks: short, twisted, mossy trees",
+     "US Forest Service"
+    ],
+    [
+     "Trees",
+     "More than 240 native tree species; 23 grow only here",
+     "US Forest Service"
+    ]
+   ],
+   "warn": [
+    "Rivers here rise in minutes after rain upstream. If the water turns brown or rises, get out at once.",
+    "Trails are slick and cool at the top; carry rain gear and water."
+   ],
+   "src": [
+    [
+     "US Forest Service: El Yunque in a nutshell",
+     "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5338933.pdf"
+    ],
+    [
+     "US Forest Service: El Yunque flora and forest types",
+     "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5338937.pdf"
+    ],
+    [
+     "US Forest Service: Tipos de bosque de El Yunque",
+     "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5338954.pdf"
+    ]
+   ],
+   "rg": [
+    "pr-luquillo"
+   ]
+  },
+  {
+   "id": "vi-high-points",
+   "n": "High points of the Virgin Islands",
+   "local": "Crown Mountain · Bordeaux Mountain · Mount Eagle",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Mountains",
+   "pill": [
+    "Steep islands",
+    "c"
+   ],
+   "intro": "St. Thomas and St. John are rugged from shore to ridge; St. Croix's hills are gathered along its north side.",
+   "facts": [
+    [
+     "St. Thomas",
+     "Crown Mountain, about 1,555 ft (474 m), the highest point in the U.S. Virgin Islands",
+     "Britannica · Wikipedia"
+    ],
+    [
+     "St. John",
+     "Bordeaux Mountain, 1,277 ft in Britannica (1,286 ft in other sources), inside Virgin Islands National Park",
+     "Britannica · Wikipedia"
+    ],
+    [
+     "St. Croix",
+     "Mount Eagle. Published heights disagree: 1,088 ft in Britannica, 1,160 ft elsewhere",
+     "Britannica · Wikipedia"
+    ]
+   ],
+   "warn": [
+    "Trails are hot and exposed. Carry more water than you think you need; the islands have almost no streams to refill from."
+   ],
+   "src": [
+    [
+     "Britannica: United States Virgin Islands, land",
+     "https://www.britannica.com/place/Crown-Mountain"
+    ],
+    [
+     "Wikipedia: Crown Mountain",
+     "https://en.wikipedia.org/wiki/Crown_Mountain_(United_States_Virgin_Islands)"
+    ],
+    [
+     "Wikipedia: Bordeaux Mountain",
+     "https://en.wikipedia.org/wiki/Bordeaux_Mountain"
+    ],
+    [
+     "Wikipedia: Mount Eagle",
+     "https://en.wikipedia.org/wiki/Mount_Eagle_(U.S._Virgin_Islands)"
+    ],
+    [
+     "NPS (Ken Wild): A timeline of Taíno development in the Virgin Islands",
+     "https://www.nps.gov/viis/learn/historyculture/upload/Taino-Timeline-an-IACA-presentationAccessible.pdf"
+    ],
+    [
+     "Archaeology magazine: Taíno temple at Cinnamon Bay (2002)",
+     "https://archive.archaeology.org/0205/newsbriefs/beach.html"
+    ]
+   ],
+   "anc": [
+    [
+     "Taíno ceremonial sites lie at Cinnamon Bay and Trunk Bay below St. John's ridges. Named, not described.",
+     "NPS (Ken Wild)"
+    ]
+   ],
+   "rg": [
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ]
+  },
+  {
+   "id": "northern-karst",
+   "n": "Northern karst of Puerto Rico",
+   "local": "El Carso del Norte",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Karst",
+   "pill": [
+    "Hollow ground",
+    "v"
+   ],
+   "intro": "A belt of limestone across northern Puerto Rico, dissolved into sinkholes, caves and underground rivers. It holds the island's richest aquifer.",
+   "facts": [
+    [
+     "Caves",
+     "The Río Camuy system alone has more than 220 mapped caves and is thought to hold many more",
+     "Published guides"
+    ],
+    [
+     "Life",
+     "The karst's caves are where boas hunt bats, and its forests shelter frogs, lizards and snakes",
+     "Ecology and Evolution"
+    ],
+    [
+     "Water",
+     "See the Water Atlas: the North Coast Limestone aquifer runs through this rock",
+     "USGS"
+    ],
+    [
+     "White-nose syndrome",
+     "A USGS analysis suggested the bat disease may not spread as far south as Puerto Rico",
+     "USGS"
+    ]
+   ],
+   "warn": [
+    "Caves can kill without training and gear: floods, falls, getting lost and bad air. Never go alone, tell someone your plan, carry three lights.",
+    "Hot bat caves are dangerously hot and low in good air. Stay out, for your sake and the bats'.",
+    "Formations take thousands of years to grow. Take nothing, leave nothing, no marks on the walls.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis).",
+    "Much of the karst is private land. Ask the owner before you go; places stay open when owners can trust visitors."
+   ],
+   "src": [
+    [
+     "Wikipedia: Parque Nacional de las Cavernas del Río Camuy",
+     "https://en.wikipedia.org/wiki/Parque_Nacional_de_las_Cavernas_del_R%C3%ADo_Camuy"
+    ],
+    [
+     "Ecology and Evolution: amphibians, reptiles and bats at Cueva de los Culebrones",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11264347"
+    ],
+    [
+     "USGS: Environmental data from white-nose syndrome sites",
+     "https://www.usgs.gov/index.php/publications/environmental-data-associated-sites-infected-white-nose-syndrome-wns-october-2011"
+    ],
+    [
+     "National Geographic: Puerto Rico's Taína Route (2022)",
+     "https://www.nationalgeographic.com/travel/article/chasing-chupacabras-you-may-find-something-even-more-extraordinary-here"
+    ],
+    [
+     "Oliver & Narganes Storde: Remains from Juan Miguel Cave, Caguana",
+     "https://discovery.ucl.ac.uk/10178201/1/Oliver%20and%20Narganes%20%282005%29%20Zooarchaeological%20Remians%20Juan%20Miguel%20%26%20Dona%20Rosa%20%28Caguana%20PR%29.pdf"
+    ]
+   ],
+   "anc": [
+    [
+     "Caves were sacred places for the Taíno. Many caves in Puerto Rico hold Taíno petroglyphs and were places of ceremony and burial. We name this and do not describe the ceremonies.",
+     "National Geographic · Oliver & Narganes Storde"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ]
+  },
+  {
+   "id": "rio-camuy-caves",
+   "n": "Río Camuy Cave Park",
+   "local": "Cavernas del Río Camuy",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cave · show cave, published location",
+   "pill": [
+    "Open to visit",
+    "g"
+   ],
+   "intro": "A park in Camuy, Hatillo and Lares where the Río Camuy runs underground through enormous limestone chambers.",
+   "status": "Guided visits; it reopened in February 2023 after closing for Hurricane Fiona. Days and hours change, so check with the park before you travel.",
+   "facts": [
+    [
+     "The river",
+     "The Río Camuy, widely described as one of the largest underground rivers in the world",
+     "Wikipedia · AAA"
+    ],
+    [
+     "Cueva Clara",
+     "The main cave open to visitors; one sinkhole chamber is more than 700 ft wide",
+     "Wikipedia · Expedia"
+    ],
+    [
+     "Bats",
+     "Bats live in the caves. Published numbers and species counts disagree, so none are given here",
+     "Searched 24 Nov 2026"
+    ],
+    [
+     "People",
+     "Known to the island's first peoples long before the 1958 exploration that made it famous",
+     "Expedia guide"
+    ],
+    [
+     "The park",
+     "268 acres, set up in 1987",
+     "Wikipedia"
+    ]
+   ],
+   "warn": [
+    "Paths are wet and slippery and the walk is steep. Wear shoes with grip.",
+    "Formations take thousands of years to grow. Take nothing, leave nothing, no marks on the walls.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis)."
+   ],
+   "src": [
+    [
+     "Wikipedia: Parque Nacional de las Cavernas del Río Camuy",
+     "https://en.wikipedia.org/wiki/Parque_Nacional_de_las_Cavernas_del_R%C3%ADo_Camuy"
+    ],
+    [
+     "AAA: Río Camuy Cave Park",
+     "https://aaa.com/tripcanvas/attraction/rio-camuy-cave-park-(parque-nacional-de-las-cavernas-del-r%C3%ADo-camuy)-VA2462"
+    ],
+    [
+     "Expedia guide: Camuy River Cave Park",
+     "https://www.expedia.co.in/Rio-Camuy-Cave-Park-Bayaney.d6081857.Attraction"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ]
+  },
+  {
+   "id": "cueva-de-los-culebrones",
+   "n": "Cave of the Boas",
+   "local": "Cueva de los Culebrones",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cave · research site in the northern karst",
+   "pill": [
+    "Ask first",
+    "y"
+   ],
+   "intro": "A hot cave in the northern karst where, every dusk, a whirlwind of bats pours out past boas hanging in wait.",
+   "status": "A study site, not a visitor cave. Ask the land's managers first, and expect the answer to be no.",
+   "facts": [
+    [
+     "The cave",
+     "182 metres long, with an entrance about 5 metres across",
+     "Ecology and Evolution"
+    ],
+    [
+     "Bats",
+     "Several hundred thousand bats of several species",
+     "National Wildlife Federation"
+    ],
+    [
+     "Boas",
+     "Puerto Rican boas hang from vines at the mouth to catch bats in flight",
+     "US Forest Service research"
+    ],
+    [
+     "Other life nearby",
+     "A survey here and at a neighboring cave found 4 amphibians, 7 lizards, 3 snakes and 8 bat species",
+     "Ecology and Evolution"
+    ]
+   ],
+   "warn": [
+    "Caves can kill without training and gear: floods, falls, getting lost and bad air. Never go alone, tell someone your plan, carry three lights.",
+    "Hot bat caves are dangerously hot and low in good air. Stay out, for your sake and the bats'.",
+    "Formations take thousands of years to grow. Take nothing, leave nothing, no marks on the walls.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis)."
+   ],
+   "src": [
+    [
+     "Ecology and Evolution: amphibians, reptiles and bats at Cueva de los Culebrones",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11264347"
+    ],
+    [
+     "National Wildlife Federation: Puerto Rican boa",
+     "https://nwf.org/Educational-Resources/Wildlife-Guide/Reptiles/Puerto-Rican-Boa"
+    ],
+    [
+     "US Forest Service research: Foraging of the Puerto Rican boa at a cave",
+     "https://research.fs.usda.gov/treesearch/30294"
+    ],
+    [
+     "Acta Chiropterologica: cats preying on bats at Culebrones cave",
+     "https://bioone.org/journals/acta-chiropterologica/volume-12/issue-2/150811010X537945/Predation-by-Free-Roaming-Cats-on-an-Insular-Population-of/10.3161/150811010X537945.full"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ]
+  },
+  {
+   "id": "vi-caves-and-roosts",
+   "n": "Caves and bat roosts of the Virgin Islands",
+   "local": "Caves and bat roosts",
+   "sci": "",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Caves · general areas only",
+   "pill": [
+    "Ask first",
+    "y"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-croix",
+    "vi-st-thomas"
+   ],
+   "intro": "The Virgin Islands are steep volcanic islands with little limestone, so true caves are few. Bats make do with small sea-cliff caves, rock crevices and old stone buildings.",
+   "status": "Exact cave and roost locations are not shown. Most are on private land or in the national park; ask before going near one.",
+   "facts": [
+    [
+     "St. John",
+     "Few bat caves because of the terrain; there are some caves on the southeastern, south and west coasts, and many bat roosts are on the south shore",
+     "St. John Tradewinds (bat researchers)"
+    ],
+    [
+     "St. Croix",
+     "The largest known bat colony lives in an old rum factory; hundreds of Antillean cave bats roost in an old well tower kept for them by the St. Croix Environmental Association",
+     "V.I. Source · St. Thomas Source"
+    ],
+    [
+     "St. Thomas",
+     "A known roost on the north side holds about 30 bats",
+     "St. Croix Source (Platenberg)"
+    ],
+    [
+     "After storms",
+     "Some caves were empty right after the 2017 hurricanes and full of bats again later",
+     "St. Croix Source (Platenberg)"
+    ],
+    [
+     "Visiting bats",
+     "The St. Croix Environmental Association holds evening events to watch cave bats leave the tower",
+     "St. Croix Environmental Association"
+    ]
+   ],
+   "warn": [
+    "Caves can kill without training and gear: floods, falls, getting lost and bad air. Never go alone, tell someone your plan, carry three lights.",
+    "Formations take thousands of years to grow. Take nothing, leave nothing, no marks on the walls.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis).",
+    "Sea caves flood with waves and tides. Never enter one from the water or at rising tide."
+   ],
+   "src": [
+    [
+     "St. John Tradewinds: Bat research on St. John",
+     "https://stjohntradewinds.com/?p=4249"
+    ],
+    [
+     "V.I. Source: V.I. bats no cause for terror",
+     "https://visourcearchives.com/content/2009/10/29/vi-bats-no-cause-terror-biologist-says/"
+    ],
+    [
+     "St. Thomas Source: SEA Bat Tower",
+     "https://stthomassource.com/?p=426789"
+    ],
+    [
+     "St. Croix Source: Bat research on St. Thomas",
+     "https://stcroixsource.com/?p=205201"
+    ],
+    [
+     "St. Croix Source: Bats after the hurricanes",
+     "https://stcroixsource.com/?p=298711"
+    ],
+    [
+     "St. Croix Environmental Association: Bat Week",
+     "https://www.stxenvironmental.org/post/bat-week"
+    ]
+   ]
+  },
+  {
+   "id": "carite-forest",
+   "n": "Carite State Forest",
+   "local": "Bosque Estatal de Carite",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Mountain forest",
+   "pill": [
+    "Mountain forest",
+    "g"
+   ],
+   "intro": "A state forest in the Sierra de Cayey, the mountains of southeastern Puerto Rico, along the Ruta Panorámica.",
+   "facts": [
+    [
+     "Size and height",
+     "About 6,500 acres; its top, Cerro La Santa, is 2,962 ft (903 m), the high point of the Sierra de Cayey",
+     "Wikipedia"
+    ],
+    [
+     "Towns",
+     "Caguas, Cayey, Guayama, Patillas and San Lorenzo",
+     "Wikipedia"
+    ],
+    [
+     "Protected",
+     "Set aside by proclamation in 1935; cared for by the DRNA",
+     "Wikipedia"
+    ],
+    [
+     "Rare animals",
+     "The DRNA lists the Puerto Rican broad-winged hawk, the Puerto Rican sharp-shinned hawk and Eneida's coquí here as critically endangered",
+     "DRNA fact sheet"
+    ]
+   ],
+   "warn": [
+    "Mountain roads are steep and narrow, and heavy rain brings landslides and flash floods. Check the forecast and never cross a flooded road or river."
+   ],
+   "src": [
+    [
+     "Wikipedia: Carite State Forest",
+     "https://en.wikipedia.org/wiki/Carite_State_Forest"
+    ],
+    [
+     "DRNA fact sheet: El Bosque Estatal de Carite",
+     "https://www.uprm.edu/portada/eventosverdes/media/img98_E4FC4463556578.pdf"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ]
+  },
+  {
+   "id": "maricao-forest",
+   "n": "Maricao State Forest",
+   "local": "Monte del Estado",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Mountain forest",
+   "pill": [
+    "Mountain forest",
+    "g"
+   ],
+   "intro": "A mountain forest in western Puerto Rico, also called Monte del Estado, that grows on rare serpentine soil.",
+   "facts": [
+    [
+     "The soil",
+     "Almost all of it comes from serpentinite, a rock poor in nutrients; many plants and animals here live nowhere else",
+     "Wikipedia, citing the DRNA"
+    ],
+    [
+     "Size and age",
+     "The largest of Puerto Rico's state forests, set aside in 1919",
+     "Wikipedia, citing the DRNA"
+    ],
+    [
+     "Elfin-woods warbler",
+     "The island's most reliable place to see this bird, first described to science in 1974; the Puerto Rican tanager is common here too",
+     "Birdingplaces"
+    ],
+    [
+     "Two warblers together",
+     "The only forest where Adelaide's warbler and the elfin-woods warbler live side by side; 73 bird species recorded",
+     "Tossas & Delannoy"
+    ],
+    [
+     "Sharp-shinned hawk",
+     "The Puerto Rican sharp-shinned hawk was first found here, in 1912",
+     "Encyclopedia.com"
+    ]
+   ],
+   "warn": [
+    "Mountain roads are steep and narrow, and heavy rain brings landslides and flash floods. Check the forecast and never cross a flooded road or river."
+   ],
+   "src": [
+    [
+     "Wikipedia: Maricao State Forest",
+     "https://en.wikipedia.org/wiki/Maricao_State_Forest"
+    ],
+    [
+     "Birdingplaces: Bosque Estatal de Maricao",
+     "https://birdingplaces.eu/en/birdingplaces/puerto-rico/bosque-estatal-de-maricao"
+    ],
+    [
+     "Tossas & Delannoy, Journal of Caribbean Ornithology: Birds of Maricao State Forest",
+     "https://jco.birdscaribbean.org/index.php/jco/article/download/541/481/2950"
+    ],
+    [
+     "Encyclopedia.com: Puerto Rican sharp-shinned hawk",
+     "https://www.encyclopedia.com/environment/science-magazines/puerto-rican-sharp-shinned-hawk"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central",
+    "pr-west"
+   ]
+  },
+  {
+   "id": "toro-negro-forest",
+   "n": "Toro Negro State Forest",
+   "local": "Bosque Estatal de Toro Negro",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Mountain forest",
+   "pill": [
+    "Highest ground",
+    "c"
+   ],
+   "intro": "Puerto Rico's highest cloud forest, on the three tallest peaks of the Cordillera Central.",
+   "facts": [
+    [
+     "The peaks",
+     "Cerro de Punta, Cerro Jayuya and Cerro Rosa, the three highest on the island; Cerro de Punta is about 4,390 ft (1,338 m)",
+     "Wikipedia · Frommer's"
+    ],
+    [
+     "Highest lake",
+     "Lago Guineo, the highest lake on the island",
+     "Fodor's"
+    ],
+    [
+     "Waterfall",
+     "Salto de Doña Juana, about 200 ft",
+     "Fodor's"
+    ],
+    [
+     "Size",
+     "7,968 acres in seven separate pieces across Ponce, Jayuya, Orocovis, Ciales and Juana Díaz",
+     "Wikipedia"
+    ],
+    [
+     "Hawks",
+     "With Maricao, long the main stronghold of the Puerto Rican broad-winged and sharp-shinned hawks",
+     "US Fish and Wildlife Service"
+    ]
+   ],
+   "warn": [
+    "Mountain roads are steep and narrow, and heavy rain brings landslides and flash floods. Check the forecast and never cross a flooded road or river.",
+    "The path up Cerro de Punta is short but very steep. Go slowly and turn back in heavy rain."
+   ],
+   "src": [
+    [
+     "Wikipedia: Toro Negro State Forest",
+     "https://en.wikipedia.org/wiki/Toro_Negro_State_Forest"
+    ],
+    [
+     "Wikipedia: List of Puerto Rico state forests",
+     "https://en.wikipedia.org/wiki/List_of_Puerto_Rico_state_forests"
+    ],
+    [
+     "Fodor's: Bosque Estatal de Toro Negro",
+     "https://www.fodors.com/world/caribbean/puerto-rico/the-north-coast-and-the-cordillera-central/things-to-do/sights/state-provincial-park"
+    ],
+    [
+     "Frommer's: Toro Negro Forest Reserve",
+     "https://www.Frommers.com/destinations/toro-negro-forest-reserve"
+    ],
+    [
+     "US Fish and Wildlife Service: Recovery plan amendment for the Puerto Rican broad-winged and sharp-shinned hawks (2019)",
+     "https://fws.gov/sites/default/files/documents/news-attached-files/Puerto Rican Broad-Winged Hawk and Puerto Rican Sharp-Shinned Hawk Recovery Plan Amendment.pdf"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ]
+  },
+  {
+   "id": "guilarte-forest",
+   "n": "Guilarte State Forest",
+   "local": "Bosque Estatal de Guilarte",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Mountain forest",
+   "pill": [
+    "Mountain forest",
+    "g"
+   ],
+   "intro": "A state forest around Monte Guilarte in Adjuntas, high in the Cordillera Central.",
+   "facts": [
+    [
+     "Size and height",
+     "4,822 acres; Monte Guilarte rises to about 3,950 ft (1,200 m)",
+     "Wikipedia"
+    ],
+    [
+     "Towns",
+     "Adjuntas, Guayanilla, Peñuelas and Yauco",
+     "Wikipedia"
+    ],
+    [
+     "How it began",
+     "In 1935 the Puerto Rico Reconstruction Administration bought 3,500 acres around Monte Guilarte to keep as forest",
+     "Wikipedia"
+    ],
+    [
+     "Sharp-shinned hawk",
+     "One of the few mountain forests where the Puerto Rican sharp-shinned hawk still breeds",
+     "Encyclopedia.com · US Fish and Wildlife Service"
+    ]
+   ],
+   "warn": [
+    "Mountain roads are steep and narrow, and heavy rain brings landslides and flash floods. Check the forecast and never cross a flooded road or river."
+   ],
+   "src": [
+    [
+     "Wikipedia: Guilarte State Forest",
+     "https://en.wikipedia.org/wiki/Guilarte_State_Forest"
+    ],
+    [
+     "Encyclopedia.com: Puerto Rican sharp-shinned hawk",
+     "https://www.encyclopedia.com/environment/science-magazines/puerto-rican-sharp-shinned-hawk"
+    ],
+    [
+     "US Fish and Wildlife Service: Recovery plan amendment for the Puerto Rican broad-winged and sharp-shinned hawks (2019)",
+     "https://fws.gov/sites/default/files/documents/news-attached-files/Puerto Rican Broad-Winged Hawk and Puerto Rican Sharp-Shinned Hawk Recovery Plan Amendment.pdf"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ]
+  },
+  {
+   "id": "cueva-ventana",
+   "n": "Window Cave",
+   "local": "Cueva Ventana",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Cave · open to visitors",
+   "pill": [
+    "Open to visit",
+    "g"
+   ],
+   "intro": "A cave high on a limestone cliff in Arecibo whose mouth opens like a window over the Río Grande de Arecibo valley.",
+   "status": "Privately run, by guided tour only. It reopened on 20 May 2024. Book ahead and check hours before you travel.",
+   "facts": [
+    [
+     "Where",
+     "Off Route 10 near the line between Arecibo and Utuado",
+     "Puerto Rico Day Trips"
+    ],
+    [
+     "The visit",
+     "A guided walk through the cave to the window, with a helmet and light provided",
+     "Puerto Rico Day Trips · Wikipedia"
+    ],
+    [
+     "Two caves",
+     "There are two caves you can enter, right next to each other",
+     "Puerto Rico Day Trips"
+    ],
+    [
+     "Bats",
+     "A colony of bats lives in the caves",
+     "Caribbean Beat"
+    ]
+   ],
+   "warn": [
+    "Paths are wet and slippery and the walk is steep. Wear shoes with grip.",
+    "Formations take thousands of years to grow. Take nothing, leave nothing, no marks on the walls.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis)."
+   ],
+   "src": [
+    [
+     "Wikipedia: Cueva Ventana",
+     "https://en.wikipedia.org/wiki/Cueva_Ventana"
+    ],
+    [
+     "Puerto Rico Day Trips: Cueva Ventana",
+     "https://puertoricodaytrips.com/cueva-ventana"
+    ],
+    [
+     "Caribbean Beat: A cave with a view",
+     "https://www.caribbean-beat.com/issue-147/parting-shot"
+    ],
+    [
+     "Discover Puerto Rico: Cueva Ventana",
+     "https://www.discoverpuertorico.com/profile/cueva-ventana/9898"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst"
+   ]
+  },
+  {
+   "id": "cueva-del-indio",
+   "n": "Cueva del Indio, Arecibo",
+   "local": "Cueva del Indio",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Sea cave · nature reserve",
+   "pill": [
+    "Sacred site",
+    "v"
+   ],
+   "intro": "A sea cave in the limestone cliffs of Arecibo's Atlantic coast, named for the Taíno petroglyphs on its walls.",
+   "status": "A DRNA nature reserve on open coast. The DRNA removed the ladder into the cave in 2017 for safety; the cave is open to the sky and can be seen from above.",
+   "facts": [
+    [
+     "Protected",
+     "The Cueva del Indio Nature Reserve, cared for by the DRNA; the sea off it became a marine reserve in 2015",
+     "Wikipedia · Primera Hora"
+    ],
+    [
+     "Petroglyphs",
+     "Said to hold more petroglyphs than any other site on the coast",
+     "Puerto Rico Day Trips"
+    ],
+    [
+     "The coast",
+     "Natural rock arches line the shore around the cave",
+     "Primera Hora"
+    ],
+    [
+     "Damage",
+     "Some walls have been marked by visitors",
+     "Puerto Rico Day Trips"
+    ]
+   ],
+   "warn": [
+    "Waves break over these cliffs without warning and the rock is sharp. Stay back from the edge and never turn your back to the sea.",
+    "Never touch, mark or trace the petroglyphs."
+   ],
+   "anc": [
+    [
+     "The petroglyphs were made by the Taíno. This is a sacred place; it is named here, not described.",
+     "Wikipedia · Puerto Rico Day Trips"
+    ]
+   ],
+   "src": [
+    [
+     "Wikipedia: Cueva del Indio (Arecibo)",
+     "https://en.wikipedia.org/wiki/Cueva_del_Indio_(Arecibo)"
+    ],
+    [
+     "Puerto Rico Day Trips: Cueva del Indio",
+     "https://www.puertoricodaytrips.com/cueva-del-indio"
+    ],
+    [
+     "Primera Hora: La Cueva del Indio siempre impresiona",
+     "https://www.primerahora.com/entretenimiento/ph-mas-coge-calle/notas/la-cueva-del-indio-siempre-impresiona/"
+    ]
+   ],
+   "rg": [
+    "pr-northern-karst",
+    "pr-north-coast"
+   ]
+  },
+  {
+   "id": "aguas-buenas-caves",
+   "n": "Aguas Buenas cave system",
+   "local": "Cuevas de Aguas Buenas",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Caves · nature reserve",
+   "pill": [
+    "Ask first",
+    "y"
+   ],
+   "intro": "A system of caves and caverns in the hills of Aguas Buenas and Cidra, where the Río Cagüitas begins.",
+   "status": "A nature reserve cared for by the DRNA. The caves have no visitor facilities. Ask the DRNA before you go.",
+   "facts": [
+    [
+     "Protected",
+     "Made a nature reserve in October 2002",
+     "Puerto Rico, 2002 reserve act"
+    ],
+    [
+     "Size",
+     "About 1,800 cuerdas of watershed that feed the Río Cagüitas",
+     "Primera Hora"
+    ],
+    [
+     "Water underground",
+     "Rain soaks into the ground and runs both on the surface and underground through the caves",
+     "Puerto Rico, 2002 reserve act"
+    ],
+    [
+     "Bats",
+     "One of the oldest karst areas on the island and an important refuge for bats",
+     "Wikipedia"
+    ],
+    [
+     "Neighbors",
+     "A citizens' committee, the Comité de Ciudadanos Pro Cuevas de Aguas Buenas, works to protect the caves and the reserve",
+     "Primera Hora"
+    ]
+   ],
+   "warn": [
+    "Caves can kill without training and gear: floods, falls, getting lost and bad air. Never go alone, tell someone your plan, carry three lights.",
+    "Formations take thousands of years to grow. Take nothing, leave nothing, no marks on the walls.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis)."
+   ],
+   "src": [
+    [
+     "Puerto Rico act of 19 October 2002 creating the Aguas Buenas caves nature reserve (FAOLEX)",
+     "https://faolex.fao.org/docs/pdf/pue135518.pdf"
+    ],
+    [
+     "Wikipedia: Aguas Buenas Cave System",
+     "https://en.wikipedia.org/wiki/Aguas_Buenas_Cave_System"
+    ],
+    [
+     "Wikipedia: Nature reserves in Puerto Rico",
+     "https://en.wikipedia.org/wiki/Nature_reserves_in_Puerto_Rico"
+    ],
+    [
+     "Primera Hora: Belleza subterránea única",
+     "https://www.primerahora.com/estilos-de-vida/ph-mas-pa-aprender/notas/belleza-subterranea-unica"
+    ],
+    [
+     "Primera Hora: Defienden terrenos protegidos de reserva natural (2017)",
+     "https://www.primerahora.com/noticias/puerto-rico/notas/defienden-terrenos-protegidos-de-reserva-natural/"
+    ]
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ]
+  },
+  {
+   "id": "mona-island",
+   "n": "Mona Island",
+   "local": "Isla de Mona",
+   "sci": "",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Island · plateau and caves",
+   "pill": [
+    "Ask DRNA first",
+    "y"
+   ],
+   "intro": "An uninhabited limestone island in the Mona Passage: a flat plateau ringed by cliffs and full of caves.",
+   "status": "A DRNA nature reserve. Ask DRNA before you go to camp, hike, fish or hunt; it looks after the island. Visitors arrive by chartered boat. Only rangers and researchers live there.",
+   "facts": [
+    [
+     "The island",
+     "The whole island is a limestone plateau with near-vertical cliffs on all sides",
+     "NASA Earth Observatory"
+    ],
+    [
+     "Caves",
+     "Around 200 caves; the National Park Service calls its sea caves some of the largest and most unusual in the world",
+     "Wikipedia · NASA"
+    ],
+    [
+     "Guano",
+     "Bat and seabird droppings were mined from the caves as fertilizer until 1927",
+     "Wikipedia"
+    ],
+    [
+     "Mona iguana",
+     "Found nowhere else; it shelters in caves and rock cracks. Introduced pigs, goats and cats are its main threat",
+     "US Fish and Wildlife Service"
+    ],
+    [
+     "Protected",
+     "38,893 acres of land and sea, the largest protected natural area in Puerto Rico",
+     "Wikipedia"
+    ]
+   ],
+   "warn": [
+    "There is no shop, water or help on the island. Bring all your own food and water, and more water than you think you need.",
+    "Caves can kill without training and gear: floods, falls, getting lost and bad air. Never go alone, tell someone your plan, carry three lights.",
+    "Dust from bat droppings can cause a lung infection (histoplasmosis)."
+   ],
+   "anc": [
+    [
+     "Mona's caves hold Taíno petroglyphs and other markings. They are sacred places; they are named here, not described.",
+     "Wikipedia · topuertorico.org"
+    ]
+   ],
+   "src": [
+    [
+     "Wikipedia: Mona and Monito Islands Nature Reserve",
+     "https://en.wikipedia.org/wiki/Mona_and_Monito_Islands_Nature_Reserve"
+    ],
+    [
+     "Wikipedia: Isla de Mona",
+     "https://en.wikipedia.org/wiki/Isla_de_Mona"
+    ],
+    [
+     "NASA Earth Observatory: Mona Island",
+     "https://earthobservatory.nasa.gov/images/87589/mona-island"
+    ],
+    [
+     "USFWS fact sheet (Sea Grant Puerto Rico): Mona ground iguana",
+     "https://issuu.com/seagrantpr/docs/hojas_de_datos_usfws_espa/19"
+    ],
+    [
+     "Metro Puerto Rico 2025: Mona Island airstrip and visitor permits",
+     "https://www.metro.pr/noticias/2025/09/14/senado-evalua-medidas-para-rehabilitar-pista-de-aterrizaje-en-isla-de-mona/"
+    ],
+    [
+     "Primera Hora: Ecotourism and research on Mona",
+     "https://www.primerahora.com/noticias/gobierno-politica/notas/impulsan-el-desarrollo-turistico-y-de-investigaciones-en-mona/"
+    ],
+    [
+     "topuertorico.org: Mona",
+     "https://welcome.topuertorico.org/city/mona.shtml"
+    ],
+    [
+     "Culture Trip: Guide to Isla de Mona",
+     "https://theculturetrip.com/caribbean/puerto-rico/articles/the-ultimate-guide-to-isla-de-mona-the-galapagos-of-the-caribbean"
+    ]
+   ],
+   "rg": [
+    "pr-mona"
+   ]
+  }
+ ],
+ "kindTitle": "How to help",
+ "anc": [
+  [
+   "On St. John's north shore at Cinnamon Bay, archaeologists found a Taíno ceremonial site used for some 500 years, about 1000 to 1490. It is a sacred place; it is named here, not described.",
+   "Archaeology magazine · NPS"
+  ]
+ ],
+ "ancSrc": [
+  [
+   "Archaeology magazine: Taíno temple at Cinnamon Bay (2002)",
+   "https://archive.archaeology.org/0205/newsbriefs/beach.html"
+  ],
+  [
+   "NPS (Ken Wild): A timeline of Taíno development in the Virgin Islands",
+   "https://www.nps.gov/viis/learn/historyculture/upload/Taino-Timeline-an-IACA-presentationAccessible.pdf"
+  ]
+ ]
+}

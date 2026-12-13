@@ -1,0 +1,3310 @@
+{
+ "notice": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+ "fish": {
+  "gulf-sturgeon": {
+   "n": "Esturgeon du Golfe",
+   "intro": "Un poisson ancien, cuirassé, à queue de requin. Il se nourrit dans le Golfe en hiver et passe les mois chauds à se reposer dans la rivière, où il est célèbre pour ses bonds hors de l'eau.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Menacé",
+   "labelNote": "Menacé. La Suwannee accueille la plus grande montaison de Floride, mais le poisson reste rare dans tout le Golfe. Laissez-le dans l'eau.",
+   "trig": "Le frai a été observé à des températures de l'eau d'environ 17–23 °C (63–73 °F).",
+   "gap": "Pas un poisson de consommation dans cet atlas. Il est rare ; laissez-le dans l'eau.",
+   "share": [
+    "Les esturgeons qui sautent peuvent blesser gravement les plaisanciers, et une fillette a été tuée en 2015. Il n'y a aucun signe avant-coureur : ils sautent, c'est tout.",
+    "Allez lentement, surveillez tout autour du bateau et faites porter un gilet de sauvetage à tout le monde, surtout à ceux qui sont assis à l'avant.",
+    "Les sauts sont les plus fréquents là où les esturgeons se rassemblent dans des fosses profondes, du printemps jusqu'à la fin de l'été.",
+    "Si vous êtes impliqué dans une collision avec un esturgeon, signalez-le à la FWC pour qu'elle sache où le risque est le plus grand."
+   ],
+   "kind": [
+    "Si l'on en prend un par accident, gardez-le dans l'eau et relâchez-le vite et doucement.",
+    "Toute sa vie dépend d'une rivière qui coule librement : aucun barrage ne bloque la Suwannee, et c'est pourquoi sa remontée est la plus forte de Floride.",
+    "Aidez en gardant la rivière et les sources propres et vives, et en ralentissant sur l'eau."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière",
+     "De février à avril ; la remontée est la plus rapide en mars et en avril",
+     "Étudié ici"
+    ],
+    [
+     "Frai",
+     "Surtout en avril, sur le gravier du cours supérieur, vers 17–23 °C",
+     "Étudié ici"
+    ],
+    [
+     "Repos dans la rivière",
+     "Les adultes se rassemblent dans des fosses profondes et se nourrissent à peine de tout l'été",
+     "Étudié ici"
+    ],
+    [
+     "Retour vers le Golfe",
+     "Ils partent de la mi-septembre au début novembre ; tous sont de retour dans le Golfe début décembre",
+     "Étudié ici"
+    ],
+    [
+     "Les jeunes atteignent l'embouchure",
+     "Les jeunes de l'année arrivent à l'embouchure en janvier et en février",
+     "Étudié ici"
+    ]
+   ],
+   "life": [
+    "Certains esturgeons de la Suwannee fraient aussi en automne ; les études laissent penser que jusqu'à environ un poisson sur cinq est issu de la fraie d'automne.",
+    "Deux groupes génétiquement distincts utilisent la Suwannee, chacun fidèle à sa propre saison de fraie.",
+    "Ils peuvent vivre des décennies ; le plus vieil esturgeon de la Suwannee marqué puis recapturé avait environ 27–28 ans.",
+    "Rivière Suwannee : les adultes arrivent du Golfe surtout en mars et avril, jeûnent tout l'été dans la rivière, commencent à descendre vers septembre et partent fin octobre ou en novembre quand l'eau descend sous environ 68 °F. Une étude de 2025 a trouvé ici deux populations, l'une qui fraie au printemps et l'autre en automne. Ils sautent : la FWC demande aux plaisanciers d'aller lentement et de porter un gilet de sauvetage du printemps à l'été.",
+    "Apalachicola–Chattahoochee–Flint : l'une des sept rivières où l'esturgeon du Golfe fraie encore. Ils arrivent du Golfe en mars–mai et passent d'octobre/novembre à mars dans les baies et le Golfe près des côtes.",
+    "Rivière Choctawhatchee : l'esturgeon du Golfe fraie encore dans le réseau de la Choctawhatchee.",
+    "Bassin de la Mobile : les populations qui frayaient dans le réseau de la Mobile sont présumées disparues.",
+    "Rivières Pascagoula et Pearl : l'esturgeon du Golfe fraie dans les réseaux de la Pascagoula et de la Pearl. Dans la Pascagoula, ils commencent à quitter l'eau douce de fin septembre à la mi-octobre, quand l'eau se refroidit à environ 70–79 °F.",
+    "Rivières Escambia et Yellow–Blackwater : NOAA Fisheries les compte parmi les sept réseaux où l'esturgeon du Golfe se reproduit encore. Ils fraient au printemps et à l'automne ; au printemps, ils fraient dans le haut des rivières vers 59–68 °F."
+   ],
+   "ident": [
+    "Corps long avec des rangées de plaques osseuses (scutelles), une queue de requin et un long museau portant des barbillons devant une bouche en ventouse."
+   ]
+  },
+  "alabama-shad": {
+   "n": "Alose d'Alabama",
+   "intro": "Un hareng argenté du Golfe qui remonte chaque printemps les rivières à courant libre pour frayer sur le sable et le gravier, puis retourne à la mer.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "En déclin",
+   "labelNote": "Rare et en déclin dans toute son aire. La Suwannee est la limite est des lieux où elle fraie encore. Laissez-la dans l'eau.",
+   "trig": "Le frai a été observé à des températures de l'eau d'environ 19–23 °C (66–73 °F).",
+   "gap": "Pas un poisson de consommation dans cet atlas. Il est rare ; laissez-le dans l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau.",
+    "Aidez en soutenant les rivières libres et les passes à poissons sur les rivières barrées."
+   ],
+   "look": [
+    "Le hareng skipjack et l'alose à gésier partagent ces rivières. Pour les distinguer, il faut compter les branchiospines ; si vous n'êtes pas sûr, relâchez-le."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière",
+     "Commence en février et se poursuit au printemps",
+     "Rivières du Golfe en Floride"
+    ],
+    [
+     "Frai",
+     "Pic de la mi-mars à la mi-avril dans l'Apalachicola, vers 19–23 °C ; pas encore daté sur la Suwannee",
+     "Rivière Apalachicola"
+    ],
+    [
+     "Les adultes retournent en mer",
+     "Peu après le frai",
+     "Dans toute son aire"
+    ],
+    [
+     "Les jeunes partent en mer",
+     "Les jeunes de l'année partent vers l'eau salée avant leur premier hiver",
+     "Rivières du Golfe en Floride"
+    ],
+    [
+     "Remontée de frai",
+     "De février à mai · étudié dans cette rivière",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Pic de la remontée",
+     "Avril · étudié dans cette rivière",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Frai",
+     "De mars à mai · étudié dans cette rivière",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Remontée de frai",
+     "De mars à mai · étudié dans cette rivière",
+     "Apalachicola–Chattahoochee–Flint"
+    ],
+    [
+     "Remontée de frai",
+     "De février à mai · fenêtre régionale",
+     "Rivière Choctawhatchee"
+    ],
+    [
+     "Remontée de frai",
+     "De février à mai · fenêtre régionale",
+     "Bassin de la Mobile"
+    ],
+    [
+     "Remontée de frai",
+     "De février à mai · estimé pour cette rivière ou cet État",
+     "Rivières Pascagoula et Pearl"
+    ]
+   ],
+   "calGap": "Aucune étude n'a daté la remontée sur la Suwannee elle-même ; les dates viennent d'autres rivières du Golfe en Floride.",
+   "life": [
+    "Ne vit que quelques années (jusqu'à environ 6).",
+    "Les barrages des autres fleuves du Golfe lui coupent l'accès à ses frayères ; les rivières à cours libre comme la Suwannee comptent pour sa survie.",
+    "Apalachicola–Chattahoochee–Flint : les adultes entrent fin février, avec un pic de la mi-avril à la fin avril. Les éclosions réussies ont eu lieu quand l'eau se réchauffait entre 49–71 °F avec un bon débit. Des aloses ont été passées par l'écluse en mars–mai, et les jeunes aloses sont maintenant courantes en amont du barrage.",
+    "Rivière Choctawhatchee : des remontées de frai y ont été échantillonnées en 1999–2000. L'alose de l'Alabama remonte les rivières du Golfe en février–mai ; les mois valent pour tout le Golfe.",
+    "Bassin de la Mobile : cité parmi les poissons que les ouvertures d'écluses au printemps doivent aider, avec le blue sucker, le bar rayé et le poisson-spatule. Les mois valent pour tout le Golfe.",
+    "Rivières Pascagoula et Pearl : de jeunes aloses de l'Alabama se trouvent dans les trois rivières du bassin. Les éclosions réussies ont eu lieu dans une eau de 49–71 °F."
+   ],
+   "ident": [
+    "Hareng argenté aux flancs plats, en général de 12 à 18 pouces de long."
+   ]
+  },
+  "american-eel": {
+   "n": "Anguille d'Amérique",
+   "intro": "Née dans la mer des Sargasses, elle dérive jusqu'aux côtes d'Amérique du Nord sous forme de minuscule civelle transparente, vit des années dans les rivières et les sources, puis nage des milliers de milles pour retourner en mer frayer une seule fois et mourir.",
+   "mig": "Rivière → mer pour frayer",
+   "status": "En déclin",
+   "labelNote": "En déclin dans toute son aire. Prenez-en peu, ou aucune, et laissez passer les grandes anguilles argentées qui partent vers la mer.",
+   "eat": [
+    "Faites cuire l'anguille à cœur.",
+    "Les poissons du réseau de la Suwannee font l'objet d'avis sur le mercure pour plusieurs espèces ; consultez les conseils du Florida Department of Health pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Le nombre d'anguilles a baissé dans toute l'Amérique du Nord. Laissez les anguilles argentées, qui font leur unique voyage pour frayer.",
+    "Sa longue vie en eau douce dépend de rivières et de sources qui restent propres et reliées à la mer."
+   ],
+   "look": [
+    "Anguilles-vers et serpents : une anguille a des ouvertures branchiales et des nageoires ; un serpent a des écailles et pas de nageoires."
+   ],
+   "calx": [
+    [
+     "Vie dans la rivière et les sources",
+     "Les anguilles jaunes vivent des années dans les rivières, les ruisseaux et les sources",
+     "Rivières de Floride"
+    ],
+    [
+     "Jeunes arrivant de la mer",
+     "Les civelles sont échantillonnées chaque printemps sur la côte atlantique de la Floride ; le calendrier sur la côte du Golfe n'a pas encore été étudié",
+     "Côte atlantique de la Floride"
+    ],
+    [
+     "Départ en mer pour frayer",
+     "Les anguilles argentées partent de la fin de l'été jusqu'à l'automne",
+     "Dans toute son aire"
+    ],
+    [
+     "Adultes partant vers la mer",
+     "Chaque hiver, les anguilles adultes quittent leurs rivières et estuaires pour la mer des Sargasses",
+     "Dans toute son aire (U.S. Fish & Wildlife Service)"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à mars · estimé pour cette rivière ou cet État",
+     "Rivière St. Johns"
+    ],
+    [
+     "Les anguilles argentées partent en mer",
+     "De septembre à novembre · fenêtre régionale",
+     "Rivière St. Johns"
+    ]
+   ],
+   "life": [
+    "En Floride, les rares études sur les anguilles de l'intérieur ont porté sur les populations des sources, dont Peacock Springs, dans le comté de Suwannee.",
+    "Les anguilles argentées adultes ont le dos plus sombre, le ventre argenté et de grands yeux.",
+    "Elle vit dans les rivières et les estuaires tout le long de la côte atlantique, du Venezuela au Groenland et à l'Islande, ainsi que sur la côte du Golfe et dans le Mississippi.",
+    "Les courants océaniques portent les jeunes pendant un an au plus avant qu'ils n'atteignent la côte sous forme de civelles de 2 à 3 pouces de long.",
+    "Les femelles atteignent 4 pieds ; les mâles seulement un pied et demi environ. Une anguille peut vivre de 5 à plus de 40 ans.",
+    "Nos deux sources ne s'accordent pas sur le moment où les adultes partent : l'une dit de la fin de l'été à l'automne, l'autre dit l'hiver. Les deux sont indiquées.",
+    "Dans le Delaware, l'anguille est le principal poisson hôte dont les moules elliptio de l'Est ont besoin pour se reproduire, et ces moules représentent le plus grand poids de vie animale du fleuve.",
+    "Au New Hampshire, elle est assez commune dans les rivières côtières mais, à cause des barrages, elle n'occupe qu'une fraction des eaux qu'elle utilisait autrefois. Les anguilles argentées adultes commencent à descendre avec les premières fortes pluies du milieu de l'été et continuent jusqu'à la fin de l'automne (New Hampshire Fish and Game).",
+    "Rivière St. Johns : les civelles sont suivies non loin de janvier à mars. Les anguilles argentées partent en mer à l'automne ; leur départ du St. Johns n'a pas été mesuré.",
+    "Rivière Merrimack : les anguilles d'Amérique remontaient autrefois le Merrimack en grand nombre, et elles sont l'un des quatre poissons au cœur du plan de 2021 pour rouvrir le passage aux barrages de la rivière."
+   ],
+   "ident": [
+    "Poisson en forme de serpent, avec une longue nageoire qui court le long du dos, contourne la queue et suit le ventre, et de petites nageoires pectorales derrière la tête.",
+    "Jaune-vert à brun olive pendant la croissance ; argentée quand elle est prête à frayer."
+   ]
+  },
+  "striped-mullet": {
+   "n": "Mulet cabot",
+   "intro": "Le mulet sauteur des rivières et des sources de Floride. Il broute les algues et les débris, remonte loin dans les rivières en été et se rassemble en bancs chaque automne pour aller frayer dans le Golfe.",
+   "mig": "Le long de la côte et au large",
+   "status": "Stable",
+   "labelNote": "En bonne santé et en rétablissement en Floride. Pêché pour être mangé ; laissez les reproducteurs d'automne faire leur migration.",
+   "eat": [
+    "Le Florida Department of Health classe le mulet parmi les poissons à faible teneur en mercure à choisir plutôt que ceux qui en contiennent beaucoup.",
+    "Consultez tout de même les conseils pour le plan d'eau exact où vous pêchez."
+   ],
+   "kind": [
+    "Laissez les grands bancs d'automne de mulets œuvés faire leur migration de frai ; ce sont les poissons de l'an prochain.",
+    "La FWC fixe chaque année les saisons et les quantités de mulet pour poursuivre le rétablissement ; voir la page actuelle."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière et des sources",
+     "Remonte les rivières sur de nombreux miles pendant l'été",
+     "Dans tout le Golfe"
+    ],
+    [
+     "En bancs dans le bas estuaire",
+     "Les poissons matures se rassemblent avant de partir au large",
+     "Dans tout le Golfe"
+    ],
+    [
+     "Frai au large",
+     "D'octobre à janvier, pic en novembre–décembre, à 40–50 miles au large",
+     "Dans tout le Golfe"
+    ],
+    [
+     "Départ vers le large pour frayer",
+     "De octobre à janvier · fenêtre régionale",
+     "Rivière St. Johns"
+    ],
+    [
+     "Pic du départ vers le large",
+     "De novembre à décembre · fenêtre régionale",
+     "Rivière St. Johns"
+    ],
+    [
+     "Départ vers le large pour frayer",
+     "De octobre à janvier · fenêtre régionale",
+     "Rivière Suwannee"
+    ],
+    [
+     "Pic du départ vers le large",
+     "De novembre à décembre · fenêtre régionale",
+     "Rivière Suwannee"
+    ]
+   ],
+   "calGap": "Aucune étude n'a daté le mulet sur la Suwannee elle-même ; les dates valent pour tout le Golfe.",
+   "life": [
+    "Les jeunes reviennent du large vers les estuaires en dérivant, une fois qu'ils mesurent environ un pouce.",
+    "Les mulets de Floride ont été fortement surpêchés avant l'arrêt de la pêche au filet de 1995 et se rétablissent depuis.",
+    "Rivière St. Johns : les adultes partent en bancs frayer au large, avec un pic en novembre et décembre.",
+    "Rivière Suwannee : dans le Golfe, le mulet cabot fraie au large d'octobre à janvier, avec un pic en novembre et décembre. Les dates valent pour tout le Golfe."
+   ],
+   "ident": [
+    "Tête arrondie, deux nageoires bien écartées sur le dos et de fines rayures sombres le long des flancs. On le voit souvent sauter.",
+    "Le mulet blanc (argenté) est plus petit, plus brillant et n'a pas de rayures."
+   ]
+  },
+  "atlantic-sturgeon": {
+   "n": "Esturgeon noir (esturgeon de l'Atlantique)",
+   "intro": "Un géant de la côte qui peut atteindre 14 pieds, 800 livres et 60 ans, et qui entre dans les rivières pour frayer.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "En voie de disparition",
+   "labelNote": "Laissez-le dans l'eau. Si l'un d'eux est pris par accident, relâchez-le avec le plus grand soin (New York).",
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; laissez-les dans l'eau.",
+   "share": [
+    "Les esturgeons bondissent hors de l'eau ; ils sont lourds et cuirassés. Sur les rivières où ils sautent, allez lentement et portez un gilet de sauvetage."
+   ],
+   "kind": [
+    "Si vous en ferrez un par accident, relâchez-le avec soin et rapidement.",
+    "Si vous trouvez un esturgeon échoué, blessé ou mort dans le Sud-Est, appelez la NOAA au (844) 788-7491 ou écrivez à noaa.sturg911@noaa.gov."
+   ],
+   "look": [
+    "L'esturgeon à museau court partage ces rivières. Les deux sont rares : relâchez l'un comme l'autre tout de suite."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Fin de l'été et automne, quand l'eau refroidit, dans des rivières de la Géorgie à la baie de Chesapeake ; certaines rivières ont aussi un groupe de printemps",
+     "De la Géorgie à la baie de Chesapeake"
+    ],
+    [
+     "Frai dans l'Hudson",
+     "Les adultes reviennent dans l'Hudson pour frayer en mai et en juin, puis retournent en mer ; les jeunes restent dans le fleuve de 2 à 6 ans",
+     "Fleuve Hudson"
+    ]
+   ],
+   "calGap": "Dates de l'Hudson ajoutées d'après New York. Les mois du Delaware et du Connecticut ne sont pas encore ajoutés.",
+   "life": [
+    "Les jeunes à peine éclos dérivent vers l'eau saumâtre et peuvent y rester de 1 à 5 ans avant de gagner la côte.",
+    "Des barrages bloquent ses frayères sur la Cape Fear, le Santee-Cooper et la Savannah. Les collisions avec des bateaux et les filets posés pour d'autres poissons tuent aussi des esturgeons.",
+    "Il vit du Maine à la Floride. Dans le Nord-Est, les populations de la baie de New York et de la baie de Chesapeake sont en voie de disparition et celle du golfe du Maine est menacée.",
+    "La montaison de fraie de l'Hudson a été estimée à environ 870 adultes par an (600 mâles, 270 femelles) ; celle du Delaware à moins de 300. Les deux comptages sont anciens (vers 2012) et peuvent être dépassés.",
+    "De jeunes esturgeons noirs ont été trouvés récemment dans le cours inférieur du fleuve Connecticut, signe qu'il s'y reproduit peut-être de nouveau.",
+    "Rivière Cape Fear : Les deux y étaient autrefois abondants. L'alose, le bar rayé et les harengs de rivière ont aussi décliné ici ; on laisse les harengs de rivière tranquilles pour qu'ils se rétablissent.",
+    "Santee–Cooper : les deux sont en danger et utilisent le bassin de la Santee. Le SCDNR suit les migrations de l'esturgeon à museau court dans le cadre du Santee River Basin Accord.",
+    "Rivière Altamaha : les études de suivi suggèrent que l'esturgeon noir de l'Altamaha ne fraie qu'en automne. L'esturgeon à museau court finit parfois dans les filets à alose et est remis à la rivière.",
+    "Rivière St. Johns : en danger dans le Sud-Est. Des chercheurs locaux ont signalé en 2024 que des esturgeons sont de nouveau trouvés dans la rivière.",
+    "Rivières Pee Dee et Edisto : en Caroline du Sud, la fraie a été notée à l'automne et au printemps dans la Pee Dee, l'Edisto, la Combahee et la Savannah, et peut-être dans la Waccamaw.",
+    "Baie de Chesapeake : dans les rivières de la Géorgie à la Chesapeake, les adultes fraient à la fin de l'été et à l'automne, et dans certaines de ces rivières un groupe distinct fraie au printemps. NOAA cite la James, la York et la Rappahannock parmi les rivières à esturgeons de la baie."
+   ],
+   "ident": [
+    "Cinq rangées de plaques osseuses, quatre barbillons devant la bouche et une queue de requin.",
+    "Noir bleuté à brun olive dessus, blanc dessous. Plus grand que l'esturgeon à museau court, avec une bouche plus petite."
+   ]
+  },
+  "shortnose-sturgeon": {
+   "n": "Esturgeon à museau court",
+   "intro": "Le plus petit esturgeon des rivières de la côte est, qui passe la plus grande partie de sa vie dans l'estuaire de la rivière.",
+   "mig": "Estuaire → vers l'amont pour frayer",
+   "status": "En voie de disparition",
+   "labelNote": "En voie de disparition. Laissez-le dans l'eau.",
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; laissez-les dans l'eau.",
+   "kind": [
+    "Si vous en ferrez un par accident, relâchez-le avec soin et rapidement.",
+    "Si vous trouvez un esturgeon échoué, blessé ou mort dans le Sud-Est, appelez la NOAA au (844) 788-7491 ou écrivez à noaa.sturg911@noaa.gov."
+   ],
+   "look": [
+    "L'esturgeon de l'Atlantique partage ces rivières. Les deux sont rares : relâchez l'un comme l'autre tout de suite."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière",
+     "De janvier à avril dans le Sud",
+     "Rivières du sud"
+    ],
+    [
+     "Les adultes redescendent",
+     "Peu après le frai",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Notre source ne donne ni la température de l'eau du frai ni les dates rivière par rivière.",
+   "life": [
+    "Il éclot en eau douce et passe la plus grande partie de son temps dans l'estuaire. Après la fraie, les adultes redescendent vite vers l'aval.",
+    "Vit environ 30 ans en moyenne et peut atteindre 67 ans. Grandit jusqu'à 4.5 pieds et 50 livres.",
+    "Il allait autrefois au sud jusqu'au fleuve St. Johns, en Floride. Aujourd'hui il vit dans au moins 41 baies et rivières, dont la Cape Fear, la Cooper, la Savannah et l'Altamaha.",
+    "Ses menaces sont les barrages, la mauvaise qualité de l'eau, le dragage, les prélèvements d'eau et les filets posés pour d'autres poissons.",
+    "Son aire allait autrefois du fleuve Saint-Jean, au Nouveau-Brunswick, au fleuve St. Johns, en Floride.",
+    "Sur le fleuve Connecticut, les barrages bloquent sa migration et modifient les débits qui donnaient autrefois le signal de la fraie ; les poissons en aval du barrage de Holyoke sont coupés des frayères situées en amont.",
+    "Des esturgeons à museau court marqués près d'Albany dans les années 1990 y ont été repris en avril 2026, près de 30 ans plus tard.",
+    "Rivière Cape Fear : Les deux y étaient autrefois abondants. L'alose, le bar rayé et les harengs de rivière ont aussi décliné ici ; on laisse les harengs de rivière tranquilles pour qu'ils se rétablissent.",
+    "Santee–Cooper : les deux sont en danger et utilisent le bassin de la Santee. Le SCDNR suit les migrations de l'esturgeon à museau court dans le cadre du Santee River Basin Accord.",
+    "Rivière Savannah : les adultes fraient en hiver et au printemps, de janvier à avril, et la plupart quittent l'eau douce peu après. Certains esturgeons noirs des rivières du sud remontent en automne ou aux deux saisons.",
+    "Rivière Altamaha : les études de suivi suggèrent que l'esturgeon noir de l'Altamaha ne fraie qu'en automne. L'esturgeon à museau court finit parfois dans les filets à alose et est remis à la rivière.",
+    "Rivière St. Marys : en danger et présent dans la St. Marys. Toute observation aide les chercheurs de la FWC : signalez-la.",
+    "Rivière St. Johns : en danger depuis des décennies. Un guide de 2023 indique que la population du St. Johns a peut-être disparu ou presque.",
+    "Rivières Pee Dee et Edisto : le South Carolina DNR signale des populations possibles dans l'Ashepoo, la Combahee et l'Edisto et dans les rivières de la baie de Winyah (Pee Dee, Waccamaw et Black) ; on sait peu de leur état. Ils semblent rarement quitter la rivière où ils sont nés."
+   ],
+   "ident": [
+    "Plus petit que l'esturgeon noir, avec une bouche plus grande et un museau plus court."
+   ]
+  },
+  "striped-bass": {
+   "n": "Bar rayé",
+   "intro": "Un grand poisson côtier rayé qui entre chaque printemps en eau douce ou saumâtre pour frayer. La St. Johns est l'extrémité sud de son aire atlantique.",
+   "mig": "Mer ou estuaire → eau douce pour frayer",
+   "status": "En rétablissement",
+   "labelNote": "Le stock de l'Atlantique est sous sa taille cible et en cours de rétablissement. Son état dans chaque rivière du Sud-Est reste à vérifier ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "La NOAA le décrit comme une bonne source de protéines pauvres en graisses et de sélénium. Les valeurs de laboratoire pour 100 g restent à ajouter.",
+   "eat": [
+    "Fleuve Hudson : le Department of Health de New York dit de ne pas manger de bar rayé pêché entre Troy et Catskill. Certains y restent longtemps après le frai et présentent des taux de PCB souvent trois à quatre fois plus élevés que les bars plus au sud.",
+    "Les conseils sur la quantité que l'on peut manger sans danger varient selon l'État et le plan d'eau. Consultez la page du service de santé de votre État pour la rivière exacte."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher ; les quantités et les tailles sont fixées pour aider le stock à se reconstituer."
+   ],
+   "calx": [
+    [
+     "Remontée pour frayer",
+     "Printemps",
+     "Dans toute son aire"
+    ],
+    [
+     "Remontée de frai dans l'Hudson",
+     "Les adultes remontent de l'océan chaque printemps pour frayer ; des équipes de l'État y capturent des poissons en frai d'avril à juin",
+     "Fleuve Hudson"
+    ],
+    [
+     "Remontée de frai",
+     "De mars à avril · étudié dans cette rivière",
+     "Rivière Roanoke"
+    ],
+    [
+     "Retour vers la mer",
+     "De mai à juin · estimé pour cette rivière ou cet État",
+     "Rivière Roanoke"
+    ],
+    [
+     "Remontée de frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Roanoke"
+    ],
+    [
+     "Frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Roanoke"
+    ],
+    [
+     "Remontée de frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Cape Fear"
+    ],
+    [
+     "Frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Cape Fear"
+    ],
+    [
+     "Frai",
+     "De avril à mai · estimé pour cette rivière ou cet État",
+     "Rivière Savannah"
+    ],
+    [
+     "Repos dans les ruisseaux frais des sources",
+     "De juin à août · étudié dans cette rivière",
+     "Rivière St. Johns"
+    ],
+    [
+     "Frai",
+     "D'avril au début de juin · étudié dans cette rivière",
+     "Baie de Chesapeake"
+    ]
+   ],
+   "calGap": "Notre source dit seulement « printemps ». Les mois du St. Johns et d'autres rivières du Sud-Est ne sont pas encore ajoutés.",
+   "life": [
+    "Sur la côte est, il va du fleuve Saint-Laurent au fleuve St. Johns, et dans le Golfe de la Floride à la Louisiane.",
+    "Certains adultes passent presque toute leur vie dans les rivières et les estuaires ; d'autres vivent dans l'océan.",
+    "Les larves dérivent vers les eaux de croissance des deltas, des bras de mer et des estuaires.",
+    "Peut atteindre 5 pieds et 77 livres, et vivre 30 ans. Les adultes mangent de petits poissons, des crabes et des calmars.",
+    "Présent à l'embouchure du fleuve Connecticut.",
+    "L'Hudson est une pouponnière pour les jeunes à peine éclos.",
+    "Pour la troisième année de suite (2023–2025), le relevé de l'État de New York a constaté une faible reproduction du bar rayé dans l'Hudson ; la raison n'est pas connue.",
+    "Rivière Roanoke : les poissons nés ici commencent leur migration de frai en mars et entrent dans la rivière quand l'eau monte dans les 60 °F. Le bas des 60 les attire sur les frayères ; le pic de frai est à 64–68 °F. La NCWRC échantillonne Weldon chaque semaine du début avril à la mi-mai. Après le frai, ils retournent dans l'Albemarle Sound.",
+    "Rivière Cape Fear : le bar rayé du Cape Fear dépend de l'empoissonnement. En 2018, l'eau qui se réchauffait à la mi-avril a lancé leur remontée de frai ; les prélèvements d'œufs sont les plus fortes entre Lock and Dams 2 et 3.",
+    "Rivière Savannah : les œufs de bar rayé et d'alose dérivent devant le Savannah River Site en avril et mai.",
+    "Rivière St. Johns : le frai naturel s'est arrêté au début des années 1970 ; empoissonné chaque année depuis 1972. En été, ils se tiennent dans les ruisseaux frais des sources comme Blue Spring.",
+    "Baie de Chesapeake : 70 à 90 pour cent des bars rayés de l'Atlantique fraient dans la baie, d'avril au début de juin, en eau douce ou saumâtre près des rives de ses rivières à marée. Ensuite, les adultes redescendent dans la baie, et certains continuent jusqu'à l'océan."
+   ],
+   "ident": [
+    "Corps trapu avec sept ou huit rayures sombres continues le long de chaque flanc.",
+    "Olive, bleu ou sombre dessus et blanc ou argenté dessous."
+   ]
+  },
+  "atlantic-salmon": {
+   "n": "Saumon atlantique",
+   "intro": "Les derniers saumons atlantiques sauvages des États-Unis remontent une poignée de rivières du Maine.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "En voie de disparition",
+   "labelNote": "En voie de disparition. Moins d'environ 1000 à 1200 adultes reviennent dans les rivières des États-Unis en une année. Laissez-le dans l'eau.",
+   "gap": "Pas un poisson de consommation dans cet atlas. Le saumon atlantique sauvage est en danger ; laissez-le dans l'eau.",
+   "kind": [
+    "Si vous en ferrez un par accident, relâchez-le tout de suite sans le sortir de l'eau.",
+    "Aidez en soutenant les passes à poissons et le retrait de barrages sur les rivières à saumon du Maine."
+   ],
+   "calx": [
+    [
+     "Les jeunes partent en mer",
+     "Printemps",
+     "Golfe du Maine"
+    ],
+    [
+     "Les adultes reviennent à leur rivière natale",
+     "De mai à octobre, après 1 à 3 ans en mer ; le frai suit en octobre et en novembre",
+     "Rivières du Maine"
+    ],
+    [
+     "Frai",
+     "Automne",
+     "Golfe du Maine"
+    ]
+   ],
+   "calGap": "Les mois valent pour les rivières du Maine dans leur ensemble. Les dates rivière par rivière pour le Kennebec et l'Androscoggin ne sont pas encore ajoutées.",
+   "life": [
+    "Les dernières populations sauvages des États-Unis vivent dans au moins huit rivières du Maine, dont la Penobscot, la Kennebec et l'Androscoggin.",
+    "La plupart passent deux hivers en mer avant de revenir.",
+    "Ses menaces sont les barrages, la faible survie en mer, l'habitat abîmé, les maladies et l'élevage de poissons.",
+    "La Penobscot voyait autrefois revenir de 75,000 à 100,000 saumons chaque année ; elle garde aujourd'hui la plus grande montaison qui reste aux États-Unis.",
+    "La survie en mer est très faible : sur 1,000 jeunes saumons qui quittent la Penobscot, environ 5 seulement reviennent adultes.",
+    "Depuis 1992, plus de 80 % des adultes revenus dans les rivières du Maine venaient de jeunes saumons ensemencés dans la Penobscot.",
+    "Rivière Merrimack : le saumon atlantique remontait autrefois le Merrimack en grand nombre. Chacune des cinq années avant 2021, dix ou moins sont revenus dans la rivière."
+   ],
+   "ident": [
+    "Les adultes de retour sont d'un argent vif, puis foncent jusqu'au bronze avant la fraie. En général de 28 à 30 pouces et de 8 à 12 livres.",
+    "Les jeunes ont des barres sombres verticales et des taches rouges et noires."
+   ]
+  },
+  "american-shad": {
+   "n": "Alose savoureuse",
+   "intro": "La plus grande des aloses de rivière, qui remonte les rivières de l'Atlantique de la Floride à Terre-Neuve.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Statut à confirmer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "trig": "Le frai culmine vers 65 °F, en général entre le coucher du soleil et minuit.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour la rivière exacte avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "La remontée commence en Floride",
+     "Dès novembre en Floride",
+     "Floride"
+    ],
+    [
+     "Remontée dans les eaux du nord",
+     "Mai ou juin",
+     "Rivières du nord"
+    ],
+    [
+     "Entrée dans l'Hudson",
+     "À un moment en avril, quand l'amélanchier (shadbush) fleurit",
+     "Fleuve Hudson"
+    ],
+    [
+     "Ouverture des ascenseurs à poissons sur la Susquehanna",
+     "À partir du 1 avril environ, ou dès que l'eau atteint 50°F",
+     "Rivière Susquehanna"
+    ],
+    [
+     "Remontée du Connecticut",
+     "Entre dans le fleuve fin mars ou en avril et atteint l'ascenseur à poissons de Holyoke Dam fin avril ou début mai",
+     "Fleuve Connecticut"
+    ],
+    [
+     "Redescente du Connecticut",
+     "Après le frai, les adultes redescendent, surtout de jour, en juin et en juillet ; les jeunes gagnent la mer de septembre à novembre",
+     "Fleuve Connecticut"
+    ],
+    [
+     "Remontée de frai",
+     "De mars à mai · estimé pour cette rivière ou cet État",
+     "Rivière Roanoke"
+    ],
+    [
+     "Remontée de frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Roanoke"
+    ],
+    [
+     "Frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Roanoke"
+    ],
+    [
+     "Remontée de frai",
+     "De février à avril · étudié dans cette rivière",
+     "Rivière Cape Fear"
+    ],
+    [
+     "Frai",
+     "De mars à mai · étudié dans cette rivière",
+     "Rivière Cape Fear"
+    ],
+    [
+     "Remontée de frai",
+     "De mars à mai · étudié dans cette rivière",
+     "Rivière Cape Fear"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · estimé pour cette rivière ou cet État",
+     "Santee–Cooper"
+    ],
+    [
+     "Remontée de frai",
+     "De février à avril · comptés ici",
+     "Santee–Cooper"
+    ],
+    [
+     "Frai",
+     "De mars à avril · estimé pour cette rivière ou cet État",
+     "Santee–Cooper"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · estimé pour cette rivière ou cet État",
+     "Rivière Savannah"
+    ],
+    [
+     "Retour vers la mer",
+     "De novembre à décembre · estimé pour cette rivière ou cet État",
+     "Rivière Savannah"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · étudié dans cette rivière",
+     "Rivière Savannah"
+    ],
+    [
+     "Frai",
+     "De janvier à avril · étudié dans cette rivière",
+     "Rivière Savannah"
+    ],
+    [
+     "Frai",
+     "De février à avril · estimé pour cette rivière ou cet État",
+     "Rivière Savannah"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à mars · estimé pour cette rivière ou cet État",
+     "Rivière Altamaha"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · estimé pour cette rivière ou cet État",
+     "Rivière Altamaha"
+    ],
+    [
+     "Remontée de frai",
+     "De février à mai · estimé pour cette rivière ou cet État",
+     "Rivière Altamaha"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à avril · fenêtre régionale",
+     "Rivière St. Marys"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à mars · estimé pour cette rivière ou cet État",
+     "Rivière St. Johns"
+    ],
+    [
+     "Pic de la remontée",
+     "De décembre à janvier · estimé pour cette rivière ou cet État",
+     "Rivière St. Johns"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à avril · estimé pour cette rivière ou cet État",
+     "Rivière St. Johns"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · étudié dans cette rivière",
+     "Rivière St. Johns"
+    ],
+    [
+     "Frai",
+     "De janvier à avril · étudié dans cette rivière",
+     "Rivière St. Johns"
+    ],
+    [
+     "Remontée de frai",
+     "Printemps · fenêtre régionale",
+     "Caroline du Nord"
+    ],
+    [
+     "Adultes relevés dans la rivière",
+     "De février à mai ou juin · étudié dans cette rivière",
+     "Rivière Ogeechee"
+    ],
+    [
+     "Jeunes relevés dans la rivière",
+     "De juillet à septembre · étudié dans cette rivière",
+     "Rivière Ogeechee"
+    ],
+    [
+     "Remontée de frai",
+     "Printemps · fenêtre régionale",
+     "Baie de Chesapeake"
+    ],
+    [
+     "À l'ascenseur à poissons du barrage Essex",
+     "Mai à début juillet · compté ici",
+     "Rivière Merrimack"
+    ]
+   ],
+   "calGap": "Notre source ne nomme aucune rivière. Les dates pour chaque rivière ne sont pas encore ajoutées.",
+   "life": [
+    "Au sud de la Caroline du Nord, les adultes fraient une fois et meurent. Dans les rivières du nord, ils peuvent retourner en mer et frayer de nouveau.",
+    "Une femelle peut pondre jusqu'à 600,000 œufs en une saison.",
+    "Le Delaware a eu autrefois les plus grandes montaisons d'aloses de tous les fleuves de la côte atlantique, sans doute des dizaines de millions de poissons. Sans barrage sur son cours principal, l'alose peut encore remonter 330 milles ou plus.",
+    "Sur la Susquehanna, quatre barrages se dressent sur le chemin. Chacun a un ascenseur ou une échelle à poissons, et au barrage de Conowingo les aloses sont transportées par camion et relâchées en amont pour frayer.",
+    "Les barrages qui bloquaient leurs frayères ont fait disparaître l'alose de nombreuses rivières dès le début des années 1800.",
+    "Au barrage de Holyoke, 324,172 aloses avaient été hissées de l'autre côté au 1er juillet 2025.",
+    "Au New Hampshire, la plupart des aloses remontent les fleuves Merrimack et Connecticut, et il reste quelques populations dans les rivières côtières. L'État transporte des adultes par camion en amont des barrages, et de jeunes aloses sont élevées à la Nashua National Fish Hatchery (New Hampshire Fish and Game).",
+    "Rivière Roanoke : l'alose savoureuse atteint les frayères de Weldon et Gaston au printemps. Le frai touchait à sa fin à la mi-mai 2018, et un groupe tardif est arrivé jusqu'à la fin mai en 2013.",
+    "Rivière Cape Fear : l'essentiel du frai de l'alose savoureuse a lieu en aval de Lock and Dam 1. La pêche au filet en aval a commencé le 20 février en 2015, signe que la remontée avait commencé, et la NCWRC échantillonne au printemps jusqu'à ce que l'eau devienne trop chaude.",
+    "Santee–Cooper : l'alose entre dans les rivières de Caroline du Sud quand l'eau atteint 55 °F, en général de la mi-janvier à avril ; le pic de frai est en général en mars et avril. L'ascenseur les compte à leur passage.",
+    "Rivière Savannah : l'alose savoureuse fraie dans la rivière de janvier à avril ; les œufs dérivent vers l'aval et les jeunes partent à la fin de l'automne ou au début de l'hiver. Environ 158,000–217,000 aloses ont atteint l'écluse et le barrage en 2001–2002. Au printemps de hautes eaux de 2020, elles sont passées jusqu'aux Augusta Shoals.",
+    "Rivière Altamaha : le Georgia DNR réserve la pêche de l'alose à janvier–mars, pendant la remontée ; voyez ses dates actuelles. Une étude de 2023–2024 a échantillonné de la mi-janvier à la fin mai pour trouver où l'alose fraie dans le haut du réseau ; les sites ne sont pas encore publiés.",
+    "Rivière St. Marys : l'alose savoureuse, l'alose hickory et le gaspareau bleu entrent dans la St. Marys en hiver et au printemps pour frayer.",
+    "Rivière St. Johns : les aloses de Floride meurent après le frai. Le pic de déplacement vient avec l'eau la plus froide de l'année, environ 57–68 °F.",
+    "Rivières Neuse et Tar : chaque printemps, l'alose savoureuse, appelée alose blanche en Caroline du Nord, remonte la Roanoke, la Chowan, la Neuse, la Tar et la Cape Fear pour frayer.",
+    "Rivière Ogeechee : le Georgia DNR y relève les aloses adultes chaque mois de février à mai ou juin, et les jeunes en juillet, août et septembre.",
+    "Rivière Satilla : le Georgia DNR range la Satilla parmi les rivières où l'on pêchait autrefois l'alose, sans donner d'état actuel de la montaison.",
+    "Baie de Chesapeake : les aloses reviennent chaque printemps dans les rivières de la baie pour frayer. Elles ne sont plus pêchées pour la vente dans une grande partie de la région, et les agences réempoissonnent les rivières avec des aloses d'élevage. Les jeunes restent dans des eaux de nourricerie, où ils mangent du zooplancton et des insectes.",
+    "Rivière Merrimack : les aloses remontent la rivière chaque printemps jusqu'à l'ascenseur à poissons du barrage Essex, à Lawrence (Massachusetts), premier barrage de la rivière. En 2006, les premières aloses sont arrivées le 5 mai ; le New Hampshire indique que la montaison se termine en général entre début et mi-juillet. Un plan de 2021 visant à ouvrir sept autres barrages pourrait presque doubler l'habitat de fraie des aloses et des gaspareaux, de 4,200 à plus de 7,200 acres."
+   ],
+   "ident": [
+    "Dos bleu ou vert et flancs argentés, avec une tache sombre derrière l'opercule suivie d'une rangée de taches plus petites.",
+    "Les femelles atteignent couramment environ 24 pouces et les mâles environ 20."
+   ]
+  },
+  "sea-lamprey": {
+   "n": "Lamproie marine",
+   "intro": "Un poisson en forme d'anguille, indigène de l'Atlantique, qui construit des nids de pierres dans les rivières, fraie une seule fois et meurt.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Indigène de la côte atlantique",
+   "labelNote": "Un poisson indigène des rivières de l'Atlantique. Laissez-la finir sa migration.",
+   "gap": "Pas un poisson de consommation dans cet atlas.",
+   "kind": [
+    "Ne dérangez ni les nids ni les poissons en train de frayer."
+   ],
+   "calx": [
+    [
+     "Remontée et frai",
+     "Entre dans les ruisseaux au début du printemps ; le frai a été observé en avril et peut se prolonger jusqu'en été",
+     "Dans toute son aire"
+    ],
+    [
+     "Frai dans les rivières du Massachusetts",
+     "Mai et juin, quand les ruisseaux atteignent 50 à 59°F ; les œufs éclosent en deux semaines environ",
+     "Rivières Connecticut et Merrimack (Massachusetts)"
+    ]
+   ],
+   "calGap": "Les mois des rivières Connecticut et Merrimack viennent du Massachusetts. Les autres rivières du Nord-Est ne sont pas encore ajoutées.",
+   "life": [
+    "Les mâles dégagent graviers et pierres pour former un nid en croissant ; les femelles aident parfois.",
+    "Les adultes se reproduisent une fois et meurent.",
+    "Les jeunes vivent enfouis dans la vase et le sable du ruisseau pendant environ 4 à 17 ans, en filtrant leur nourriture dans l'eau.",
+    "La même espèce a gagné les Grands Lacs par des canaux dans les années 1800. Là, c'est une nouvelle venue ; sur la côte atlantique, elle est indigène.",
+    "Le fleuve Connecticut a l'une des plus grandes montaisons de lamproie marine connues de la côte est.",
+    "Les comptages au barrage de Holyoke, sur le Connecticut, situent les effectifs d'aujourd'hui à environ la moitié de ce qu'ils étaient.",
+    "Leurs nids de pierres nettoient le lit de la rivière, et d'autres poissons comme les ménés, les ouitouches et les truites utilisent ensuite les nids abandonnés.",
+    "Au New Hampshire, elle remonte le Connecticut, le Merrimack et les rivières côtières jusqu'au premier obstacle qu'elle ne peut franchir ; les barrages la tiennent à l'écart de la plupart de ses frayères préférées (New Hampshire Fish and Game).",
+    "Rivières du Sud-Est : la page de l'USFWS ne donne leur aire d'origine que comme la côte atlantique de l'est des États-Unis ; aucune rivière du Sud-Est n'est donc encore placée ici (vérifié le 28 Nov 2026).",
+    "Rivière Merrimack : les lamproies marines remontaient autrefois le Merrimack en grand nombre, et elles sont l'un des quatre poissons au cœur du plan de 2021 pour rouvrir le passage aux barrages de la rivière."
+   ],
+   "ident": [
+    "De 305 à 610 mm de long, brun foncé à noir, avec des marbrures sur le dos.",
+    "Deux nageoires dorsales bien séparées et une queue en forme de bêche."
+   ]
+  },
+  "humpback-chub": {
+   "intro": "Un petit poisson de la famille des carpes qui vit dans les canyons chauds et rocheux du fleuve Colorado, avec une bosse derrière la tête.",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "status": "Rare",
+   "labelNote": "Rare, et sous protection depuis 1973. Il ne reste que cinq populations. Laissez-le dans l'eau.",
+   "trig": "Fraie quand l'eau atteint 15 à 20 °C (59 à 68 °F).",
+   "gap": "Pas un poisson de consommation dans cet atlas. Il est rare ; laissez-le dans l'eau.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Printemps, quand l'eau atteint 59 à 68 °F",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Notre source ne donne pas les mois exacts dans chaque canyon.",
+   "life": [
+    "Il reste cinq populations : quatre dans des canyons en amont du lac Powell (Black Rocks, Westwater, Desolation et Gray, et Cataract) et une dans le Grand Canyon, avec la rivière Little Colorado et le ruisseau Havasu.",
+    "Un poisson reste d'ordinaire dans un tronçon de rivière de 16 à 32 km.",
+    "Vit de 20 à 40 ans.",
+    "Les grands barrages et le fort usage de l'eau ont changé le débit du fleuve, et des poissons apportés d'ailleurs mangent les jeunes."
+   ],
+   "ident": [
+    "Une bosse relevée derrière la tête et un corps mince et aplati.",
+    "Les adultes atteignent environ 1.5 pied et 2.6 livres."
+   ]
+  },
+  "razorback-sucker": {
+   "intro": "Un grand meunier à longue vie du fleuve Colorado, avec une crête osseuse tranchante derrière la tête.",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "status": "En voie de disparition",
+   "labelNote": "En voie de disparition. Il peut vivre plus de 40 ans, mais des poissons venus d'ailleurs mangent ses œufs et ses jeunes. Laissez-le dans l'eau.",
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; laissez-les dans l'eau.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Pendant les hautes eaux de printemps, à tout moment d'environ novembre à juin selon la température de l'eau",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Notre source ne donne pas les mois de frai pour chaque rivière et chaque lac.",
+   "life": [
+    "Les adultes gagnent des bancs de galets pour pondre et reviennent aux mêmes bancs chaque printemps.",
+    "Les jeunes à peine éclos dérivent vers les bras morts et les milieux humides inondés au bord de la rivière.",
+    "Vit plus de 40 ans.",
+    "Les barrages ont changé le débit du fleuve, sa température et ses plaines inondables, et des poissons apportés d'ailleurs mangent les œufs et les jeunes."
+   ],
+   "ident": [
+    "Une crête osseuse, comme une lame de rasoir, derrière la tête.",
+    "Olive, plus sombre dessus et plus clair dessous ; jusqu'à environ 3 pieds et environ 10 livres."
+   ]
+  },
+  "colorado-pikeminnow": {
+   "intro": "Le plus grand poisson de la famille des carpes indigène d'Amérique du Nord, qui atteignait autrefois six pieds de long, et un grand voyageur du fleuve Colorado.",
+   "mig": "Parcourt jusqu'à 200 milles dans la rivière pour frayer",
+   "status": "Rare",
+   "labelNote": "Rare, et sous protection depuis 1973. Laissez-le dans l'eau.",
+   "gap": "Pas un poisson de consommation dans cet atlas. Il est rare ; laissez-le dans l'eau.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Vers les bancs de frai",
+     "Fin du printemps",
+     "Dans toute son aire"
+    ],
+    [
+     "Frai",
+     "De la mi-juin à la fin juin",
+     "Dans toute son aire"
+    ]
+   ],
+   "life": [
+    "Les adultes peuvent parcourir plus de 200 milles pour atteindre les bancs de gravier où ils fraient.",
+    "Il atteignait autrefois 6 pieds et 88 livres ; le plus long pris ces derniers temps mesurait environ 4 pieds.",
+    "Vit plus de 50 ans.",
+    "Vit aujourd'hui dans les rivières Colorado, Green et San Juan ; les poissons de la San Juan viennent d'écloseries.",
+    "Les grands barrages et l'usage de l'eau ont changé le débit du fleuve et bloqué ses déplacements."
+   ],
+   "ident": [
+    "Blanc argenté, le ventre crème, avec une longue mâchoire sans dents."
+   ]
+  },
+  "rio-grande-silvery-minnow": {
+   "intro": "Un petit poisson qui nageait autrefois dans le Rio Grande et le Pecos jusqu'au Golfe et qui ne survit plus que dans un seul tronçon du Nouveau-Mexique.",
+   "mig": "Les œufs dérivent vers l'aval",
+   "status": "Vit dans 7 % de son ancienne aire",
+   "labelNote": "Il survit dans environ 7 pour cent des eaux où il vivait autrefois. Laissez-le dans l'eau.",
+   "gap": "Pas un poisson de consommation dans cet atlas.",
+   "kind": [
+    "Si vous en prenez un au filet par accident, remettez-le aussitôt dans la rivière."
+   ],
+   "calGap": "Notre source ne donne pas les mois de frai. Le frai dure un à deux mois.",
+   "life": [
+    "Il ne vit plus aujourd'hui que dans le Rio Grande, du barrage de Cochiti au réservoir d'Elephant Butte.",
+    "Il a disparu de la rivière Pecos et de la partie texane du Rio Grande.",
+    "Il lâche ses œufs en pleine eau, où ils dérivent juste sous la surface.",
+    "La plupart vivent environ 18 mois ; quelques-uns atteignent 3 ans."
+   ],
+   "ident": [
+    "Jusqu'à environ 4.6 pouces de long."
+   ]
+  },
+  "chinook-salmon": {
+   "n": "Saumon chinook",
+   "intro": "Le plus grand saumon du Pacifique. Ses montaisons remontent le Sacramento et le San Joaquin en Californie et, plus au nord, le Klamath, le Columbia, la Snake, le haut Willamette et les rivières de Puget Sound.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "En voie de disparition (montaison d'hiver du Sacramento)",
+   "labelNote": "La montaison d'hiver du Sacramento est en voie de disparition. Les montaisons de la rivière Snake, de Puget Sound, de la Vallée centrale et de la côte de Californie sont menacées. Il reste à vérifier quelles montaisons peuvent supporter la pêche.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher : certaines remontées comptent bien trop peu de poissons pour en prendre."
+   ],
+   "calx": [
+    [
+     "Frai de la remontée d'hiver",
+     "Été ; les œufs ont besoin d'eau froide pour vivre",
+     "Fleuve Sacramento"
+    ]
+   ],
+   "calGap": "Nos sources nomment des remontées d'hiver, de printemps, d'été et d'automne, mais ne donnent pas de mois pour l'entrée des adultes dans les rivières du Nord-Ouest, leur frai ou l'arrivée des jeunes à la mer. L'agence de Washington décrit les remontées par saison mais ne donne pas non plus de mois.",
+   "life": [
+    "Les jeunes descendent vers l'océan ; les poussées de hautes eaux en hiver et au printemps les aident à traverser le Delta.",
+    "La plupart vivent de 3 à 4 ans.",
+    "Ses menaces sont les barrages qui bloquent les frayères, l'eau prélevée dans les rivières, l'eau chaude pendant les sécheresses et les poissons apportés d'ailleurs.",
+    "Dans le Nord-Ouest, chaque rivière peut avoir plus d'une montaison, nommée d'après la saison où les adultes entrent : la rivière Snake a une montaison de printemps et d'été et une montaison d'automne.",
+    "Les chinooks de Puget Sound utilisent les rivières à partir de l'Elwha vers l'est ; la Skykomish, la rivière White et la Hamma Hamma sont parmi celles qui sont nommées.",
+    "Dans l'État de Washington, les montaisons de printemps et d'été entrent tôt et remontent des centaines de milles ; celles d'automne fraient plus près de la mer, souvent dans de petits ruisseaux côtiers. Toutes les montaisons atteignent leurs frayères à l'automne.",
+    "Les jeunes restent en eau douce de trois mois à un an avant d'aller en mer ; les chinooks de printemps restent d'ordinaire un an.",
+    "Sur la Klamath, quatre barrages ont été entièrement retirés au 2 octobre 2024, et le saumon peut de nouveau atteindre environ 400 milles d'habitat ; cet octobre-là, un chinook de la montaison d'automne a été vu dans un affluent de l'Oregon, le premier à y revenir depuis 1916 (État de Californie, NOAA Fisheries, Oregon Department of Fish and Wildlife, via VOA)."
+   ],
+   "ident": [
+    "Dos bleu-vert, flancs argentés et ventre blanc, avec des mouchetures noires sur le haut du corps et la queue.",
+    "Environ 3 pieds de long et, en général, 40 livres."
+   ]
+  },
+  "steelhead": {
+   "n": "Truite arc-en-ciel anadrome (steelhead)",
+   "intro": "Une truite arc-en-ciel qui va en mer, grossit beaucoup et revient frayer dans son ruisseau natal.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "En voie de disparition (sud de la Californie)",
+   "labelNote": "En voie de disparition dans le sud de la Californie. Menacée sur le reste de la côte de Californie, dans la Vallée centrale, dans le bassin de la rivière Snake et dans Puget Sound.",
+   "gap": "Pas un poisson de consommation dans cet atlas tant que ses remontées de Californie sont en danger ou menacées.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "calGap": "Nos sources ne donnent pas de mois pour le retour ou le frai des adultes, ni en California ni dans le Nord-Ouest. L'agence de Washington décrit les remontées par saison mais ne donne pas non plus de mois.",
+   "life": [
+    "Les truites arc-en-ciel qui restent en eau douce toute leur vie sont la même espèce ; les steelheads sont celles qui vont à l'océan.",
+    "Contrairement à la plupart des saumons du Pacifique, une steelhead peut frayer plus d'une fois.",
+    "Vit d'ordinaire de 5 à 8 ans.",
+    "Notre source nomme la rivière Carmel, la rivière Calaveras, le ruisseau Alameda et le ruisseau Prairie ; seule la Carmel est sur la carte pour l'instant.",
+    "Ses menaces sont les barrages, l'habitat abîmé et perdu et un climat qui change.",
+    "Dans le Nord-Ouest, nos sources nomment le Columbia (cours supérieur, moyen et inférieur), le bassin de la rivière Snake, le haut Willamette et Puget Sound, où les rivières Elwha, Green et White sont nommées.",
+    "Les obstacles qui l'arrêtent vont des ponceaux routiers mal posés aux grands barrages.",
+    "L'État de Washington a des montaisons d'été et d'hiver. Les poissons d'été entrent surtout en été dans les cours d'eau à l'est des Cascades et atteignent leurs frayères au printemps suivant. Les poissons d'hiver fraient plus près de la mer et voyagent moins.",
+    "En Oregon, les steelheads de la montaison d'hiver dominent les cours d'eau côtiers : elles reviennent en eau douce entre novembre et avril et fraient peu après. Les poissons de la montaison d'été reviennent entre mai et octobre (Oregon Department of Fish and Wildlife)."
+   ],
+   "ident": [
+    "Jusqu'à environ 40 pouces et 30 livres."
+   ]
+  },
+  "green-sturgeon": {
+   "n": "Esturgeon vert",
+   "intro": "Un esturgeon vert olive de la côte du Pacifique qui peut vivre de 60 à 70 ans.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Menacé (population du sud)",
+   "labelNote": "La population du sud, qui fraie dans le réseau du fleuve Sacramento, est menacée. Laissez-le dans l'eau.",
+   "gap": "Pas un poisson de consommation dans cet atlas. Il est menacé ; laissez-le dans l'eau.",
+   "kind": [
+    "Si vous en ferrez un par accident, relâchez-le avec soin."
+   ],
+   "look": [
+    "L'esturgeon blanc partage ces eaux. Si vous ne savez pas lequel vous avez ferré, relâchez-le."
+   ],
+   "calx": [
+    [
+     "Entrée dans la baie de San Francisco",
+     "De la mi-février au début mai, puis remontée du fleuve Sacramento",
+     "Fleuve Sacramento"
+    ]
+   ],
+   "life": [
+    "La population du sud fraie dans les rivières Sacramento, Feather et Yuba ; celle du nord dans la Klamath, l'Eel et la Rogue.",
+    "Les adultes fraient plusieurs fois dans leur vie, revenant à leur rivière d'origine tous les 3 à 5 ans, et ne se reproduisent pas avant l'âge de 15 ans environ.",
+    "Parmi ses menaces : les barrages, l'eau prélevée dans les rivières, la pollution, les collisions avec des bateaux et les algues nuisibles."
+   ],
+   "ident": [
+    "Vert olive ; en général de 4.5 à 6.5 pieds de long et jusqu'à 350 livres."
+   ]
+  },
+  "sockeye-salmon": {
+   "n": "Saumon rouge (sockeye)",
+   "intro": "Le saumon qui a besoin d'un lac : les jeunes grandissent dans les lacs et leurs ruisseaux avant d'aller en mer.",
+   "mig": "Mer → rivière et lac pour frayer",
+   "status": "En voie de disparition (rivière Snake)",
+   "labelNote": "La montaison de la rivière Snake est en voie de disparition et celle du lac Ozette est menacée. Laissez ces poissons dans l'eau.",
+   "gap": "Pas un poisson de consommation dans cet atlas pour ces deux remontées. D'autres remontées de saumon rouge restent à ajouter.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "calGap": "Notre source ne donne pas de mois pour les remontées ni pour le frai.",
+   "life": [
+    "Il fraie et grandit dans les lacs et les ruisseaux qui les alimentent, puis va en mer se nourrir et mûrir.",
+    "Vit d'ordinaire de 3 à 5 ans.",
+    "Ses menaces sont les barrages et les ponceaux qui ferment l'accès aux frayères, l'habitat abîmé et perdu, la pêche et un climat qui change.",
+    "Le saumon rouge a besoin d'un lac dans sa rivière : les jeunes y vivent un ou deux ans. Dans l'État de Washington, ce sont notamment le lac Washington, le lac Baker, le lac Ozette, le lac Quinault et le lac Wenatchee."
+   ],
+   "ident": [
+    "Environ 8 livres en moyenne et jusqu'à 3 pieds de long."
+   ]
+  },
+  "coho-salmon": {
+   "n": "Saumon coho",
+   "intro": "Un saumon argenté dont les jeunes passent au moins un été dans les ruisseaux, les estuaires et les milieux humides avant d'aller en mer.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Menacé (bas Columbia, côte de l'Oregon)",
+   "labelNote": "Menacé dans le bas Columbia, sur la côte de l'Oregon et sur les côtes du sud de l'Oregon et du nord de la Californie ; en voie de disparition sur la côte centrale de la Californie. Il reste à vérifier quelles montaisons peuvent supporter la pêche.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher : certaines remontées comptent bien trop peu de poissons pour en prendre."
+   ],
+   "calGap": "Notre source ne donne pas de mois pour le retour des adultes.",
+   "life": [
+    "Les jeunes restent dans les rivières, les estuaires et les milieux humides pendant au moins un été.",
+    "La plupart vivent trois ans.",
+    "Sur la côte centrale de la Californie, où le coho est en voie de disparition, la source nomme la rivière Russian et le ruisseau Scott ; ces eaux restent à ajouter au Sud-Ouest.",
+    "Ses menaces sont les barrages et les ponceaux qui ferment l'accès aux frayères, l'habitat abîmé et perdu, la pêche et un climat qui change.",
+    "Dans l'État de Washington, les adultes de retour se rassemblent à l'embouchure des ruisseaux et attendent que la pluie fasse monter l'eau avant de remonter. Ils fraient à l'automne, et les jeunes vont en mer à leur deuxième printemps, environ 18 mois plus tard.",
+    "Cours d'eau côtiers à saumon de Californie : le coho allait autrefois de la rivière Smith, près de l'Oregon, à la rivière San Lorenzo ; il a disparu de tous les affluents de la baie de San Francisco et de nombreux cours d'eau plus au sud. Les adultes entrent en eau douce de septembre à janvier et fraient surtout de novembre à janvier, parfois jusqu'en février ou mars. La plupart des jeunes passent environ un an en eau douce. Le groupe de la côte centrale de Californie est en voie de disparition ; dans le Klamath, ils remontent jusqu'au barrage Iron Gate et à la rivière Shasta."
+   ],
+   "ident": [
+    "Dos bleu métallique foncé, flancs argentés et ventre clair, avec des taches noires sur le haut de la nageoire caudale.",
+    "De 8 à 12 livres et de 2 à 2.5 pieds de long."
+   ],
+   "calx": [
+    [
+     "Entrée en eau douce pour frayer",
+     "De septembre à janvier · fenêtre régionale",
+     "Californie"
+    ],
+    [
+     "Frai",
+     "De novembre à janvier · fenêtre régionale",
+     "Californie"
+    ]
+   ]
+  },
+  "chum-salmon": {
+   "n": "Saumon kéta",
+   "intro": "Un grand saumon, qui pèse en moyenne de 8 à 15 livres.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Menacé (fleuve Columbia, montaison d'été de Hood Canal)",
+   "labelNote": "La montaison du fleuve Columbia et la montaison d'été de Hood Canal sont menacées. Laissez ces poissons dans l'eau.",
+   "gap": "Pas un poisson de consommation dans cet atlas pour ces deux remontées. D'autres remontées de saumon kéta restent à ajouter.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "calGap": "Notre source ne donne pas de mois pour les remontées ni pour le frai.",
+   "life": [
+    "Il fraie en rivière ; les jeunes vont en eau salée se nourrir et mûrir.",
+    "Vit d'ordinaire de 3 à 5 ans.",
+    "Ses menaces sont les barrages et les ponceaux qui ferment l'accès aux frayères, l'habitat abîmé et perdu, la pêche et un climat qui change.",
+    "Dans l'État de Washington, le saumon kéta fraie dans de petits ruisseaux côtiers et dans le cours inférieur de rivières plus grandes, où l'on peut en voir en grand nombre à l'automne. Les alevins ne passent que quelques jours en eau douce avant de gagner l'estuaire.",
+    "L'agence de la faune de l'Oregon nomme les rivières Kilchis et Miami pour le saumon kéta ; cet atlas les range parmi les rivières de la côte de l'Oregon. Sa page ne donne pas les mois de la montaison."
+   ],
+   "ident": [
+    "Dos bleu-vert métallique foncé avec des mouchetures noires et ventre pâle.",
+    "Peut atteindre 45 livres et 3.6 pieds."
+   ]
+  },
+  "eulachon": {
+   "n": "Eulakane",
+   "intro": "Un petit éperlan, aussi appelé hooligan ou oolichan, qui remonte les rivières en hiver et au printemps et meurt après la fraie.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Menacé (population du sud)",
+   "labelNote": "La population du sud est menacée. Ses effectifs ont chuté fortement à partir du milieu des années 1990.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "kind": [
+    "Les peuples autochtones pêchent toujours l'eulakane à leur manière traditionnelle pour se nourrir et se soigner. Leur savoir ne sera ajouté ici qu'à partir des sources publiées par chaque nation elle-même.",
+    "Laissez les remontées à ceux qui en dépendent, et à la rivière."
+   ],
+   "calx": [
+    [
+     "Remontées de frai",
+     "En général de décembre à juin",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Les dates rivière par rivière ne sont pas encore ajoutées ; l'État de Washington cite la Cowlitz comme rivière de fraie, sans donner de mois.",
+   "life": [
+    "Il va de la rivière Mad, en Californie, à la rivière Nass, en Colombie-Britannique.",
+    "La plupart des adultes meurent après la fraie.",
+    "Ses effectifs ont chuté à partir du milieu des années 1990, puis de nouveau de 2016 à 2018 ; les conditions de l'océan sont meilleures depuis 2020.",
+    "Ses menaces sont les changements à long terme de l'océan, les changements des rivières et les prises accidentelles dans les filets à crevettes.",
+    "Rivière Cowlitz : l'État de Washington cite la Cowlitz comme rivière de fraie. Les eulakanes reviennent toujours aux mêmes rivières pour frayer, avant la crue de printemps ; les œufs éclosent avec les plus forts débits du printemps, qui portent les jeunes jusqu'à la mer, où ils se nourrissent de copépodes."
+   ],
+   "ident": [
+    "Environ 8.5 pouces de long et 2.5 onces."
+   ]
+  },
+  "pacific-lamprey": {
+   "n": "Lamproie du Pacifique",
+   "intro": "Un poisson en forme d'anguille qui revient de la mer pour frayer et mourir.",
+   "mig": "Mer → rivière pour frayer",
+   "status": "Statut à confirmer",
+   "labelNote": "Un poisson indigène des rivières du Pacifique. L'état de sa population reste à vérifier ; laissez-la finir sa migration.",
+   "gap": "Pas un poisson de consommation dans cet atlas tant que le récit propre de chaque nation à son sujet n'est pas ajouté.",
+   "kind": [
+    "Plusieurs tribus ont tenu la lamproie pour un 'premier poisson'. Notre source ne nomme aucune nation, ce savoir n'est donc pas encore exposé ici.",
+    "Ne dérangez ni les lamproies en train de frayer ni leurs nids."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "De mars à juillet, selon l'endroit",
+     "Dans toute son aire"
+    ]
+   ],
+   "life": [
+    "Les jeunes vivent enfouis dans les sédiments de la rivière de deux à sept ans, puis passent jusqu'à cinq ans en mer.",
+    "Les adultes meurent de 3 à 36 jours après la fraie.",
+    "Elle vit sur tout le pourtour du Pacifique ; notre source nomme parmi ses fleuves le Columbia, le Klamath-Trinity, l'Eel et le Sacramento-San Joaquin.",
+    "Rivières de Californie : elles allaient autrefois des cours d'eau d'altitude de la Sierra jusqu'au Sacramento et remontaient les cours d'eau côtiers à saumon et à truite arc-en-ciel anadrome ; elles ont disparu de certaines parties du sud de la Californie et des eaux situées au-dessus des barrages et autres obstacles. Les adultes cessent de manger pendant leur migration, certains pendant deux à quatre mois, et fraient une seule fois dans un nid de gravier avant de mourir. Dans le Klamath, certaines attendent environ un an en eau douce et fraient au printemps. La Californie les classe parmi les espèces préoccupantes."
+   ],
+   "ident": [
+    "Les adultes mesurent de 1.5 à 2.5 pieds de long."
+   ]
+  },
+  "bull-trout": {
+   "n": "Omble à tête plate",
+   "intro": "Un poisson indigène des ruisseaux froids du Nord-Ouest.",
+   "mig": "Certains ne bougent pas ; d'autres passent entre ruisseaux, lacs et, rarement, la mer",
+   "status": "Statut à confirmer",
+   "labelNote": "Un poisson d'eau froide qui disparaît quand les ruisseaux se réchauffent. L'état de sa population reste à vérifier ; relâchez tous ceux que vous prenez.",
+   "trig": "On le trouve rarement là où l'eau dépasse 59 à 64 °F.",
+   "gap": "Pas un poisson de consommation dans cet atlas.",
+   "kind": [
+    "Si vous en prenez un par accident, relâchez-le tout de suite, en le gardant dans l'eau."
+   ],
+   "look": [
+    "L'omble de fontaine a des marques sombres sur la nageoire dorsale ; l'omble à tête plate n'en a pas. Si vous n'êtes pas sûr, relâchez le poisson."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "D'août à novembre, parfois jusqu'en décembre",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Les mois de fraie sont donnés pour toute l'aire ; pas encore de dates rivière par rivière.",
+   "life": [
+    "Certains ombles à tête plate vivent toute leur vie dans un seul ruisseau ; d'autres passent dans de plus grandes rivières ou des lacs, et quelques-uns vont en mer.",
+    "Ses menaces sont l'habitat abîmé, les barrages et les seuils qui bloquent ses déplacements, et les poissons apportés d'ailleurs.",
+    "Rivière Tieton : l'omble à tête plate record de l'État de Washington venait de la rivière Tieton, dans le comté de Yakima. Ce sont des ombles, proches parents du touladi et de l'omble de fontaine ; comme ce dernier, ils ont des taches claires sur fond sombre, contrairement à la truite arc-en-ciel et à la truite fardée. Certains passent de petits ruisseaux à de plus grandes rivières, à des lacs ou à des réservoirs, puis reviennent au ruisseau pour frayer. Ils ont besoin d'eau froide et se trouvent rarement là où l'eau dépasse 59 à 64 °F."
+   ],
+   "ident": [
+    "Pas de taches sur la nageoire dorsale, et des taches jaune pâle, orange ou saumon sur le corps.",
+    "Couramment 25 pouces de long."
+   ]
+  },
+  "white-sturgeon": {
+   "n": "Esturgeon blanc",
+   "intro": "Le géant des rivières du Nord-Ouest. Il peut dépasser 10 pieds, peser des centaines de livres et vivre plus de cent ans.",
+   "mig": "La plupart restent dans la rivière ; certains vont en mer",
+   "status": "Préoccupante pour la conservation (Washington)",
+   "labelNote": "Laissez-le tranquille pour l'instant : l'État de Washington le compte parmi les espèces qui ont le plus besoin de conservation, et aucun n'est gardé à Willapa Bay, Grays Harbor ou Puget Sound. Il reste à vérifier où il peut supporter la pêche.",
+   "gap": "Une description permettant de le distinguer de l'esturgeon vert, et les valeurs nutritives, restent à ajouter.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Un poisson qui se reproduit aussi lentement ne peut pas remplacer ce qui est prélevé vite. Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calGap": "Notre source ne donne pas les mois de frai.",
+   "life": [
+    "La plupart restent en eau douce toute leur vie ; certains vont en mer et se répandent dans les baies côtières et les estuaires.",
+    "Il est lent à se reproduire : il arrive à maturité entre 15 et 25 ans, et une femelle ne fraie que tous les 4 à 6 ans.",
+    "Dans l'État de Washington, il est nommé dans les rivières Columbia, Chehalis, Skagit, Stillaguamish et Snohomish, et dans Puget Sound.",
+    "Ses menaces sont l'eau plus chaude, les faibles débits de printemps et d'été qui réduisent ses frayères, les maladies et le manque de nourriture dans les estuaires."
+   ]
+  },
+  "pink-salmon": {
+   "n": "Saumon rose",
+   "intro": "Le plus petit saumon du Pacifique en Amérique du Nord, réglé sur une horloge stricte de deux ans : il fraie à 2 ans et meurt.",
+   "mig": "Mer → rivière pour frayer",
+   "labelNote": "Il n'a pas encore été vérifié si les montaisons de Puget Sound peuvent supporter la pêche ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Les adultes reviennent et fraient",
+     "En général d'août à octobre",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Notre source ne nomme aucune rivière du Puget Sound et ne donne pas de mois locaux.",
+   "life": [
+    "Il va de l'Alaska au centre de la Californie, mais ne se reproduit pas en nombre au sud de Puget Sound.",
+    "Les montaisons du sud fraient d'ordinaire les années impaires, et bien plus de poissons reviennent sur la côte ouest ces années-là.",
+    "Tous les adultes meurent après la fraie.",
+    "L'agence de l'État de Washington dit que les montaisons de saumon rose dans l'État n'ont lieu que les années impaires. NOAA Fisheries dit que certaines rivières de Puget Sound ont des montaisons les années paires. Les deux sont indiquées en attendant que ce soit tranché.",
+    "L'agence de l'État de Washington nomme la rivière Stillaguamish, dans le comté de Snohomish."
+   ],
+   "ident": [
+    "En moyenne de 20 à 25 pouces et de 3.5 à 5 livres."
+   ]
+  },
+  "paddlefish": {
+   "n": "Spatulaire",
+   "intro": "Un ancien poisson de rivière au long museau en forme de pagaie. Il peut atteindre 7 pieds et près de 200 livres.",
+   "mig": "Parcourt jusqu'à des centaines de milles dans la rivière pour frayer",
+   "labelNote": "Son statut n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée. Il a déjà disparu du bassin des Grands Lacs.",
+   "gap": "Les menaces, une description plus complète et les valeurs nutritives restent à ajouter.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Un poisson qui a besoin de hautes eaux et de gravier propre pour se reproduire se perd facilement. Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Remontée de frai",
+     "Fin du printemps, quand l'eau est haute",
+     "Dans toute son aire"
+    ],
+    [
+     "Remontée de la rivière",
+     "De janvier à avril · étudié dans cette rivière",
+     "Bassin de la Mobile"
+    ],
+    [
+     "Frai",
+     "De février à avril · étudié dans cette rivière",
+     "Bassin de la Mobile"
+    ],
+    [
+     "Remontée de la rivière",
+     "De mars à mai · étudié dans cette rivière",
+     "Rivières Tennessee et Cumberland"
+    ],
+    [
+     "Frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivières Tennessee et Cumberland"
+    ]
+   ],
+   "calGap": "Notre source dit seulement « fin du printemps » ; les mois montrés sont notre lecture de cela, et aucun mois local n'est donné.",
+   "life": [
+    "Les adultes peuvent parcourir des centaines de milles avant de frayer.",
+    "Les œufs sont pondus sur des bancs de gravier propre, sans vase ; les jeunes à peine éclos dérivent vers l'aval jusqu'à des fosses plus profondes.",
+    "Il vit dans tout le bassin du Mississippi, du sud-ouest de l'État de New York au centre du Montana et au sud jusqu'à la Louisiane, et dans les fleuves du Golfe de la baie de Mobile à la baie de Galveston.",
+    "On rapporte que certains vivent 50 ans ou plus.",
+    "Bassin de la Mobile : les poissons-spatules marqués sont surtout restés entre les deux barrages et sont revenus sous Millers Ferry au printemps, si bien que les chercheurs ont recommandé d'ouvrir les écluses de janvier à avril. Dans la Tenn-Tom, le frai a été suivi de fin février à avril, avec un pic à 62–67 °F après une forte crue.",
+    "Rivières Tennessee et Cumberland : dans le réservoir Old Hickory, les poissons-spatules sont remontés jusque sous Cordell Hull pendant la période de frai de mars–mai ; des œufs ont été trouvés à partir du 13 avril en 1977."
+   ]
+  },
+  "river-herring": {
+   "n": "Gaspareau et alose d'été",
+   "intro": "Deux petits harengs qui se pressent chaque printemps dans les rivières de la côte est pour frayer là où ils sont nés.",
+   "mig": "Mer → rivière pour frayer",
+   "labelNote": "Laissez-les tranquilles pour l'instant : leurs effectifs sont tombés bien en dessous des centaines de millions d'autrefois. Il reste à vérifier où les montaisons peuvent supporter la pêche.",
+   "gap": "La taille, la longévité, un moyen de distinguer les deux, d'autres rivières nommées et les valeurs nutritives restent à ajouter.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Les barrages et les passages routiers qui bloquent un ruisseau sont l'une des principales raisons de la baisse de leur nombre."
+   ],
+   "calx": [
+    [
+     "Remontée de frai de printemps",
+     "Chaque printemps ; notre source ne donne pas de mois, mars à mai est donc notre lecture",
+     "Dans toute son aire"
+    ],
+    [
+     "Aloses d'été entrant dans les ruisseaux de l'Hudson",
+     "De la fin avril à la mi-mai",
+     "Fleuve Hudson"
+    ],
+    [
+     "Remontée de frai",
+     "De février à avril · estimé pour cette rivière ou cet État",
+     "Santee–Cooper"
+    ],
+    [
+     "Remontée de frai",
+     "De février à avril · comptés ici",
+     "Santee–Cooper"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · fenêtre régionale",
+     "Rivière St. Marys"
+    ],
+    [
+     "Remontée de frai",
+     "De janvier à avril · estimé pour cette rivière ou cet État",
+     "Rivière St. Johns"
+    ],
+    [
+     "Fraie du gaspareau",
+     "De fin mars à la mi-mai · étudié dans cette rivière",
+     "Massachusetts"
+    ],
+    [
+     "Fraie de l'alose d'été",
+     "De fin avril à juin · étudié dans cette rivière",
+     "Massachusetts"
+    ],
+    [
+     "À l'ascenseur à poissons du barrage Essex",
+     "Avril à juin · compté ici",
+     "Rivière Merrimack"
+    ]
+   ],
+   "calGap": "Notre source ne donne pas de mois par région ; les mois montrés sont notre lecture de « printemps ».",
+   "life": [
+    "Ils vivent le long de la côte est, de la Floride au Maine.",
+    "Les adultes retournent aux rivières où ils sont nés.",
+    "Leurs menaces sont les barrages, les traverses de route et les constructions qui ferment ou abîment leurs ruisseaux, la pêche excessive, y compris les prises accidentelles dans d'autres pêches, et la pollution.",
+    "Sur la Susquehanna, les ascenseurs à poissons des barrages fonctionnent chaque printemps pour l'alose et les gaspareaux, afin qu'ils atteignent les frayères du cours moyen et supérieur.",
+    "Sur la Kennebec, après le retrait du barrage Edwards en 1999, plus d'un million de poissons venus de la mer ont atteint la rivière Sebasticook en un an ; des montaisons ultérieures ont dépassé 5 millions, la plus grande montaison de gaspareau des États-Unis (NOAA Fisheries).",
+    "Sur la Penobscot, plus de 1.7 million de gaspareaux et d'aloses d'été ont passé en amont des barrages retirés en 2016, contre quelques milliers seulement auparavant (U.S. Fish & Wildlife Service).",
+    "Santee–Cooper : environ 350,000 gaspareaux bleus passent l'ascenseur chaque année. Les jeunes tout juste éclos restent plusieurs mois dans le bas de la rivière avant de partir en mer.",
+    "Rivière St. Marys : les dates du gaspareau bleu ici sont empruntées à l'étude du St. Johns voisin.",
+    "Rivière St. Johns : le gaspareau bleu est le plus rare des trois harengs qui remontent le St. Johns. Ils sont en amont dès janvier et dans la rivière au moins jusqu'en avril.",
+    "Rivières côtières du Massachusetts : le gaspareau fraie de fin mars à la mi-mai, quand l'eau atteint 51 °F ; l'alose d'été, de fin avril à juin, à 57 °F. Six rivières ont connu des montaisons de plus d'un demi-million de harengs : la Nemasket, la Back, la Monument, la Herring River (Harwich), le Herring Brook (Pembroke) et la Mystic. Les jeunes passent plusieurs mois en eau douce avant de gagner la mer.",
+    "Rivière Merrimack : en 2006, les premiers gaspareaux ont été comptés à l'ascenseur à poissons du barrage Essex le 18 avril, et la montaison était finie le 23 juin. Les gaspareaux sont l'un des quatre poissons au cœur du plan de 2021 pour le Merrimack, qui vise à rouvrir le passage aux barrages."
+   ]
+  },
+  "lahontan-cutthroat-trout": {
+   "n": "Truite fardée de Lahontan",
+   "intro": "La truite géante des lacs désertiques du Grand Bassin, qui atteignait autrefois environ 4 pieds et 40 livres.",
+   "mig": "Lac → ruisseau pour frayer (certains restent dans les ruisseaux)",
+   "labelNote": "À connaître, pas à prendre : son statut, eau par eau, n'a pas encore été vérifié.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calGap": "Notre source ne donne pas les mois de frai.",
+   "life": [
+    "Elle est indigène du bassin de Lahontan, dans le nord du Nevada, le nord-est de la Californie et le sud-est de l'Oregon.",
+    "Certaines vivent toute leur vie dans des ruisseaux, d'autres dans des lacs, et d'autres voyagent entre les lacs et les ruisseaux qui les alimentent ; elles nageaient autrefois environ 120 milles entre le lac Pyramid et le lac Tahoe.",
+    "Elle mange des insectes aquatiques, des crustacés, de petits poissons et des débris végétaux flottants.",
+    "En Oregon, les truites fardées de Lahontan indigènes vivent dans les bassins des ruisseaux Whitehorse et Willow, dans l'extrême sud-est. Autrefois répandue dans tout le bassin de Lahontan, elle ne survit plus que dans des secteurs indigènes limités (Oregon Department of Fish and Wildlife)."
+   ]
+  },
+  "apache-trout": {
+   "n": "Truite apache",
+   "intro": "Une truite dorée que l'on trouve seulement dans les ruisseaux froids des White Mountains de l'Arizona.",
+   "mig": "Se déplace dans le ruisseau pour frayer",
+   "labelNote": "Laissez-la tranquille : une truite menacée que l'on trouve seulement dans les White Mountains de l'Arizona.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "La White Mountain Apache Tribe a agi la première : en 1955, elle a fermé la pêche dans les eaux de la réserve qui abritaient encore des poissons indigènes, et elle a depuis géré le bois et le pâturage, construit des barrières contre les poissons non indigènes et retiré les truites envahissantes."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "De mars à la mi-juin",
+     "White Mountains"
+    ]
+   ],
+   "life": [
+    "Ses menaces sont le croisement avec des truites arc-en-ciel et des truites fardées ensemencées, les poissons non indigènes qui la mangent ou prennent sa place, et les ruisseaux abîmés."
+   ]
+  },
+  "bonytail": {
+   "intro": "Un poisson élancé des rivières du désert, autrefois présent dans les tronçons chauds des grands cours d'eau du Mexique au Wyoming, aujourd'hui maintenu en vie par des ensemencements.",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "labelNote": "Laissez-le tranquille : le plus rare des poissons indigènes en voie de disparition du fleuve Colorado.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Si vous en prenez un par erreur, relâchez-le tout de suite, doucement, dans l'eau."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Printemps ; notre source ne donne pas de mois, mars à mai est donc notre lecture",
+     "Bassin du fleuve Colorado"
+    ]
+   ],
+   "calGap": "Les mois montrés sont notre lecture de « printemps ».",
+   "life": [
+    "Il fraie sur les fonds rocheux des rivières, les rives des réservoirs et les milieux humides des plaines inondables.",
+    "Ses effectifs ont chuté avec les débits contrôlés du fleuve, l'habitat modifié, les poissons non indigènes qui le mangent ou prennent sa place, et le croisement avec d'autres espèces.",
+    "Il peut vivre environ 50 ans."
+   ]
+  },
+  "rio-grande-cutthroat-trout": {
+   "n": "Truite fardée du Rio Grande",
+   "intro": "La truite indigène du haut pays du Rio Grande, aujourd'hui repoussée dans les ruisseaux d'amont en altitude.",
+   "mig": "Se déplace dans le ruisseau pour frayer",
+   "labelNote": "Laissez-la tranquille : elle n'occupe plus qu'environ 12 % de ses eaux d'origine, soit à peu près 800 milles de ruisseaux, et les poissons de race pure sont surtout confinés aux ruisseaux d'amont (Colorado Parks and Wildlife). Si vous en prenez une, relâchez-la vite et doucement.",
+   "gap": "La source ne donne ni distances de migration ni effectif de population. Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Des agences d'État, fédérales et tribales travaillent ensemble depuis 2003 pour le maintenir dans toute son aire historique, en prélevant des œufs sauvages pour fonder de nouvelles populations et en retirant les poissons non indigènes."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Printemps après la fonte, de mars à juillet, quand l'eau approche 50°F",
+     "Colorado et Nouveau-Mexique"
+    ]
+   ],
+   "life": [
+    "Ses menaces sont le croisement et la concurrence avec des truites apportées d'ailleurs, les obstacles qui isolent les groupes les uns des autres, la vase venue des routes, des coupes de bois et du pâturage, l'eau plus chaude et moins riche en oxygène, les mines et l'irrigation, la sécheresse et les feux de forêt."
+   ],
+   "ident": [
+    "Les adultes des petits ruisseaux de tête de bassin mesurent en général de 6 à 10½ pouces de long."
+   ]
+  },
+  "cui-ui": {
+   "n": "Cui-ui",
+   "intro": "Un grand meunier à longue vie que l'on trouve seulement dans le lac Pyramid, au Nevada, et qui remonte la rivière Truckee pour frayer.",
+   "mig": "Lac → rivière pour frayer",
+   "status": "En voie de disparition",
+   "labelNote": "Laissez-le dans l'eau. En voie de disparition (IUCN). Il vit dans le lac Pyramid et nulle part ailleurs. Cette page repose sur un seul article d'encyclopédie ; il faut encore une source d'un organisme public ou de la tribu.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Aujourd'hui, le cui-ui est géré pour des raisons culturelles et écologiques, pas comme nourriture, dit notre source. N'en prenez pas et n'en mangez pas."
+   ],
+   "kind": [
+    "La Pyramid Lake Paiute Tribe entretient trois écloseries pour le cui-ui (Wikipedia). Le savoir propre de la tribu sur ce poisson n'est pas donné ici : il ne sera ajouté qu'à partir d'une source de la tribu elle-même."
+   ],
+   "calx": [
+    [
+     "Remontée de frai",
+     "Les adultes tentent de remonter la rivière Truckee à la mi-avril",
+     "Rivière Truckee"
+    ]
+   ],
+   "calGap": "Notre source ne donne que le début de la remontée. Elle ne dit ni combien de temps elle dure ni quand les jeunes retournent au lac.",
+   "life": [
+    "Il ne vit que dans le lac Pyramid. Il vivait aussi autrefois dans le lac Winnemucca, avant que ce lac ne s'assèche au 20e siècle.",
+    "Il vit environ 40 ans et n'est prêt à se reproduire qu'à huit ans ou plus.",
+    "Si la rivière est trop basse, les poissons peuvent tenter de frayer dans le lac même, le plus souvent sans grand succès parce que le lac est salé.",
+    "Il mange surtout de minuscules animaux à la dérive (zooplancton).",
+    "Le barrage Derby, construit en 1905, a détourné une grande partie du débit de la Truckee. L'eau basse et chaude à l'embouchure de la rivière fait rebrousser chemin aux adultes en migration, et pendant bien des années des décennies 1970 et 1980 aucun jeune n'a survécu."
+   ],
+   "ident": [
+    "Les mâles atteignent environ 53 cm et 1.6 kg ; les femelles environ 64 cm et 2.7 kg."
+   ]
+  },
+  "rainbow-smelt": {
+   "n": "Éperlan arc-en-ciel",
+   "intro": "Un petit poisson argenté et mince des rivières côtières, qui remonte frayer la nuit, juste après le départ des glaces.",
+   "mig": "Mer ou estuaire → eau douce pour frayer",
+   "status": "En déclin",
+   "labelNote": "En déclin : ses effectifs ont chuté fortement ces dernières décennies, les groupes au sud du Massachusetts ne semblent plus viables, et les prises dans Great Bay ont beaucoup baissé depuis les années 1980 (New Hampshire Fish and Game). Il reste à vérifier s'il peut supporter la pêche ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "share": [
+    "L'éperlan se pêche sous la glace à Great Bay en hiver. Notre source ne donne aucun conseil de sécurité sur la glace : renseignez-vous auprès des gens du coin avant d'y marcher."
+   ],
+   "eat": [
+    "Notre source ne dit rien sur la consommation de l'éperlan. Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Le méné de lac, le mulet à cornes et la capucette de l'Atlantique sont souvent confondus avec lui (New Hampshire Fish and Game)."
+   ],
+   "calGap": "Notre source ne donne pas de mois : le frai vient peu après la fonte des glaces, la nuit, sur plusieurs jours.",
+   "life": [
+    "L'éperlan côtier remonte les rivières jusqu'au premier obstacle au-dessus de la limite de la marée. L'éperlan qui vit dans les lacs et les étangs fraie sur des hauts-fonds de gravier.",
+    "Il vit peu de temps ; la plupart sont prêts à se reproduire dans leur deuxième année.",
+    "Il mange des vers marins, des crevettes et du zooplancton.",
+    "Il vit aussi dans de nombreux lacs et étangs de l'intérieur du New Hampshire, où il nourrit les saumons et les truites ensemencés."
+   ],
+   "ident": [
+    "Mince et cylindrique, avec un œil grand pour sa taille. Surtout argenté, avec du violet, du bleu et du rose sur les flancs et le ventre blanc. Il dépasse rarement 10 pouces."
+   ]
+  },
+  "coastal-cutthroat-trout": {
+   "n": "Truite fardée côtière",
+   "intro": "La truite fardée des ruisseaux côtiers et des étangs de castor de l'Oregon. Certaines descendent dans l'estuaire pour quelques mois et reviennent d'un argent vif.",
+   "mig": "Certaines restent dans les ruisseaux ; d'autres passent des mois dans l'estuaire",
+   "labelNote": "À connaître, pas à prendre : son statut, eau par eau, n'a pas encore été vérifié.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire. Notre source ne donne pas les mois de frai.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Les poissons venus de la mer reviennent en eau douce",
+     "Juillet et août",
+     "Cours d'eau côtiers de l'Oregon"
+    ]
+   ],
+   "life": [
+    "L'agence de la faune de l'Oregon décrit deux formes côtières : des poissons qui restent dans les ruisseaux et les étangs de castor des bassins côtiers, et des poissons anadromes.",
+    "Les poissons anadromes passent quelques mois de l'année dans des estuaires d'eau salée, près de leur rivière d'origine, et s'y nourrissent de crustacés et de petits poissons.",
+    "En eau salée, ils peuvent grandir d'environ un pouce par mois. Ils reviennent en eau douce en juillet et en août.",
+    "La page de l'agence ne donne pas les mois de fraie et ne nomme aucune rivière côtière."
+   ],
+   "ident": [
+    "Des marques rouge orangé sous la mâchoire inférieure, qui donnent son nom au poisson.",
+    "Les poissons de ruisseau ont le dos bleu-vert, du rouge le long du flanc, le ventre blanc et des taches peu ou très nombreuses. Dans les petits ruisseaux, ils ne dépassent parfois pas 8 à 9 pouces.",
+    "Les poissons anadromes sont d'un argent vif, comme une petite steelhead, et peuvent atteindre environ 18 pouces à leur retour."
+   ]
+  },
+  "hickory-shad": {
+   "n": "Alose hickory (hickory shad)",
+   "intro": "Une alose gris-vert et argentée de l'Atlantique qui entre chaque hiver dans les rivières côtières pour frayer en eau douce soumise à la marée.",
+   "status": "Statut à confirmer",
+   "mig": "Mer → rivière pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "L'alose savoureuse, l'alose d'été et le gaspareau sont souvent pris pour eux."
+   ],
+   "calx": [
+    [
+     "Remontée de frai",
+     "De février à avril · estimé pour cette rivière ou cet État",
+     "Rivière Roanoke"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à avril · estimé pour cette rivière ou cet État",
+     "Santee–Cooper"
+    ],
+    [
+     "Frai",
+     "De février à mars · estimé pour cette rivière ou cet État",
+     "Santee–Cooper"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à avril · fenêtre régionale",
+     "Rivière Altamaha"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à mars · fenêtre régionale",
+     "Rivière St. Marys"
+    ],
+    [
+     "Remontée de frai",
+     "De décembre à mars · estimé pour cette rivière ou cet État",
+     "Rivière St. Johns"
+    ],
+    [
+     "Remontée de frai",
+     "Printemps · fenêtre régionale",
+     "Caroline du Nord"
+    ]
+   ],
+   "life": [
+    "Ils vivent dans l'océan Atlantique et remontent les rivières pour frayer dans la plaine côtière.",
+    "En Caroline du Sud, ils fraient de février au début de mars en eau douce soumise à la marée : ruisseaux, marais inondés, bras morts et chenaux d'eau calme.",
+    "Ils mangent des poissons, de petits crabes, des insectes aquatiques, des calmars et des œufs de poisson.",
+    "Rivière Roanoke: La saison de printemps commence par les montaisons d'alose hickory à Weldon, suivies du bar rayé. Les mois sont estimés d'après les rapports de la NCWRC.",
+    "Santee–Cooper: L'alose hickory remonte vers l'intérieur de décembre à la mi-avril et fraie surtout en février et au début de mars. Les dates valent pour les rivières de Caroline du Sud en général.",
+    "Rivière Altamaha: L'alose hickory est pêchée avec l'alose savoureuse. Les dates indiquées sont celles de Caroline du Sud.",
+    "Rivière St. Marys: Les dates de l'alose hickory ici sont empruntées à l'étude de la St. Johns voisine.",
+    "Rivière St. Johns: L'alose hickory arrive dès décembre et reste jusqu'en mars. On ne sait pas où elle fraie ici.",
+    "Rivières Neuse et Tar : chaque printemps, l'alose hickory remonte la Roanoke, la Chowan, la Neuse et la Tar ; les montaisons peuvent parcourir des centaines de milles jusqu'aux sources. Sur la Roanoke, la meilleure pêche près de Weldon a lieu en général de la mi-mars au début d'avril, à 52–58 °F."
+   ],
+   "ident": [
+    "Gris-vert sur le dos et le haut des flancs, passant à l'argenté, avec une rangée de taches sombres le long des flancs.",
+    "La mâchoire inférieure dépasse le museau, et sa pointe est sombre.",
+    "En général de 14 à 24 pouces de long et environ 4 livres."
+   ]
+  },
+  "robust-redhorse": {
+   "n": "Chevalier robuste (robust redhorse)",
+   "intro": "Un meunier massif et bronzé des grands fleuves de l'Atlantique Sud. Décrit pour la première fois en 1870, il n'a été retrouvé que dans les années 1980, car on le confondait sans cesse avec des poissons semblables.",
+   "status": "Statut à confirmer",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "labelNote": "Trois groupes génétiquement distincts, dans les rivières Pee Dee, Savannah et Altamaha, sont suivis chacun à part. Les barrages leur barrent la route vers le gravier de fraie. Laissez-les dans l'eau.",
+   "trig": "La fraie a lieu vers 61–75 °F.",
+   "gap": "Pas un poisson de consommation dans cet atlas. Il est rare ; laissez-le dans l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau.",
+    "Aidez en soutenant les rivières libres et les passes à poissons sur les rivières barrées."
+   ],
+   "look": [
+    "D'autres chevaliers leur ressemblent beaucoup ; c'est pourquoi ils sont passés inaperçus si longtemps."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière",
+     "De février à mars · étudié dans cette rivière",
+     "Rivière Savannah"
+    ],
+    [
+     "Frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Savannah"
+    ],
+    [
+     "Remontée de la rivière",
+     "De février à mars · estimé pour cette rivière ou cet État",
+     "Rivière Altamaha"
+    ],
+    [
+     "Frai",
+     "De avril à mai · étudié dans cette rivière",
+     "Rivière Altamaha"
+    ]
+   ],
+   "life": [
+    "Ils vivent dans les grands fleuves du versant sud-atlantique, de la rivière Pee Dee en Caroline du Nord à la rivière Altamaha en Géorgie.",
+    "Ils peuvent vivre 27 ans ou plus.",
+    "Hors de la fraie, les adultes restent près du bois immergé, en eau profonde balayée par le courant, sur du sable. Ils fraient sur des lits de gros gravier en eau assez peu profonde.",
+    "Les adultes mangent surtout des larves de moucherons, des ostracodes et la corbicule asiatique introduite (Corbicula). Leurs dents de gorge en forme de molaires laissent penser qu'ils mangeaient autrefois des escargots et des moules indigènes.",
+    "Les barrages leur barrent la route vers le gravier de fraie, et le ruissellement et la vase des aménagements enfouissent les lits.",
+    "Rivière Savannah: Les migrations commencent entre février et la mi-mars. La fraie dure de fin avril à fin mai à 61–75 °F, sur des bancs de gravier comme celui observé en mai 2005.",
+    "Rivière Altamaha: La plus grande population connue vit dans l'Oconee. La fraie a été observée de fin avril jusqu'à la troisième semaine de mai.",
+    "Rivière Pee Dee : la Pee Dee abrite l'un des trois groupes génétiquement distincts, à l'extrémité nord de leur aire."
+   ],
+   "ident": [
+    "Un meunier au corps massif, au dos et aux flancs bronzés, avec des taches sombres le long du milieu du flanc.",
+    "Les jeunes ont le bord des nageoires rouge, qui pâlit avec l'âge.",
+    "Ils peuvent atteindre 31 pouces et 18.6 livres."
+   ]
+  },
+  "red-drum": {
+   "n": "Tambour rouge (redfish)",
+   "intro": "Le poisson rouge cuivré, le poisson d'estuaire le plus répandu de Floride, avec une ou plusieurs taches sombres en forme d'œil à la base de la queue.",
+   "status": "Statut à confirmer",
+   "mig": "Estuaire → passes et goulets pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai au large des passes",
+     "De août à décembre · fenêtre régionale",
+     "Rivière St. Johns"
+    ],
+    [
+     "Pic de la remontée",
+     "De septembre à octobre · fenêtre régionale",
+     "Rivière St. Johns"
+    ]
+   ],
+   "life": [
+    "Les jeunes restent près des côtes jusqu'à environ 30 pouces, vers l'âge de 4 ans.",
+    "En hiver, on les trouve sur les herbiers et les fonds vaseux ou sableux.",
+    "Ils mangent des poissons et des invertébrés.",
+    "Ils fraient environ d'août à décembre dans les passes, les goulets et les estuaires lagunaires autour de la Floride.",
+    "Rivière St. Johns: Les bancs de fraie se rassemblent devant les passes d'août à décembre, avec un pic de fin septembre à octobre. Les redfish remontent aussi la rivière presque toute l'année."
+   ],
+   "ident": [
+    "Corps cuivré-bronze, plus pâle vers le ventre.",
+    "Une ou plusieurs taches sombres cerclées à la base de la queue ; il arrive qu'un poisson n'en ait aucune.",
+    "Ils peuvent atteindre 61 pouces."
+   ]
+  },
+  "spanish-mackerel": {
+   "n": "Thazard atlantique (Spanish mackerel)",
+   "intro": "Un maquereau rapide qui vit en bancs, aux taches jaune doré, qui suit l'eau chaude vers le nord le long de la côte au printemps et revient vers le sud à l'automne.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Thazard barré (king mackerel) : leur ligne latérale plonge brusquement sous la deuxième nageoire dorsale. Chez le thazard atlantique, elle descend en pente douce de l'opercule à la queue.",
+    "Thazard franc (cero) : une rayure jaunâtre le long des flancs."
+   ],
+   "calx": [
+    [
+     "De passage le long de la côte",
+     "De mars à mai · fenêtre régionale",
+     "Rivière St. Johns"
+    ],
+    [
+     "De passage le long de la côte",
+     "De octobre à novembre · fenêtre régionale",
+     "Rivière St. Johns"
+    ]
+   ],
+   "life": [
+    "On les trouve dans toutes les eaux de Floride, près du rivage, près des côtes et au large, souvent sur les herbiers et les récifs.",
+    "Ils remontent vers le nord au printemps et reviennent vers le sud quand l'eau descend sous 70 °F. En hiver, ils sont absents des eaux du nord de la Floride.",
+    "Ils fraient au large du printemps à l'été.",
+    "Ils mangent de petits poissons et des invertébrés.",
+    "Rivière St. Johns: Le thazard atlantique passe le long du nord-est de la Floride vers le nord au printemps et revient dès que l'eau descend sous environ 70 °F."
+   ],
+   "ident": [
+    "Dos vert bleuté passant à des flancs et un ventre argentés, avec des taches irrégulières jaune doré sur les flancs.",
+    "Une tache noir bleuté à l'avant de la première nageoire dorsale.",
+    "Jusqu'à 36 pouces."
+   ]
+  },
+  "tarpon": {
+   "n": "Tarpon",
+   "intro": "Le grand tarpon argenté, cuirassé de grandes écailles, qui avale de l'air en surface et part jusqu'au large pour frayer.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Les pêcheurs les relâchent presque toujours, et en Floride ils ne sont pas vendus. Leur chair est peu prisée aux États-Unis, mais certaines personnes au Panama, aux Antilles et en Afrique la considèrent comme un mets de choix."
+   ],
+   "kind": [
+    "Les scientifiques étudient encore à quel point le tarpon se remet d'être pêché puis relâché.",
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Le long de la côte et à l'embouchure",
+     "De juin à août · fenêtre régionale",
+     "Rivière St. Johns"
+    ],
+    [
+     "De passage le long de la côte",
+     "De septembre à novembre · fenêtre régionale",
+     "Rivière St. Johns"
+    ]
+   ],
+   "life": [
+    "Ils grandissent lentement et ne fraient pas avant 6 ou 7 ans environ. Les mâles peuvent vivre plus de 30 ans, et les femelles dépasser 50.",
+    "Ils ont besoin d'air : une vessie natatoire modifiée leur permet d'avaler de l'air en surface.",
+    "Ils vivent surtout dans les eaux côtières, les baies, les estuaires et les lagunes à mangroves, et peuvent remonter les rivières jusqu'en eau douce. La température de l'eau limite leurs déplacements.",
+    "Les adultes partent vers des frayères au large, en général de mai à juillet. Les courants portent les jeunes vers les nourriceries côtières.",
+    "Les jeunes passent par un stade larvaire en forme de ruban (leptocephalus) que seuls quelques autres groupes de poissons partagent.",
+    "Les adultes mangent des poissons de pleine eau comme les mulets et les sars ; les jeunes mangent surtout du zooplancton.",
+    "Rivière St. Johns: Les bonnes années, le tarpon atteint le nord-est de la Floride dès le début de l'été et repasse vers le sud à l'automne."
+   ],
+   "ident": [
+    "Flancs argentés hauts et presque plats, couverts de grandes écailles.",
+    "Toutes les nageoires sont molles, sans épines.",
+    "Les femelles peuvent dépasser 8 pieds et approcher 355 livres ; les mâles sont en général plus petits."
+   ]
+  },
+  "sauger": {
+   "n": "Doré noir (sauger)",
+   "intro": "Un cousin mince et tacheté du doré jaune qui se rassemble dans les eaux d'aval sous les grands barrages de la rivière Tennessee pour frayer.",
+   "status": "Statut à confirmer",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Doré jaune (walleye) : il a de 19 à 22 rayons dorsaux mous (le doré noir de 17 à 20), une tache sombre à la base de la nageoire dorsale épineuse et une pointe blanche au lobe inférieur de la queue, là où celui du doré noir est marbré."
+   ],
+   "calx": [
+    [
+     "Rassemblés sous les barrages",
+     "De novembre à février · étudié dans cette rivière",
+     "Rivières Tennessee et Cumberland"
+    ],
+    [
+     "Frai",
+     "De mars à mai · étudié dans cette rivière",
+     "Rivières Tennessee et Cumberland"
+    ],
+    [
+     "Frai",
+     "De mars à mai · fenêtre régionale",
+     "Rivières Tennessee et Cumberland"
+    ]
+   ],
+   "life": [
+    "Ils sont répandus au Canada et dans le bassin du Mississippi. En Alabama, ils ne vivent que dans le réseau de la rivière Tennessee.",
+    "Ils vivent dans des bras morts calmes sur sable, vase ou roche, en général à l'embouchure des affluents, et dans les eaux d'aval plus profondes et rocheuses sous les barrages.",
+    "Les petits dorés noirs mangent de minuscules crustacés et des larves d'insectes ; les grands adultes ne mangent presque que des poissons.",
+    "Rivières Tennessee et Cumberland: Le suivi de la TWRA montre que les dorés noirs se rassemblent sous les grands barrages en automne et en hiver. Ils fraient de mars à mai dans les eaux d'aval de Wilson, Wheeler et Guntersville."
+   ],
+   "ident": [
+    "Un corps arrondi en forme de tube, avec une grande bouche et des dents pointues bien développées.",
+    "Des taches sur la nageoire dorsale épineuse, qui peuvent ressembler à des bandes.",
+    "Les adultes mesurent de 10 à 18 pouces. La plupart de ceux qu'on pêche pèsent 2 livres ou moins, mais ils peuvent atteindre 5."
+   ]
+  },
+  "white-bass": {
+   "n": "Bar blanc (white bass)",
+   "intro": "Un bar argenté et rayé qui ressemble à un bar rayé trapu et remonte en grands bancs chaque printemps pour frayer sous les barrages et sur les hauts-fonds.",
+   "status": "Statut à confirmer",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "trig": "La fraie commence quand l'eau atteint environ 53 °F (réservoir Center Hill, Tennessee).",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Bar rayé (striped bass) : le bar blanc est plus trapu, avec une tête plus petite et des nageoires dorsales plus rapprochées."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière",
+     "De mars à avril · fenêtre régionale",
+     "Rivières Tennessee et Cumberland"
+    ],
+    [
+     "Frai",
+     "De mars à mai · fenêtre régionale",
+     "Rivières Tennessee et Cumberland"
+    ],
+    [
+     "Remontée de la rivière",
+     "De février à mars · étudié dans cette rivière",
+     "Rivières Tennessee et Cumberland"
+    ],
+    [
+     "Frai",
+     "De mars à mai · étudié dans cette rivière",
+     "Rivières Tennessee et Cumberland"
+    ]
+   ],
+   "life": [
+    "En Floride, ils vivent surtout dans les réseaux des rivières Apalachicola et Ochlockonee.",
+    "Au début du printemps, les mâles remontent en grands bancs jusqu'à un barrage ou un autre obstacle, et les femelles suivent.",
+    "Ils fraient en eau courante sur des hauts-fonds ou des fonds durs. Une femelle peut pondre jusqu'à un demi-million d'œufs collants qui s'accrochent aux pierres et au gravier.",
+    "Ils mangent des vairons et des poissons-fourrage de pleine eau comme l'alose à gésier et l'alose fil.",
+    "Des femelles de bar blanc du Panhandle de Floride servent à élever le sunshine bass, un croisement avec le bar rayé.",
+    "Rivières Tennessee et Cumberland: Dans le réservoir Center Hill, les bars blancs ont remonté le courant fin février–début mars, une fois l'eau au-dessus de 45 °F, et ont frayé dès la mi-mars à 53 °F pendant six à huit semaines. En Alabama, ils fraient vers 60 °F, de fin février jusqu'en mai."
+   ],
+   "ident": [
+    "Blanc argenté avec cinq à huit rayures sombres sur les flancs. Les rayures sous la ligne latérale sont pâles et peuvent être irrégulières.",
+    "Le record de Floride est de 4.69 livres."
+   ]
+  },
+  "common-snook": {
+   "n": "Brochet de mer commun (common snook)",
+   "intro": "Un chasseur tropical à l'affût des mangroves, des baies et des passes du sud de la Floride, qui se rassemble chaque été dans les grandes passes pour frayer.",
+   "status": "Statut à confirmer",
+   "mig": "Estuaire → passes et goulets pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "La FWC indique que la chair est meilleure quand le poisson est frais et gardé sur la glace.",
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai dans les passes et goulets",
+     "D'avril ou mai à septembre ou octobre · fenêtre régionale",
+     "Floride"
+    ]
+   ],
+   "calGap": "Les eaux de la côte du Golfe autour de la baie de Tampa ne sont pas encore ajoutées.",
+   "life": [
+    "Ils vivent surtout le long de la côte sud de la Floride. Leur limite nord suit l'endroit où l'eau d'hiver reste près de 50 °F.",
+    "Ils deviennent léthargiques dans une eau plus froide que 65 °F.",
+    "Tous les snooks commencent leur vie en mâles ; entre environ 18 et 22 pouces, certains deviennent femelles.",
+    "Les jeunes snooks grandissent dans les mangroves abritées, les bayous et les rivières et ruisseaux d'eau douce, puis gagnent le bas de l'estuaire, plus salé, en mûrissant.",
+    "Les adultes ne voyagent en général pas beaucoup, surtout sur la côte du Golfe, et passent l'hiver dans le haut de l'estuaire.",
+    "Ils fraient d'avril ou mai jusqu'en septembre ou octobre. Parmi les frayères connues : les passes de Jupiter et de Lake Worth sur la côte atlantique, et John's Pass et Clearwater Pass sur la côte du Golfe.",
+    "Ils chassent à l'affût et ne poursuivent pas leur proie longtemps."
+   ],
+   "ident": [
+    "Une grande bouche à la mâchoire inférieure saillante, et une haute nageoire dorsale divisée en deux.",
+    "Dans les eaux de Floride, ils atteignent environ 48 pouces."
+   ]
+  },
+  "king-mackerel": {
+   "n": "Thazard barré (king mackerel)",
+   "intro": "Le plus grand des maquereaux de Floride, un poisson de bancs des eaux côtières et du large qui passe l'hiver au large du sud de la Floride et remonte vers le nord au printemps.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Thazard atlantique (Spanish mackerel) : leur ligne latérale descend en pente douce et ils ont une tache sombre à l'avant de la première nageoire dorsale. Chez le thazard barré, la ligne plonge brusquement sous la deuxième nageoire dorsale."
+   ],
+   "calx": [
+    [
+     "Hiver dans les eaux du sud de la Floride",
+     "Hiver · fenêtre régionale",
+     "Floride"
+    ],
+    [
+     "Vers le nord le long de la côte",
+     "Printemps · fenêtre régionale",
+     "Floride"
+    ],
+    [
+     "Frai au large",
+     "Milieu de l'été · fenêtre régionale",
+     "Floride"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons.",
+   "life": [
+    "Ils vivent dans les eaux côtières et du large, souvent près des jetées, et parfois en eau profonde.",
+    "Ils mangent surtout des poissons, et aussi des calmars.",
+    "Ils fraient au large au milieu de l'été."
+   ],
+   "ident": [
+    "Dos vert bleuté passant à des flancs et un ventre argentés, sans taches ; les jeunes peuvent avoir des taches jaunâtres.",
+    "Pas de tache sombre à l'avant de la première nageoire dorsale.",
+    "Jusqu'à 72 pouces."
+   ]
+  },
+  "cobia": {
+   "n": "Mafou (cobia)",
+   "intro": "Un poisson long, mince et brun, à la tête large et plate, avec une bande sombre de l'œil à la queue, souvent près des bouées, des pieux et des épaves.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Printemps et début de l'été · fenêtre régionale",
+     "Floride"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois, et ne décrit pas leurs déplacements ; les mois montrés sont notre lecture de ces saisons.",
+   "life": [
+    "Ils vivent dans les eaux côtières et proches du rivage, avec passes et baies, souvent près des bouées, des pieux et des épaves.",
+    "Ils mangent des crabes, des calmars et de petits poissons.",
+    "Ils fraient au printemps et au début de l'été."
+   ],
+   "ident": [
+    "Long et mince, avec une tête large et aplatie.",
+    "Brun, passant à un ventre blanchâtre, avec une bande sombre le long du flanc de l'œil à la queue.",
+    "Jusqu'à 6 pieds et 150 livres ; en général de 10 à 50 livres."
+   ]
+  },
+  "bluefish": {
+   "n": "Tassergal (bluefish)",
+   "intro": "Un chasseur de bancs au dos bleu et aux flancs argentés, qui suit les poissons-fourrage. Le stock du nord-est de l'Atlantique descend chaque hiver jusqu'à la côte est de la Floride.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Sur la côte est de la Floride pour l'hiver",
+     "Hiver · fenêtre régionale",
+     "Côte atlantique de la Floride"
+    ],
+    [
+     "Frai au large",
+     "Printemps et été · fenêtre régionale",
+     "Floride"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons.",
+   "life": [
+    "Ils voyagent en grands bancs de poissons de taille semblable, à la suite des bancs de poissons-fourrage.",
+    "Les jeunes restent près des côtes au printemps et en été, puis gagnent le large pour rejoindre les adultes en automne et en hiver.",
+    "Ils fraient au large au printemps et en été.",
+    "Beaucoup de poissons du stock du nord-est de l'Atlantique gagnent la côte est de la Floride pour l'hiver."
+   ],
+   "ident": [
+    "Bleu ou bleu-vert sur le dos, avec des flancs argentés.",
+    "La plupart de ceux pêchés sur la côte du Golfe pèsent moins de 3 livres ; sur la côte atlantique, ils deviennent bien plus grands, jusqu'à 27 livres."
+   ]
+  },
+  "atlantic-menhaden": {
+   "n": "Menhaden tyran (Atlantic menhaden)",
+   "intro": "Un petit poisson argenté et gras qui vit en bancs sur la côte atlantique, filtre le plancton de l'eau et nourrit une foule d'autres animaux.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai au large",
+     "De décembre à février · fenêtre régionale",
+     "Dans toute son aire"
+    ]
+   ],
+   "life": [
+    "Ils vivent dans les eaux côtières et les estuaires, de la Nova Scotia au nord de la Floride.",
+    "Ils peuvent vivre de 10 à 12 ans.",
+    "Ils se nourrissent en filtrant l'eau, surtout du phytoplancton et du zooplancton.",
+    "Les adultes fraient dans les eaux côtières au large de la côte est, avec un pic que l'on pense situé de décembre à février. Les jeunes passent environ un an dans les estuaires avant de rejoindre les bancs d'adultes.",
+    "Beaucoup voyagent le long de la côte, mais d'autres restent dans la même zone toute l'année.",
+    "Ils servent de nourriture au bar rayé et à d'autres poissons, ainsi qu'au balbuzard, aux aigles et à d'autres rapaces.",
+    "Baie de Chesapeake : ils sont communs à toutes les salinités de la baie et nagent en grands bancs près de la surface au printemps, en été et en automne. Les jeunes restent environ un an avant de partir rejoindre les bancs d'adultes."
+   ],
+   "ident": [
+    "Argenté, avec une nette tache noire sur l'épaule, juste derrière l'ouïe.",
+    "Adultes, ils atteignent environ 15 pouces et pèsent environ une livre."
+   ]
+  },
+  "spot": {
+   "n": "Tambour croca (spot)",
+   "intro": "Un petit tambour des baies et estuaires de l'Atlantique, avec une tache sombre derrière l'opercule, qui entre dans les estuaires chaque printemps et repart en mer pour frayer.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Dans les baies et les estuaires",
+     "Du printemps à la fin de l'été ou à l'automne · fenêtre régionale",
+     "Dans toute son aire"
+    ],
+    [
+     "Frai au large",
+     "De l'automne au début du printemps · fenêtre régionale",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons.",
+   "life": [
+    "Ils vivent dans les estuaires et les eaux côtières de la côte atlantique, du golfe du Maine à la Floride.",
+    "Ils entrent dans les baies et les estuaires au printemps et y restent jusqu'à la fin de l'été ou l'automne, puis gagnent le large pour frayer.",
+    "Ils fraient en mer de l'automne au début du printemps. Les jeunes gagnent les estuaires et grandissent dans des ruisseaux de marée peu salés.",
+    "Ils se nourrissent sur le fond, surtout de vers, de petits crustacés, de mollusques et de matière en décomposition.",
+    "Ils peuvent vivre environ six ans, mais ceux de plus de quatre ans sont rares."
+   ],
+   "ident": [
+    "Dos brun bleuté passant à des flancs cuivrés et à un ventre blanc argenté.",
+    "Une tache sombre derrière l'opercule. C'est le seul tambour de Floride à queue fourchue.",
+    "Jusqu'à 14 pouces."
+   ]
+  },
+  "atlantic-croaker": {
+   "n": "Tambour brésilien (Atlantic croaker)",
+   "intro": "Un tambour gris argenté à bronze des baies et estuaires du nord de la Floride, qui passe les mois chauds près des côtes et fraie au large à l'automne.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Dans les baies et les estuaires",
+     "Printemps, été et automne · fenêtre régionale",
+     "Floride"
+    ],
+    [
+     "Frai au large",
+     "Automne · fenêtre régionale",
+     "Floride"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons.",
+   "life": [
+    "En Floride, on les trouve surtout au nord de la baie de Tampa sur la côte du Golfe et au nord de Cape Canaveral sur la côte atlantique.",
+    "Les jeunes vivent dans les estuaires. Les plus âgés, de 2 à 3 ans, passent l'hiver dans les eaux profondes du large.",
+    "Ils entrent dans les baies et les estuaires au printemps, en été et en automne.",
+    "Ils fraient au large à l'automne.",
+    "Ils mangent des poissons et des invertébrés."
+   ],
+   "ident": [
+    "Corps gris argenté ou bronze, irisé sur la tête.",
+    "Jusqu'à 20 pouces et 4 livres."
+   ]
+  },
+  "southern-flounder": {
+   "n": "Cardeau du sud (southern flounder)",
+   "intro": "Un poisson plat qui repose au fond des baies saumâtres et des ruisseaux de marée, les deux yeux du côté gauche, et qui gagne le large à la fin de l'automne pour frayer tout l'hiver.",
+   "status": "Statut à confirmer",
+   "mig": "Estuaire → au large pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Cardeau du Golfe (Gulf flounder) : seulement trois taches bien visibles qui ressemblent à des yeux.",
+    "Cardeau d'été (summer flounder) : cinq taches ou plus qui ressemblent à des yeux."
+   ],
+   "calx": [
+    [
+     "Départ vers le large pour frayer",
+     "Fin de l'automne · fenêtre régionale",
+     "Caroline du Sud"
+    ],
+    [
+     "Frai au large",
+     "Hiver · fenêtre régionale",
+     "Caroline du Sud"
+    ],
+    [
+     "Retour près des côtes",
+     "Printemps · fenêtre régionale",
+     "Caroline du Sud"
+    ]
+   ],
+   "calGap": "Les dates viennent de Caroline du Sud et sont données en saisons ; les mois montrés sont notre lecture. Les mois de Floride ne sont pas encore ajoutés.",
+   "life": [
+    "Ils vivent dans les baies saumâtres et les estuaires, parfois jusque dans les ruisseaux de marée et l'eau douce.",
+    "Les adultes partent au large à la fin de l'automne et y fraient tout l'hiver, puis reviennent près des côtes au printemps (South Carolina DNR).",
+    "Les jeunes grandissent dans des ruisseaux de marée peu profonds à fond meuble, dans le haut des estuaires.",
+    "Ils mangent surtout de petits poissons, comme les mulets, les spots, les choquemorts et les anchois, et aussi des crustacés.",
+    "Les mâles vivent environ 5 ans et les femelles 7 ou 8 ; les femelles deviennent plus grandes."
+   ],
+   "ident": [
+    "Un poisson plat qui vit sur le fond, les deux yeux du côté gauche.",
+    "Cinq taches sombres ou plus sur le corps, mais les taches ne ressemblent pas à des yeux.",
+    "En général jusqu'à 20 pouces."
+   ]
+  },
+  "skipjack-herring": {
+   "n": "Alose à queue jaune (skipjack herring)",
+   "intro": "Un hareng mince, argenté et sauteur des grands fleuves, surtout chez lui dans le Mississippi en aval de l'embouchure de l'Ohio.",
+   "status": "Statut à confirmer",
+   "mig": "Se rassemble sous les barrages en eau rapide",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Alose d'Alabama (Alabama shad) : la mâchoire inférieure dépasse à peine le museau et est tachetée presque sur toute sa longueur, et elles ont en général plus de 30 branchicténies sur le bas du premier arc (le skipjack, en général moins de 30).",
+    "Alose à gésier et alose fil (gizzard et threadfin shad) : le dernier rayon de la nageoire dorsale est un long fil fin, et il y a une tache sombre derrière l'ouïe."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Du début de mai au début de juillet · fenêtre régionale",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Les mois de fraie sont mal connus ; la fenêtre montrée est la saison possible donnée par notre source.",
+   "life": [
+    "Ils sont surtout nombreux dans le Mississippi en aval de l'embouchure de l'Ohio, et apparaissent ailleurs là où les barrages ne leur barrent pas la route.",
+    "Ils vivent en pleine eau dans les grands fleuves et se rassemblent souvent dans les courants rapides sous les barrages. Ils semblent mal supporter une eau toujours trouble.",
+    "Leur aire dans le haut Mississippi s'est réduite, sans doute à cause des barrages de navigation.",
+    "Ils mangent surtout des vairons et d'autres petits poissons, et parfois de jeunes aloses en surface. Ils sautent souvent hors de l'eau en chassant.",
+    "On sait mal quand et où ils fraient ; la saison pourrait aller du début de mai à peu après le début de juillet.",
+    "Ils sont presque le seul poisson hôte de la moule oreille-d'éléphant, dont les jeunes doivent voyager un temps sur les branchies d'un poisson. La moule ne fait pas de mal au poisson."
+   ],
+   "ident": [
+    "Mince et fuselé, avec une grande bouche ; la mâchoire inférieure dépasse largement le museau et n'est tachetée que près de la pointe.",
+    "Bleuté ou verdâtre sur le dessus, avec des reflets argentés.",
+    "En général de 12 à 16 pouces, au plus environ 21 pouces et 3½ livres."
+   ]
+  },
+  "pallid-sturgeon": {
+   "n": "Esturgeon pâle (pallid sturgeon)",
+   "intro": "Un géant blanc grisâtre au nez en pelle, des chenaux profonds et rapides du Missouri et du Mississippi, qui peut vivre 80 ans ou plus.",
+   "status": "En voie de disparition",
+   "mig": "Parcourt 100 milles ou plus dans la rivière pour frayer",
+   "labelNote": "En voie de disparition. Rarement trouvés, bien que répandus dans le Missouri et le bas Mississippi. Si l'un d'eux est pris, remettez-le à l'eau indemne tout de suite.",
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; remettez-les à l'eau indemnes.",
+   "kind": [
+    "Ne dérangez pas le fond de la rivière là où se trouvent les jeunes, d'avril à la mi-juin.",
+    "Aidez en prenant soin des formes naturelles de la rivière : pointes d'îles laissées telles quelles, berges basses en pente douce, et pas de nouveaux barrages."
+   ],
+   "look": [
+    "Esturgeon à nez plat : un museau plus court et moins pointu, moins de rayons (30 à 36 à la nageoire dorsale, contre 37 à 43) et un ventre couvert de plaques."
+   ],
+   "calx": [
+    [
+     "Jeunes poissons dans la rivière",
+     "D'avril à la mi-juin · fenêtre régionale",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Nos sources ne donnent pas de mois de fraie ; la ligne montre quand on trouve les jeunes.",
+   "life": [
+    "Ils vivent dans les grands fleuves, surtout le Missouri et le bas Mississippi, dans des chenaux profonds et troubles au fort courant, sur du sable ferme ou du gravier.",
+    "Ils peuvent vivre au moins 80 ans, peut-être plus.",
+    "Les jeunes esturgeons pâles mangent des larves d'insectes aquatiques et de petits poissons ; les adultes mangent surtout d'autres poissons, aspirés sur le fond.",
+    "Prêts à frayer, ils peuvent parcourir 100 milles ou plus. Les mâles sont mûrs vers 7 ans ; les femelles ne fraient parfois pas avant 15 à 20 ans.",
+    "Ils ont été reconnus pour la première fois comme distincts de l'esturgeon à nez plat en 1905."
+   ],
+   "ident": [
+    "Un museau aplati en forme de pelle, plus long et plus pointu que celui de l'esturgeon à nez plat.",
+    "Blanc grisâtre, avec un ventre nu ou portant seulement quelques plaques éparses.",
+    "Ils peuvent atteindre 6 pieds de long."
+   ]
+  },
+  "shovelnose-sturgeon": {
+   "n": "Esturgeon à nez plat (shovelnose sturgeon)",
+   "intro": "L'esturgeon le plus commun du Missouri et du Mississippi, un petit mangeur de fond au nez en pelle qui peut parcourir des centaines de milles.",
+   "status": "En déclin",
+   "mig": "Parcourt de longues distances dans la rivière",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Esturgeon pâle : un museau plus long et plus pointu, plus de rayons (37 à 43 à la nageoire dorsale, contre 30 à 36) et un ventre nu ou presque nu."
+   ],
+   "calGap": "Notre source ne donne pas de mois de fraie.",
+   "life": [
+    "C'est l'esturgeon le plus abondant du Missouri et du Mississippi.",
+    "Ils vivent dans les chenaux ouverts et courants des grands fleuves, sur sable ou gravier.",
+    "Ils parcourent de longues distances ; certains ont été suivis jusqu'à 560 milles.",
+    "Ils se nourrissent sur le fond d'un grand nombre de jeunes insectes aquatiques : larves de moucherons, de phryganes, d'éphémères et de perles.",
+    "Ils sont mûrs entre cinq et sept ans et peuvent vivre au moins 14 ans, sans doute plus."
+   ],
+   "ident": [
+    "Un museau aplati en forme de pelle, avec des barbillons frangés et une lèvre inférieure à quatre lobes.",
+    "Les adultes ont le ventre couvert de plaques semblables à des écailles.",
+    "Jusqu'à 30 pouces ; ils dépassent rarement 5 livres."
+   ]
+  },
+  "gulf-menhaden": {
+   "n": "Menhaden du Golfe (Gulf menhaden)",
+   "intro": "Un petit poisson argent terne et gras qui filtre le plancton dans tout le Golfe, dont les jeunes remontent loin les rivières avant de repartir en mer.",
+   "status": "Statut à confirmer",
+   "mig": "Le long de la côte et au large",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Pas un poisson à manger dans cet atlas : notre source dit qu'ils sont pleins d'arêtes et gras, et servent d'appât.",
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Menhaden à nageoires jaunes (yellowfin menhaden, est du Golfe) et menhaden à petites écailles (finescale menhaden, ouest du Golfe) : tous deux n'ont pas la rangée de petites taches."
+   ],
+   "calx": [
+    [
+     "Frai au large",
+     "De décembre à février · fenêtre régionale",
+     "Dans tout le Golfe"
+    ],
+    [
+     "Retour vers la mer",
+     "Fin de l'été et automne · fenêtre régionale",
+     "Dans tout le Golfe"
+    ]
+   ],
+   "calGap": "Le départ vers le large est donné en saisons ; ces mois sont notre lecture.",
+   "life": [
+    "Ils vivent tout autour du Golfe : les adultes près des côtes et dans le bas des baies, les jeunes dans les estuaires et rivières d'eau douce et saumâtre.",
+    "Ils naissent entre décembre et février au large. Les larves gagnent des estuaires peu salés, et les atteindre est essentiel à leur survie.",
+    "Les jeunes entrent souvent en eau douce, parfois à plus de 30 milles en amont, puis gagnent des eaux plus salées vers l'été. Le départ vers le large a lieu à la fin de l'été et à l'automne.",
+    "Ils filtrent le plancton près de la surface avec leurs branchicténies.",
+    "Ils vivent jusqu'à 5 et peut-être 6 ans, mais la plupart ont 1 ou 2 ans."
+   ],
+   "ident": [
+    "Argent terne au dos verdâtre, avec une nette tache noire derrière l'opercule suivie d'une rangée de taches plus petites.",
+    "En général jusqu'à 8 pouces, parfois 12."
+   ]
+  },
+  "walleye": {
+   "n": "Doré jaune (walleye)",
+   "intro": "Un chasseur nocturne des hauts-fonds, olive à cuivré, aux yeux vitreux, présent dans tout le bassin de Mobile, et parmi les premiers poissons à frayer chaque printemps.",
+   "status": "Statut à confirmer",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "trig": "La fraie commence quand l'eau dépasse 46 °F (Missouri).",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "look": [
+    "Doré noir (sauger) : il n'a pas la grande tache noire du doré jaune à l'arrière de la base de la nageoire dorsale épineuse, et le lobe inférieur de sa queue est marbré, sans pointe blanche."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "De mars à mai · fenêtre régionale",
+     "Bassin de la Mobile"
+    ]
+   ],
+   "life": [
+    "En Alabama, on les a notés dans tout le bassin de Mobile, en amont et en aval de la Fall Line. Ils sont aussi signalés dans le bassin de la Tennessee, mais les relevés récents n'en ont trouvé aucun.",
+    "Ils vivent dans les grands fleuves, leurs affluents et les réservoirs, et aiment les bras morts clairs et calmes sur sable, gravier ou vase.",
+    "Ils fraient de mars à mai sur les hauts-fonds, dans les eaux d'aval sur les enrochements sous les barrages, et dans les cours d'eau qui se jettent dans les réservoirs. Les œufs restent sur les pierres sans soins des parents.",
+    "Ils se nourrissent surtout la nuit, passant des eaux profondes aux hauts-fonds.",
+    "Les jeunes dorés mangent de minuscules crustacés et des larves d'insectes ; les plus grands mangent d'autres poissons comme les meuniers, les dards et les vairons.",
+    "Beaucoup vivent environ sept ans, et quelques-uns atteignent 10 à 12 ans."
+   ],
+   "ident": [
+    "Olive à jaune cuivré, très marbré sur les flancs, avec un ventre blanc ou crème.",
+    "Une grande tache noire à l'arrière de la base de la nageoire dorsale épineuse, et une pointe blanche au lobe inférieur de la queue.",
+    "Une grande bouche aux grandes dents pointues. Une couche réfléchissante donne à l'œil un aspect argenté.",
+    "Les adultes mesurent de 12 à 31 pouces."
+   ]
+  },
+  "blue-sucker": {
+   "n": "Meunier bleu (blue sucker)",
+   "intro": "Un meunier long, gris-bleu, à la nageoire en faucille, qui vit dans les courants les plus forts des grands chenaux et ne peut vivre dans la vase.",
+   "status": "Statut à confirmer",
+   "mig": "Parcourt de longues distances dans la rivière",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Printemps · fenêtre régionale",
+     "Illinois"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons.",
+   "life": [
+    "En Illinois, ils vivent dans le Mississippi, l'Ohio et la Wabash, dans le fort courant des chenaux principaux, sur roche, sable et gravier.",
+    "Ils ne vivent pas là où la vase se dépose.",
+    "Ils se déplacent beaucoup. Avant la construction des barrages de navigation sur le Mississippi et l'Ohio, ils remontaient le courant au printemps et à l'automne ; les barrages ont réduit leur aire.",
+    "Ils fraient au printemps. Les mâles sont mûrs à quatre ans et les femelles à six ; beaucoup vivent environ 10 ans.",
+    "Ils mangent des insectes."
+   ],
+   "ident": [
+    "Un corps long à petite tête, et un museau émoussé au-dessus d'une bouche horizontale aux lèvres épaisses et bosselées.",
+    "Une queue profondément fourchue et une longue nageoire dorsale en faucille.",
+    "Dos bleu-vert ou gris, flancs et ventre blanc bleuté, nageoires gris-bleu ou noires. Les mâles reproducteurs peuvent devenir bleu-noir avec de petites bosses blanches.",
+    "Ils peuvent atteindre 16 à 24 pouces."
+   ]
+  },
+  "lake-sturgeon": {
+   "n": "Esturgeon jaune (lake sturgeon)",
+   "intro": "Un géant long, cuirassé et en forme de requin des grands fleuves, qui peut vivre 150 ans et que l'on ramène aujourd'hui dans les rivières Tennessee et Cumberland.",
+   "status": "En voie de disparition",
+   "mig": "Parcourt jusqu'à des centaines de milles dans la rivière pour frayer",
+   "labelNote": "Rares, et en cours de retour dans les rivières Tennessee et Cumberland. En voie de disparition au Missouri ; les pages du Tennessee les disent en voie de disparition sur l'une et menacés sur une autre. Si l'un d'eux est pris, relâchez-le tout de suite et signalez la prise à la TWRA (615-781-6575).",
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont rares ; relâchez-les tout de suite.",
+   "kind": [
+    "Si vous en prenez un, notez l'heure, le lieu et la longueur, relâchez-le et signalez la prise à la TWRA par le Lake Sturgeon Angler Report Form, au 615-781-6575 ou à sturgeon.reports@tn.gov."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Avril · fenêtre régionale",
+     "Missouri"
+    ]
+   ],
+   "calGap": "Au Missouri, la fraie culmine en avril ; aucune fraie n'a encore été vue dans les rivières restaurées du Tennessee.",
+   "life": [
+    "Malgré leur nom, ils vivent surtout dans les grands fleuves : au Missouri, le Mississippi, le Missouri et leurs grands affluents, sur sable ferme, gravier et roche sans vase.",
+    "Ils vivaient autrefois dans le Cumberland, le Mississippi et la Tennessee au Tennessee, mais la surpêche, la perte d'habitat et les barrages ont vidé ces eaux ; le dernier noté là-bas avant le rétablissement date des années 1970.",
+    "Depuis 2000, plus de 300,000 jeunes esturgeons jaunes ont été relâchés dans les rivières Tennessee et Cumberland pour rétablir une population qui se reproduise sans aide.",
+    "Ils peuvent vivre 150 ans et mettent environ 20 ans à mûrir. Les femelles ne fraient que tous les 3 à 5 ans.",
+    "Au Missouri, la fraie culmine en avril, et ils parcourent des centaines de milles chaque année pour frayer.",
+    "Ils se nourrissent sur le fond de larves d'insectes, d'écrevisses, d'escargots, de petites palourdes et de petits poissons."
+   ],
+   "ident": [
+    "Un corps long, fuselé, semblable à celui d'un requin, avec des rangées de plaques osseuses.",
+    "Un museau court et arrondi aux barbillons lisses, contrairement aux museaux en pelle des autres esturgeons de rivière.",
+    "Les jeunes sont marbrés de brun clair et foncé ; les adultes sont brun foncé ou ardoise avec un ventre blanc.",
+    "Ils peuvent atteindre 8 pieds et 300 livres."
+   ]
+  },
+  "alabama-sturgeon": {
+   "n": "Esturgeon de l'Alabama (Alabama sturgeon)",
+   "intro": "Un esturgeon mince et doré au nez en pelle, qu'on ne trouve que dans le bassin de Mobile, si rare qu'aucun n'a été pris depuis 2007.",
+   "status": "En voie de disparition",
+   "mig": "Se déplace dans la rivière pour frayer",
+   "labelNote": "En voie de disparition, et peut-être proches de l'extinction. Le dernier a été pris en 2007. Si l'un d'eux est un jour pris, remettez-le à l'eau indemne tout de suite.",
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont peut-être proches de l'extinction ; remettez-les à l'eau indemnes.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Remontée pour frayer",
+     "Fin de l'hiver et début du printemps · fenêtre régionale",
+     "Bassin de la Mobile"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois, et dit que la fraie est seulement probable à cette période ; les mois montrés sont notre lecture.",
+   "life": [
+    "Ils vivaient autrefois dans tous les grands cours d'eau en aval de la Fall Line dans le bassin de Mobile, dont l'Alabama, la Tombigbee et la Cahaba.",
+    "Les mentions récentes viennent seulement du bas Alabama et du bas Cahaba, et sont extrêmement rares. La dernière capture date du 3 avril 2007, par des biologistes de l'Alabama Department of Conservation and Natural Resources.",
+    "Ils vivent dans les chenaux principaux des grands fleuves de la plaine côtière, surtout en courant moyen à rapide, à 6 à 14 m de profondeur, sur sable, gravier ou vase.",
+    "Ils se nourrissent sur le fond d'insectes aquatiques, de débris végétaux et de mollusques.",
+    "On pense qu'ils sont mûrs vers 5 à 7 ans. Les adultes remontent souvent le courant pour frayer, sans doute poussés par la température, la longueur du jour et la montée des eaux à la fin de l'hiver et au début du printemps.",
+    "Les nombreux grands barrages sur les rivières du bassin de Mobile peuvent troubler ces signaux de fraie."
+   ],
+   "ident": [
+    "Mince, au dos et aux nageoires brun orangé, aux flancs jaune doré et au ventre blanc crème.",
+    "Environ 30 pouces à l'âge adulte, et 2 à 3 livres."
+   ]
+  },
+  "white-perch": {
+   "n": "Bar-perche (white perch)",
+   "intro": "Un petit cousin argenté et bossu du bar rayé, qui vit dans les eaux douces et saumâtres de la Chesapeake et remonte le courant pour frayer chaque printemps.",
+   "status": "Statut à confirmer",
+   "mig": "Estuaire → eau douce pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils vivent dans les eaux douces et saumâtres de toute la baie de Chesapeake et des rivières à marée qui l'alimentent. Ils restent en général près du cours d'eau où ils sont nés, si bien que les poissons de chaque rivière peuvent former une population à part.",
+    "Les montaisons de fraie commencent quand l'eau se réchauffe, fin mars. Les adultes remontent vers des ruisseaux et rivières d'eau douce ou peu saumâtre, puis redescendent après la fraie.",
+    "Les adultes mangent de petits poissons, des insectes, des débris ainsi que des œufs et larves de poissons ; les jeunes mangent du zooplancton minuscule.",
+    "Ils peuvent vivre jusqu'à 17 ans.",
+    "Ce sont de proches parents du bar rayé."
+   ],
+   "ident": [
+    "Un corps argenté, gris verdâtre, avec de légères lignes sur les flancs et un ventre blanchâtre.",
+    "Un dos haut et bombé, une mâchoire inférieure un peu saillante et une profonde encoche dans la nageoire dorsale.",
+    "En général de 7 à 10 pouces, et rarement plus d'une livre."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Remontée de frai",
+     "À partir de fin mars · étudié dans cette rivière",
+     "Baie de Chesapeake"
+    ]
+   ],
+   "calGap": "Notre source ne donne que le début de la montaison, fin mars."
+  },
+  "winter-flounder": {
+   "n": "Plie rouge (winter flounder)",
+   "intro": "Un poisson plat épais et ovale des baies du nord-est, qui vient près des côtes en hiver pour frayer, souvent dans les eaux mêmes où il est né.",
+   "status": "Statut à confirmer",
+   "mig": "Large → baies côtières pour frayer",
+   "labelNote": "Évaluations de NOAA de 2022 : le stock du sud de la Nouvelle-Angleterre et du centre de l'Atlantique a retrouvé le niveau visé ; la taille du stock du golfe du Maine n'a pas pu être estimée. L'état plan d'eau par plan d'eau n'est pas encore vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils vivent dans les estuaires et sur le plateau continental, du golfe du Saint-Laurent à la Caroline du Nord, et sont les plus communs au nord de la baie de la Delaware.",
+    "Près des côtes, ils reposent sur des fonds de vase, de sable, d'argile ou de gravier, souvent enfouis sauf les yeux.",
+    "En hiver, les adultes quittent leurs zones d'alimentation du large pour les baies et les estuaires, et fraient en hiver et au printemps en eau peu profonde, souvent là où ils sont nés. Les larves et certains jeunes d'un an restent dans ces estuaires.",
+    "Ils se nourrissent de jour, à vue, de petits invertébrés, de crevettes, de palourdes et de vers ; leur petite bouche limite ce qu'ils peuvent manger.",
+    "Ils vivent environ 15 à 18 ans."
+   ],
+   "ident": [
+    "Ovale et épais, les deux yeux du côté droit et une ligne latérale droite.",
+    "Sombre sur le dessus, de teintes vaseuses à presque noir selon le fond ; blanc dessous, les nageoires dorsale et anale souvent teintées de rose, de rouge ou de jaune.",
+    "Ils dépassent 2 pieds de long."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Arrivée près des côtes pour frayer",
+     "Hiver · fenêtre régionale",
+     "Dans toute son aire"
+    ],
+    [
+     "Frai",
+     "Hiver et printemps · fenêtre régionale",
+     "Dans toute son aire"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons."
+  },
+  "atlantic-tomcod": {
+   "n": "Poulamon atlantique (Atlantic tomcod)",
+   "intro": "Une petite morue mince vivant sur le fond près des côtes, qui remonte dans les rivières à marée en automne et en hiver pour frayer.",
+   "status": "Statut à confirmer",
+   "mig": "Mer ou estuaire → eau douce pour frayer",
+   "labelNote": "Leur nombre a récemment chuté fortement au Connecticut et dans une grande partie de leur aire, pour des raisons encore étudiées ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils vivent sur le fond, dans les eaux salées côtières, les estuaires et les rivières reliées à la mer.",
+    "Au Connecticut, on peut les trouver dans ou près de tout cours d'eau douce qui se jette dans Long Island Sound, mais ils sont peu communs à rares.",
+    "En automne et en hiver, les adultes gagnent le haut des eaux à marée pour frayer.",
+    "Pour des raisons encore floues, leur nombre a récemment chuté fortement au Connecticut et dans une grande partie de leur aire ; des chercheurs étudient pourquoi."
+   ],
+   "ident": [
+    "Un corps fuselé qui s'amincit en une queue très fine.",
+    "Trois nageoires dorsales, deux nageoires anales et des prolongements filiformes aux nageoires pelviennes.",
+    "Brun foncé sur le dos, plus clair sur les flancs, avec un ventre blanc.",
+    "En général de 6 à 10 pouces ; le plus grand observé au Connecticut mesurait 14 pouces."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Remontée pour frayer",
+     "Automne et hiver · fenêtre régionale",
+     "Connecticut"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons."
+  },
+  "delta-smelt": {
+   "n": "Éperlan du delta (delta smelt)",
+   "intro": "Un petit éperlan mince qu'on ne trouve nulle part sur Terre sauf dans l'estuaire de San Francisco, et qui remonte en hiver pour frayer en eau douce au printemps.",
+   "status": "En voie de disparition",
+   "mig": "Estuaire → vers l'amont pour frayer",
+   "labelNote": "En voie de disparition en Californie et menacé à l'échelle nationale. Ils ne vivent nulle part ailleurs que dans l'estuaire de San Francisco. Laissez-les dans l'eau.",
+   "life": [
+    "Ils ne vivent que dans l'estuaire de San Francisco ; on ne les trouve nulle part ailleurs.",
+    "En été et en automne, ils restent dans la zone peu salée où se mêlent l'eau douce et l'eau salée.",
+    "Ils remontent en hiver, peu avant la fraie, et fraient en eau douce au printemps, surtout dans les bras morts à marée et le long des bords des chenaux.",
+    "Ils montent et descendent dans l'eau avec les marées chaque jour, ce qui les garde là où leur nourriture se concentre.",
+    "Ils mangent surtout de minuscules crustacés dérivants : copépodes, cladocères et amphipodes."
+   ],
+   "ident": [
+    "Un petit poisson au corps mince, mesurant en général environ 60–70 mm et au plus environ 120 mm."
+   ],
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; laissez-les dans l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Remontée de la rivière",
+     "Hiver · fenêtre régionale",
+     "Estuaire de San Francisco"
+    ],
+    [
+     "Frai",
+     "Printemps · fenêtre régionale",
+     "Estuaire de San Francisco"
+    ]
+   ],
+   "calGap": "Notre source donne des saisons, pas des mois ; les mois montrés sont notre lecture de ces saisons."
+  },
+  "gila-trout": {
+   "n": "Truite de la Gila (Gila trout)",
+   "intro": "Une truite indigène aux flancs dorés des torrents sauvages d'altitude du Nouveau-Mexique, aux couleurs d'un coucher de soleil du désert, sauvée à maintes reprises des incendies.",
+   "status": "Menacé",
+   "mig": "Se déplace dans le ruisseau pour frayer",
+   "labelNote": "Menacé (passé de « en voie de disparition » à « menacé » en 2006). Leurs ruisseaux sont peu nombreux et le feu continue de les traverser. Si l'un d'eux est pris par accident, remettez-le à l'eau.",
+   "life": [
+    "Le cœur de leur aire se trouve dans les zones sauvages Gila et Aldo Leopold du Nouveau-Mexique, dans des torrents froids de montagne. En période de sécheresse, ils se réfugient dans des fosses alimentées par les eaux souterraines.",
+    "Ils fraient au début du printemps, quand l'eau se réchauffe.",
+    "Ils peuvent se croiser avec la truite arc-en-ciel, ce qui a beaucoup réduit l'aire de la truite de la Gila pure. Dans les années 1950, quand ils ont été décrits officiellement pour la première fois, il n'en restait que dans cinq ruisseaux.",
+    "Le Nouveau-Mexique les élève depuis les années 1920, à l'écloserie Jenks Cabin, au cœur de la Gila.",
+    "En 2012, l'incendie Whitewater Baldy a traversé près de la moitié des ruisseaux où ils vivaient, et ils ont disparu de six des huit ruisseaux situés dans la zone brûlée."
+   ],
+   "ident": [
+    "Des flancs dorés irisés, des opercules cuivrés et de nombreuses petites taches sur le haut du corps.",
+    "Les adultes montrent souvent une légère bande rose saumon, et la plupart des grands ont sous la mâchoire une marque jaune comme celle de la truite fardée.",
+    "Ils dépassent rarement 12 pouces, mais dans une bonne eau peuvent dépasser 15."
+   ],
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont menacés ; remettez-les à l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Début du printemps · fenêtre régionale",
+     "Nouveau-Mexique"
+    ]
+   ],
+   "calGap": "Notre source donne la saison, pas les mois ; les mois montrés sont notre lecture."
+  },
+  "flannelmouth-sucker": {
+   "n": "Meunier à bouche de flanelle (flannelmouth sucker)",
+   "intro": "Un meunier des grands cours d'eau du bassin du Colorado qui remonte chaque printemps de petits ruisseaux latéraux pour frayer, aux côtés du meunier à tête bleue et du chevesne à queue ronde.",
+   "status": "En déclin",
+   "mig": "Passe des grands cours d'eau aux petits ruisseaux pour frayer",
+   "labelNote": "Ils ne vivent plus que dans 45 à 55 pour cent de leur aire d'origine dans le haut bassin du Colorado ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils vivent dans les grands cours d'eau et les affluents de basse altitude du bassin du Colorado pendant une grande partie de l'année.",
+    "Ils fraient dans de petits affluents ; fin mai 2016, des biologistes du Colorado les ont filmés quittant un ruisseau de fraie du bassin de Roubideau Creek, près de Delta, un affluent de la Gunnison, alors que l'eau baissait et s'éclaircissait.",
+    "Ils partagent leurs cours d'eau et une grande partie de leur cycle de vie avec le meunier à tête bleue et le chevesne à queue ronde ; le Colorado appelle les trois les « trois espèces ».",
+    "Ils ne vivent plus que dans 45 à 55 pour cent de leur aire d'origine dans le haut bassin du Colorado, après la perte d'habitat et l'arrivée de poissons non indigènes qui les mangent ou leur font concurrence.",
+    "Ils peuvent se croiser avec les meuniers noirs et les meuniers rouges introduits."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calGap": "Notre source ne donne pas de mois de fraie ; dans un ruisseau de fraie, les poissons ont été filmés en partant fin mai."
+  },
+  "longfin-smelt": {
+   "n": "Éperlan à longues nageoires (longfin smelt)",
+   "intro": "Un petit éperlan argenté anadrome aux longues nageoires latérales, originaire des grands fleuves de la côte ouest, qui entre dans la rivière Nooksack de l'État de Washington au début de l'hiver.",
+   "status": "Statut à confirmer",
+   "mig": "Mer → rivière pour frayer",
+   "labelNote": "Notre source ne donne pas l'état de la population dans l'État de Washington ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "C'est un éperlan anadrome, originaire des grands fleuves de la côte ouest, de l'Alaska au centre de la Californie.",
+    "Dans l'État de Washington, la rivière Nooksack est citée pour eux ; on les y pêche à l'épuisette de novembre à décembre."
+   ],
+   "ident": [
+    "De longues nageoires pectorales (latérales).",
+    "Jusqu'à six pouces de long.",
+    "C'est une espèce différente de l'eulakane et de l'éperlan de surf, bien qu'ils partagent certains noms courants, comme hooligan et candlefish."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Dans la rivière",
+     "De novembre à décembre · étudié dans cette rivière",
+     "Rivière Nooksack"
+    ]
+   ],
+   "calGap": "Notre source ne donne que les mois où on les pêche à l'épuisette dans la Nooksack ; aucun mois de fraie n'est donné."
+  },
+  "lost-river-sucker": {
+   "n": "Meunier de la Lost River (Lost River sucker)",
+   "intro": "Un grand meunier qui vit longtemps, présent seulement dans les bassins du haut Klamath et de la Lost River, et qui se rassemble chaque printemps aux sources du bord du lac et à l'embouchure des rivières pour frayer.",
+   "status": "En voie de disparition",
+   "mig": "Lac → rivière pour frayer",
+   "labelNote": "En voie de disparition depuis 1988. Ils ne vivent que dans les bassins du haut Klamath et de la Lost River. Laissez-les dans l'eau.",
+   "life": [
+    "Ils ne vivent que dans le haut bassin du Klamath en Oregon et dans le bassin de la Lost River en Californie.",
+    "Ils vivent longtemps ; certains ont été datés à plus de 40 ans.",
+    "Deux groupes de fraie distincts partagent le lac Upper Klamath : l'un remonte sur une courte distance le bas Williamson et la Sprague, l'autre fraie aux sources jaillissantes de la rive est, sous Modoc Rim. La plupart de la fraie a lieu en mars et avril.",
+    "Un groupe plus petit du réservoir Clear Lake, en Californie, remonte sur une courte distance Willow Creek pour frayer au début du printemps.",
+    "Un habitat modifié et dégradé et les poissons non indigènes font partie des menaces qui pèsent sur leur rétablissement."
+   ],
+   "ident": [
+    "Les plus grandes femelles atteignent environ 800 mm (longueur à la fourche)."
+   ],
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; laissez-les dans l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Mars et avril · étudié dans cette rivière",
+     "Lac Upper Klamath"
+    ]
+   ]
+  },
+  "oregon-chub": {
+   "n": "Méné de l'Oregon (Oregon chub)",
+   "intro": "Un minuscule méné tacheté qu'on ne trouve que dans la vallée de la Willamette, dans des bras morts calmes, et qui a été le premier poisson des États-Unis à se rétablir après avoir été en voie de disparition.",
+   "status": "Rétabli",
+   "mig": "Reste toute l'année dans des bras morts calmes",
+   "labelNote": "En 2014, ils sont devenus le premier poisson des États-Unis à se rétablir assez pour sortir de la liste des espèces en voie de disparition. Leur état n'est pas vérifié davantage ici ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils ne vivent que dans le bassin de la Willamette, dans l'ouest de l'Oregon, et passent toute leur vie dans des eaux lentes hors du chenal principal.",
+    "Ils mangent de minuscules crustacés et fraient entre avril et septembre.",
+    "Les barrages qui ont maîtrisé les crues ont figé les lits, et les digues, les chenaux rectifiés, l'enlèvement des embâcles, l'agriculture et le drainage des zones humides leur ont pris leurs bras morts. Des achigans, des crapets arlequins et des gambusies venus d'ailleurs leur font concurrence.",
+    "Ils ont été déclarés en voie de disparition en novembre 1993. Des partenaires les ont installés dans 21 nouveaux sites ; en 2012 et 2013, il y avait 20 groupes en bonne santé, et en 2014 ils ont pu sortir de la liste, premier poisson des États-Unis à se rétablir."
+   ],
+   "ident": [
+    "Un petit méné tacheté, de 3 pouces au plus."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "De avril à septembre · étudié dans cette rivière",
+     "Rivière Willamette"
+    ]
+   ]
+  },
+  "rio-grande-sucker": {
+   "n": "Meunier du Rio Grande (Rio Grande sucker)",
+   "intro": "Un petit meunier marbré des cours d'eau frais de montagne du pays du Rio Grande, qui racle les algues sur les galets et le gravier.",
+   "status": "Statut à confirmer",
+   "mig": "Se déplace dans le ruisseau pour frayer",
+   "labelNote": "En 2024, le Service américain de la pêche et de la faune a conclu qu'ils ne sont pas menacés d'extinction ; le Colorado les considère comme en voie de disparition sur son territoire. L'état plan d'eau par plan d'eau n'est pas encore vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils vivent dans les sources et les affluents du Rio Grande au Colorado et au Nouveau-Mexique, ainsi que dans la Gila et la San Francisco, les bassins du Pecos et du Mimbres et six bassins du Mexique. Dans le nord du Nouveau-Mexique, ils sont cantonnés à moins de 20 cours d'eau des forêts nationales Carson et Santa Fe.",
+    "Ils vivent dans des fosses claires et des radiers de gravier propre de cours d'eau à faible pente, avec du bois et des plantes aquatiques, rarement au-dessus d'environ 9,000 pieds.",
+    "Ils raclent algues, débris et petits insectes aquatiques sur les pierres et le gravier.",
+    "La fraie a lieu en général entre mars et juillet, dès février dans l'extrême sud, selon la température et la fonte de printemps. La plupart sont mûrs à 3 ou 4 ans.",
+    "On connaît 32 populations. Les dérivations d'eau, les barrages, les changements d'habitat et les poissons non indigènes les ont réduites."
+   ],
+   "ident": [
+    "Un petit mangeur de fond, marbré.",
+    "Les adultes mesurent en général moins de 6.7 pouces, en moyenne 4 à 6 pouces dans la nature.",
+    "Une crête spéciale sur la mâchoire pour racler la nourriture sur les pierres."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "De mars à juillet · fenêtre régionale",
+     "Dans toute son aire"
+    ]
+   ]
+  },
+  "sacramento-splittail": {
+   "n": "Queue fendue du Sacramento (Sacramento splittail)",
+   "intro": "Un grand cyprin argenté de l'estuaire de San Francisco, au lobe supérieur de la queue plus long, qui remonte chaque hiver le Sacramento et le San Joaquin pour frayer dans les plaines inondées et sur les berges.",
+   "status": "Statut à confirmer",
+   "mig": "Estuaire → eau douce pour frayer",
+   "labelNote": "L'état de sa population, rivière par rivière, n'a pas encore été vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Ils ne vivent que dans le delta de la Vallée centrale de Californie et l'estuaire de la baie de San Francisco. On les trouvait autrefois au nord jusqu'à Redding sur le Sacramento et au sud jusqu'au San Joaquin près du barrage Friant.",
+    "Aujourd'hui, ils vivent surtout dans le delta, la baie et le marais de Suisun, les rivières Napa et Petaluma et d'autres parties de l'estuaire. Ils supportent des niveaux de sel, de température et d'oxygène très variés.",
+    "Les adultes remontent le Sacramento et le San Joaquin de fin novembre jusque vers début mars. Ils fraient à la fin de l'hiver et au début du printemps, quand les crues des tempêtes et de la fonte des neiges couvrent les plaines inondables et les bords du delta.",
+    "Une femelle peut pondre plus de 150,000 œufs sur des plantes immergées ; ils éclosent en quelques jours. Quand les jeunes mesurent quelques centimètres, ils quittent la plaine inondable et descendent, et les adultes redescendent après la fraie.",
+    "Ils sont mûrs en deux à trois ans et vivent de 7 à 10 ans. Ils mangent toutes sortes de petits invertébrés et de débris."
+   ],
+   "ident": [
+    "Un grand cyprin qui dépasse 400 mm (longueur à la fourche).",
+    "Le lobe supérieur de la queue est plus long que le lobe inférieur, ce qui les distingue des autres cyprins.",
+    "La bouche est un peu en dessous et peut porter de petits barbillons.",
+    "Argentés à gris sombre ; les adultes reproducteurs ont des nageoires rouge orangé."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Montée vers l’amont pour frayer",
+     "Fin novembre à début mars · fenêtre régionale",
+     "Californie"
+    ]
+   ],
+   "calGap": "La fraie a lieu à la fin de l'hiver et au début du printemps, quand les crues couvrent les plaines inondables ; notre source ne donne pas de mois précis."
+  },
+  "gila-chub": {
+   "n": "Chevaine du Gila (Gila chub)",
+   "intro": "Un cyprin sombre, trapu et discret des ruisseaux de tête et des sources du désert, dans le bassin de la Gila, qui reste dans des fosses calmes et profondes.",
+   "status": "En voie de disparition",
+   "mig": "Reste toute l'année dans des fosses calmes et profondes",
+   "labelNote": "En voie de disparition depuis 2005. En juin 2025, le Service américain de la pêche et de la faune a proposé de les retirer de la liste, car il a conclu qu'ils ne forment pas une espèce distincte du chevaine à queue ronde (roundtail chub). Laissez-les dans l'eau.",
+   "life": [
+    "Ils vivaient autrefois dans tout le bassin de la Gila, dans le sud-est de l'Arizona, le sud-ouest du Nouveau-Mexique et le nord-est du Sonora, au Mexique. En 2005, ils n'occupaient plus que moins de 15 pour cent de cette aire, en 29 populations isolées.",
+    "Ils vivent dans des cours d'eau lents qui se réduisent lors des sécheresses saisonnières, et sont très discrets : ils restent dans des eaux calmes et plus profondes, surtout les fosses.",
+    "En 2005, 160 milles de ruisseaux de tête alimentés par des sources et coulant toute l'année, dans sept bassins, leur ont été réservés : Upper Verde, Agua Fria, Middle Gila, Upper Gila, Lower Santa Cruz, Lower San Pedro et Babocomari.",
+    "Le surpâturage, l'exploitation minière, l'irrigation et la suppression des feux à la fin des années 1800 ont laissé des dégâts encore visibles. Le pompage des nappes, la construction et les poissons non indigènes les menacent aujourd'hui.",
+    "En juin 2025, le Service américain de la pêche et de la faune n'a trouvé aucun trait physique ou génétique qui les distingue, et a dit qu'ils doivent être comptés comme roundtail chub."
+   ],
+   "ident": [
+    "Un cyprin sombre et trapu, au corps haut et aux petites nageoires.",
+    "Les mâles atteignent 6 pouces ; les femelles peuvent dépasser 8 pouces."
+   ],
+   "gap": "Pas un poisson à manger dans cet atlas. Ils sont en voie de disparition ; laissez-les dans l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau."
+   ],
+   "calGap": "Nos sources ne donnent aucun mois de fraie."
+  },
+  "olympic-mudminnow": {
+   "n": "Poisson-castor olympique (Olympic mudminnow)",
+   "intro": "Un petit poisson des zones humides de l'ouest de Washington, seul membre de son genre, qui vit dans des eaux calmes, vaseuses et herbeuses et se contente de très peu d'oxygène.",
+   "status": "Sensible",
+   "mig": "Reste toute l'année dans des zones humides calmes",
+   "labelNote": "L'État de Washington les classe comme espèce sensible (depuis 1999). Leur aire est petite et ils dépendent de zones humides en bonne santé. Laissez-les dans l'eau.",
+   "life": [
+    "Ils vivent dans les bassins du sud et de la côte de la péninsule Olympique, le bassin de la Chehalis, le sud du Puget Sound à l'ouest de la Nisqually et quelques sites des comtés de Snohomish et King.",
+    "Il leur faut un fond vaseux, peu ou pas de courant et beaucoup de plantes aquatiques, dans des ruisseaux lents, des zones humides et des étangs. Ils ne vivent ni en eau rapide ni en eau salée, et cherchent l'ombre fraîche pendant les chaleurs d'été.",
+    "Ils mangent toutes sortes de petits invertébrés et supportent très peu d'oxygène.",
+    "Ils sont en général absents là où vivent de gros prédateurs comme l'achigan à grande bouche.",
+    "La plupart des populations suivies semblent stables, mais les captures de 2010 et 2011 étaient bien plus faibles qu'en 1973 et 1993. La perte de zones humides dans l'État de Washington depuis la colonisation est estimée à 20 à plus de 50 pour cent selon les secteurs."
+   ],
+   "ident": [
+    "Un petit poisson de 2 à 3 pouces (50 à 75 mm).",
+    "Mâles et femelles ont une apparence différente."
+   ],
+   "gap": "Ce n'est pas un poisson à manger dans cet atlas. C'est une espèce sensible ; laissez-les dans l'eau.",
+   "kind": [
+    "Si l'on en prend un par accident, relâchez-le vite, en le gardant dans l'eau."
+   ],
+   "calGap": "Nos sources ne donnent aucun mois de fraie."
+  },
+  "sea-run-brook-trout": {
+   "n": "Omble de fontaine anadrome (« salters »)",
+   "intro": "Des ombles de fontaine qui quittent les ruisseaux côtiers froids pour se nourrir et grandir dans l'estuaire, puis reviennent frayer dans le ruisseau. La seule truite indigène du Massachusetts.",
+   "status": "Statut à confirmer",
+   "mig": "Ruisseau ⇄ estuaire",
+   "labelNote": "Le Massachusetts classe l'omble de fontaine parmi les espèces ayant le plus grand besoin de conservation. L'état des poissons anadromes ruisseau par ruisseau n'est pas encore vérifié ; aucune étiquette de pêche n'est donc donnée.",
+   "life": [
+    "Au Massachusetts, les ombles de fontaine anadromes vivent dans des ruisseaux côtiers froids sans barrage le long du South Shore, de Buzzards Bay, de Cape Cod et de Martha's Vineyard, et dans au moins un ruisseau du North Shore.",
+    "Certains poissons côtiers quittent le ruisseau et passent une partie de leur vie adulte dans l'estuaire, puis reviennent frayer dans le ruisseau. Dans le Maine, on les appelle « salters » ; on connaît mal leur nombre et leur mélange avec les ombles qui ne vont jamais en mer.",
+    "Ils fraient en octobre et novembre. La femelle creuse un nid peu profond dans le gravier où remonte l'eau souterraine ; les œufs éclosent en 3 à 4 mois environ, sans soins des parents.",
+    "Il leur faut une eau froide bien oxygénée et du gravier propre, et ils ne supportent pas longtemps une eau au-dessus de 68 °F.",
+    "Les barrages et ponceaux, la construction sur les berges, la perte des sources, le réchauffement et la pollution font partie des menaces. Les poissons ont besoin de passages ouverts entre les ruisseaux et la mer."
+   ],
+   "ident": [
+    "Les poissons anadromes paraissent souvent argentés ou délavés, sans les couleurs vives des poissons de ruisseau.",
+    "Les poissons de ruisseau sont vert foncé ou olive dessus, avec des marques vermiculées, des points rouges et jaunes souvent cerclés de bleu, un ventre blanc et le bord avant des nageoires inférieures blanc.",
+    "Queue droite ou légèrement fourchue. Les mâles en fraie deviennent rouges ou orangés sur le bas des flancs et le ventre.",
+    "Les poissons des ruisseaux côtiers alimentés par des sources et ouverts sur la mer deviennent souvent bien plus grands que les 6 à 8 pouces habituels."
+   ],
+   "gap": "Les valeurs nutritives restent à ajouter à partir d'une source de laboratoire.",
+   "eat": [
+    "Consultez les conseils sur le poisson du service de santé de votre État pour le plan d'eau exact avant d'en manger."
+   ],
+   "kind": [
+    "Consultez la page actuelle de l'agence de la faune de votre État avant de pêcher."
+   ],
+   "calx": [
+    [
+     "Frai",
+     "Octobre et novembre · fenêtre régionale",
+     "Massachusetts"
+    ]
+   ]
+  }
+ },
+ "segments": {
+  "suwannee-mouth": {
+   "n": "Embouchure et estuaire",
+   "river": "Rivière Suwannee",
+   "d": "Là où la Suwannee rejoint le Golfe, autour de la ville de Suwannee et des Cedar Keys."
+  },
+  "suwannee-lower": {
+   "n": "Basse Suwannee",
+   "river": "Rivière Suwannee",
+   "d": "De l'estuaire jusqu'à la rivière Santa Fe, en passant par les sources Fanning et Manatee."
+  },
+  "suwannee-middle": {
+   "n": "Moyenne Suwannee",
+   "river": "Rivière Suwannee",
+   "d": "De la rivière Santa Fe, en passant par Branford et Dowling Park, jusqu'à Ellaville."
+  },
+  "suwannee-upper": {
+   "n": "Haute Suwannee",
+   "river": "Rivière Suwannee",
+   "d": "D'Ellaville jusqu'à White Springs et la limite de la Géorgie."
+  },
+  "penobscot": {
+   "n": "Rivière Penobscot",
+   "river": "Rivière Penobscot",
+   "d": "La rivière Penobscot, dans le Maine. Pas encore divisé en tronçons."
+  },
+  "kennebec": {
+   "n": "Rivière Kennebec",
+   "river": "Rivière Kennebec",
+   "d": "La rivière Kennebec, dans le Maine. Pas encore divisé en tronçons."
+  },
+  "androscoggin": {
+   "n": "Rivière Androscoggin",
+   "river": "Rivière Androscoggin",
+   "d": "La rivière Androscoggin. Pas encore divisé en tronçons."
+  },
+  "connecticut-river": {
+   "n": "Fleuve Connecticut",
+   "river": "Fleuve Connecticut",
+   "d": "Le plus long cours d'eau de la Nouvelle-Angleterre, de la frontière canadienne à Long Island Sound. Pas encore divisé en tronçons."
+  },
+  "hudson-river": {
+   "n": "Fleuve Hudson",
+   "river": "Fleuve Hudson",
+   "d": "L'Hudson et son estuaire, soumis à la marée jusqu'à Troy. Pas encore divisé en tronçons."
+  },
+  "delaware-river": {
+   "n": "Fleuve Delaware",
+   "river": "Fleuve Delaware",
+   "d": "Environ 330 milles de Hancock, dans l'État de New York, à la baie du Delaware : le plus long cours d'eau à l'est du Mississippi sans barrage sur son cours principal."
+  },
+  "susquehanna-river": {
+   "n": "Fleuve Susquehanna",
+   "river": "Fleuve Susquehanna",
+   "d": "Le fleuve qui alimente la baie de Chesapeake. Quatre barrages hydroélectriques se dressent sur son cours inférieur, chacun avec un ascenseur ou une échelle à poissons."
+  },
+  "mississippi-basin": {
+   "n": "Bassin du fleuve Mississippi",
+   "river": "Bassin du fleuve Mississippi",
+   "d": "Le fleuve Mississippi et les rivières qui l'alimentent. Pas encore divisé en rivières nommées."
+  },
+  "gulf-slope-rivers": {
+   "n": "Rivières du versant du Golfe, de la baie de Mobile à la baie de Galveston",
+   "river": "Rivières du versant du Golfe",
+   "d": "Les rivières qui coulent vers le Golfe entre la baie de Mobile, en Alabama, et la baie de Galveston, au Texas. Pas encore divisé en rivières nommées."
+  },
+  "lahontan-basin": {
+   "n": "Lacs et ruisseaux du bassin Lahontan",
+   "river": "Bassin Lahontan",
+   "d": "Le bassin fermé du nord du Nevada, du nord-est de la Californie et du sud-est de l'Oregon, qui comprend le lac Pyramid et le lac Tahoe. Pas encore divisé en eaux nommées."
+  },
+  "white-mountains-streams": {
+   "n": "Ruisseaux des White Mountains (Arizona)",
+   "river": "Ruisseaux des White Mountains",
+   "d": "Ruisseaux froids des White Mountains de l'Arizona, dans les bassins des rivières Black, White et Little Colorado."
+  },
+  "colorado-grand-canyon": {
+   "n": "Grand Canyon (avec le Little Colorado et Havasu Creek)",
+   "river": "Fleuve Colorado",
+   "d": "Le fleuve Colorado dans le Grand Canyon, avec la rivière Little Colorado et Havasu Creek."
+  },
+  "colorado-upper": {
+   "n": "En amont du lac Powell",
+   "river": "Fleuve Colorado",
+   "d": "Le fleuve Colorado en amont du lac Powell, avec ses canyons : Black Rocks, Westwater et Cataract."
+  },
+  "green-river": {
+   "n": "Rivière Green",
+   "river": "Rivière Green",
+   "d": "La rivière Green et ses affluents en Utah et au Colorado, avec les canyons Desolation et Gray."
+  },
+  "san-juan-river": {
+   "n": "Rivière San Juan",
+   "river": "Rivière San Juan",
+   "d": "La rivière San Juan en amont du lac Powell."
+  },
+  "colorado-lower-lakes": {
+   "n": "Lacs Mead, Mohave et Havasu",
+   "river": "Bas Colorado",
+   "d": "Les grands réservoirs du bas Colorado."
+  },
+  "rio-grande-middle": {
+   "n": "Du barrage Cochiti à Elephant Butte",
+   "river": "Rio Grande",
+   "d": "Le Rio Grande au Nouveau-Mexique, du barrage Cochiti jusqu'au réservoir Elephant Butte."
+  },
+  "sacramento-river": {
+   "n": "Fleuve Sacramento",
+   "river": "Fleuve Sacramento",
+   "d": "Le fleuve Sacramento, en Californie, et son delta. Pas encore divisé en tronçons."
+  },
+  "san-joaquin-river": {
+   "n": "Rivière San Joaquin",
+   "river": "Rivière San Joaquin",
+   "d": "La rivière San Joaquin, en Californie. Pas encore divisé en tronçons."
+  },
+  "carmel-river": {
+   "n": "Rivière Carmel",
+   "river": "Rivière Carmel",
+   "d": "La rivière Carmel, sur la côte centrale de la Californie."
+  },
+  "columbia-river": {
+   "n": "Fleuve Columbia",
+   "river": "Fleuve Columbia",
+   "d": "Le fleuve Columbia. Pas encore divisé en tronçons."
+  },
+  "snake-river": {
+   "n": "Rivière Snake",
+   "river": "Rivière Snake",
+   "d": "La rivière Snake, le plus grand affluent du Columbia. Pas encore divisé en tronçons."
+  },
+  "ozette-lake": {
+   "n": "Lac Ozette",
+   "river": "Lac Ozette",
+   "d": "Le lac Ozette et ses ruisseaux, sur la côte olympique de l'État de Washington."
+  },
+  "hood-canal": {
+   "n": "Hood Canal",
+   "river": "Hood Canal",
+   "d": "Les ruisseaux de Hood Canal, un bras de Puget Sound."
+  },
+  "oregon-coast-rivers": {
+   "n": "Rivières de la côte de l'Oregon",
+   "river": "Rivières de la côte de l'Oregon",
+   "d": "Les rivières de la côte de l'Oregon, prises ensemble jusqu'à ce que chacune soit ajoutée."
+  },
+  "klamath-river": {
+   "n": "Fleuve Klamath",
+   "river": "Fleuve Klamath",
+   "d": "Le fleuve Klamath et son affluent, la Trinity."
+  },
+  "rogue-river": {
+   "n": "Rivière Rogue",
+   "river": "Rivière Rogue",
+   "d": "La rivière Rogue, en Oregon."
+  },
+  "willamette-river": {
+   "n": "Rivière Willamette",
+   "river": "Rivière Willamette",
+   "d": "La rivière Willamette, en Oregon, qui rejoint le Columbia. Nos sources nomment son cours supérieur."
+  },
+  "puget-sound-rivers": {
+   "n": "Rivières de Puget Sound",
+   "river": "Rivières de Puget Sound",
+   "d": "Les rivières qui se jettent dans Puget Sound à partir de la rivière Elwha vers l'est, y compris celles de Hood Canal, du South Sound, du North Sound et du détroit de Géorgie."
+  },
+  "rio-grande-headwaters": {
+   "n": "Ruisseaux d'amont du Rio Grande",
+   "river": "Sources du Rio Grande",
+   "d": "Ruisseaux et lacs de haute altitude des bassins du Rio Grande, du Pecos et de la Canadian, au Colorado et au Nouveau-Mexique."
+  },
+  "new-hampshire-coast": {
+   "n": "Great Bay et rivières côtières du New Hampshire",
+   "river": "Rivières côtières du New Hampshire",
+   "d": "L'estuaire Great Bay et les rivières côtières du New Hampshire. Notre source nomme Great Bay, mais aucune rivière en particulier."
+  },
+  "roanoke-a": {
+   "n": "De l'Albemarle Sound à Williamston",
+   "river": "Rivière Roanoke",
+   "d": "Cours inférieur et détroit."
+  },
+  "roanoke-b": {
+   "n": "De Williamston à Weldon",
+   "river": "Rivière Roanoke",
+   "d": "Jusqu'au barrage de Roanoke Rapids · frayères historiques du bar rayé."
+  },
+  "cape-fear-a": {
+   "n": "De Wilmington à Lock and Dam 1",
+   "river": "Rivière Cape Fear",
+   "d": "Rivière à marée et cours inférieur · là où fraient la plupart des aloses."
+  },
+  "cape-fear-b": {
+   "n": "De Lock and Dam 1 à Lock and Dam 3",
+   "river": "Rivière Cape Fear",
+   "d": "Cours moyen · atteint par les rapides en arche de roche."
+  },
+  "santee-cooper-a": {
+   "n": "Bas Santee, rivière Cooper et Rediversion Canal",
+   "river": "Santee–Cooper",
+   "d": "En aval du barrage St. Stephen."
+  },
+  "santee-cooper-b": {
+   "n": "Ascenseur à poissons St. Stephen",
+   "river": "Santee–Cooper",
+   "d": "Comptés chaque printemps · salle d'observation ouverte de la mi-mars à avril."
+  },
+  "santee-cooper-c": {
+   "n": "Lacs Marion et Moultrie, Congaree et Wateree",
+   "river": "Santee–Cooper",
+   "d": "En amont de l'ascenseur."
+  },
+  "savannah-a": {
+   "n": "Du port de Savannah à Ebenezer Creek",
+   "river": "Rivière Savannah",
+   "d": "Rivière à marée."
+  },
+  "savannah-b": {
+   "n": "Du cours moyen à New Savannah Bluff Lock and Dam",
+   "river": "Rivière Savannah",
+   "d": "Jusqu'au km 301 de la rivière."
+  },
+  "savannah-c": {
+   "n": "Augusta Shoals",
+   "river": "Rivière Savannah",
+   "d": "En amont de l'écluse et du barrage · atteint seulement les printemps de hautes eaux."
+  },
+  "altamaha-a": {
+   "n": "De l'Altamaha Sound à Jesup",
+   "river": "Rivière Altamaha",
+   "d": "Darien et le cours inférieur."
+  },
+  "altamaha-b": {
+   "n": "De l'Altamaha moyen au confluent",
+   "river": "Rivière Altamaha",
+   "d": "Là où l'Ocmulgee et l'Oconee se rejoignent."
+  },
+  "altamaha-c": {
+   "n": "Rivières Ocmulgee et Oconee",
+   "river": "Rivière Altamaha",
+   "d": "Jusqu'aux barrages East Juliette et Sinclair."
+  },
+  "st-marys": {
+   "n": "Toute la rivière",
+   "river": "Rivière St. Marys",
+   "d": "Du Cumberland Sound à l'Okefenokee."
+  },
+  "st-johns-s1": {
+   "n": "De l'embouchure au centre de Jacksonville",
+   "river": "Rivière St. Johns",
+   "d": "Estuaire salé · de Mayport au Main Street Bridge."
+  },
+  "st-johns-s2": {
+   "n": "De Jacksonville à Palatka",
+   "river": "Rivière St. Johns",
+   "d": "Rivière à marée · Mandarin, Green Cove Springs."
+  },
+  "st-johns-s3": {
+   "n": "De Palatka au lac George",
+   "river": "Rivière St. Johns",
+   "d": "Eau douce à marée · Welaka, embouchure de l'Ocklawaha."
+  },
+  "st-johns-s4": {
+   "n": "Du lac George au lac Monroe",
+   "river": "Rivière St. Johns",
+   "d": "Astor, Blue Spring, DeLand."
+  },
+  "st-johns-s5": {
+   "n": "Du lac Monroe au lac Harney",
+   "river": "Rivière St. Johns",
+   "d": "Sanford · principales frayères de l'alose."
+  },
+  "st-johns-s6": {
+   "n": "Du lac Harney au lac Poinsett",
+   "river": "Rivière St. Johns",
+   "d": "Puzzle Lake, SR 50 · frayères amont."
+  },
+  "apalachicola-a": {
+   "n": "De la baie d'Apalachicola à Jim Woodruff Lock and Dam",
+   "river": "Apalachicola–Chattahoochee–Flint",
+   "d": "Principale zone de frai de l'alose de l'Alabama, en aval du barrage."
+  },
+  "apalachicola-b": {
+   "n": "Lac Seminole et rivière Flint",
+   "river": "Apalachicola–Chattahoochee–Flint",
+   "d": "Atteint par l'écluse."
+  },
+  "choctawhatchee": {
+   "n": "Toute la rivière",
+   "river": "Rivière Choctawhatchee",
+   "d": "De la baie de Choctawhatchee à la limite de l'Alabama et au-delà."
+  },
+  "mobile-a": {
+   "n": "Du delta Mobile–Tensaw à Claiborne",
+   "river": "Bassin de la Mobile",
+   "d": "Cours inférieur des rivières Alabama et Tombigbee."
+  },
+  "mobile-b": {
+   "n": "De Claiborne à Millers Ferry",
+   "river": "Bassin de la Mobile",
+   "d": "Cours moyen de la rivière Alabama."
+  },
+  "mobile-c": {
+   "n": "La Tombigbee et la voie Tenn-Tom",
+   "river": "Bassin de la Mobile",
+   "d": "Haut du bassin."
+  },
+  "pascagoula": {
+   "n": "Bassin de la Pascagoula",
+   "river": "Rivières Pascagoula et Pearl",
+   "d": "Rivières Pascagoula, Leaf et Chickasawhay."
+  },
+  "tennessee-cumberland-a": {
+   "n": "Eaux sous les barrages du bas Tennessee",
+   "river": "Rivières Tennessee et Cumberland",
+   "d": "En aval des barrages Pickwick, Wilson, Wheeler et Guntersville."
+  },
+  "tennessee-cumberland-b": {
+   "n": "Réservoirs du haut Tennessee",
+   "river": "Rivières Tennessee et Cumberland",
+   "d": "Chickamauga, Watts Bar, Fort Loudoun."
+  },
+  "tennessee-cumberland-c": {
+   "n": "Rivière Cumberland",
+   "river": "Rivières Tennessee et Cumberland",
+   "d": "Old Hickory, Cordell Hull, Center Hill."
+  },
+  "ne-florida-coast": {
+   "n": "Côte et passes du nord-est de la Floride",
+   "river": "Côte atlantique du nord-est de la Floride",
+   "d": "Le rivage atlantique et les passes à l'embouchure de la rivière St. Johns, vers Mayport."
+  },
+  "big-bend-gulf-coast": {
+   "n": "Côte du Golfe du Big Bend",
+   "river": "Côte du Golfe de la Floride",
+   "d": "Le rivage du Golfe et les baies au large de l'embouchure de la Suwannee, vers Suwannee Sound et les Cedar Keys."
+  },
+  "south-florida-keys": {
+   "n": "Passes du sud-est de la Floride, baie de Biscayne, baie de Floride et les Keys",
+   "river": "Côte du sud de la Floride et les Keys",
+   "d": "Les passes atlantiques du sud-est de la Floride à partir de Jupiter vers le sud, la baie de Biscayne, la baie de Floride et les eaux des Keys de Floride."
+  },
+  "lower-mississippi": {
+   "n": "Le Mississippi en aval de la rivière Ohio",
+   "river": "Bas Mississippi",
+   "d": "Le chenal principal du Mississippi, de l'embouchure de la rivière Ohio vers l'aval."
+  },
+  "neuse": {
+   "n": "Rivière Neuse",
+   "river": "Rivière Neuse",
+   "d": "La rivière Neuse, dans l'est de la Caroline du Nord, de Pamlico Sound vers l'amont."
+  },
+  "tar-pamlico": {
+   "n": "Rivière Tar–Pamlico",
+   "river": "Rivière Tar–Pamlico",
+   "d": "La rivière Tar, dans l'est de la Caroline du Nord, et l'estuaire de la Pamlico qu'elle devient."
+  },
+  "ogeechee": {
+   "n": "Rivière Ogeechee",
+   "river": "Rivière Ogeechee",
+   "d": "La rivière Ogeechee, sur la côte de la Géorgie, au sud de la Savannah."
+  },
+  "satilla": {
+   "n": "Rivière Satilla",
+   "river": "Rivière Satilla",
+   "d": "La rivière Satilla, dans le sud-est de la Géorgie, entre l'Altamaha et la St. Marys."
+  },
+  "pee-dee-waccamaw": {
+   "n": "Rivières Pee Dee et Waccamaw",
+   "river": "Pee Dee–Waccamaw",
+   "d": "Les rivières Great Pee Dee et Waccamaw, en Caroline du Sud, qui se rejoignent à la baie de Winyah."
+  },
+  "edisto": {
+   "n": "Rivière Edisto",
+   "river": "Rivière Edisto",
+   "d": "La rivière Edisto, en Caroline du Sud, qui atteint la mer à St. Helena Sound avec l'Ashepoo et la Combahee."
+  },
+  "escambia": {
+   "n": "Rivière Escambia",
+   "river": "Rivière Escambia",
+   "d": "La rivière Escambia, dans l'ouest du Panhandle de Floride, qui se jette dans la baie d'Escambia près de Pensacola."
+  },
+  "yellow-blackwater": {
+   "n": "Rivières Yellow et Blackwater",
+   "river": "Yellow–Blackwater",
+   "d": "Les rivières Yellow et Blackwater, dans l'ouest du Panhandle de Floride, qui se jettent dans la baie de Blackwater."
+  },
+  "chesapeake-bay": {
+   "n": "Baie de Chesapeake et rivières à marée",
+   "river": "Baie de Chesapeake",
+   "d": "La baie de Chesapeake et les tronçons à marée des rivières qui l'alimentent."
+  },
+  "ma-coastal-rivers": {
+   "n": "Rivières côtières du Massachusetts",
+   "river": "Rivières côtières du Massachusetts",
+   "d": "Les cours d'eau côtiers de l'est du Massachusetts où montent les harengs, dont les rivières Parker, Mystic, Charles, Back, Nemasket et Monument et Town Brook."
+  },
+  "long-island-sound": {
+   "n": "Long Island Sound et cours d'eau du Connecticut",
+   "river": "Long Island Sound",
+   "d": "Long Island Sound et les cours d'eau douce du Connecticut qui s'y jettent."
+  },
+  "san-francisco-estuary": {
+   "n": "Estuaire de San Francisco et Delta",
+   "river": "Estuaire de San Francisco",
+   "d": "La baie de San Francisco et le delta du Sacramento et du San Joaquin, où les deux fleuves rejoignent la mer."
+  },
+  "california-north-coast": {
+   "n": "Cours d'eau côtiers à saumon de Californie",
+   "river": "Cours d'eau côtiers de Californie",
+   "d": "Les rivières et ruisseaux côtiers de Californie, de la rivière Smith près de l'Oregon jusqu'à la rivière San Lorenzo au sud."
+  },
+  "gila-headwaters": {
+   "n": "Sources de la rivière Gila",
+   "river": "Rivière Gila",
+   "d": "Torrents froids de montagne du haut Gila, dans les zones sauvages Gila et Aldo Leopold du Nouveau-Mexique."
+  },
+  "cowlitz-river": {
+   "n": "Rivière Cowlitz",
+   "river": "Rivière Cowlitz",
+   "d": "La rivière Cowlitz, dans le sud-ouest de l'État de Washington, qui rejoint le bas Columbia."
+  },
+  "tieton-river": {
+   "n": "Rivière Tieton (bassin de la Yakima)",
+   "river": "Rivière Tieton",
+   "d": "La rivière Tieton, dans le comté de Yakima (État de Washington), dans le bassin de la Yakima, affluent du Columbia."
+  },
+  "nooksack-river": {
+   "n": "Rivière Nooksack",
+   "river": "Rivière Nooksack",
+   "d": "La rivière Nooksack, dans le nord-ouest de l'État de Washington, qui se jette dans la baie de Bellingham."
+  },
+  "upper-klamath-lake": {
+   "n": "Lac Upper Klamath et ses rivières",
+   "river": "Lac Upper Klamath",
+   "d": "Le lac Upper Klamath, dans le sud de l'Oregon, avec les rivières Williamson et Sprague qui l'alimentent."
+  },
+  "merrimack-river": {
+   "n": "Rivière Merrimack",
+   "river": "Rivière Merrimack",
+   "d": "La rivière Merrimack, au New Hampshire et au Massachusetts, quatrième plus grand bassin de la Nouvelle-Angleterre. Le barrage Essex, à Lawrence, est le premier barrage de la rivière."
+  },
+  "ma-salter-streams": {
+   "n": "Ruisseaux de Cape Cod, Buzzards Bay et South Shore",
+   "river": "Ruisseaux côtiers d'eau froide du Massachusetts",
+   "d": "Ruisseaux côtiers d'eau froide sans barrage du sud-est du Massachusetts et de Martha's Vineyard."
+  },
+  "chehalis-river": {
+   "n": "Bassin de la rivière Chehalis",
+   "river": "Rivière Chehalis",
+   "d": "La rivière Chehalis et ses ruisseaux et zones humides de plaine, dans le sud-ouest de Washington."
+  }
+ }
+}

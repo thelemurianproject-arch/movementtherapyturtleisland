@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Atlas · Movement Therapy Turtle Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: same Atlas family, field-guide plain
+   IDEA: the water under and around you, and what has been found in it
+   PICTURE: tiered facts with their source on every line
+   COLOUR and TYPE: Site brights on warm paper, Archivo Black + Inter (single theme, as the Plant Atlas)
+   LAYOUT: one mobile column, cards, chips */
+:root{color-scheme:light;--bg:#FFFBF2;--ink:#111;--pink:#FF5FB0;--yellow:#FFD400;--cyan:#00B8F0;--violet:#B9A0FF;--green:#7BD88F;--white:#fff;--disp:'Archivo Black',Inter,sans-serif;--body:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-direction:column;gap:22px}
+h1,h2,.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;margin:0;line-height:1.05}
+h1{font-size:clamp(32px,9.5vw,50px);text-wrap:balance}h2{font-size:20px;margin-top:6px;text-wrap:balance}
+h3{margin:0;font-size:16px}
+p{margin:0}a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,.back{height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;font-family:var(--disp);font-size:13px;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.back{background:var(--white)}
+.card{border:3px solid var(--ink);border-radius:18px;background:var(--white);box-shadow:5px 5px 0 var(--ink);padding:18px}
+.hero{display:flex;flex-direction:column;gap:10px;padding:22px}
+.sci{font-style:italic;font-weight:600}
+.search{display:flex;align-items:center;gap:10px;height:60px;padding:0 18px;border:3px solid var(--ink);border-radius:30px;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.search input{flex:1;height:100%;border:0;outline:0;font:inherit;font-size:17px;background:transparent;color:inherit}
+.search:focus-within{outline:3px solid var(--cyan);outline-offset:2px}
+label.lab,.eyebrow{font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:22px;background:var(--white);font-weight:700;text-decoration:none;font-size:15px;cursor:pointer;font-family:inherit;color:inherit}
+.chip small{font-weight:500;margin-left:6px;opacity:.7}
+.chip.on{background:var(--ink);color:#fff}
+.chip.off{border-style:dashed;opacity:.6;cursor:default}
+.pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);border-radius:12px;background:var(--white);font-size:12px;font-weight:700}
+.y{background:var(--yellow)}.c{background:var(--cyan)}.p{background:var(--pink)}.v{background:var(--violet)}.g{background:var(--green)}
+.list{display:flex;flex-direction:column;gap:14px}
+.item{display:block;text-decoration:none}
+.item .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.item .nm{font-family:var(--disp);font-size:19px;text-transform:uppercase;line-height:1.1;overflow-wrap:anywhere}
+.item p{font-size:15px}
+ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+td{padding:10px 12px;border-top:2px solid var(--ink);vertical-align:top}tr:first-child td{border-top:0}
+td:last-child{text-align:right}
+.tbl{padding:0;overflow:hidden}
+.note{font-size:13px;border:2px dashed var(--ink);border-radius:14px;padding:12px 14px}
+.sec{display:flex;flex-direction:column;gap:10px}
+.warn{background:#FFF1C2}
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.mo{min-height:48px;border:3px solid var(--ink);border-radius:12px;background:var(--white);font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:inherit}
+.mo.now{background:var(--yellow)}.mo.on{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--pink)}
+.mo:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.strip{display:flex;flex-direction:column;gap:12px}
+.crow{display:flex;flex-direction:column;gap:4px}
+.crow .lbl{font-weight:700;font-size:14px}.crow small{display:block;font-weight:500;opacity:.8;font-size:12.5px}
+.bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.bar i{height:22px;border:2px solid var(--ink);border-radius:6px;background:var(--white)}
+.bar span{font-size:11px;font-weight:700;text-align:center}
+.k-spawn{background:var(--pink)!important}.k-young{background:var(--yellow)!important}.k-up{background:var(--cyan)!important}.k-down{background:var(--violet)!important}.k-hold{background:var(--green)!important}
+.key{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px}
+.key b{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:4px}
+.hap{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden}
+.hap a{display:flex;gap:10px;align-items:flex-start;padding:12px 16px;border-top:2px solid var(--ink);text-decoration:none}
+.hap a:first-child{border-top:0}
+.hap b{flex:0 0 14px;height:14px;margin-top:4px;border:2px solid var(--ink);border-radius:4px}
+.count{font-weight:700}
+.srcs{font-size:13px;display:flex;flex-direction:column;gap:6px;padding-left:20px}
+.links{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:8px 18px;border:3px solid var(--ink);border-radius:14px;background:var(--white);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.mo.on{transition:box-shadow .2s}}
+.fact{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-top:2px solid var(--ink)}.fact:first-child{border-top:0}
+.fact small{font-size:12.5px;opacity:.8;font-style:italic}
+
+/* button spacing on narrow phones (2026-12-01): months in 4 columns, seasons in 3, words never touch the border */
+.mo{padding:0 4px;line-height:1.15}
+.tab{padding:6px 6px}
+@media(max-width:420px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chip{padding:6px 16px;max-width:100%;flex-wrap:wrap;row-gap:2px}.chip small{margin-inline-start:8px}
+a.card{overflow-wrap:anywhere}a.card *{min-width:0;overflow-wrap:anywhere;hyphens:auto}a.card .nm{max-width:100%;overflow-wrap:anywhere!important}
+</style>
+</head>
+<body>
+<script src="homebar.js"></script><script src="../train/save.js" defer></script><script src="../train/sitemenu.js" defer></script>
+<main id="app"><p>Loading the Atlas…</p></main>
+<script src="i18n.js"></script>
+<script src="cb.js"></script>
+<script>
+{
+const QS=[["Southeast",1],["Northeast",0],["Southwest",0],["Northwest",0],["Caribbean",0]];
+const WT=[["South Atlantic rivers",0],["Georgia & North Florida Atlantic rivers",0],["Florida Gulf rivers",1],["Mobile Basin",0],["Lower Mississippi & tributaries",0],["Tennessee & Cumberland",0],["Atlantic coast & estuaries",0],["Gulf coast & estuaries",0],["South Florida, Everglades & Keys",0]];
+const AQS=[["Floridan",1],["Surficial and Biscayne",0],["Southeastern Coastal Plain",0],["Mississippi Embayment",0],["Valley and Ridge / Piedmont and Blue Ridge",0]];
+const S={seg:""};let D;let Q="se";const QN={Southeast:"se",Northeast:"ne",Southwest:"sw",Northwest:"nw"};const QL={se:"Southeast",ne:"Northeast",sw:"Southwest",nw:"Northwest"};
+const qchips=()=>`<div class="sec"><p class="eyebrow">Quarter of America</p><div class="chips">${QS.map(([l,on])=>QN[l]?`<button class="chip ${Q===QN[l]?"on":""}" aria-pressed="${Q===QN[l]}" data-q="${QN[l]}">${l}</button>`:on?`<span class="chip on">${l}</span>`:`<span class="chip off">${l}<small>soon</small></span>`).join("")}</div></div>`;
+const qbind=()=>app.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{Q=b.dataset.q;home()});
+function areaRivers(q){const L=(D.rivers||[]).filter(x=>x.area===q);return L.length?`<div class="sec"><p class="eyebrow">Rivers</p><div class="list">${L.map(x=>`<a class="card item" href="#v-${x.id}"><div class="hd"><span class="nm">${e(x.n)}</span><span class="pill ${x.pill?(x.pill[1]||""):"c"}">${e(x.pill?x.pill[0]:"River")}</span></div><p>${e(x.where)}</p></a>`).join("")}</div></div>`:""}
+function river(id){
+  const x=(D.rivers||[]).find(s=>s.id===id); if(!x) return home();
+  app.innerHTML=top(1)+`<div class="card hero c"><div class="chips" style="gap:6px"><span class="pill ${x.pill?(x.pill[1]||""):"c"}">${e(x.pill?x.pill[0]:"River")}</span></div><h1 style="overflow-wrap:anywhere">${e(x.n)}</h1>${x._n&&x.n!==x._n?`<p style="margin:0;font-size:14px;opacity:.8">${e(x._n)}</p>`:""}<p>${e(x.where)}.${x.care?' <span>Cared for by:</span> '+e(x.care)+".":""}</p></div>`
+  +`<div class="sec"><h2>What our sources say</h2>${facts(x.facts)}</div>`
+  +((x.notes||[]).length?`<div class="sec"><h2>Good to know</h2>${ul(x.notes)}</div>`:"")
+  +`<div class="card warn sec"><h2>Before you drink or swim</h2>${ul(["Do not drink untreated river water, however clear it looks.","Check local health and swimming notices before you go in."].concat(x.safe||[]))}</div>`
+  +`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet.</p></div>`
+  +srcs(x.src)+foot;
+}
+function areaSprings(q){const L=(D.springs||[]).filter(x=>x.area===q);return L.length?`<div class="sec"><p class="eyebrow">Springs</p><div class="list">${L.map(x=>`<a class="card item" href="#s-${x.id}"><div class="hd"><span class="nm">${e(x.n)}</span><span class="pill ${x.pill?(x.pill[1]||""):"y"}">${e(x.pill?x.pill[0]:"Too much nitrate")}</span></div><p>${e(x.where)} · ${e(x.care)}</p></a>`).join("")}</div></div>`:""}
+function homeNE(){
+  const A=(D.aquifers||[]).filter(a=>a.area===Q);
+  app.innerHTML=top()+`<div class="sec"><h1>Water Atlas</h1><p>The water above and below the ground: the aquifer under your feet, the springs and rivers it feeds, what has been found in them, and who to ask before you drink.</p><p class="note">${QL[Q]} so far: ${A.length} aquifer pages${(D.rivers||[]).filter(x=>x.area===Q).length?`, ${(D.rivers||[]).filter(x=>x.area===Q).length} river pages`:""}${(D.springs||[]).filter(x=>x.area===Q).length?` and ${(D.springs||[]).filter(x=>x.area===Q).length} spring pages`:""}. ${(D.rivers||[]).filter(x=>x.area===Q).length?"Drinking-water systems and cleanup sites are not yet added.":"Rivers, drinking-water systems and cleanup sites are not yet added."}</p></div>`+qchips()
+  +`<div class="sec"><p class="eyebrow">Aquifers</p><div class="chips">${A.map(a=>`<a class="chip on" href="#q-${a.id}">${e(a.n)}</a>`).join("")}</div></div>`+areaRivers(Q)+areaSprings(Q)
+  +`<div class="card warn sec"><h2>Your well, your test</h2>${ul(["Public water data does not describe your own well. If you have a private well, you are the one who tests it.","Ask your state or county health department which tests they recommend and which laboratories are certified.","Test again for bacteria after any flood or well repair."])}</div>`+foot;
+  qbind();
+}
+const e=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const app=document.getElementById("app");
+const top=(back)=>`<div class="top">${back?`<a class="back" href="#home">&larr; Atlas</a>`:``}<a class="logo" href="#home">Water</a></div>`;
+const foot=`<p class="note">For learning, not testing. This atlas never says water is safe to drink, swim in or forage beside. Check with your water utility, county health department or a certified lab before relying on any water source. No flag here does not mean no problem: many things are not measured everywhere.</p>`;
+const ul=a=>`<ul>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ul>`;
+const facts=a=>`<div class="card tbl">${a.map(f=>`<div class="fact"><strong>${e(f[0])}</strong><span>${e(f[1])}</span><small>${e(f[2])}</small></div>`).join("")}</div>`;
+const srcs=a=>`<div class="sec"><h2>Sources</h2><ul class="srcs">${a.map(s=>`<li><a href="${e(s[1])}">${e(s[0])}</a></li>`).join("")}</ul><p style="font-size:13px">Checked 24 November 2026.</p></div>`;
+const chip=(on,label,attr)=>`<button class="chip ${on?"on":""}" aria-pressed="${on}" ${attr}>${label}</button>`;
+const gauge=g=>`<a class="btn" href="https://waterdata.usgs.gov/monitoring-location/USGS-${g[1]}/">${e(g[0])} · ${e(g[2])}<span aria-hidden="true">&rarr;</span></a>`;
+const segN=id=>(D.segments.find(s=>s.id===id)||{n:id}).n;
+function home(){
+  if(Q!=="se") return homeNE();
+  const sg=D.segments.find(s=>s.id===S.seg);
+  const sp=D.springs.filter(x=>!x.area&&(!S.seg||x.seg===S.seg));
+  app.innerHTML=top()+`<div class="sec"><h1>Water Atlas</h1><p>The water above and below the ground: the aquifer under your feet, the springs and rivers it feeds, what has been found in them, and who to ask before you drink.</p><p class="note">Southeast so far: the Suwannee in detail, ${(D.rivers||[]).filter(x=>x.area==="se").length} more river pages and ${(D.aquifers||[]).filter(a=>!a.area||a.area==="se").length+1} aquifer pages. Drinking-water systems, cleanup sites and more rivers come next.</p></div>`
+  +qchips()
+  +`<div class="sec"><p class="eyebrow">Watersheds</p><div class="chips">${WT.map(([l,on])=>on?`<span class="chip on">${e(l)}<small>Suwannee</small></span>`:`<span class="chip off">${e(l)}<small>soon</small></span>`).join("")}</div><p class="eyebrow" style="margin-top:6px">Aquifers</p><div class="chips"><a class="chip on" href="#aq">Upper Floridan (Suwannee)</a>${(D.aquifers||[]).filter(a=>!a.area||a.area==="se").map(a=>`<a class="chip on" href="#q-${a.id}">${e(a.n)}</a>`).join("")}<span class="chip off">Mississippi Embayment<small>soon</small></span></div></div>`
+  +`<div class="sec"><p class="eyebrow">Find my water · Suwannee River</p><div class="chips">${chip(!S.seg,"Whole river",'data-s=""')}${D.segments.map(s=>chip(S.seg===s.id,e(s.n),`data-s="${s.id}"`)).join("")}</div>${sg?`<p>${e(sg.d)}</p>`:`<p>Pick the stretch of river nearest you.</p>`}</div>`
+  +`<div class="sec"><h2>${sg?e(sg.n):"Suwannee River"}</h2><div class="card sec"><p><strong>Watershed:</strong> Suwannee River (Florida Gulf rivers)</p><p><strong>Aquifer underneath:</strong> <a href="#aq">Upper Floridan aquifer</a></p><p><strong>Fish passing here:</strong> see the Fish Migration Atlas for this stretch.</p></div></div>`
+  +`<div class="sec"><p class="eyebrow">Springs here</p>${sp.length?`<div class="list">${sp.map(x=>`<a class="card item" href="#s-${x.id}"><div class="hd"><span class="nm">${e(x.n)}</span><span class="pill y">Too much nitrate</span></div><p>${e(x.trib||segN(x.seg))} · ${e(x.care)}</p></a>`).join("")}</div>`:`<p class="note">No springs added for this stretch yet.</p>`}</div>`
+  +areaRivers("se")+areaSprings("se")+`<div class="sec"><h2>River water quality</h2>${facts(D.river.pts)}</div>`
+  +`<div class="card warn sec"><h2>Your well, your test</h2>${ul(D.well.pts)}<div class="links"><a class="btn" href="https://floridahealth.gov/wellstest">Florida private well testing<span aria-hidden="true">&rarr;</span></a></div></div>`
+  +`<div class="card warn sec"><h2>Before you drink or swim</h2>${ul(["Do not drink untreated river or spring water, however clear it looks.","After floods, springs can fill with dark river water and stay murky for a while.","Check the swimming and health notices from the park or county before you swim."])}</div>`
+  +`<div class="sec"><p class="eyebrow">Check live: drought and flow</p><div class="links">${(sg?sg.g:D.segments.flatMap(s=>s.g)).map(gauge).join("")||`<p class="note">No USGS gauge on this stretch.</p>`}<a class="btn" href="https://droughtmonitor.unl.edu/">U.S. Drought Monitor<span aria-hidden="true">&rarr;</span></a><a class="btn" href="https://www.mysuwanneeriver.com/">Suwannee River Water Management District<span aria-hidden="true">&rarr;</span></a></div></div>`
+  +`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet. Entries come only from published, named sources and are credited to the specific nation. Sacred springs are named only where the nation itself publishes them.</p></div>`
+  +srcs([...D.river.src,...D.well.src])+foot;
+  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{const y=window.scrollY;S.seg=b.dataset.s;home();window.scrollTo(0,y)});
+  qbind();
+}
+function aqx(id){
+  const a=(D.aquifers||[]).find(x=>x.id===id); if(!a) return home();
+  app.innerHTML=top(1)+`<div class="card hero c"><div class="chips" style="gap:6px"><span class="pill">Aquifer</span><span class="pill">${e(a.rock)}</span></div><h1 style="overflow-wrap:anywhere">${e(a.n)}</h1>${a._n&&a.n!==a._n?`<p style="margin:0;font-size:14px;opacity:.8">${e(a._n)}</p>`:""}<p>${e(a.intro)}</p></div>`
+  +`<div class="sec"><h2>Water under the land</h2>${facts(a.pts)}</div>`
+  +`<div class="card warn sec"><h2>Before you drink</h2>${ul(a.care)}</div>`
+  +`<div class="sec"><p class="eyebrow">Check live: groundwater</p><div class="links"><a class="btn" href="https://waterdata.usgs.gov/">USGS Water Data for the Nation<span aria-hidden="true">&rarr;</span></a></div></div>`
+  +srcs(a.src).replace("Checked 24 November 2026.","Checked 26 November 2026.")+foot;
+}
+function aq(){
+  const a=D.aquifer;
+  app.innerHTML=top(1)+`<div class="card hero c"><div class="chips" style="gap:6px"><span class="pill">Aquifer</span><span class="pill">${e(a.rock)}</span></div><h1>${e(a.n)}</h1><p>The layer of water-filled limestone under north Florida that feeds the Suwannee's springs and most of the region's wells.</p></div>`
+  +`<div class="sec"><h2>Water under the land</h2>${facts(a.pts)}</div>`
+  +`<div class="sec"><h2>Springs it feeds on the Suwannee</h2><div class="chips">${D.springs.filter(x=>!x.area).map(x=>`<a class="chip" href="#s-${x.id}">${e(x.n)}</a>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Check live: groundwater</p><div class="links"><a class="btn" href="https://www.mysuwanneeriver.com/">Suwannee River Water Management District<span aria-hidden="true">&rarr;</span></a><a class="btn" href="https://waterdata.usgs.gov/">USGS Water Data for the Nation<span aria-hidden="true">&rarr;</span></a></div></div>`
+  +srcs(a.src)+foot;
+}
+function spring(id){
+  const x=D.springs.find(s=>s.id===id); if(!x) return home();
+  app.innerHTML=top(1)+`<div class="card hero c"><div class="chips" style="gap:6px"><span class="pill ${x.pill?(x.pill[1]||""):"y"}">${e(x.pill?x.pill[0]:"Too much nitrate")}</span><span class="pill">${e(x.area?x.where:segN(x.seg))}</span></div><h1 style="overflow-wrap:anywhere">${e(x.n)}</h1>${x._n&&x.n!==x._n?`<p style="margin:0;font-size:14px;opacity:.8">${e(x._n)}</p>`:""}<p>${x.trib?`<span>${e(x.trib)}.</span> `:""}${x.area?(x.aq?`Fed by the <a href="#q-${x.aq}">${e(x.aqn)}</a>. `:(x.aqn?`<span>Fed by the</span> ${e(x.aqn)}. `:"")):`Fed by the <a href="#aq">Upper Floridan aquifer</a>. `}<span>Cared for by:</span> ${e(x.care)}.</p></div>`
+  +`<div class="sec"><h2>What has been found</h2>${facts(x.facts)}</div>`
+  +(x.notes.length?`<div class="sec"><h2>Good to know</h2>${ul(x.notes)}</div>`:"")
+  +`<div class="card warn sec"><h2>Before you drink or swim</h2>${ul(["Do not drink the spring water untreated, however clear it looks.","Check the park's current swimming notices before you go in."].concat(x.safe||[]))}</div>`
+  +`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet.</p></div>`
+  +srcs(x.src)+foot;
+}
+function route(){const h=location.hash.slice(1); if(h==="aq") aq(); else if(h.startsWith("q-")) aqx(h.slice(2)); else if(h.startsWith("s-")) spring(h.slice(2)); else if(h.startsWith("v-")) river(h.slice(2)); else home(); window.scrollTo(0,0)}
+/* Rule 4: ordinary descriptions may be shown in the reader's language from water.<lang>.json. Facts, findings, health and safety text stay English. */
+const TR={},TF={tops:["n","rock","pts"],segments:["n","d"],rivers:["n","where","facts","notes","care","safe"],springs:["n","where","facts","notes","care","safe","aqn","trib"],aquifers:["n","rock","intro","pts","care"]};
+const lang=()=>{let l="";try{l=localStorage.getItem("nfb-lang")||""}catch(_){}if(!["en","es","ht","fr","he"].includes(l)){l=(navigator.language||"en").slice(0,2).toLowerCase();if(l==="iw")l="he";if(!["es","ht","fr","he"].includes(l))l="en"}return l};
+const overlay=d=>{for(const g in TF)(d[g]||[]).forEach(x=>TF[g].forEach(f=>{const en=x[f];if(Array.isArray(en)&&en.length&&en.every(y=>Array.isArray(y))){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?en.map((r,i)=>[v[i][0]||r[0],v[i][1]||r[1]].concat(r.slice(2))):en}});return}if(Array.isArray(en)&&en.length&&en.every(y=>typeof y==="string")){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?v:en}});return}if(typeof en!=="string")return;Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return v||en}})}))};
+Promise.all(["es","ht","fr","he"].map(l=>fetch(`water.${l}.json`).then(r=>r.ok?r.json():null).then(d=>{if(d){TR[l]=d;if(d.notice)(window.NFB_TNOTE=window.NFB_TNOTE||{})[l]=d.notice}}).catch(()=>{}))).then(()=>fetch("water.json")).then(r=>r.json()).then(d=>{d.river.id="river";d.well.id="well";d.tops=[d.aquifer,d.river,d.well];overlay(d);D=d;window.addEventListener("hashchange",route);route()}).catch(()=>{app.innerHTML='<p>The Atlas could not load. Please refresh the page.</p>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,3197 @@
+{
+ "about": "Edible and medicinal plants native to Puerto Rico and the U.S. Virgin Islands. A few also grow in South Florida; most are their own tropical world.",
+ "pilot": "Thirty-five plants: foods, bush teas and medicines, and plants to know and never touch. Photos come later.",
+ "foot": "For education only. This is not medical advice. Never eat a wild plant unless you are certain what it is. Ask a doctor or pharmacist before using any plant as medicine.",
+ "live": [],
+ "entries": [
+  {
+   "id": "mamey",
+   "n": "Mamey apple",
+   "local": "Mamey",
+   "sci": "Mammea americana",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Fruit tree",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "intro": "A tall, handsome tree with brown, nearly round fruits 3 to 10 inches across and sweet orange flesh.",
+   "status": "Native to the West Indies and apparently native to Puerto Rico's moist coastal forest; common along roadsides and fence rows. In the Virgin Islands it is a planted tree.",
+   "cal": [
+    [
+     "Flowers",
+     [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "May to October in the West Indies",
+     "West Indies"
+    ],
+    [
+     "Ripe fruit",
+     [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      0,
+      1
+     ],
+     "July to February; a fruit takes up to a year to ripen",
+     "West Indies"
+    ]
+   ],
+   "facts": [
+    [
+     "Uses beyond fruit",
+     "Shade and windbreak; in the French islands a liqueur is distilled from the flowers",
+     "World Agroforestry"
+    ],
+    [
+     "On the farm",
+     "In Puerto Rico, mamey leaves are wrapped around young tomato plants to keep mole crickets and cutworms off",
+     "World Agroforestry"
+    ],
+    [
+     "Per 100 g raw: energy",
+     "51 kcal",
+     "USDA FoodData Central (SR Legacy) · Mammy-apple (mamey), raw"
+    ],
+    [
+     "Per 100 g raw: other",
+     "Protein 0.5 g · fat 0.5 g · carbohydrate 12.5 g · fiber 3.0 g · potassium 47 mg · sodium 15 mg",
+     "USDA FoodData Central (SR Legacy)"
+    ],
+    [
+     "One whole fruit",
+     "About 846 g of edible flesh, with about 118 mg vitamin C",
+     "USDA FoodData Central (SR Legacy)"
+    ],
+    [
+     "Region",
+     "Little & Wadsworth call it apparently native to the moist coastal forest of Puerto Rico and planted on St. Croix, St. Thomas and St. John; they name no single region of Puerto Rico.",
+     "Little & Wadsworth, Common Trees of Puerto Rico and the Virgin Islands (1964)"
+    ],
+    [
+     "Look-alike",
+     "Not the same as mamey sapote (Pouteria sapota), an unrelated fruit that looks similar and is also called mamey; this one is sometimes called yellow mamey to tell them apart.",
+     "Wikipedia: Mammea americana"
+    ],
+    [
+     "Growing",
+     "Seeds sprout in 1 to 4 months, and seedlings are ready to plant out 3 to 5 months after sowing. Trees are male or female, so grafting is preferred to avoid raising male trees and to get fruit sooner; seedling trees first bear at 8 to 13 years.",
+     "World Agroforestry"
+    ]
+   ],
+   "warn": [
+    "Eat only the ripe flesh. The leaves and other parts are used to drive off insects and are not food."
+   ],
+   "kindly": [
+    "Gather fallen or ripe fruit; ask before picking from a tree on someone's land."
+   ],
+   "src": [
+    [
+     "Little & Wadsworth, Common Trees of Puerto Rico and the Virgin Islands: Mamey",
+     "https://growables.org/information/TropicalFruit/MameyPuertoR.htm"
+    ],
+    [
+     "World Agroforestry: Mammea americana",
+     "https://apps.worldagroforestry.org/treedb2/AFTPDFS/Mammea_americana.PDF"
+    ],
+    [
+     "USDA nutrient report 09175, Mammy-apple (copy hosted by Growables)",
+     "https://www.growables.com/information/TropicalFruit/documents/TropicalApricot.pdf"
+    ],
+    [
+     "Wikipedia: Spanish words of Indigenous American origin",
+     "https://en.wikipedia.org/wiki/List_of_Spanish_words_of_Indigenous_American_Indian_origin"
+    ],
+    [
+     "Wikipedia: Mammea americana",
+     "https://en.wikipedia.org/wiki/Mammea_americana"
+    ]
+   ],
+   "anc": [
+    [
+     "Mamey is a word that came into Spanish from the Taíno language.",
+     "Wikipedia: Spanish words of Indigenous origin"
+    ]
+   ],
+   "rg": [
+    "vi-st-croix",
+    "vi-st-thomas",
+    "vi-st-john"
+   ],
+   "img": {
+    "src": "img/cb/mamey.webp",
+    "credit": "Filo gèn' · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mammea_americana_Fruit.jpg"
+   }
+  },
+  {
+   "id": "acerola",
+   "n": "Acerola, West Indian cherry",
+   "local": "Acerola",
+   "sci": "Malpighia glabra / M. punicifolia (names used in the sources)",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Fruit shrub",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "intro": "A shrub or small tree, 2 to 3 metres tall, with bright red, sour-sweet cherries famous for their vitamin C.",
+   "status": "Native to Puerto Rico and a favorite in home gardens across the island.",
+   "facts": [
+    [
+     "Vitamin C",
+     "Described in the science literature as the richest known natural source of vitamin C",
+     "Economic Botany"
+    ],
+    [
+     "Fruiting",
+     "Flowers whatever the day length, so it can give several crops a year",
+     "World Agroforestry"
+    ],
+    [
+     "Weather",
+     "Stands long dry spells but not soggy soil",
+     "World Agroforestry"
+    ],
+    [
+     "Per 100 g raw: energy",
+     "32 kcal",
+     "USDA FoodData Central (SR Legacy) · Acerola (West Indian cherry), raw"
+    ],
+    [
+     "Per 100 g raw: vitamin C",
+     "1,677.6 mg",
+     "USDA FoodData Central (SR Legacy)"
+    ],
+    [
+     "Per 100 g raw: other",
+     "Protein 0.4 g · fat 0.3 g · carbohydrate 7.69 g · fiber 1.1 g · vitamin A 38 µg RAE · magnesium 18 mg · calcium 12 mg · iron 0.2 mg",
+     "USDA FoodData Central (SR Legacy)"
+    ],
+    [
+     "Region",
+     "Native to Puerto Rico and grown in home gardens across the island; no source read places it in particular regions (checked 28 Nov 2026).",
+     "World Agroforestry"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Cuttings give true-to-type plants and were the method chosen for Puerto Rico's high-vitamin selections; it can also be budded or grafted. Plants are spaced 3 to 4 m apart.",
+     "Journal of Agriculture of the University of Puerto Rico (1959) · PROSEA"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Easy to grow at home; plant one before picking wild shrubs bare. Birds eat the fruit too."
+   ],
+   "src": [
+    [
+     "World Agroforestry: Malpighia glabra (acerola)",
+     "https://apps.worldagroforestry.org/treedb2/AFTPDFS/Malpighia_glabra.PDF"
+    ],
+    [
+     "Journal of Agriculture of the University of Puerto Rico: Acerola in the coffee region",
+     "https://revistas.upr.edu/index.php/jaupr/article/download/12335/10113/11981"
+    ],
+    [
+     "Economic Botany: West Indian cherry, richest known source of natural vitamin C",
+     "https://link.springer.com/article/10.1007/BF02899008"
+    ],
+    [
+     "USDA nutrient report 09001 (copy hosted by Growables)",
+     "https://mail.growables.org/information/TropicalFruit/documents/BarbadosCherry.pdf"
+    ],
+    [
+     "PROSEA: Malpighia glabra (acerola)",
+     "https://prosea.prota4u.org/view.aspx?id=1517"
+    ],
+    [
+     "Journal of Agriculture of the University of Puerto Rico: Rooting of acerola cuttings (1959)",
+     "https://revistas.upr.edu/index.php/jaupr/article/view/12576"
+    ]
+   ],
+   "rg": [],
+   "img": {
+    "src": "img/cb/acerola.webp",
+    "credit": "Forest and Kim Starr · CC BY 3.0 us",
+    "link": "https://commons.wikimedia.org/wiki/File:Starr-090813-4191-Malpighia_emarginata-fruit-Kahului-Maui_(24675966850).jpg"
+   },
+   "cal": [
+    [
+     "Flowers and fruit",
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "Can flower and fruit in any month, in cycles that follow the rains; fruit ripens 3 to 4 weeks after flowering",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  {
+   "id": "bay-rum-tree",
+   "n": "Bay rum tree",
+   "local": "Malagueta · Ausú",
+   "sci": "Pimenta racemosa",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Leaves for scent and seasoning",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "intro": "An evergreen tree whose leathery leaves smell strongly of spice. Its leaf oil made the Virgin Islands' famous bay rum.",
+   "status": "Native to Puerto Rico. On St. John it is common in moist forest and was widely planted; botanists are not sure it is native there.",
+   "facts": [
+    [
+     "Bay rum",
+     "Leaves were distilled with rum to make a soothing skin and hair tonic, probably first made in the Virgin Islands",
+     "PROSEA"
+    ],
+    [
+     "Where on St. John",
+     "Recorded at Bordeaux and Gift Hill",
+     "Flora of St. John"
+    ],
+    [
+     "Fruit",
+     "Small round berries turning from green to black",
+     "Flora of St. John"
+    ],
+    [
+     "Through the year",
+     "The Flora of Saba record gives fruit in March; no month record was found for Puerto Rico or the Virgin Islands (checked 28 Nov 2026).",
+     "NYBG: Flora of Saba"
+    ],
+    [
+     "Look-alike",
+     "Allspice (Pimenta dioica) looks similar; the bay rum tree's leaves are blunter.",
+     "Plant Pono weed risk assessment: Pimenta racemosa"
+    ],
+    [
+     "Growing",
+     "Grown mainly from seed sown as soon as the fruit is ripe; cuttings and other ways are used less and work less well.",
+     "Port St. Lucie Botanical Gardens"
+    ]
+   ],
+   "warn": [
+    "Bay rum and bay oil are for skin and hair. Do not drink them, and keep them away from children."
+   ],
+   "kindly": [
+    "Pick leaves, not branches, and never strip a tree."
+   ],
+   "src": [
+    [
+     "New York Botanical Garden, Flora of St. John: Pimenta racemosa",
+     "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=29082"
+    ],
+    [
+     "New York Botanical Garden: Pimenta racemosa names",
+     "https://sweetgum.nybg.org/science/vh/taxon-details/?irn=151039"
+    ],
+    [
+     "PROSEA: Pimenta racemosa",
+     "https://prosea.prota4u.org/view.aspx?id=671"
+    ],
+    [
+     "GRIN taxonomy: Pimenta racemosa distribution",
+     "https://genebank.ilri.org/gringlobal/taxon/taxonomydetail?id=28393"
+    ],
+    [
+     "NYBG: Pimenta racemosa, Flora of Saba",
+     "https://sweetgum.nybg.org/science/projects/saba/taxon-details/?irn=151039"
+    ],
+    [
+     "Plant Pono: Pimenta racemosa weed risk assessment",
+     "https://plantpono.org/wp-content/uploads/Pimenta-racemosa.pdf"
+    ],
+    [
+     "Port St. Lucie Botanical Gardens: Bay rum",
+     "https://www.pslbg.org/?p=1912"
+    ]
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "img": {
+    "src": "img/cb/bay-rum-tree.webp",
+    "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pimenta_racemosa_kz01.jpg"
+   }
+  },
+  {
+   "id": "sea-grape",
+   "n": "Sea grape",
+   "local": "Uva de playa · Uvero",
+   "sci": "Coccoloba uvifera",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Fruit shrub of the shore",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "intro": "The broad, round-leaved tree of every beach, hanging bunches of purple fruits, each mostly seed under a thin sweet-sour skin.",
+   "status": "Native and common on the coasts of Puerto Rico and on every Virgin Island.",
+   "cal": [
+    [
+     "Best fruit",
+     [
+      2,
+      3
+     ],
+     "Fruit can appear all year; the best crop comes in March and April, at the end of the short dry season",
+     "Caribbean"
+    ]
+   ],
+   "facts": [
+    [
+     "Names",
+     "Uva de playa, uva de mar and uvero in Puerto Rico; simply \"grape\" in the Virgin Islands",
+     "US Forest Service tree guide"
+    ],
+    [
+     "In the Virgin Islands",
+     "The park service there says it bears its fruit in late summer, ripening green to purple; fruiting times differ by place and year",
+     "NPS: Edible plants of the Virgin Islands"
+    ],
+    [
+     "Where",
+     "Coastal fronts and sandy beaches, also inland in dry forest; found on all the Virgin Islands",
+     "Flora of St. John"
+    ],
+    [
+     "Eating",
+     "Eaten raw, or cooked into jelly and jam",
+     "Published guides"
+    ],
+    [
+     "Male and female trees",
+     "Fruit forms only on female trees, and only if a male tree is near",
+     "Published guides"
+    ],
+    [
+     "Nutrients",
+     "No USDA entry found",
+     "Data gap · 24 Nov 2026"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Grown from cuttings or seed. Plants are male or female and only females fruit, so for fruit take cuttings from a female plant. Seeds do not survive storage, so sow them fresh.",
+     "Little & Skolmen, Common Forest Trees of Hawaii (University of Hawaii) · Wikipedia: Coccoloba uvifera"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Sea grape holds beach sand in place and shades turtle nests from building lights. Pick fruit; never cut or strip the trees."
+   ],
+   "src": [
+    [
+     "US Forest Service: Common Forest Trees, Coccoloba uvifera",
+     "https://www.ctahr.hawaii.edu/gsp/doc/Forestry/Little_Skolmen_CFT/CFT_Coccoloba_uvifera.pdf"
+    ],
+    [
+     "US Forest Service: Woody Plant Seed Manual, Coccoloba uvifera",
+     "https://npn.rngr.net/publications/ttsm/species/PDF.2004-01-12.5546/at_download/file"
+    ],
+    [
+     "NYBG Flora of St. John: Coccoloba uvifera",
+     "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=29150"
+    ],
+    [
+     "US Forest Service: Árboles de Puerto Rico, uva de playa",
+     "https://npn.rngr.net/publications/arboles-de-puerto-rico/coccolob-auvifera/at_download/file"
+    ],
+    [
+     "Wikipedia: Coccoloba uvifera",
+     "https://en.wikipedia.org/wiki/Coccoloba_uvifera"
+    ],
+    [
+     "NPS: Edible plants and fruit of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/vi-edible-plants-and-fruit.htm"
+    ]
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-south-coast",
+    "pr-west",
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "img": {
+    "src": "img/cb/sea-grape.webp",
+    "credit": "Wilfredor · CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Uva_de_playa_(Coccoloba_uvifera).jpg"
+   }
+  },
+  {
+   "id": "cocoplum",
+   "n": "Cocoplum",
+   "local": "Icaco",
+   "sci": "Chrysobalanus icaco",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Fruit shrub",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "intro": "A shrub of white-sand coasts with plums that ripen pinkish or dark purple, made into dulces and preserves.",
+   "status": "Native to Puerto Rico, where it is abundant near the coasts, and recorded on St. Thomas, St. John and St. Croix.",
+   "facts": [
+    [
+     "The fruit",
+     "Sweet, pulpy flesh, long used for dulces and preserves",
+     "Flora Borinqueña (Britton)"
+    ],
+    [
+     "The seed",
+     "The seed inside the hard pit can be eaten too, and gives an oil",
+     "Flora Borinqueña (Britton)"
+    ],
+    [
+     "Where",
+     "Low elevations near the coast, especially the white-sand areas of the northern coastal plain",
+     "Flora Borinqueña (Britton)"
+    ],
+    [
+     "Size",
+     "A shrub or small tree up to 5 m",
+     "Flora of St. John"
+    ],
+    [
+     "Nutrients",
+     "No USDA entry found",
+     "Data gap · 24 Nov 2026"
+    ],
+    [
+     "Through the year",
+     "Flowers off and on all year, most of all in late spring. This describes the plant in general; no month record was found for Puerto Rico or the Virgin Islands (checked 28 Nov 2026).",
+     "American University of Beirut landscape plant database"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Grown from seed, cuttings or air layering. There is a low, spreading shore form and a taller, faster inland form.",
+     "UF/IFAS: Cocoplum identification and uses"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Take fruit from plants with plenty; birds and other animals eat it too."
+   ],
+   "src": [
+    [
+     "NYBG: Flora Borinqueña, Chrysobalanus icaco",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=223"
+    ],
+    [
+     "NYBG Flora of St. John: Chrysobalanus icaco",
+     "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=28460"
+    ],
+    [
+     "American University of Beirut: Chrysobalanus icaco",
+     "https://landscapeplants.aub.edu.lb/Plants/PlantProfile/6ca9ecf6-a03f-4cb1-a0b3-04e99a6a1932"
+    ],
+    [
+     "UF/IFAS EDIS: Cocoplum (Chrysobalanus icaco) Identification and Uses",
+     "https://ask.ifas.ufl.edu/publication/EP553"
+    ]
+   ],
+   "rg": [
+    "pr-north-coast",
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "img": {
+    "src": "img/cb/cocoplum.webp",
+    "credit": "Hans Hillewaert · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Chrysobalanus_icaco_(inflorescense).jpg"
+   }
+  },
+  {
+   "id": "genipap",
+   "n": "Genipap",
+   "local": "Jagua",
+   "sci": "Genipa americana",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Fruit tree and dye",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "intro": "A tall tree with large brown fruits. Ripe, it makes drinks and jams; green, its juice turns skin blue-black.",
+   "status": "Native from Cuba to the Virgin Islands; in Puerto Rico it grows in woodlands, plains and hillsides of moist districts and on Vieques.",
+   "facts": [
+    [
+     "Food",
+     "The ripe fruit is made into cool drinks, jams and preserves",
+     "NYBG · González Toro & García Luiña"
+    ],
+    [
+     "The dye",
+     "Juice of the green fruit becomes a lasting dark-blue stain that was used to paint and tattoo the body and to keep insects off",
+     "NYBG · González Toro & García Luiña"
+    ],
+    [
+     "How long the stain lasts",
+     "The color darkens over several days and fades as the skin renews itself, often in one to two weeks",
+     "Wikipedia: Jagua tattoo"
+    ],
+    [
+     "Bees",
+     "A honey plant",
+     "NYBG · González Toro & García Luiña"
+    ],
+    [
+     "Nutrients",
+     "Not yet added",
+     "Data gap · 24 Nov 2026"
+    ],
+    [
+     "Through the year",
+     "In most of the Amazon basin it flowers May to September and fruits September to April, and a fruit takes up to a year to ripen; no month record was found for Puerto Rico or the Virgin Islands (checked 28 Nov 2026).",
+     "Danida Forest Seed Centre seed leaflet"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Grown from seed, which stores well. The tree needs little care; for fruit, trees are spaced about 10 by 15 m.",
+     "World Agroforestry"
+    ]
+   ],
+   "warn": [
+    "The juice of green fruit stains skin, clothes and hands blue-black, and it does not wash off. Wear gloves to handle cut green fruit, and keep it away from children's hands and faces."
+   ],
+   "kindly": [
+    "Gather fallen ripe fruit; ask before picking from someone's tree."
+   ],
+   "src": [
+    [
+     "NYBG: Flora Borinqueña, Genipa americana",
+     "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=21702"
+    ],
+    [
+     "NYBG: Jagua (González Toro & García Luiña)",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=1242"
+    ],
+    [
+     "US Forest Service: Árboles de Puerto Rico, jagua",
+     "https://npn.rngr.net/publications/arboles-de-puerto-rico/genipa-americana/at_download/file"
+    ],
+    [
+     "Wikipedia: Jagua tattoo",
+     "https://en.wikipedia.org/wiki/Jagua_tattoo"
+    ],
+    [
+     "Danida Forest Seed Centre: Genipa americana seed leaflet",
+     "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1092807/1/genipaamericana67int.pdf"
+    ],
+    [
+     "World Agroforestry: Genipa americana",
+     "https://apps.worldagroforestry.org/treedb2/AFTPDFS/Genipa_americana.PDF"
+    ]
+   ],
+   "rg": [
+    "pr-vieques-culebra"
+   ],
+   "img": {
+    "src": "img/cb/genipap.webp",
+    "credit": "Dorcas Queen · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Genipapo.jpg"
+   }
+  },
+  {
+   "id": "leren",
+   "n": "Guinea arrowroot",
+   "local": "Lerén",
+   "sci": "Goeppertia allouia (Calathea allouia)",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Root food",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "intro": "A leafy plant with small, potato-like tubers that stay crisp when cooked, like water chestnuts. Its name is a Taíno word.",
+   "status": "Native to Puerto Rico. Seldom sold in markets now and more often found growing wild.",
+   "facts": [
+    [
+     "Native",
+     "Native to Puerto Rico",
+     "GRIN, citing Acevedo-Rodríguez & Strong 2005"
+    ],
+    [
+     "Cooking",
+     "Usually boiled 15 to 60 minutes; it keeps its crunch",
+     "Wikipedia: Goeppertia allouia"
+    ],
+    [
+     "Growing",
+     "Grows in shade or part shade, or in sun with enough water",
+     "Wikipedia: Goeppertia allouia"
+    ],
+    [
+     "Nutrients",
+     "No USDA entry found",
+     "Data gap · 24 Nov 2026"
+    ],
+    [
+     "Through the year",
+     "Sprouts with the first rains and grows fast; the tubers are dug as the leaves begin to die back, eight or nine months after sprouting. No calendar months are given.",
+     "Wikipedia: Goeppertia allouia"
+    ],
+    [
+     "Region",
+     "Native to Puerto Rico (Acevedo-Rodríguez & Strong 2005, as listed by USDA GRIN); no source read places it in particular regions (checked 28 Nov 2026).",
+     "USDA GRIN Taxonomy"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Cook the tubers before eating."
+   ],
+   "kindly": [
+    "Lerén is fading from farms. Growing it at home, from tubers, keeps it alive."
+   ],
+   "src": [
+    [
+     "Slow Food Foundation: Lerén, Ark of Taste",
+     "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/lerenes-2/"
+    ],
+    [
+     "GRIN taxonomy: Goeppertia allouia",
+     "https://npgstest.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=465813"
+    ],
+    [
+     "Journal of Agriculture of the University of Puerto Rico: Lerén (2011)",
+     "https://revistas.upr.edu/index.php/jaupr/article/view/2545"
+    ],
+    [
+     "Wikipedia: Goeppertia allouia",
+     "https://en.wikipedia.org/wiki/Goeppertia_allouia"
+    ]
+   ],
+   "anc": [
+    [
+     "The Taíno grew lerén in Puerto Rico, and the name lerén comes from the Taíno language.",
+     "Slow Food Ark of Taste"
+    ]
+   ],
+   "rg": [],
+   "img": {
+    "src": "img/cb/leren.webp",
+    "credit": "Whaldener Endo · CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Goeppertia_allouia_(Amazonas,_Brazil).jpg"
+   }
+  },
+  {
+   "id": "lignum-vitae",
+   "n": "Lignum vitae",
+   "local": "Guayacán",
+   "sci": "Guaiacum officinale",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Medicine tree",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "intro": "A slow-growing dry-forest tree with blue flowers and the hardest of woods. Its name means \"wood of life\" for its old use as medicine.",
+   "status": "Endangered. Cut for centuries for its wood and medicine; gone or nearly gone from several Caribbean islands.",
+   "cal": [
+    [
+     "Flowers",
+     [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "About a month of bloom, from early spring to fall",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Where in Puerto Rico",
+     "The dry south and southwest, on plains and low hillsides, and on Vieques and Culebra",
+     "Flora Borinqueña (Britton)"
+    ],
+    [
+     "In the Virgin Islands",
+     "Recorded on St. John, St. Thomas and St. Croix",
+     "Flora of St. John"
+    ],
+    [
+     "Medicine",
+     "Its wood and resin were used against many illnesses, which is why it was overcut",
+     "U.S. Botanic Garden"
+    ],
+    [
+     "Coming back",
+     "Puerto Rico's natural resources department and the Conservation Trust grow it for replanting",
+     "NYBG · González Toro & García Luiña"
+    ]
+   ],
+   "warn": [
+    "Do not use guayacán wood or resin as medicine without a doctor's advice."
+   ],
+   "kindly": [
+    "Leave wild trees whole. If you want one, plant a nursery-grown tree."
+   ],
+   "src": [
+    [
+     "NYBG: Flora Borinqueña, Guaiacum officinale",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=720"
+    ],
+    [
+     "NYBG Flora of St. John: Guaiacum officinale",
+     "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=29363"
+    ],
+    [
+     "NYBG: Guayacán (González Toro & García Luiña)",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=1079"
+    ],
+    [
+     "US Forest Service: Woody Plant Seed Manual, Guaiacum",
+     "https://npn.rngr.net/publications/ttsm/species/PDF.2004-03-03.2104/at_download/file"
+    ],
+    [
+     "U.S. Botanic Garden: Lignum vitae",
+     "https://webarchive.library.unt.edu/web/20130102213912/http://www.usbg.gov/plants/tree-life-or-lignum-vitae"
+    ],
+    [
+     "Wikipedia: Guaiacum officinale",
+     "https://en.wikipedia.org/wiki/Guaiacum_officinale"
+    ]
+   ],
+   "rg": [
+    "pr-south-coast",
+    "pr-vieques-culebra",
+    "vi-st-thomas",
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "img": {
+    "src": "img/cb/lignum-vitae.webp",
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Guaiacum_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-069.jpg"
+   }
+  },
+  {
+   "id": "hog-plum",
+   "n": "Hog plum",
+   "local": "Hog plum · Jobo",
+   "sci": "Spondias mombin",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Fruit tree",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A tall tree of moist forests and gut banks with small yellow plums, sweet and sour, eaten straight off the ground.",
+   "status": "Native to the West Indies and to St. John; once planted along Virgin Islands roadsides, especially on St. Croix.",
+   "facts": [
+    [
+     "The fruit",
+     "3 to 4 cm long, yellow or light orange, with one seed",
+     "Flora of St. John"
+    ],
+    [
+     "Eating",
+     "Eaten raw; related to the mango, with a sweet-sour taste",
+     "NPS: Edible plants of the Virgin Islands"
+    ],
+    [
+     "A season marker",
+     "In Virgin Islands tradition, hog plums in season meant summer was ending",
+     "St. Thomas Source (Olasee Davis)"
+    ],
+    [
+     "Where",
+     "Moist forest on St. John; along streams and guts across the Virgin Islands",
+     "NPS · St. Thomas Source"
+    ],
+    [
+     "The name",
+     "Fruit was once fed to hogs to fatten them",
+     "St. Thomas Source (Olasee Davis)"
+    ],
+    [
+     "Look-alike",
+     "The purple plum and September plum are cultivated cousins grown in yards, not wild",
+     "St. Thomas Source (Olasee Davis)"
+    ],
+    [
+     "Nutrients",
+     "Not yet added",
+     "Data gap · 24 Nov 2026"
+    ],
+    [
+     "Growing",
+     "Grows from seed, and cuttings almost always take, because the bark itself makes food from sunlight; that is why it is often planted as a living fence.",
+     "UF/IFAS: Spondias Growing in the Florida Home Landscape"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Fallen fruit feeds people, birds and other animals; take what you will eat."
+   ],
+   "src": [
+    [
+     "NPS: Edible plants and fruit of the Virgin Islands",
+     "https://www.nps.gov/viis/learn/nature/vi-edible-plants-and-fruit.htm"
+    ],
+    [
+     "NYBG Flora of St. John: Spondias mombin",
+     "https://sweetgum.nybg.org/science/projects/osa/monograph-details/?irn=28038"
+    ],
+    [
+     "NPS: Plants and trees of St. John",
+     "https://www.nps.gov/viis/learn/kidsyouth/plants.htm"
+    ],
+    [
+     "St. Thomas Source: Hog plum (Olasee Davis)",
+     "https://stthomassource.com/?p=357531"
+    ],
+    [
+     "St. Thomas Source: Don't confuse hog plums with September plums",
+     "https://stthomassource.com/content/2023/09/20/opinion-dont-confuse-hog-plums-with-september-plums/"
+    ],
+    [
+     "Plazi: Spondias mombin taxonomic treatment (flowering and fruiting by region)",
+     "https://treatment.plazi.org/id/A4DB172E-1F52-204F-479A-C65D22FC7C2B"
+    ],
+    [
+     "UF/IFAS EDIS: Spondias Growing in the Florida Home Landscape",
+     "https://edis.ifas.ufl.edu/publication/MG059"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/hog-plum.webp",
+    "credit": "Marco Schmidt · CC BY-SA 2.5",
+    "link": "https://commons.wikimedia.org/wiki/File:Spondias_mombin_MS4005.JPG"
+   },
+   "cal": [
+    [
+     "Flowers",
+     [
+      2,
+      3,
+      4,
+      5
+     ],
+     "March to June, sometimes December",
+     "West Indies"
+    ],
+    [
+     "Ripe fruit",
+     [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "April to August, sometimes December",
+     "West Indies"
+    ]
+   ]
+  },
+  {
+   "id": "dillen-prickly-pear",
+   "n": "Prickly pear",
+   "local": "Prickly pear · Tuna",
+   "sci": "Opuntia dillenii",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Cactus fruit and pads",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A spiny cactus of dry coastal scrub with yellow flowers and red, pear-shaped fruit.",
+   "status": "Native, and one of the more common prickly pears in St. John's dry coastal scrublands.",
+   "facts": [
+    [
+     "Food",
+     "Both the red fruit and the pads can be eaten",
+     "NPS: Virgin Islands native plants"
+    ],
+    [
+     "Flowers",
+     "Yellow, 2 to 3 inches across",
+     "NPS: Virgin Islands native plants"
+    ],
+    [
+     "Not the same as the mainland",
+     "A different species from the eastern prickly pear in the Southeast list",
+     "NPS · Native Plant Atlas"
+    ],
+    [
+     "Nutrients",
+     "Not yet added",
+     "Data gap · 24 Nov 2026"
+    ],
+    [
+     "Miss Blyden",
+     "A Christmas drink once common in dry places like East End, St. John: the fruit steeped in rum and sweetened, often buried to age and dug up at Christmas",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007)"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Pads root easily. Cut a pad at least six months old, let the cut dry for a week or two, then set it upright about an inch deep in sandy soil in full sun, and leave it unwatered for about a month.",
+     "UF/IFAS Gardening Solutions: Prickly pear · LLIFLE: Opuntia dillenii"
+    ]
+   ],
+   "warn": [
+    "Fruit and pads carry tiny hair-like spines (glochids) that lodge in skin and lips. Handle with tongs or thick gloves and burn or peel the spines off before eating."
+   ],
+   "kindly": [
+    "Take a few fruit or pads from a large plant; leave small plants whole."
+   ],
+   "src": [
+    [
+     "NPS: Virgin Islands native plants",
+     "https://www.nps.gov/viis/learn/nature/vi-native-plants.htm"
+    ],
+    [
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007)",
+     "https://stjohnhistoricalsociety.org/vol-ix-no-4-december-2007-guavaberry-and-christmas-carols-by-eleanor-gibney"
+    ],
+    [
+     "UF/IFAS Gardening Solutions: Prickly pear",
+     "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/prickly-pear/"
+    ],
+    [
+     "LLIFLE: Opuntia dillenii",
+     "https://llifle.info/Encyclopedia/CACTI/Family/Cactaceae/16272/Cactus_dillenii"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/dillen-prickly-pear.webp",
+    "credit": "Frank Vincentz · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Opuntia_dillenii_(Los_Sauces)_02_ies.jpg"
+   }
+  },
+  {
+   "id": "worrywine",
+   "n": "Jamaica vervain, blue porterweed",
+   "local": "Worrywine · Worryvine",
+   "sci": "Stachytarpheta jamaicensis",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bush tea herb",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "rg": [
+    "vi-st-croix"
+   ],
+   "intro": "A sprawling roadside herb with long spikes of small blue flowers, used in Virgin Islands bush tea.",
+   "status": "Native throughout the Caribbean. Grown at the University of the Virgin Islands on St. Croix as a local medicinal herb.",
+   "facts": [
+    [
+     "Bush tea",
+     "The fresh leaves go into bush tea as a \"cooling\" tonic",
+     "Wikipedia: Stachytarpheta jamaicensis"
+    ],
+    [
+     "On the farm",
+     "The University of the Virgin Islands tested worrywine alongside inflammation bush and japana in small-farm herb trials on St. Croix",
+     "ISHS · UVI"
+    ],
+    [
+     "Where it grows",
+     "Roadsides, dunes and disturbed ground",
+     "Wikipedia: Stachytarpheta jamaicensis"
+    ],
+    [
+     "Look-alike",
+     "A close relative, Stachytarpheta cayennensis, is often mistaken for it",
+     "Wikipedia: Stachytarpheta jamaicensis"
+    ],
+    [
+     "Through the year",
+     "Flowers more or less all year (Florida sources; no Virgin Islands calendar found, checked 28 Nov 2026).",
+     "FNPS Plant Database · Florida Museum"
+    ],
+    [
+     "Growing",
+     "Grows from seed or stem cuttings; cuttings root in water or soil. Full sun or part shade, well-drained soil. A plant lives about 5 years.",
+     "FNPS Plant Database · NParks Singapore"
+    ]
+   ],
+   "warn": [
+    "Do not use it during pregnancy: folk records list it as a plant used to end pregnancies.",
+    "In animal tests its tea lowered blood pressure and caused mild toxicity. Ask a doctor or pharmacist before using it, especially if you take blood-pressure medicine."
+   ],
+   "kindly": [
+    "Pick leaves from plants with plenty, and leave the flower spikes for butterflies."
+   ],
+   "src": [
+    [
+     "Wikipedia: Stachytarpheta jamaicensis",
+     "https://en.wikipedia.org/wiki/Stachytarpheta_jamaicensis"
+    ],
+    [
+     "ISHS: Medicinal plants and culinary herbs in Virgin Islands agroforestry",
+     "https://ishs.org/ishs-article/676_18/"
+    ],
+    [
+     "USDA Dr. Duke's Phytochemical and Ethnobotanical Databases: Stachytarpheta jamaicensis",
+     "https://phytochem.nal.usda.gov/node/7280"
+    ],
+    [
+     "FNPS Plant Database: Stachytarpheta jamaicensis",
+     "https://www.fnps.org/plant/stachytarpheta-jamaicensis"
+    ],
+    [
+     "Florida Museum: Blue porterweed",
+     "https://floridamuseum.ufl.edu/wildflowers/flowers/blue-porterweed"
+    ],
+    [
+     "NParks Singapore Gardening: Brazilian Tea",
+     "https://gardeningsg.nparks.gov.sg/page-index/ornamental-plants/brazilian-tea"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/worrywine.webp",
+    "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stachytarpheta_jamaicensis_kz02.jpg"
+   }
+  },
+  {
+   "id": "guavaberry",
+   "n": "Guavaberry, rumberry",
+   "local": "Guavaberry",
+   "sci": "Myrciaria floribunda",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Fruit tree",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-thomas",
+    "vi-st-croix"
+   ],
+   "intro": "A small smooth-barked forest tree whose tiny yellow-orange or deep purple berries make guavaberry rum, the Christmas drink of the Virgin Islands.",
+   "status": "Native to forests from Cuba to Martinique and from southern Mexico to Brazil; recorded on St. John, St. Thomas and St. Croix. Harder to find than many fruit trees.",
+   "cal": [
+    [
+     "Flowers",
+     [
+      3,
+      4
+     ],
+     "Spring, after the first heavy rains end the dry season",
+     "St. John"
+    ],
+    [
+     "Ripe berries",
+     [
+      8,
+      9
+     ],
+     "From late September, if rain continues through summer",
+     "St. John"
+    ],
+    [
+     "Guavaberry rum",
+     [
+      11
+     ],
+     "Christmas",
+     "Virgin Islands"
+    ]
+   ],
+   "facts": [
+    [
+     "Two colors",
+     "Yellow-orange and deep purple berries; blind tests found no taste difference, but purple colors tarts and rum better",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007)"
+    ],
+    [
+     "Guavaberry rum",
+     "Rum, guavaberries and sugar aged in green glass jugs until Christmas, or better, the next December; spices like nutmeg and cinnamon are added in many family recipes",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007); VI Now: Guavaberry Rum and the Guavaberry Song"
+    ],
+    [
+     "Christmas carolling",
+     "Groups went house to house from dawn on Christmas morning and were offered guavaberry rum, sweet bread and cake; Bill La Motta's \"Guavaberry Song\" is still sung",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007); VI Now: Guavaberry Rum and the Guavaberry Song"
+    ],
+    [
+     "Other uses",
+     "Jam, tarts and wine; people often freeze the small berries until they have enough",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007); VI Now: Guavaberry Rum and the Guavaberry Song"
+    ],
+    [
+     "Family",
+     "St. John has 20 native plants of the myrtle family, several with edible fruit; none is used as much as the guavaberry",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007)"
+    ],
+    [
+     "Nutrients",
+     "Not yet added",
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007)"
+    ],
+    [
+     "Not the same",
+     "Guavaberry is not guava. It is a close relative of camu camu.",
+     "Wikipedia: Myrciaria floribunda"
+    ],
+    [
+     "Growing",
+     "Grown from seed. The tree grows slowly and can reach 12 to 20 metres; it does well in dry or moist places and can be kept small.",
+     "Wikipedia: Myrciaria floribunda · Trade Winds Fruit"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "The wood is strong and the branches hard to shake; pick by hand and don't break limbs.",
+    "Leave some berries for the birds."
+   ],
+   "src": [
+    [
+     "St. John Historical Society: Guavaberry and Christmas Carols (Eleanor Gibney, 2007)",
+     "https://stjohnhistoricalsociety.org/vol-ix-no-4-december-2007-guavaberry-and-christmas-carols-by-eleanor-gibney"
+    ],
+    [
+     "Acevedo-Rodríguez et al. 1996, Flora of St. John: Myrciaria floribunda",
+     "https://sweetgum.nybg.org/science/projects/fg/taxon-details/monograph-details?irn=29080"
+    ],
+    [
+     "VI Now: Guavaberry Rum and the Guavaberry Song",
+     "https://www.vinow.com/?p=101460"
+    ],
+    [
+     "Wikipedia: Myrciaria floribunda",
+     "https://en.wikipedia.org/wiki/Myrciaria_floribunda"
+    ],
+    [
+     "Trade Winds Fruit: Rumberry",
+     "https://www.tradewindsfruit.com/rumberry.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/guavaberry.webp",
+    "credit": "Ymleon · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mijo_or_guavaberry_fruits(2).jpg"
+   }
+  },
+  {
+   "id": "black-wattle",
+   "n": "Black wattle",
+   "local": "Black wattle · Soot-soot",
+   "sci": "Piper amalago",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Bush tea herb",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A shade-loving shrub of the pepper family whose oval leaves have a strong smell and flavor a pleasant bush tea.",
+   "status": "Common in shaded lowlands along most of St. John's North Shore.",
+   "facts": [
+    [
+     "Bush tea",
+     "The leaves, often dried, are used for tea",
+     "National Park Service: North Shore plants of St. John (1981); Woodworth 1943, Economic Plants of St. John, U.S. Virgin Islands (Botanical Leaflets, Harvard)"
+    ],
+    [
+     "Cough medicine",
+     "Mixed with other leaves, it was used in a cough remedy; the source does not name the other leaves",
+     "National Park Service: North Shore plants of St. John (1981)"
+    ],
+    [
+     "Names",
+     "Black wattle, soot-soot, crab wood",
+     "National Park Service: North Shore plants of St. John (1981); Woodworth 1943, Economic Plants of St. John, U.S. Virgin Islands (Botanical Leaflets, Harvard)"
+    ],
+    [
+     "Wood",
+     "Also listed among St. John plants used for wood",
+     "Woodworth 1943, Economic Plants of St. John, U.S. Virgin Islands (Botanical Leaflets, Harvard)"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Look-alike",
+     "Puerto Rico has more than ten kinds of Piper. This one has smooth or finely hairy leaves underneath, flower spikes 3 cm or longer on a stout stalk, and egg-shaped fruits with a visible tip.",
+     "Plazi: Key to Puerto Rican species of Piper"
+    ],
+    [
+     "Growing",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Education only: no dose or safety testing is given in these sources. Ask a doctor or pharmacist before using it, especially if you are pregnant or take medicine."
+   ],
+   "kindly": [
+    "Take a few leaves from each plant and leave the shrub standing."
+   ],
+   "src": [
+    [
+     "National Park Service: North Shore plants of St. John (1981)",
+     "https://npshistory.com/publications/viis/brochures/no-shore-plants.pdf"
+    ],
+    [
+     "Woodworth 1943, Economic Plants of St. John, U.S. Virgin Islands (Botanical Leaflets, Harvard)",
+     "https://archive.org/download/biostor-160739/biostor-160739.pdf"
+    ],
+    [
+     "Plazi: Key to Puerto Rican species of Piper",
+     "https://treatment.plazi.org/id/03E8878F-EE29-FFCB-FDBC-E94AFA6C843B"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/black-wattle.webp",
+    "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Piper_amalago_kz3.jpg"
+   }
+  },
+  {
+   "id": "manchineel",
+   "n": "Manchineel, death apple",
+   "local": "Manzanillo · Manchineel",
+   "sci": "Hippomane mancinella",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Poisonous tree",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "vi-st-john",
+    "vi-st-croix"
+   ],
+   "intro": "A beach tree with shiny leaves and small green apple-like fruit. Every part of it is poisonous; learn it before you walk any Caribbean beach.",
+   "status": "Native to the Caribbean. In Puerto Rico it grows only on the coastal plain; in the Virgin Islands it grows near beaches, including in Virgin Islands National Park, Buck Island and Salt River Bay.",
+   "facts": [
+    [
+     "How to know it",
+     "Shiny, heart-shaped leaves with yellow veins; small green fruit like a crab apple; some trees carry painted red rings or warning signs",
+     "National Park Service: Plants & Trees to Avoid; WebMD: Manchineel poisoning"
+    ],
+    [
+     "Where",
+     "On and near coastal beaches and in brackish swamps among mangroves",
+     "National Park Service: Plants & Trees to Avoid; Wikipedia: Manchineel"
+    ],
+    [
+     "Names",
+     "Manzanillo, \"little apple\" in Spanish; Columbus's men called the fruit death apples",
+     "Wikipedia: Manchineel; News of St. John: The Manchineel Tree on St. John"
+    ],
+    [
+     "For the beach",
+     "Its roots hold sand and it breaks the wind, slowing beach erosion",
+     "Wikipedia: Manchineel"
+    ],
+    [
+     "For wildlife",
+     "It gives shelter and nesting places to some birds",
+     "U.S. Fish and Wildlife Service: Manchineel tree (Puerto Rico)"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Never eat the fruit: eating it can kill. If anyone has eaten any part of the tree, get emergency help right away.",
+    "Don't touch any part of it, and never stand under it in the rain: the milky sap in every part burns and blisters skin, and rain dripping through the leaves carries it.",
+    "Sap in the eyes can cause temporary blindness. Wash skin with soap and water and get medical care for eyes or a bad reaction."
+   ],
+   "kindly": [
+    "Teach children to know it, and point it out to visitors. Leave the tree standing; it holds the beach together."
+   ],
+   "src": [
+    [
+     "National Park Service: Plants & Trees to Avoid",
+     "https://www.nps.gov/viis/learn/nature/plants-and-trees-to-avoid.htm"
+    ],
+    [
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees",
+     "https://www.fs.usda.gov/r08/elyunque/animals-plants/plants/poisonous-plants-shrubs-and-trees"
+    ],
+    [
+     "News of St. John: The Manchineel Tree on St. John",
+     "https://newsofstjohn.com/?p=31306"
+    ],
+    [
+     "Wikipedia: Manchineel",
+     "https://en.wikipedia.org/wiki/Manchineel"
+    ],
+    [
+     "U.S. Fish and Wildlife Service: Manchineel tree (Puerto Rico)",
+     "https://www.fws.gov/apps/sites/default/files/documents/2024-11/mancheneel-final-12082023-3_10pm.pdf"
+    ],
+    [
+     "WebMD: Manchineel poisoning",
+     "https://www.webmd.com/first-aid/manchineel-poisoning"
+    ],
+    [
+     "National Parks Traveler: the death apple",
+     "https://nationalparkstraveler.org/node/2537"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/manchineel.webp",
+    "credit": "Hans Hillewaert · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Hippomane_mancinella_(fruit).jpg"
+   }
+  },
+  {
+   "id": "christmas-bush",
+   "n": "Christmas bush, poison ash",
+   "local": "Christmas bush",
+   "sci": "Comocladia dodonaea",
+   "isl": [
+    "vi"
+   ],
+   "kind": "Poisonous shrub",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "A small native shrub with dark, holly-like leaves that turn reddish, growing beside trails. Touching it can give a rash like poison ivy.",
+   "status": "Native to the Caribbean and found all over St. John.",
+   "facts": [
+    [
+     "How to know it",
+     "Small shrub with dark green leaves that can look reddish and resemble holly, in open places and beside trails",
+     "National Park Service: Plants & Trees to Avoid"
+    ],
+    [
+     "The name",
+     "Its mix of small red and green leaves likely gave it the name Christmas bush",
+     "See St. John: Flora"
+    ],
+    [
+     "Other name",
+     "Poison ash",
+     "National Park Service: Virgin Islands Native Plants"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Don't touch it. Contact causes burning, itching, swelling and a rash that can last several weeks; anti-itch creams may help, and see a doctor if it is severe or near the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "National Park Service: Plants & Trees to Avoid",
+     "https://www.nps.gov/viis/learn/nature/plants-and-trees-to-avoid.htm"
+    ],
+    [
+     "National Park Service: Virgin Islands Native Plants",
+     "https://www.nps.gov/viis/learn/nature/vi-native-plants.htm"
+    ],
+    [
+     "See St. John: Flora",
+     "https://seestjohn.com/st-john-flora/"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/christmas-bush.webp",
+    "credit": "Xemenendura · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Comocladia_dodonaea_1.JPG"
+   }
+  },
+  {
+   "id": "mabi",
+   "n": "Mabí tree, soldierwood",
+   "local": "Mabí · Mavi",
+   "sci": "Colubrina elliptica",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Bark for a drink",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "pr-south-coast",
+    "pr-west"
+   ],
+   "intro": "A small tree with smooth, peeling bark. The bark is boiled and fermented with sugar into mabí, a sweet, cold, fizzy drink.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS). In Puerto Rico it grows mainly in the southwest.",
+   "facts": [
+    [
+     "A very old drink",
+     "Mabí was a popular drink in Puerto Rico as early as the 16th century",
+     "Montoya & Graham, Journal of Agriculture of the University of Puerto Rico: Microbiological studies of mabí fermentation"
+    ],
+    [
+     "How it's made",
+     "Bark is boiled, strained, mixed with brown sugar water and a little of the last batch (the \"pie\"), then left about 48 hours and served cold",
+     "Montoya & Graham, Journal of Agriculture of the University of Puerto Rico: Microbiological studies of mabí fermentation"
+    ],
+    [
+     "What it is",
+     "A natural ferment by bacteria and yeast: acidic, very sweet and low in alcohol",
+     "Montoya & Graham, Journal of Agriculture of the University of Puerto Rico: Microbiological studies of mabí fermentation"
+    ],
+    [
+     "The tree",
+     "About 10 to 15 feet tall in Puerto Rico, mainly in the southwest",
+     "Montoya & Graham, Journal of Agriculture of the University of Puerto Rico: Microbiological studies of mabí fermentation"
+    ],
+    [
+     "Why soldierwood",
+     "Its ripe peppercorn-sized fruit bursts and shoots its seeds with a sound like musket fire",
+     "Wikipedia: Colubrina elliptica"
+    ],
+    [
+     "Through the year",
+     "Blooms year round, with orange to red fruit (Florida source; no Puerto Rico calendar found, checked 28 Nov 2026).",
+     "FNPS Plant Database: Colubrina elliptica"
+    ],
+    [
+     "Nutrients",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Look-alike",
+     "Coffee colubrina (Colubrina arborescens) is a similar plant.",
+     "UF/IFAS EDIS: Colubrina arborescens"
+    ],
+    [
+     "Growing",
+     "Grown from seed. Full sun or part sun, on sand or limestone with high pH; it takes some salty wind but not direct salt spray.",
+     "FNPS Plant Database: Colubrina elliptica"
+    ]
+   ],
+   "warn": [
+    "Mabí is fermented and contains a little alcohol; keep that in mind for children and anyone avoiding alcohol."
+   ],
+   "kindly": [
+    "Take bark in small strips from several trees, never a ring around the trunk; that kills the tree."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Colubrina elliptica",
+     "https://plants.usda.gov/plant-profile/COEL2"
+    ],
+    [
+     "Montoya & Graham, Journal of Agriculture of the University of Puerto Rico: Microbiological studies of mabí fermentation",
+     "https://revistas.upr.edu/index.php/jaupr/article/download/7596/6192/7156"
+    ],
+    [
+     "Wikipedia: Colubrina elliptica",
+     "https://en.wikipedia.org/wiki/Colubrina_elliptica"
+    ],
+    [
+     "FNPS Plant Database: Colubrina elliptica",
+     "https://www.fnps.org/plant-sale-sheet/colubrina-elliptica"
+    ],
+    [
+     "UF/IFAS EDIS: Colubrina arborescens",
+     "https://ask.ifas.ufl.edu/publication/FP137"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/mabi.webp",
+    "credit": "Djringer · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Colubrina_elliptica_(Soldierwood)_by_David_Jeffrey_Ringer.jpg"
+   }
+  },
+  {
+   "id": "ausubo",
+   "n": "Ausubo, bulletwood",
+   "local": "Ausubo · Balatá",
+   "sci": "Manilkara bidentata",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Forest tree with edible fruit",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-northern-karst"
+   ],
+   "intro": "A giant of the moist forest, with very hard red heartwood and small sweet fruits.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); a canopy tree of the Luquillo forest that can live 300 to 400 years.",
+   "facts": [
+    [
+     "Where",
+     "Moist coastal and limestone forests and lower mountain forests, from near sea level to about 2,000 feet",
+     "USDA Forest Service silvics: Ausubo"
+    ],
+    [
+     "Size and age",
+     "Up to about 100 feet tall and 4 feet across; it can live 300 to 400 years",
+     "USDA Forest Service silvics: Ausubo"
+    ],
+    [
+     "Fruit",
+     "A berry about 1 inch across with sweet, edible pulp around one black seed; it falls mainly in winter and early spring",
+     "USDA Forest Service silvics: Ausubo"
+    ],
+    [
+     "Wood",
+     "Probably the most important timber tree of Puerto Rico: very hard, strong and resistant to termites",
+     "USDA Forest Service silvics: Ausubo"
+    ],
+    [
+     "Latex",
+     "Cuts in the bark bleed white latex, balatá; heavy tapping can kill the tree",
+     "USDA Forest Service silvics: Ausubo"
+    ],
+    [
+     "Nutrients",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Look-alike",
+     "Several close Manilkara relatives in Central and South America are confused with ausubo. Zapote de costa (Manilkara pleeana) grows in moist coastal forest in Puerto Rico, Vieques, St. John and Tortola.",
+     "USDA Forest Service silvics: Ausubo"
+    ],
+    [
+     "Growing",
+     "Seeds sprout unevenly, some not until the second year, and stored seed loses its power to sprout. Best grown by sowing the fruit where the tree will stand, or from seedlings in pots. Seedlings in full sun grew about twice as tall as shaded ones in 10 months.",
+     "USDA Forest Service silvics: Ausubo"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Gather fallen fruit; don't cut or tap the trunk."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Manilkara bidentata",
+     "https://plants.usda.gov/plant-profile/MABI5"
+    ],
+    [
+     "USDA Forest Service silvics: Ausubo",
+     "https://research.fs.usda.gov/silvics/ausubo"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/ausubo.webp",
+    "credit": "Xemenendura · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Manilkara_bidentata_1.JPG"
+   },
+   "cal": [
+    [
+     "Flowers",
+     [
+      4,
+      5,
+      6,
+      7
+     ],
+     "Mainly May through late August, sometimes again in late autumn; fruit drops mostly in winter and early spring",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  {
+   "id": "uvilla",
+   "n": "Uvilla, pigeon plum",
+   "local": "Uvilla",
+   "sci": "Coccoloba diversifolia",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Fruit tree",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "pr-northern-karst",
+    "pr-south-coast",
+    "pr-mona",
+    "pr-vieques-culebra"
+   ],
+   "intro": "A sea grape cousin with ringed twigs, leathery round leaves and dark red to purple edible fruit.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); found in moist and dry limestone forests of Puerto Rico, Mona and Vieques.",
+   "facts": [
+    [
+     "Fruit",
+     "Fleshy, edible, dark red or purple; the pulp has been made into jelly",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Uvilla"
+    ],
+    [
+     "Where",
+     "Moist and dry limestone forests of Puerto Rico, Mona and Vieques",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Uvilla"
+    ],
+    [
+     "Size",
+     "An evergreen tree about 30 feet tall",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Uvilla"
+    ],
+    [
+     "Other uses",
+     "A honey plant; the wood has been used for fence posts",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Uvilla"
+    ],
+    [
+     "Tough",
+     "Tolerates wind, salt and drought",
+     "Wikipedia: Coccoloba diversifolia"
+    ],
+    [
+     "Through the year",
+     "Blooms year round but mostly in spring and summer; the fruit ripens in late fall and winter (Florida sources; no Puerto Rico calendar found, checked 28 Nov 2026).",
+     "FNPS Plant Database · UF/IFAS EDIS: Pigeon plum"
+    ],
+    [
+     "Nutrients",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Grown from seed; full sun or part sun.",
+     "FNPS Plant Database: Coccoloba diversifolia"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Pick ripe fruit and leave plenty for birds."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Coccoloba diversifolia",
+     "https://plants.usda.gov/plant-profile/CODI8"
+    ],
+    [
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Uvilla",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=1207"
+    ],
+    [
+     "Wikipedia: Coccoloba diversifolia",
+     "https://en.wikipedia.org/wiki/Coccoloba_diversifolia"
+    ],
+    [
+     "FNPS Plant Database: Coccoloba diversifolia",
+     "https://www.fnps.org/plant/coccoloba-diversifolia"
+    ],
+    [
+     "UF/IFAS EDIS: Coccoloba diversifolia, Pigeon plum",
+     "https://ask.ifas.ufl.edu/publication/ST174"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/uvilla.webp",
+    "credit": "Douglas Goldman · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:CoccolobaDivers2.jpg"
+   }
+  },
+  {
+   "id": "guacima",
+   "n": "Guácima, West Indian elm",
+   "local": "Guácima",
+   "sci": "Guazuma ulmifolia",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Fruit and fodder tree",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "pr-west",
+    "pr-vieques-culebra"
+   ],
+   "intro": "A small, spreading pasture tree with warty, woody fruits that taste mildly sweet, like honey or granola.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); common in pastures and disturbed forest.",
+   "facts": [
+    [
+     "Name",
+     "Known as guácima in Puerto Rico",
+     "Francis, USDA Forest Service: Guazuma ulmifolia (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Fruit",
+     "The woody, crunchy fruit and seeds can be eaten raw or cooked, with a mild, sweet flavor",
+     "Wikipedia: Guazuma ulmifolia"
+    ],
+    [
+     "For animals",
+     "In Puerto Rico its young fruit and leaves feed livestock, and its fruit feeds pigs",
+     "W"
+    ],
+    [
+     "Seasons",
+     "In Puerto Rico it flowers from March to October and makes seed all year",
+     "Winrock: Guazuma ulmifolia, a fodder tree"
+    ],
+    [
+     "Folk medicine",
+     "A drink of soaked, crushed seeds has been used for diarrhea, colds and coughs",
+     "Wikipedia: Guazuma ulmifolia"
+    ],
+    [
+     "Nutrients",
+     "Dried green fruit from Central America, per 100 g: 8.4 g moisture, 7.9 g protein, 3.5 g fat, 30.4 g crude fiber, 5.0 g ash. No vitamin or mineral values found (checked 28 Nov 2026).",
+     "Francis, USDA Forest Service: Guazuma ulmifolia (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Look-alike",
+     "There are three kinds of Guazuma, all native to tropical America. No source read tells them apart by fruit (checked 28 Nov 2026).",
+     "Francis, USDA Forest Service: Guazuma ulmifolia (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Growing",
+     "A jelly-like coat on the seed holds back sprouting: only 5 in 100 untreated seeds sprouted, but 87 in 100 did after a 30-second dip in boiling water. It also grows from cuttings, and cut stumps sprout back so readily it is hard to clear from pastures.",
+     "Francis, USDA Forest Service: Guazuma ulmifolia (Bioecología de árboles de Puerto Rico)"
+    ]
+   ],
+   "warn": [
+    "Education only: no dose or safety testing is given in these sources. Ask a doctor or pharmacist before using it, especially if you are pregnant or take medicine."
+   ],
+   "kindly": [
+    "Leave guácima trees standing in pastures; they give shade and feed for animals."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Guazuma ulmifolia",
+     "https://plants.usda.gov/plant-profile/GUUL"
+    ],
+    [
+     "Francis, USDA Forest Service: Guazuma ulmifolia (Bioecología de árboles de Puerto Rico)",
+     "https://rngr.net/publications/arboles-de-puerto-rico/guazuma-ulmifolia/at_download/file"
+    ],
+    [
+     "Wikipedia: Guazuma ulmifolia",
+     "https://en.wikipedia.org/wiki/Guazuma_ulmifolia"
+    ],
+    [
+     "Winrock: Guazuma ulmifolia, a fodder tree",
+     "https://winrock.org/guazuma-ulmifolia-widely-adapted-tree-for-fodder-and-more/"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/guacima.webp",
+    "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Guazuma_ulmifolia_kz02.jpg"
+   },
+   "cal": [
+    [
+     "Flowers",
+     [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "Irregular, usually April to October",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  {
+   "id": "sea-purslane",
+   "n": "Sea purslane",
+   "local": "Verdolaga de playa",
+   "sci": "Sesuvium portulacastrum",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Shore green",
+   "pill": [
+    "Food",
+    "g"
+   ],
+   "rg": [
+    "pr-north-coast",
+    "pr-south-coast"
+   ],
+   "intro": "A sprawling, fleshy-leaved shore plant with small pink flowers, growing on sand, mudflats and salt marsh edges.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Where",
+     "Coasts and mangroves, on sand or clay, tidal flats and salt marshes",
+     "Wikipedia: Sesuvium portulacastrum"
+    ],
+    [
+     "Look",
+     "Stems up to about 1 m, glossy fleshy leaves 1 to 7 cm, pink to purple flowers that close at night",
+     "Wikipedia: Sesuvium portulacastrum"
+    ],
+    [
+     "As food",
+     "Eaten in the Philippines, mainly pickled",
+     "Wikipedia: Sesuvium portulacastrum"
+    ],
+    [
+     "Through the year",
+     "Small pink flowers appear all through the year, each open only a few hours a day.",
+     "RHS: Sesuvium portulacastrum · LLIFLE"
+    ],
+    [
+     "Nutrients",
+     "Leaves, per 100 g edible part: 25 kcal, 92.1 g water, 1.8 g protein, 0.4 g fat, 3.6 g carbohydrate, 2.7 g fiber, 16 mg calcium, 1.7 mg iron, 113 mg potassium, 225 mg sodium, 2926 µg beta-carotene, 0 mg vitamin C (Philippine food table).",
+     "FNRI Philippine Food Composition Tables: Sea purslane leaves"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Grows from seed or stem cuttings. Very easy in sandy soil in full sun, and it takes both drought and flooding.",
+     "NParks Singapore: Sesuvium portulacastrum · RHS"
+    ]
+   ],
+   "warn": [
+    "Gather only from clean shores, away from drains, harbors and roads."
+   ],
+   "kindly": [
+    "Snip tips and leave the roots; it holds the shore together."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Sesuvium portulacastrum",
+     "https://plants.usda.gov/plant-profile/SEPO2"
+    ],
+    [
+     "Wikipedia: Sesuvium portulacastrum",
+     "https://en.wikipedia.org/wiki/Sesuvium_portulacastrum"
+    ],
+    [
+     "RHS: Sesuvium portulacastrum",
+     "https://www.rhs.org.uk/plants/161233/wd/details"
+    ],
+    [
+     "LLIFLE: Sesuvium portulacastrum",
+     "https://llifle.com/Encyclopedia/SUCCULENTS/Family/Aizoaceae/23812/Halimus_portulacastrum"
+    ],
+    [
+     "FNRI Philippine Food Composition Tables: Sea purslane leaves",
+     "https://i.fnri.dost.gov.ph/fct/library/report/3469"
+    ],
+    [
+     "NParks Singapore: Sesuvium portulacastrum",
+     "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2456"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/sea-purslane.webp",
+    "credit": "Eric Guinther (Marshman at en.wikipedia) · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sesuvium_p.jpg"
+   }
+  },
+  {
+   "id": "palma-real",
+   "n": "Puerto Rico royal palm",
+   "local": "Palma real",
+   "sci": "Roystonea borinquena",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Native palm",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-vieques-culebra",
+    "vi-st-croix",
+    "vi-st-john"
+   ],
+   "intro": "A tall, smooth gray palm, 40 to 60 feet high, whose leaves, sheaths and bark have long been used for building.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); native to Hispaniola, Puerto Rico (including Vieques) and St. Croix and St. John.",
+   "facts": [
+    [
+     "Names",
+     "Palma real puertorriqueña, palma de yagua",
+     "Wikipedia: Roystonea borinquena"
+    ],
+    [
+     "Size",
+     "Usually 40 to 60 feet tall; the record is 87 feet",
+     "Wikipedia: Roystonea borinquena"
+    ],
+    [
+     "Building",
+     "Leaves used as thatch, leaf sheaths for walls and trunk bark as siding",
+     "Wikipedia: Roystonea borinquena"
+    ],
+    [
+     "Fruit",
+     "Small one-seeded fruits eaten by birds, livestock and pigs; white-crowned pigeons spread the seeds",
+     "Wikipedia: Roystonea borinquena"
+    ],
+    [
+     "Where",
+     "In Puerto Rico, below about 300 m where 1,250 to 2,500 mm of rain falls a year",
+     "Wikipedia: Roystonea borinquena"
+    ],
+    [
+     "Through the year",
+     "Can bloom throughout the year; trees may start flowering at about seven years old.",
+     "Connor & Francis, USDA Forest Service: Tropical Tree Seed Manual, Roystonea borinquena"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Collect fallen leaves and sheaths; never cut the crown, which kills the palm."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Roystonea borinquena",
+     "https://plants.usda.gov/plant-profile/ROBO"
+    ],
+    [
+     "Wikipedia: Roystonea borinquena",
+     "https://en.wikipedia.org/wiki/Roystonea_borinquena"
+    ],
+    [
+     "Connor & Francis, USDA Forest Service: Tropical Tree Seed Manual, Roystonea borinquena",
+     "https://npn.rngr.net/publications/ttsm/species/PDF.2004-03-16.1835/at_download/file"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/palma-real.webp",
+    "credit": "wisel · CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Roystonea_borinquena,_Ponce,_Puerto_Rico_1.jpg"
+   }
+  },
+  {
+   "id": "maricao",
+   "n": "Maricao",
+   "local": "Maricao · Doncella",
+   "sci": "Byrsonima spicata",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Native tree",
+   "pill": [
+    "Learn about, don't take",
+    "p"
+   ],
+   "rg": [
+    "pr-west"
+   ],
+   "intro": "A handsome medium-sized tree of moist secondary forest, and the tree the town of Maricao is named for.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Names",
+     "Maricao, doncella, bois tan, golden spoon",
+     "USDA Forest Service: Byrsonima spicata (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Where",
+     "Moist forest, especially secondary forest, of the West Indies and northern South America",
+     "USDA Forest Service: Byrsonima spicata (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "A town's tree",
+     "The namesake tree and floral emblem of Maricao, Puerto Rico, and on its coat of arms",
+     "Wikipedia: Byrsonima"
+    ],
+    [
+     "Through the year",
+     "Each tree flowers once a year, but some tree is in flower most of the year; the fruit ripens about 5 months after flowering.",
+     "Francis, USDA Forest Service: Byrsonima spicata (Bioecología de árboles de Puerto Rico)"
+    ]
+   ],
+   "warn": [],
+   "kindly": [
+    "Leave it standing; it is a namesake tree of Puerto Rico."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Byrsonima spicata",
+     "https://plants.usda.gov/plant-profile/BYSP"
+    ],
+    [
+     "USDA Forest Service: Byrsonima spicata (Bioecología de árboles de Puerto Rico)",
+     "https://npn.rngr.net/publications/arboles-de-puerto-rico/byrsonima-spicata/at_download/file"
+    ],
+    [
+     "Wikipedia: Byrsonima",
+     "https://en.wikipedia.org/wiki/Byrsonima"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/maricao.webp",
+    "credit": "Descourtilz, J. Theodore.; Descourtilz, M. E.; Pichard. · Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Flore_m%C3%A9dicale_des_Antilles,_ou,_Trait%C3%A9_des_plantes_usuelles_(Pl._91)_(8201967357).jpg"
+   }
+  },
+  {
+   "id": "anamu",
+   "n": "Anamú, garlic weed",
+   "local": "Anamú",
+   "sci": "Petiveria alliacea",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Medicinal herb",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "rg": [
+    "pr-cordillera-central"
+   ],
+   "intro": "A low herb with spikes of small white flowers and a strong garlic smell. Its root is a well-known folk remedy in Puerto Rico.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); grows wild at middle elevations in Puerto Rico.",
+   "facts": [
+    [
+     "Where",
+     "Wild at middle elevations of Puerto Rico; also across the Antilles and tropical America",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Anamú"
+    ],
+    [
+     "Folk use",
+     "A tea of the root has been used for cramps, bladder and joint inflammation and asthma",
+     "N"
+    ],
+    [
+     "Smell",
+     "The whole plant smells strongly of garlic",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Anamú"
+    ],
+    [
+     "Hitchhiker",
+     "Its hooked seeds cling to fur and clothing",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Anamú"
+    ],
+    [
+     "Through the year",
+     "Flowers year-round in the south of its range, spring to fall farther north.",
+     "Flora of North America (via Encyclopedia of Life): Petiveria alliacea"
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Roots well from stem pieces set in the ground; middle pieces of the stem rooted and sprouted best, and sand worked better than potting mix.",
+     "Malvicini & Schroeder, Agrotecnia 2023: Vegetative propagation of Petiveria alliacea"
+    ]
+   ],
+   "warn": [
+    "Education only: no dose or safety testing is given in these sources. Ask a doctor or pharmacist before using it, especially if you are pregnant or take medicine."
+   ],
+   "kindly": [
+    "Take only what you need, and leave plants to set seed."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Petiveria alliacea",
+     "https://plants.usda.gov/plant-profile/PEAL7"
+    ],
+    [
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Anamú",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=1184"
+    ],
+    [
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico",
+     "https://www.uprm.edu/labs3417/wp-content/uploads/sites/176/2018/08/etnobotanica.pdf"
+    ],
+    [
+     "Encyclopedia of Life: Petiveria alliacea",
+     "https://eol.org/pages/594860/articles"
+    ],
+    [
+     "Malvicini & Schroeder, Agrotecnia 2023: Vegetative propagation of Petiveria alliacea",
+     "https://revistas.unne.edu.ar/index.php/agr/article/view/6898"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/anamu.webp",
+    "credit": "Toluaye · Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Petiveria._Guin%C3%A9..JPG"
+   }
+  },
+  {
+   "id": "curia",
+   "n": "Curía, freshcut",
+   "local": "Curía",
+   "sci": "Justicia pectoralis",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Medicinal herb",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "rg": [],
+   "intro": "A small herb whose leaves and flowers have a distinctive scent, used in Puerto Rico as a tea for coughs.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Folk use",
+     "A tea of the plant is used to loosen coughs and to lower blood pressure",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Scent",
+     "Its leaves and flowers have a distinctive smell",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Region",
+     "No source read places it in particular regions (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Grows best in full sun with regular watering; it stays about 2 feet tall as a ground cover or reaches about 5 feet as a shrub, and cannot survive freezing.",
+     "Top Tropicals: Justicia pectoralis"
+    ]
+   ],
+   "warn": [
+    "Education only: no dose or safety testing is given in these sources. Ask a doctor or pharmacist before using it, especially if you are pregnant or take medicine.",
+    "If you take blood-pressure medicine, ask your doctor first; folk use says it lowers blood pressure."
+   ],
+   "kindly": [
+    "Pick a few stems from each patch."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Justicia pectoralis",
+     "https://plants.usda.gov/plant-profile/JUPE3"
+    ],
+    [
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico",
+     "https://www.uprm.edu/labs3417/wp-content/uploads/sites/176/2018/08/etnobotanica.pdf"
+    ],
+    [
+     "Top Tropicals: Justicia pectoralis",
+     "https://toptropicals.com/catalog/uid/justicia_pectoralis.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/curia.webp",
+    "credit": "scott.zona from Miami, Florida, USA · CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Justicia_pectoralis_by_Scott_Zona_-_001.jpg"
+   }
+  },
+  {
+   "id": "almacigo",
+   "n": "Almácigo, gumbo limbo",
+   "local": "Almácigo",
+   "sci": "Bursera simaruba",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Medicine tree",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "rg": [
+    "pr-northern-karst",
+    "pr-south-coast"
+   ],
+   "intro": "A tree with shiny, red, peeling bark, nicknamed the tourist tree because the bark looks like sunburnt skin.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Names",
+     "Almácigo, gumbo limbo, turpentine tree, naked Indian, tourist tree",
+     "Wikipedia: Bursera simaruba"
+    ],
+    [
+     "Folk use",
+     "Its leaves are brewed into a medicinal tea; in animal tests, leaf extracts reduced inflammation",
+     "Wikipedia: Bursera simaruba"
+    ],
+    [
+     "Resin",
+     "Used as glue, varnish and incense",
+     "Wikipedia: Bursera simaruba"
+    ],
+    [
+     "Living fences",
+     "Planted as living fences and as windbreaks for crops and roads",
+     "Wikipedia: Bursera simaruba"
+    ],
+    [
+     "For birds",
+     "Its fruit is an important food for many birds",
+     "Wikipedia: Bursera simaruba"
+    ],
+    [
+     "Region",
+     "Mostly at low elevations near the coast, and in dry forest on the limestone hills; stands named at Cambalache and Guánica.",
+     "Francis, USDA Forest Service: Bursera simaruba (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Through the year",
+     "Flowers usually come with the new leaves at the end of the dry season; seeds ripen in the middle or end of the dry season. Timing varies from place to place.",
+     "Francis, USDA Forest Service: Bursera simaruba (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Look-alike",
+     "No look-alike named. Bark color and tree shape vary so much that some botanists suspect more than one species (checked 28 Nov 2026).",
+     "Francis, USDA Forest Service: Bursera simaruba (Bioecología de árboles de Puerto Rico)"
+    ],
+    [
+     "Growing",
+     "Easy from cuttings: branches up to 10 cm thick will root when one end is pushed into the ground. Seed can sprout about 40 in 100 within 20 days, but two tries in Puerto Rico did not succeed.",
+     "Francis, USDA Forest Service: Bursera simaruba (Bioecología de árboles de Puerto Rico)"
+    ]
+   ],
+   "warn": [
+    "Education only: no dose or safety testing is given in these sources. Ask a doctor or pharmacist before using it, especially if you are pregnant or take medicine."
+   ],
+   "kindly": [
+    "Take leaves, not bark; peeling bark off wounds the tree."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Bursera simaruba",
+     "https://plants.usda.gov/plant-profile/BUSI"
+    ],
+    [
+     "Wikipedia: Bursera simaruba",
+     "https://en.wikipedia.org/wiki/Bursera_simaruba"
+    ],
+    [
+     "Francis, USDA Forest Service: Bursera simaruba (Bioecología de árboles de Puerto Rico)",
+     "https://npn.rngr.net/publications/arboles-de-puerto-rico/bursera-simaruba/at_download/file"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/almacigo.webp",
+    "credit": "Louise Wolff (darina) · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sonnenbrandbaum1.jpg"
+   }
+  },
+  {
+   "id": "tuatua",
+   "n": "Tuatúa, bellyache bush",
+   "local": "Tuatúa · Higuereta cimarrona",
+   "sci": "Jatropha gossypiifolia",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Medicinal shrub",
+   "pill": [
+    "Medicine",
+    "v"
+   ],
+   "rg": [],
+   "intro": "A three-foot shrub with purple flower clusters. Its leaves are a folk remedy; its seeds are poisonous.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); grows wild on hills at low and middle elevations in Puerto Rico.",
+   "facts": [
+    [
+     "Names",
+     "Tuatúa, higuereta cimarrona",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Tuatúa"
+    ],
+    [
+     "Where",
+     "Wild on hills at low and middle elevations of Puerto Rico",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Tuatúa"
+    ],
+    [
+     "Folk use",
+     "Its leaves have been used to ease colds and stomach ulcers",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Tuatúa"
+    ],
+    [
+     "Danger",
+     "The seeds are poisonous to people",
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Tuatúa"
+    ],
+    [
+     "Through the year",
+     "Flowers through the year where there is enough moisture and warmth, mostly in late summer and autumn.",
+     "LLIFLE: Jatropha gossypiifolia"
+    ],
+    [
+     "Region",
+     "No source read places it in particular regions (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Look-alike",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Growing",
+     "Counted as a harmful weed in Puerto Rico. No growing guide found (checked 28 Nov 2026).",
+     "LLIFLE: Jatropha gossypiifolia"
+    ]
+   ],
+   "warn": [
+    "Never eat the seeds; they are poisonous. Keep them away from children.",
+    "Education only: no dose or safety testing is given in these sources. Ask a doctor or pharmacist before using it, especially if you are pregnant or take medicine."
+   ],
+   "kindly": [
+    "Keep it away from where children play."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Jatropha gossypiifolia",
+     "https://plants.usda.gov/plant-profile/JAGO"
+    ],
+    [
+     "NYBG Virtual Herbarium, González Toro & García Luiña: Tuatúa",
+     "https://sweetgum.nybg.org/science/vh/narratives-details/?irn=873"
+    ],
+    [
+     "LLIFLE: Jatropha gossypiifolia",
+     "https://llifle.eu/Encyclopedia/SUCCULENTS/Family/Euphorbiaceae/28998/Manihot_gossypiifolia"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/tuatua.webp",
+    "credit": "J.M.Garg · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Bellyache_Bush_(Jatropha_gossipifolia)_in_Hyderabad,_AP_W_IMG_9473.jpg"
+   }
+  },
+  {
+   "id": "carrasco",
+   "n": "Carrasco",
+   "local": "Carrasco · Guao",
+   "sci": "Comocladia glabra",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Poisonous shrub",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-luquillo"
+   ],
+   "intro": "A shrub related to poison ivy, with spiny-edged leaves that irritate the skin.",
+   "status": "Native to Puerto Rico (USDA PLANTS); one of the poisonous plants named for El Yunque.",
+   "facts": [
+    [
+     "Other names",
+     "Chicharrón, guao, maíz tostado",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Harm",
+     "Its spiny leaves cause skin irritation",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Where",
+     "Named among El Yunque's poisonous plants",
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees"
+    ],
+    [
+     "Relative",
+     "Close kin of St. John's Christmas bush (Comocladia dodonaea)",
+     "National Park Service: Plants and trees to avoid (Virgin Islands)"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Don't touch it. If you touch it, wash the skin with soap and water, and see a doctor if a reaction is severe or near the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Comocladia glabra",
+     "https://plants.usda.gov/plant-profile/COGL4"
+    ],
+    [
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico",
+     "https://www.uprm.edu/labs3417/wp-content/uploads/sites/176/2018/08/etnobotanica.pdf"
+    ],
+    [
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees",
+     "https://www.fs.usda.gov/r08/elyunque/animals-plants/plants/poisonous-plants-shrubs-and-trees"
+    ],
+    [
+     "National Park Service: Plants and trees to avoid (Virgin Islands)",
+     "https://www.nps.gov/viis/learn/nature/plants-and-trees-to-avoid.htm"
+    ]
+   ]
+  },
+  {
+   "id": "papayo",
+   "n": "Papayo, poisonwood",
+   "local": "Papayo · Cedro prieto",
+   "sci": "Metopium toxiferum",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Poisonous tree",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-mona",
+    "pr-south-coast"
+   ],
+   "intro": "A tree whose sap burns the skin, related to poison ivy.",
+   "status": "Native to Puerto Rico (USDA PLANTS).",
+   "facts": [
+    [
+     "Other names",
+     "Cedro prieto, almendrón; poisonwood in English",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Harm",
+     "Its sap causes skin irritation",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Region",
+     "Collected on Mona Island, where it is one of the main trees on the plateau, and in rocky coastal thicket from Guayanilla.",
+     "NYBG Virtual Herbarium specimens: Metopium toxiferum"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Don't touch the bark, leaves or sap. If you touch it, wash the skin with soap and water, and see a doctor if a reaction is severe or near the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Metopium toxiferum",
+     "https://plants.usda.gov/plant-profile/METO3"
+    ],
+    [
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico",
+     "https://www.uprm.edu/labs3417/wp-content/uploads/sites/176/2018/08/etnobotanica.pdf"
+    ],
+    [
+     "NYBG Virtual Herbarium: Metopium toxiferum, Mona plateau (Little & Wadsworth 1954)",
+     "https://sweetgum.nybg.org/science/vh/specimen-details/?irn=901124"
+    ],
+    [
+     "NYBG Virtual Herbarium: Metopium toxiferum, Guayanilla (Shafer 1913)",
+     "https://sweetgum.nybg.org/science/vh/specimen-details/?irn=942473"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/papayo.webp",
+    "credit": "Forest & Kim Starr · CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Starr_031108-2123_Metopium_toxiferum.jpg"
+   }
+  },
+  {
+   "id": "ortiga-brava",
+   "n": "Ortiga brava, scratchbush",
+   "local": "Ortiga brava",
+   "sci": "Urera baccifera",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Stinging shrub",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-luquillo"
+   ],
+   "intro": "A shrub or small tree up to 5 m, covered in spines and stinging hairs, with big toothed leaves.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); named among El Yunque's poisonous plants.",
+   "facts": [
+    [
+     "Harm",
+     "Covered in spines and stinging hairs",
+     "Wikipedia: Urera baccifera"
+    ],
+    [
+     "Where",
+     "Named among El Yunque's poisonous plants, with the related ortiga (Urera chlorocarpa)",
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees"
+    ],
+    [
+     "For birds",
+     "Its juicy fruit is among the first to ripen after a hurricane, an important food for birds",
+     "Wikipedia: Urera baccifera"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Don't brush against it; the hairs sting. If you touch it, wash the skin with soap and water, and see a doctor if a reaction is severe or near the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Urera baccifera",
+     "https://plants.usda.gov/plant-profile/URBA"
+    ],
+    [
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees",
+     "https://www.fs.usda.gov/r08/elyunque/animals-plants/plants/poisonous-plants-shrubs-and-trees"
+    ],
+    [
+     "Wikipedia: Urera baccifera",
+     "https://en.wikipedia.org/wiki/Urera_baccifera"
+    ]
+   ]
+  },
+  {
+   "id": "tabaiba",
+   "n": "Tabaiba",
+   "local": "Tabaiba · Hinchahuevos",
+   "sci": "Sapium laurocerasus",
+   "isl": [
+    "pr"
+   ],
+   "kind": "Tree with irritating sap",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-luquillo",
+    "pr-cordillera-central",
+    "pr-northern-karst"
+   ],
+   "intro": "A forest tree that bleeds abundant milky sap when cut.",
+   "status": "Native to Puerto Rico (USDA PLANTS); named among El Yunque's poisonous plants.",
+   "facts": [
+    [
+     "Names",
+     "Tabaiba, hinchahuevos",
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees"
+    ],
+    [
+     "Sap",
+     "Produces abundant milky sap",
+     "NYBG herbarium specimens: Sapium laurocerasus in Puerto Rico"
+    ],
+    [
+     "Where",
+     "Forest edges and roadsides, from the karst hills to Cerro de Punta, Maricao and El Yunque",
+     "NYBG herbarium specimens: Sapium laurocerasus in Puerto Rico"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Keep its milky sap off your skin and out of your eyes. If you touch it, wash the skin with soap and water, and see a doctor if a reaction is severe or near the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Sapium laurocerasus",
+     "https://plants.usda.gov/plant-profile/SALA8"
+    ],
+    [
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees",
+     "https://www.fs.usda.gov/r08/elyunque/animals-plants/plants/poisonous-plants-shrubs-and-trees"
+    ],
+    [
+     "NYBG herbarium specimens: Sapium laurocerasus in Puerto Rico",
+     "https://sweetgum.nybg.org/science/projects/tapajos/specimen-details/?irn=906949"
+    ]
+   ]
+  },
+  {
+   "id": "pica-pica",
+   "n": "Cowitch",
+   "local": "Pica-pica",
+   "sci": "Mucuna pruriens",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Itching vine",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-luquillo"
+   ],
+   "intro": "A climbing vine with purple flower clusters and pods covered in loose orange hairs that cause intense itching.",
+   "status": "USDA lists it as native to Puerto Rico and the Virgin Islands; other sources say it came from Africa and Asia.",
+   "facts": [
+    [
+     "Harm",
+     "The pod hairs contain serotonin and mucunain and cause intense itching and red, swollen bumps",
+     "Wikipedia: Mucuna pruriens"
+    ],
+    [
+     "Eyes",
+     "Scratching spreads the itch; in the eyes it can cause blindness",
+     "Wikipedia: Mucuna pruriens"
+    ],
+    [
+     "Seeds",
+     "Raw seeds contain L-DOPA and can cause nausea, vomiting and an irregular heartbeat",
+     "Wikipedia: Mucuna pruriens"
+    ],
+    [
+     "Where",
+     "Named among El Yunque's poisonous plants",
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees"
+    ]
+   ],
+   "warn": [
+    "Don't touch the pods, and never rub your eyes after touching the vine. Wash with soap and water, and see a doctor if it reaches the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Mucuna pruriens",
+     "https://plants.usda.gov/plant-profile/MUPR"
+    ],
+    [
+     "Wikipedia: Mucuna pruriens",
+     "https://en.wikipedia.org/wiki/Mucuna_pruriens"
+    ],
+    [
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees",
+     "https://www.fs.usda.gov/r08/elyunque/animals-plants/plants/poisonous-plants-shrubs-and-trees"
+    ],
+    [
+     "Acevedo-Rodríguez 2005, Vines and climbing plants of Puerto Rico and the Virgin Islands: Mucuna pruriens",
+     "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=56080"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/pica-pica.webp",
+    "credit": "Nativeplants garden · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mucuna_pruriens_4.jpg"
+   },
+   "cal": [
+    [
+     "Flowers",
+     [
+      7,
+      8,
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3
+     ],
+     "Collected in flower from August to April",
+     "Puerto Rico and Virgin Islands"
+    ],
+    [
+     "Itchy pods",
+     [
+      9,
+      10,
+      11,
+      0
+     ],
+     "Collected in fruit from October to January: the pod hairs are what itch",
+     "Puerto Rico and Virgin Islands"
+    ]
+   ]
+  },
+  {
+   "id": "dumbcane",
+   "n": "Dumbcane",
+   "local": "Rábano",
+   "sci": "Dieffenbachia seguine",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Poisonous plant",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-luquillo"
+   ],
+   "intro": "A cane-like plant with big green leaves, wild in Puerto Rico's forests and common as a houseplant.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS); named among El Yunque's poisonous plants.",
+   "facts": [
+    [
+     "Names",
+     "Rábano in Puerto Rico; dumbcane in English",
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees"
+    ],
+    [
+     "Harm",
+     "All parts, including the sap, are poisonous; it is full of calcium oxalate crystals",
+     "Wikipedia: Dieffenbachia seguine"
+    ],
+    [
+     "If eaten",
+     "Effects can be serious, including breathing failure",
+     "Wikipedia: Dieffenbachia seguine"
+    ],
+    [
+     "Size",
+     "Up to about 10 feet tall",
+     "Wikipedia: Dieffenbachia seguine"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Never chew or eat any part, and keep it away from children and pets. If any is eaten, get medical help right away."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Dieffenbachia seguine",
+     "https://plants.usda.gov/plant-profile/DISE7"
+    ],
+    [
+     "USDA Forest Service, El Yunque: Poisonous plants, shrubs and trees",
+     "https://www.fs.usda.gov/r08/elyunque/animals-plants/plants/poisonous-plants-shrubs-and-trees"
+    ],
+    [
+     "Wikipedia: Dieffenbachia seguine",
+     "https://en.wikipedia.org/wiki/Dieffenbachia_seguine"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/dumbcane.webp",
+    "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Dieffenbachia_seguine_kz07.jpg"
+   }
+  },
+  {
+   "id": "indio-desnudo",
+   "n": "Indio desnudo, manchineel berry",
+   "local": "Indio desnudo · Rascaso",
+   "sci": "Euphorbia petiolaris",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Poisonous shrub",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "pr-mona"
+   ],
+   "intro": "A spurge whose milky latex irritates the skin.",
+   "status": "Native to Puerto Rico and the U.S. Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Names",
+     "Rascaso, manchineel berry, broad-leaved spurge",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Harm",
+     "Its latex irritates the skin; eaten, it irritates the stomach and gut",
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico"
+    ],
+    [
+     "Region",
+     "A herbarium specimen comes from Mona Island; no other region found (checked 28 Nov 2026).",
+     "NYBG Virtual Herbarium: Euphorbia petiolaris"
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Keep the latex off your skin and never eat any part. If you touch it, wash the skin with soap and water, and see a doctor if a reaction is severe or near the eyes."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Euphorbia petiolaris",
+     "https://plants.usda.gov/plant-profile/EUPE8"
+    ],
+    [
+     "UPR Mayagüez: Introducción a la etnobotánica, plantas medicinales y venenosas de Puerto Rico",
+     "https://www.uprm.edu/labs3417/wp-content/uploads/sites/176/2018/08/etnobotanica.pdf"
+    ],
+    [
+     "NYBG Virtual Herbarium: Euphorbia petiolaris",
+     "https://sweetdev.nybg.org/science-dev/vh/specimen-details/?irn=901108"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/indio-desnudo.webp",
+    "credit": "Michael Wolf (Webseite) · CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Euphorbia_petiolaris_47374.JPG"
+   }
+  },
+  {
+   "id": "st-john-trail-plants",
+   "n": "Stinging and thorny trail plants",
+   "local": "Fireman · Casha",
+   "sci": "Tragia volubilis · Vachellia macracantha",
+   "isl": [
+    "vi",
+    "pr"
+   ],
+   "kind": "Stinging and thorny plants",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [
+    "vi-st-john"
+   ],
+   "intro": "Two native plants of the St. John trails that hurt on contact: a stinging vine and a thorny tree.",
+   "status": "Both are native to Puerto Rico and the Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Fireman (stinging nettle)",
+     "A climbing vine with nettle-like stinging hairs; it causes instant pain, burning, a rash and sometimes blisters",
+     "W"
+    ],
+    [
+     "Casha",
+     "A thorny tree whose spines cause deep punctures, painful swelling and infection",
+     "National Park Service: Plants and trees to avoid (Virgin Islands)"
+    ],
+    [
+     "Care for a sting",
+     "Anti-itch creams may help",
+     "National Park Service: Plants and trees to avoid (Virgin Islands)"
+    ],
+    [
+     "Care for a puncture",
+     "Clean the wound, and see a doctor if it becomes infected",
+     "National Park Service: Plants and trees to avoid (Virgin Islands)"
+    ],
+    [
+     "Through the year",
+     "Fireman flowers and fruits almost all year, and its seed capsules are covered with stinging hairs too. No calendar found for casha (checked 28 Nov 2026).",
+     "Acevedo-Rodríguez 2005, Vines and climbing plants of Puerto Rico and the Virgin Islands: Tragia volubilis"
+    ]
+   ],
+   "warn": [
+    "Stay on the trail and watch where you put your hands. Clean any thorn wound and see a doctor if it becomes red, hot or swollen."
+   ],
+   "kindly": [
+    "Stay on trails and keep children and pets away from it."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Tragia volubilis",
+     "https://plants.usda.gov/plant-profile/TRVO"
+    ],
+    [
+     "USDA PLANTS Database: Vachellia macracantha",
+     "https://plants.usda.gov/plant-profile/ACMA"
+    ],
+    [
+     "Wikipedia: Tragia volubilis",
+     "https://en.wikipedia.org/wiki/Tragia_volubilis"
+    ],
+    [
+     "National Park Service: Plants and trees to avoid (Virgin Islands)",
+     "https://www.nps.gov/viis/learn/nature/plants-and-trees-to-avoid.htm"
+    ],
+    [
+     "Acevedo-Rodríguez 2005, Vines and climbing plants of Puerto Rico and the Virgin Islands: Tragia volubilis",
+     "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=56031"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/st-john-trail-plants.webp",
+    "credit": "Allan Harris, no rights reserved · CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Flor_de_un_faique_joven_(Vachellia_macracantha)_en_P%C3%B3mac,_Ferre%C3%B1afe,_Lambayeque,_Per%C3%BA.jpg"
+   }
+  },
+  {
+   "id": "introduced-poison-plants",
+   "n": "Introduced plants that poison",
+   "local": "Tártago · Higuereta",
+   "sci": "",
+   "isl": [
+    "pr",
+    "vi"
+   ],
+   "kind": "Introduced poisonous plants",
+   "pill": [
+    "Do not eat or touch",
+    "y"
+   ],
+   "rg": [],
+   "intro": "Four common plants brought here from elsewhere that are poisonous. They are not native; they are listed here so they can be known and avoided.",
+   "status": "All four are listed as introduced in Puerto Rico and the Virgin Islands (USDA PLANTS).",
+   "facts": [
+    [
+     "Higuereta, castor bean",
+     "Its seeds hold ricin; chewing four to eight seeds is considered deadly for an adult",
+     "Wikipedia: Ricinus communis"
+    ],
+    [
+     "Tártago, Barbados nut",
+     "The seeds and oil are poisonous and cause strong vomiting and diarrhea; in 2023 ten children fell ill after eating seeds",
+     "Wikipedia: Jatropha curcas"
+    ],
+    [
+     "Algodón de seda",
+     "Its milky sap holds heart poisons; children have hurt their eyes after touching the sap and rubbing them",
+     "Wikipedia: Calotropis procera"
+    ],
+    [
+     "Jimson weed",
+     "Extremely toxic; white trumpet flowers on roadsides and disturbed ground",
+     "National Park Service: Plants and trees to avoid (Virgin Islands)"
+    ],
+    [
+     "Region",
+     "No source read places it in particular regions (checked 28 Nov 2026).",
+     ""
+    ],
+    [
+     "Through the year",
+     "Not yet found in a named source (checked 28 Nov 2026).",
+     ""
+    ]
+   ],
+   "warn": [
+    "Never eat any part of these plants, and teach children not to. If someone swallows seeds or leaves, get medical help right away.",
+    "Keep their sap off your skin and out of your eyes."
+   ],
+   "kindly": [
+    "Don't plant them where children play."
+   ],
+   "src": [
+    [
+     "USDA PLANTS Database: Jatropha curcas",
+     "https://plants.usda.gov/plant-profile/JACU2"
+    ],
+    [
+     "USDA PLANTS Database: Ricinus communis",
+     "https://plants.usda.gov/plant-profile/RICO3"
+    ],
+    [
+     "USDA PLANTS Database: Calotropis procera",
+     "https://plants.usda.gov/plant-profile/CAPR"
+    ],
+    [
+     "USDA PLANTS Database: Datura inoxia",
+     "https://plants.usda.gov/plant-profile/DAIN2"
+    ],
+    [
+     "Wikipedia: Ricinus communis",
+     "https://en.wikipedia.org/wiki/Ricinus_communis"
+    ],
+    [
+     "Wikipedia: Jatropha curcas",
+     "https://en.wikipedia.org/wiki/Jatropha_curcas"
+    ],
+    [
+     "Wikipedia: Calotropis procera",
+     "https://en.wikipedia.org/wiki/Calotropis_procera"
+    ],
+    [
+     "National Park Service: Plants and trees to avoid (Virgin Islands)",
+     "https://www.nps.gov/viis/learn/nature/plants-and-trees-to-avoid.htm"
+    ]
+   ],
+   "img": {
+    "src": "img/cb/introduced-poison-plants.webp",
+    "credit": "Dvellakat · CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Casterplant_03.jpg"
+   }
+  }
+ ],
+ "anc": [
+  [
+   "Starch grains left on ancient tools and teeth show that people of precolonial Puerto Rico, the Taíno and those before them, grew and ate maize, chile pepper, arrowroot, sweet potato and other root foods.",
+   "Siegel et al. · Mickleburgh & Pagán-Jiménez"
+  ]
+ ],
+ "ancSrc": [
+  [
+   "Siegel et al.: Plant resource diversity in precolonial Puerto Rico",
+   "https://researchwith.montclair.edu/en/publications/plant-resource-diversity-in-the-ethnobotanical-record-of-precolon/"
+  ],
+  [
+   "Mickleburgh & Pagán-Jiménez 2012: Starch grains in pre-Columbian Caribbean teeth",
+   "https://scholarlypublications.universiteitleiden.nl/access/item%3A2860646/view"
+  ]
+ ]
+}

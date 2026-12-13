@@ -1,0 +1,1353 @@
+{
+ "notice": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+ "ranges": {
+  "great-smoky-mountains": {
+   "region": "Mòn Appalachian yo",
+   "safe": [
+    "Tan an sou gwo tèt mòn yo ka vin frèt, mouye ak anpil van byen vit, menm nan ete. Pote plizyè kouch rad ak rad lapli.",
+    "Lous nwa ap viv toupatou nan pak la. Rete lwen yo epi pa janm ba yo manje (gade Atlas Bèt Tè a).",
+    "Tcheke avi pak la ak wout ki fèmen yo anvan ou ale."
+   ],
+   "facts": [
+    [
+     "Pwen ki pi wo",
+     "Kuwohi (ansyen Clingmans Dome), 6,643 pye. Kuwohi se non Cherokee li."
+    ],
+    [
+     "Diferans wotè",
+     "Soti anviwon 875 pye nan bouch Abrams Creek rive 6,643 pye; sèz tèt mòn depase 6,000 pye"
+    ],
+    [
+     "Krèt la",
+     "Yon chenn tèt mòn san kase ki depase 5,000 pye sou plis pase 36 mil"
+    ],
+    [
+     "Lavi selon wotè",
+     "Forè yo chanje ak wotè a, epi yo fini ak forè epicea ak sapen sou tèt mòn ki pi wo yo. Yo rele l Kapital Salamann nan Mond lan pou anviwon 30 espès salamann li genyen"
+    ],
+    [
+     "Dlo ki soti anwo",
+     "Tout dlo Kuwohi desann nan rivyè Tennessee"
+    ]
+   ],
+   "care": "National Park Service (Great Smoky Mountains National Park)"
+  },
+  "cumberland-plateau": {
+   "n": "Plato Cumberland",
+   "region": "Mòn Appalachian yo",
+   "safe": [
+    "Chemen sou falèz yo pase bò gwo falèz ak kaskad. Rete sou chemen an epi kenbe timoun yo toupre ou.",
+    "Twou nan tè ak bouch gwòt ka louvri nan bwa a. Rete lwen bò yo."
+   ],
+   "facts": [
+    [
+     "Ki kote",
+     "Bout sid Plato Apalach la, soti nan lès Kentucky, pase nan Tennessee, rive nan nò Alabama ak nòdwès Georgia"
+    ],
+    [
+     "Wotè",
+     "Plato South Cumberland la gen anviwon 1,800 pye an mwayèn"
+    ],
+    [
+     "Tè ki kre",
+     "Gwòt Tennessee yo pi plis sou bò lwès plato a, kote wòch kalkè a parèt nan falèz la"
+    ],
+    [
+     "Lavi anba tè",
+     "Plato sid la se yon kote ki rich anpil nan bèt ki viv sèlman nan gwòt"
+    ]
+   ],
+   "care": "Melanje: pak eta ak zòn natirèl, forè nasyonal, tè prive"
+  },
+  "mount-mitchell": {
+   "n": "Mòn Mitchell",
+   "region": "Mòn Appalachian yo",
+   "safe": [
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli.",
+    "Pak la fèmen souvan e pou lontan nan sezon fredi, ak anvan move tan grav. Tcheke paj li anvan ou monte ak machin.",
+    "Tèt mòn nan souvan pi frèt plizyè degre pase vil Burnsville ki anba a."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "6,684 pye, pwen ki pi wo nan lès rivyè Mississippi"
+    ],
+    [
+     "Forè tèt mòn nan",
+     "Forè sapen Fraser"
+    ],
+    [
+     "Yon premye",
+     "Pak la se te kòmansman sistèm pak eta North Carolina"
+    ],
+    [
+     "Kijan pou rive",
+     "Pa Blue Ridge Parkway, ki fèmen kèk pati lè gen glas"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay non chenn mòn li ni ane pak la te kòmanse"
+    ]
+   ],
+   "care": "NC State Parks (Mount Mitchell State Park)"
+  },
+  "cheaha-mountain": {
+   "n": "Mòn Cheaha",
+   "region": "Mòn Appalachian yo (pye mòn)",
+   "safe": [
+    "Pulpit Rock se yon falèz. Rete lwen bò a epi kenbe timoun yo toupre ou.",
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "2,407 pye anwo nivo lanmè, pwen ki pi wo nan Alabama"
+    ],
+    [
+     "Ki kote",
+     "Konte Clay ak Cleburne, nan pye Mòn Apalach yo, ak Talladega National Forest ki antoure l"
+    ],
+    [
+     "Wòch",
+     "Se kwatzit ki fòme falèz Pulpit Rock la"
+    ],
+    [
+     "Pak la",
+     "Ouvè pou piblik la an 1933"
+    ]
+   ],
+   "care": "Cheaha State Park, anndan Talladega National Forest",
+   "anc": [
+    [
+     "Non mòn nan soti nan non creek 'chaha', ki vle di 'kote ki wo'.",
+     "Encyclopedia of Alabama"
+    ]
+   ]
+  },
+  "stone-mountain": {
+   "region": "Piedmont",
+   "safe": [
+    "Wòch granit toutouni an glise lè li mouye. Pa monte sou pant rèd yo lè lapli ap tonbe.",
+    "Ti pòch tè mens sou wòch la gen plant ki ra. Mache sou wòch toutouni an, pa sou plant yo."
+   ],
+   "facts": [
+    [
+     "Sa li ye",
+     "Yon dom granit ki gen 650 pye wotè, yo konsidere l kòm pi gwo mas granit ki parèt deyò sou Latè"
+    ],
+    [
+     "Ki kote",
+     "Konte DeKalb, Georgia, anviwon dis mil nan nòdès sant vil Atlanta"
+    ],
+    [
+     "Yon flè pa li",
+     "Magrit jòn Stone Mountain an pouse nan tè mens ki sou granit li. Li pouse natirèlman sèlman nan anviwon 60 mil alantou mòn nan, e yo te idantifye l premye fwa an 1846"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa pale sou laj wòch la ni kijan dom nan te fòme"
+    ]
+   ],
+   "care": "Sous nou an pa di sa"
+  },
+  "brasstown-bald": {
+   "region": "Mòn Appalachian yo (Blue Ridge)",
+   "safe": [
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "4,784 pye anwo nivo lanmè, pwen ki pi wo nan Georgia"
+    ],
+    [
+     "Vi a",
+     "Lè tan an klè, sou tèt mòn nan ou wè kat eta: Georgia, Tennessee, North Carolina ak South Carolina"
+    ],
+    [
+     "Ki kote",
+     "Nan Mòn Blue Ridge yo, sou limit ant konte Towns ak Union, nan sid Hiawassee"
+    ]
+   ],
+   "anc": [
+    [
+     "Non cherokee mòn nan se Enotah.",
+     "Wikipedia"
+    ],
+    [
+     "Non Brasstown soti nan mo cherokee Itse'yi, 'nouvo kote vèt'.",
+     "Georgia historical marker at the summit, as transcribed on Waymarking"
+    ]
+   ],
+   "care": "U.S. Forest Service (Chattahoochee-Oconee National Forests)"
+  },
+  "mount-washington": {
+   "n": "Mòn Washington",
+   "region": "Forè Nò (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "Tan an isit la pa fyab e li touye anpil moun: plis pase 161 moun te mouri nan chenn mòn sa a rive 2019. Tcheke previzyon tan pou tèt mòn nan, pote rad sezon fredi menm nan ete, epi vire tounen bonè.",
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli, epi vire tounen si tan an chanje."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "6,288 pye (1,917 m), tèt mòn ki pi wo nan Nòdès la, nan Presidential Range nan New Hampshire"
+    ],
+    [
+     "Van",
+     "Nan 12 avril 1934, tèt mòn nan te anrejistre yon van 231 mph, rekò mondyal la jiska 1996. Rafal ki gen fòs siklòn soufle anviwon 110 jou pa ane"
+    ],
+    [
+     "Monte a",
+     "A pye, ak Cog Railway la oswa pa Mount Washington Auto Road"
+    ]
+   ],
+   "care": "Mount Washington State Park sou tèt la; White Mountain National Forest tout otou",
+   "anc": [
+    [
+     "Non abenaki mòn nan se Agiochook. Sans li touche sa ki sakre, kidonk nou nonmen l isit la san nou pa eksplike l.",
+     "Wikipedia"
+    ]
+   ]
+  },
+  "katahdin": {
+   "region": "Forè Nò (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "Knife Edge se yon krèt etwat. Pa kòmanse travèse l lè tan an move.",
+    "Rete sou chemen an anwo limit pyebwa yo: tundra alpin lan frajil.",
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli, epi vire tounen si tan an chanje."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "5,269 pye (1,606 m), mòn ki pi wo nan Maine"
+    ],
+    [
+     "Wòch la",
+     "Yon gwo mas granit apik, ke tan ak move tan mete toutouni"
+    ],
+    [
+     "Bout chemen an",
+     "Tèt li se bout nò Appalachian Trail la"
+    ],
+    [
+     "Knife Edge",
+     "Wout ki pi koni an swiv yon krèt etwat glasye yo te taye ant Pamola Peak ak Baxter Peak"
+    ],
+    [
+     "Lavi alpin",
+     "Yon tundra alpin frajil kouvri tèt mòn nan. Papiyon Katahdin Arctic la viv sèlman isit la e li an danje"
+    ]
+   ],
+   "anc": [
+    [
+     "Se Penobscot yo ki te bay mòn nan non l. Katahdin vle di 'Gwo Mòn'.",
+     "Wikipedia"
+    ]
+   ],
+   "care": "Baxter State Park"
+  },
+  "mount-marcy": {
+   "n": "Mòn Marcy",
+   "region": "Forè Nò (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "Rete sou chemen ki make a ak sou wòch toutouni anwo limit pyebwa yo; plant alpin yo kraze fasil.",
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli, epi vire tounen si tan an chanje."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "5,343 pye (1,629 m), pwen ki pi wo nan New York ak nan Mòn Adirondack yo"
+    ],
+    [
+     "Dlo",
+     "Lake Tear of the Clouds, sou pant li, se sa yo souvan nonmen kòm sous ki pi wo rivyè Hudson"
+    ],
+    [
+     "Anwo pyebwa yo",
+     "Plant alpin pouse nan mitan wòch yo anwo limit pyebwa yo, e Summit Stewards yo ede moun k ap mache rete sou chemen ki make a"
+    ],
+    [
+     "Fredi",
+     "Fredi ak van tèt mòn nan anpeche pyebwa yo grandi. Rekò fredi a se −36 °F"
+    ]
+   ],
+   "care": "High Peaks Wilderness Area, Adirondack Park"
+  },
+  "mount-mansfield": {
+   "n": "Mòn Mansfield",
+   "region": "Forè Nò (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "Sou krèt la, mache sèlman sou chemen an ak sou wòch toutouni. Tundra isit la ra.",
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli, epi vire tounen si tan an chanje."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "Anviwon 4,393 pye (1,339 m), pwen ki pi wo nan Vermont ak nan Green Mountains yo"
+    ],
+    [
+     "Ki kote",
+     "Nòdwès Vermont, nan konte Chittenden ak Lamoille"
+    ],
+    [
+     "Tundra Epòk Glas la",
+     "Youn nan twa kote nan Vermont kote vrè tundra alpin toujou la depi Epòk Glas yo; anviwon 200 acres rete sou tèt mòn nan"
+    ],
+    [
+     "Chemen an",
+     "Long Trail la swiv krèt prensipal la. Yon wout peyaj 4.5 mil monte tou rive nan 'The Nose'"
+    ]
+   ],
+   "care": "Mount Mansfield State Forest"
+  },
+  "slide-mountain": {
+   "n": "Mòn Slide (Catskills)",
+   "region": "Vale Hudson ak Catskills",
+   "safe": [
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli, epi vire tounen si tan an chanje."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "Anviwon 4,180 pye (1,270 m) sou kat yo, tèt mòn ki pi wo nan Catskills yo; yo pa janm mezire wotè egzak li ofisyèlman"
+    ],
+    [
+     "Ki kote",
+     "Shandaken, konte Ulster, New York, nan pi gwo zòn sovaj nan Catskills yo (47,500 acres)"
+    ],
+    [
+     "Forè tèt mòn nan",
+     "Sapen balzam nan domine forè anwo a"
+    ],
+    [
+     "Yon zwazo yo te jwenn isit la an premye",
+     "Yo te idantifye griv Bicknell la premye fwa sou tèt li"
+    ],
+    [
+     "Dlo",
+     "Toulède branch anwo rivyè Neversink yo kòmanse sou pant li"
+    ]
+   ],
+   "care": "Slide Mountain Wilderness Area"
+  },
+  "cadillac-mountain": {
+   "n": "Mòn Cadillac",
+   "region": "Kòt ak zile New England",
+   "safe": [
+    "Wòch granit toutouni an glise lè li mouye.",
+    "Van, lapli, bouya ak fredi ka rive byen vit, menm nan ete.",
+    "Rete sou chemen ki make yo epi andeyò zòn ki fèmen ak kòd yo, pou plant tèt mòn nan ka repouse."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "1,530 pye (466 m), pak la dekri l kòm pwen ki pi wo sou kòt lès Etazini"
+    ],
+    [
+     "Premye limyè",
+     "Soti 7 oktòb rive 6 mas, se premye kote nan peyi a ki wè solèy la leve"
+    ],
+    [
+     "Monte ak machin",
+     "Ou bezwen yon rezèvasyon pou machin soti mitan me rive mitan oktòb, ou fè l davans sou Recreation.gov"
+    ],
+    [
+     "Plant tèt mòn nan",
+     "Zòn ki fèmen ak kòd anwo a ap repare"
+    ]
+   ],
+   "care": "National Park Service (Acadia National Park)"
+  },
+  "grand-canyon": {
+   "region": "Plato Colorado ak peyi kanyon",
+   "safe": [
+    "Pa eseye desann soti nan bò a rive nan rivyè a epi tounen nan yon sèl jou, sitou soti me rive septanm. Ale-retou a se anviwon 28 mil e li desann prèske 6,000 pye.",
+    "Nan ete, mache anvan 10 è nan maten ak apre 4 è nan apremidi, epi repoze nan lonbraj pandan gwo chalè a. Chak ane chalè a fè moun ki pa pare malad oswa li touye yo, e sekou ka pran tan lè chalè a twò fò.",
+    "Rete sou chemen an. Kwout tè vivan ki bò kote l la pran plizyè dizèn ane pou l refè apre yon sèl pa.",
+    "Pote plis dlo pase sa ou panse ou bezwen.",
+    "Rete byen lwen bò a."
+   ],
+   "facts": [
+    [
+     "Gwosè",
+     "277 mil longè, jiska 18 mil lajè epi, an mwayèn, 4,000 pye pwofondè; 6,000 pye kote li pi fon an"
+    ],
+    [
+     "Rivyè a",
+     "Se rivyè Colorado ki fouye l"
+    ],
+    [
+     "Lavi selon wotè",
+     "Senk zòn lavi soti nan bò a rive nan rivyè a, soti nan dezè Lower Sonoran rive nan forè Hudsonian"
+    ],
+    [
+     "Konbyen bagay k ap viv isit la",
+     "Plis pase 1,500 kalite plant, 355 zwazo, 89 mamifè, 47 reptil, 9 anfibyen ak 17 pwason"
+    ],
+    [
+     "Tè vivan",
+     "Tè nwa ki gen kwout la vivan e li frajil: pak la di yon sèl mak pye ka fè l fè bak pou plizyè dizèn ane"
+    ],
+    [
+     "Laj wòch yo",
+     "Sa ki pi ansyen yo, nan gòj anndan an, gen prèske 2 milya ane"
+    ],
+    [
+     "Laj kanyon an",
+     "Rivyè Colorado te kòmanse fouye l sa gen 5 a 6 milyon ane"
+    ],
+    [
+     "Desant rivyè a",
+     "Rivyè a desann anviwon 2,000 pye sou 277 mil li fè nan kanyon an"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay wotè bò yo"
+    ]
+   ],
+   "care": "National Park Service (Grand Canyon National Park)"
+  },
+  "guadalupe-mountains": {
+   "n": "Mòn Guadalupe",
+   "region": "Dezè Chihuahua",
+   "safe": [
+    "Van yo fò anpil isit la. Tcheke previzyon tan an anvan ou pran chemen ki anwo yo.",
+    "Pote plis dlo pase sa ou panse ou bezwen, epi nan ete pa mache pandan gwo chalè jounen an.",
+    "Chemen Guadalupe Peak la monte 3,000 pye e li difisil; tèt mòn nan ka gen anpil moun nan wikenn."
+   ],
+   "facts": [
+    [
+     "Yon resif ansyen",
+     "Mòn yo se yon resif fosil ki gen anviwon 265 milyon ane, eponj, alg ak lòt bèt lanmè te bati l sou 400 mil yon ansyen rivaj"
+    ],
+    [
+     "Soti nan dezè rive nan forè",
+     "Anba, dezè Chihuahua; bwa chèn ak erab bò ti rivyè yo; epi pen ponderosa ak sapen Douglas sou tèt mòn yo"
+    ],
+    [
+     "Konbyen bagay k ap viv isit la",
+     "Plis pase 1,000 kalite plant, 60 mamifè, 289 zwazo ak 55 reptil"
+    ],
+    [
+     "Van",
+     "Gwo van bay peyizaj sa a fòm li"
+    ],
+    [
+     "Pwen ki pi wo nan Texas",
+     "Guadalupe Peak, 8,751 pye anwo nivo lanmè"
+    ],
+    [
+     "Resif la",
+     "Yon pati nan Capitan Reef, yon resif fosil an fòm U, 400 mil, ki prèske tout anba tè, anba lwès Texas ak sidès New Mexico; anviwon 12 mil ladan l parèt deyò nan pak la"
+    ]
+   ],
+   "care": "National Park Service (Guadalupe Mountains National Park)"
+  },
+  "great-basin-ranges": {
+   "n": "Pak Nasyonal Great Basin (chenn Snake)",
+   "region": "Great Basin",
+   "safe": [
+    "Anwo 10,000 pye, lè a mens. Monte dousman, bwè dlo, epi desann si ou santi w malad oswa tèt ou ap vire."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "Pak la ak peyi ki alantou l la ale soti 5,000 rive 13,000 pye"
+    ],
+    [
+     "Vye pyebwa",
+     "Vye pen bristlecone pouse isit la"
+    ],
+    [
+     "Glas",
+     "Pak la gen yon sèl glasye"
+    ],
+    [
+     "Bèt",
+     "73 mamifè, 238 zwazo, 18 reptil ak 8 pwason nan pak la ak vale ki bò kote l yo, pami yo pouma ak zwazo Clark's nutcracker"
+    ],
+    [
+     "Wheeler Peak",
+     "13,063 pye, dezyèm tèt mòn ki pi wo nan Nevada; chemen ki mennen sou tèt la kòmanse toupre 10,000 pye"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa di ki laj pen bristlecone yo"
+    ]
+   ],
+   "care": "National Park Service (Great Basin National Park)"
+  },
+  "southern-sierra-nevada": {
+   "n": "Sid Sierra Nevada (Sequoia ak Kings Canyon)",
+   "region": "Sierra Nevada",
+   "safe": [
+    "Lous nwa ap viv isit la. Sere tout manje jan pak la di a, epi pa janm bay yon lous manje.",
+    "Tan an chanje vit nan gwo mòn yo. Pote plizyè kouch rad ak rad lapli."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "Pak yo kouvri plis pase 13,000 pye, soti nan pye Sierra a rive nan gwo tèt mòn yo"
+    ],
+    [
+     "Sekoya jeyan",
+     "Kay sekoya jeyan yo, ki gen ti bwa ki depann de dife"
+    ],
+    [
+     "Gwòt",
+     "Plis pase 200 gwòt, ak mineral ki ra, fosil Epòk Glas la ak bèt yo pa jwenn okenn lòt kote"
+    ],
+    [
+     "Bèt",
+     "Prèske 300 kalite bèt natif natal, pami yo lous nwa ak chipmunk alpin"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay wotè Mount Whitney ni pwofondè kanyon yo"
+    ]
+   ],
+   "care": "National Park Service (Sequoia & Kings Canyon National Parks)"
+  },
+  "rocky-mountain-front-range": {
+   "n": "Pak Nasyonal Rocky Mountain (Front Range)",
+   "region": "Rockies Sid",
+   "safe": [
+    "Chak ane zeklè blese moun isit la e pafwa li touye yo. Pati bonè, tcheke previzyon tan an, epi si ou wè zeklè oswa tande loraj, desann sou tèt mòn, krèt ak preri ouvè yo epi rete lwen pyebwa ki poukont yo.",
+    "Maladi altitid frape anpil vizitè. Konnen siy yo (tèt fè mal, kè plen, tèt vire); sèl remèd la se desann nan yon kote ki pi ba.",
+    "Rete sou chemen an: lè ou soti sou li ou touye plant, kèk ladan yo gen plizyè dizèn ane oswa plizyè syèk. Rete byen lwen wapiti yo."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "Lavi isit la rive jiska 14,000 pye anwo nivo lanmè"
+    ],
+    [
+     "Lavi selon wotè",
+     "Anba, preri mouye ak bò ti rivyè; pi wo, forè ki toujou vèt ak lak mòn; epi anwo nèt, tundra alpin"
+    ],
+    [
+     "Bèt",
+     "Wapiti, ak anpil bèt sovaj nan vale ki pi ba yo"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay wotè Longs Peak, Liy Separasyon Kontinantal la, ni ki kantite nan pak la ki tundra"
+    ]
+   ],
+   "care": "National Park Service (Rocky Mountain National Park)"
+  },
+  "mount-rainier": {
+   "n": "Mòn Rainier",
+   "region": "Chenn Cascades",
+   "safe": [
+    "Tan an chanje vit nan mòn. Pote plizyè kouch rad ak rad lapli, epi vire tounen si li vin pi mal.",
+    "Rete sou chemen yo nan preri flè yo."
+   ],
+   "facts": [
+    [
+     "Wotè",
+     "14,410 pye, vòlkan ki pi wo nan Cascades yo ak tèt mòn ki gen plis glasye nan 48 eta ki kole yo"
+    ],
+    [
+     "Yon vòlkan",
+     "Mount Rainier se yon vòlkan, yo siveye l ansanm ak U.S. Geological Survey"
+    ],
+    [
+     "Glas",
+     "Gwo glasye desann soti sou tèt li"
+    ],
+    [
+     "Lavi selon wotè",
+     "Klima ak wotè chanje tèlman sou pant li yo, li gen anpil abita, ak preri flè sovaj nan zòn sibalpin lan"
+    ],
+    [
+     "Presyon",
+     "Pak la di se jan moun sèvi ak li ki gen plis efè sou tè li; li nonmen tou dife, espès ki fèk rive ak yon klima k ap chanje ki ta ka afekte glasye li ak dlo li"
+    ],
+    [
+     "Glasye",
+     "28 gwo glasye, plis anpil plak nèj ak glas ki pa gen non"
+    ],
+    [
+     "Pi gwo glasye a",
+     "Emmons Glacier, 4.3 mil kare"
+    ],
+    [
+     "Glas ak nèj",
+     "Anviwon 30 mil kare antou"
+    ],
+    [
+     "Inondasyon ki soti nan glas la",
+     "Glasye isit la ka lage gwo kantite dlo toudenkou, epi sa yo, gwo lapli oswa yon ti rivyè ki chanje wout ka voye koule debri desann nan vale yo"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay rivyè ki kòmanse isit la"
+    ]
+   ],
+   "care": "National Park Service (Mount Rainier National Park)"
+  },
+  "mount-st-helens": {
+   "n": "Mòn St. Helens",
+   "region": "Chenn Cascades",
+   "safe": [
+    "Sa a se yon vòlkan ki aktif. Tcheke eta vòlkan an nan USGS anvan ou ale.",
+    "Tan an chanje vit nan mòn. Pote plizyè kouch rad ak rad lapli, epi vire tounen si li vin pi mal."
+   ],
+   "facts": [
+    [
+     "Sa ki pi aktif",
+     "Vòlkan ki pi aktif nan Cascades yo, e pami vòlkan 48 eta ki kole yo se li ki gen plis chans pou l eklate alavni"
+    ],
+    [
+     "18 me 1980",
+     "Vòlkan an te pèdi anviwon 1,300 pye nan wotè l ak, dapre estimasyon, 3.4 milya yad kib wòch, li kite yon kratè an fòm fè chwal ki ouvè sou nò"
+    ],
+    [
+     "Wotè",
+     "9,677 pye anvan 1980; anviwon 8,330 pye nan yon mezi 2009"
+    ],
+    [
+     "Nyaj sann nan",
+     "Li te monte anviwon 80,000 pye nan mwens pase 15 minit"
+    ],
+    [
+     "Depi lè sa a",
+     "Ti eripsyon soti 1980 rive 1986 te bati yon dom lav nan kratè a; li te eklate ankò soti 2004 rive 2008"
+    ]
+   ],
+   "care": "U.S. Forest Service (Mount St. Helens National Volcanic Monument); USGS Cascades Volcano Observatory ap siveye l"
+  },
+  "mount-hood": {
+   "n": "Mòn Hood",
+   "region": "Chenn Cascades",
+   "safe": [
+    "Sa a se yon vòlkan ki aktif. Tcheke eta vòlkan an nan USGS anvan ou ale.",
+    "Gwo tèt mòn yo pi frèt, pi mouye epi gen plis van pase vale yo, nan tout sezon. Pote plizyè kouch rad ak rad lapli."
+   ],
+   "facts": [
+    [
+     "Pi wo nan Oregon",
+     "Tèt mòn ki pi wo nan Oregon ak yon vòlkan aktif nan Cascades yo; USGS bay wotè li kòm 11,240 pye"
+    ],
+    [
+     "Glas",
+     "Glasye ak chan nèj ki dire yo kouvri anviwon 5 mil kare e yo kenbe plis pase 300 milyon mèt kib glas ak nèj"
+    ],
+    [
+     "Risk",
+     "Yon vòlkan aktif ki toupre vil k ap grandi, zòn lwazi ak gwo wout, kidonk li pote plis risk"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay dènye eripsyon li yo ni kantite glasye yo"
+    ]
+   ],
+   "care": "U.S. Forest Service (Mount Hood National Forest); USGS Cascades Volcano Observatory ap siveye l"
+  },
+  "olympic-mountains": {
+   "n": "Mòn Olympic",
+   "region": "Kòt Pasifik ak chenn mòn kòt la",
+   "safe": [
+    "Lanmè k ap monte ka kouvri wout sou plaj yo. Tcheke lè mare yo epi planifye mache sou kòt la dapre yo.",
+    "Travèse ti rivyè ak rivyè gen risk. Travèse sèlman kote ou ka fè l an sekirite, oswa vire tounen.",
+    "Mache sou nèj gen pwòp danje pa l; aprann yo anvan ou pati.",
+    "Tan an isit la chanje anpil selon sezon an ak kote a. Pote plizyè kouch rad ak rad lapli, epi vire tounen si li vin pi mal.",
+    "Nan yon ijans, rele 911."
+   ],
+   "facts": [
+    [
+     "Twa mond",
+     "922,651 acres ki gen mòn ak glasye sou tèt yo, yon kòt Pasifik sovaj ak vye forè lapli tanpere"
+    ],
+    [
+     "Poukisa li varye konsa",
+     "Penensil la izole, epi wotè, tanperati ak lapli chanje anpil soti yon bò rive nan lòt"
+    ],
+    [
+     "Lavi",
+     "Plizyè santèn kalite bèt ak plis pase 1,100 kalite plant"
+    ],
+    [
+     "Dife",
+     "Dife rive isit la natirèlman, malgre gwo lapli a"
+    ],
+    [
+     "Tèt mòn ki pi wo",
+     "Mount Olympus, 7,980 pye"
+    ],
+    [
+     "Glasye",
+     "266 glasye an 1982; 184 an 2009"
+    ],
+    [
+     "Glas ki pèdi",
+     "Sifas glasye yo te bese 34% ant fen ane 1970 yo ak 2009. Anderson Glacier te prèske fin disparèt an 2015, e Lillian Glacier te disparèt ant 1905 ak 2010"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay chif lapli ni yon kantite glasye ki pi resan pase 2009"
+    ]
+   ],
+   "care": "National Park Service (Olympic National Park)"
+  },
+  "north-cascades": {
+   "region": "Chenn Cascades",
+   "safe": [
+    "Sa a se peyi lous. Rete lwen yo epi sere manje jan pak la di a.",
+    "Kondisyon nan mòn ka chanje vit, menm pou yon ti soti yon jounen. Pote dis bagay esansyèl yo, yon kat ak yon bousòl, bon soulye, epi rete sou chemen an.",
+    "Telefòn souvan pa gen siyal isit la. Di yon moun ki kote ou prale ak ki lè ou panse w ap tounen.",
+    "Zòn ki boule yo ka danjere menm plizyè ane apre yon dife nan bwa.",
+    "Moun konn kase machin nan kòmansman chemen yo sou State Route 20. Pran bagay ki gen valè yo avè w."
+   ],
+   "facts": [
+    [
+     "Peyi ki apik",
+     "Plis pase 9,000 pye soti anba vale yo rive sou tèt mòn yo, ak glasye anwo yo"
+    ],
+    [
+     "Bò mouye, bò sèk",
+     "Forè lapli tanpere sou bò lwès ki mouye a ak peyi sèk pen ponderosa sou bò lès"
+    ],
+    [
+     "Plant",
+     "Plis pase 1,600 kalite yo jwenn jiska prezan"
+    ],
+    [
+     "Bèt",
+     "Pami yo sèf ak lous nwa; sa a se peyi lous"
+    ],
+    [
+     "Glasye",
+     "Plis pase 300, plis glas pase nenpòt kote Ozetazini andeyò Alaska"
+    ],
+    [
+     "Glas ki pèdi",
+     "Pifò glasye li yo vin pi piti anpil nan san dènye ane yo; pak la di somon ak lòt bèt dlo ka gen difikilte pandan glas la ap disparèt"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay chif sou ki kantite glas ki pèdi"
+    ]
+   ],
+   "care": "National Park Service (North Cascades National Park)"
+  },
+  "glacier-national-park": {
+   "n": "Pak Nasyonal Glacier (Rockies Nò)",
+   "region": "Rockies Nò",
+   "safe": [
+    "Sa a se peyi lous grizzly ak lous nwa. Pa janm mache poukont ou ni lannwit, epi sere manje ak fatra jan pak la di a.",
+    "Pote espre kont lous la kote ou ka pran l touswit, pa anndan sak la, epi konnen kijan pou sèvi avè l. Li mache sèlman toupre, anviwon 10 a 30 pye, epi van, fredi, lapli ak laj ka febli l. Li pa ranplase lòt prekosyon yo.",
+    "Lak ak ti rivyè yo frèt anpil menm nan ete.",
+    "Tan an chanje vit nan mòn. Pote plizyè kouch rad ak rad lapli, epi vire tounen si li vin pi mal."
+   ],
+   "facts": [
+    [
+     "Glas k ap fonn",
+     "Pak la te gen plis pase 100 glasye lè yo te mete l apa an 1910. Pak la di jodi a yo tout ap fonn"
+    ],
+    [
+     "Kote dlo yo separe",
+     "Li chita nan tèt dlo ki koule al nan Pasifik la, Atlantik la ak Bè Hudson"
+    ],
+    [
+     "Bèt",
+     "Mouton bighorn, pouma, èg ak lous"
+    ],
+    [
+     "Dife",
+     "Dife fè pati sik natirèl pak la"
+    ],
+    [
+     "Glasye jodi a",
+     "Anviwon 150 glasye nan kòmansman ane 1900 yo; an 2015, 26 glasye ki gen non te toujou ase gwo (25 acres) pou konte kòm glasye"
+    ],
+    [
+     "Lous",
+     "Ni lous grizzly ni lous nwa ap viv nan pak la; yo estime gen 300 grizzly"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay gwosè pak la ni kantite espès yo"
+    ]
+   ],
+   "care": "National Park Service (Glacier National Park)"
+  },
+  "yellowstone": {
+   "region": "Rockies Nò",
+   "safe": [
+    "Rete sou pasaj an bwa yo nan zòn sous dlo cho yo. Pa manyen dlo a ni dlo k ap koule soti ladan l, epi pa janm naje ni benyen nan yon sous dlo cho: yon kwout mens ka kache dlo k ap boule.",
+    "Si ou santi w malad nan yon zòn dlo cho, kite touswit.",
+    "Rete a 100 yad de lous, lou ak pouma, ak a 25 yad de bizon ak wapiti. Pa janm pwoche yo ni ba yo manje.",
+    "Pote espre kont lous, konnen kijan pou sèvi avè l, epi mache an gwoup twa moun oswa plis.",
+    "Pa bwè dlo ki pa trete, epi veye maladi altitid.",
+    "Se sou wout yo pifò moun blese isit la: kondi dousman epi pa janm kanpe nan mitan wout la."
+   ],
+   "facts": [
+    [
+     "Gèyzè",
+     "Yo te mete pak la apa sitou pou pwoteje fenomèn dlo cho ki gen ladan yo anviwon mwatye gèyzè aktif nan mond lan"
+    ],
+    [
+     "Yon vòlkan",
+     "Yon vòlkan se youn nan fòs ki bay tè sa a fòm li"
+    ],
+    [
+     "Bèt",
+     "67 kalite mamifè, 285 zwazo, 16 pwason, 5 anfibyen ak 6 reptil; pami yo bizon, wapiti ak pika"
+    ],
+    [
+     "Tè cho",
+     "Nan zòn sous dlo cho yo, yon kwout mens ka kache dlo k ap boule"
+    ],
+    [
+     "Espas pou bèt yo",
+     "Pak la mande 100 yad distans ak lous, lou ak pouma, ak 25 yad ak bizon ak wapiti"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay wotè yo ni kaldera a"
+    ]
+   ],
+   "care": "National Park Service (Yellowstone National Park)"
+  },
+  "crater-lake": {
+   "n": "Crater Lake (mòn Mazama)",
+   "region": "Chenn Cascades",
+   "safe": [
+    "Tan an chanje vit nan mòn. Pote plizyè kouch rad ak rad lapli, epi vire tounen si li vin pi mal.",
+    "Rete byen lwen bò a."
+   ],
+   "facts": [
+    [
+     "Lak ki pi fon an",
+     "Anviwon 1,943 pye pwofondè, lak ki pi fon Ozetazini"
+    ],
+    [
+     "Kijan li te fòme",
+     "Sa gen anviwon 7,700 ane, yon gwo eripsyon te vide Mount Mazama epi mitan li te tonbe anndan, li kite yon gwo basen"
+    ],
+    [
+     "Basen an",
+     "5 a 6 mil lajè"
+    ],
+    [
+     "Dlo li",
+     "Se sèlman lapli ak nèj ki fonn ki plen l; sa ki antre egal ak sa ki evapore epi ki koule ale nan tè a"
+    ],
+    [
+     "Pwen ki pi wo sou rebò a",
+     "Hillman Peak, 8,151 pye"
+    ],
+    [
+     "Wizard Island",
+     "Yon vòlkan anndan basen an ki te kòmanse grandi anvan lak la te plen"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay plant yo, bèt yo, kantite nèj ki tonbe, ni konsèy sekirite pak la"
+    ]
+   ],
+   "care": "National Park Service (Crater Lake National Park)"
+  }
+ },
+ "caves": {
+  "russell-cave": {
+   "n": "Gwòt Russell",
+   "where": "Russell Cave National Monument, toupre Bridgeport, Jackson County, Alabama",
+   "formed": "Sa gen anviwon 9,000 a 12,000 an, do kay yon kavèn te tonbe anba yon pant mòn, li louvri yon twou epi li dekouvri gwòt la.",
+   "status": "Fèmen",
+   "statusNote": "Abri wòch ki nan bouch gwòt la ouvè pou vizitè. Gwòt ki dèyè l la fèmen pou pwoteje l depi omwen 2002 (pak la te di an 2012 li te fèmen depi plis pase dis an).",
+   "wns": "Konfime nan pak la (konte Jackson, Alabama), 2012",
+   "found": [
+    [
+     "Chovsourit",
+     "Chovsourit ap viv nan sistèm gwòt la, e pak la ap siveye yo. Yo te konfime sendwòm nen blan an nan chovsourit pak la an 2012."
+    ],
+    [
+     "Gwosè",
+     "Anviwon 10 km (6 mil) pasaj"
+    ],
+    [
+     "Dlo",
+     "Yon ti rivyè travèse gwòt la; pak la gen tou twou nan tè ak wòch grè ki parèt deyò"
+    ],
+    [
+     "Istwa moun",
+     "Youn nan dosye ki pi konplè sou lavi moun nan Sidès la, sou plizyè milye ane. Pami sa pak la montre gen siy moun te sèvi ak atlatl (zouti pou voye lans)"
+    ],
+    [
+     "Zwazo",
+     "Vizitè sou chemen pak la te note anviwon 115 espès zwazo"
+    ],
+    [
+     "Yon abri pou moun",
+     "Moun te pran abri isit la pandan anviwon 12,000 ane, soti anviwon 10,000 anvan Jezikri rive 1650 apre Jezikri; li gen youn nan dosye ki pi konplè sou premye pèp Sidès la. Vizitè pa ka antre nan gwòt la"
+    ],
+    [
+     "Kijan li te louvri",
+     "Sa gen anviwon 9,000 a 12,000 ane, plafon yon kavèn te tonbe nan yon twou nan tè e li te dekouvri gwòt la"
+    ]
+   ],
+   "care": "National Park Service"
+  },
+  "cathedral-caverns": {
+   "n": "Kavèn Cathedral",
+   "where": "Cathedral Caverns State Park, toupre Grant, Marshall County, Alabama",
+   "formed": "Yon gwòt wòch kalkè nan kars TAG la; li te louvri pou vizitè premye fwa nan ane 1950 yo sou non Bats Cave, epi li tounen yon pak eta an 2000.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Vizit ak gid tout ane a; rezève nan Alabama State Parks.",
+   "wns": "Yo jwenn chanpiyon an isit la. Yon chèchè k ap etidye chovsourit Alabama te di an 2017 chovsourit trikolò gwòt la, ki te konn anpil menm jan ak pi gwo koloni eta a, te prèske disparèt",
+   "found": [
+    [
+     "Chovsourit",
+     "Chovsourit trikolò (yo te konn rele yo pipistrèl lès) ak gwo chovsourit mawon ap viv nan gwòt la"
+    ],
+    [
+     "Goliath",
+     "Youn nan pi gwo stalagmit nan mond lan: 45 pye wotè ak 243 pye toutotou"
+    ],
+    [
+     "Antre a",
+     "Anviwon 126 pye lajè ak 25 pye wotè, pami sa ki pi laj nan tout gwòt touristik"
+    ],
+    [
+     "Lòt fòmasyon",
+     "Yon forè stalagmit, yon stalagmit 35 pye ki gen sèlman anviwon 3 pous epesè, yon miray wòch koule 135 pye ak yon \"kaskad jele\""
+    ],
+    [
+     "Dlo",
+     "Yon ti rivyè anba tè yo rele Mystery River"
+    ],
+    [
+     "Istwa moun",
+     "Akeyològ te fouye zòn antre a an 1988"
+    ],
+    [
+     "Tanperati",
+     "Anviwon 60 °F tout ane a"
+    ]
+   ],
+   "care": "Alabama State Parks"
+  },
+  "ruby-falls": {
+   "n": "Ruby Falls",
+   "where": "Anndan Lookout Mountain, Chattanooga, Tennessee",
+   "formed": "Gwòt Ruby Falls pa t gen okenn antre natirèl. Yo te jwenn li an 1928, pandan travayè t ap fouye yon pi asansè pou desann nan gwòt Lookout Mountain ki pi ansyen anba li.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Vizit ak gid, se operatè a ki fè yo; gade paj li pou orè ak tikè.",
+   "wns": "Poko ajoute: sous nou yo pa bay eta gwòt sa a",
+   "found": [
+    [
+     "Kaskad la",
+     "Yon kaskad anba tè operatè a dekri kòm sa ki pi wo e ki pi fon ki ouvè pou piblik la Ozetazini. Wotè ki pibliye yo pa dakò (85 a 145 pye), kidonk nou pa bay okenn chif isit la"
+    ],
+    [
+     "Fòmasyon",
+     "Stalaktit, stalagmit, kolòn, rido wòch ak wòch koule"
+    ],
+    [
+     "Chovsourit",
+     "Nou poko jwenn okenn dosye pibliye"
+    ],
+    [
+     "Istwa moun",
+     "Se Leo Lambert ki ba li non madanm li, Ruby; li louvri pou vizitè an 1930"
+    ]
+   ],
+   "care": "Gwòt touris ki pou yon pwopriyetè prive"
+  },
+  "florida-caverns": {
+   "n": "Kavèn Florid",
+   "where": "Florida Caverns State Park, Marianna, Florid",
+   "formed": "Sous nou an pa di kijan kavèn yo te fòme.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Vizit ak gid sèt jou sou sèt, soti 9 è nan maten rive 4 è nan apremidi, lè Santral. Tikè yo vann sou plas menm jou a, premye rive premye sèvi, ak kèk sou entènèt; vizit yo ka plen, kidonk vini bonè. Kèk dat nan 2026 ak 2027 fèmen pou antretyen.",
+   "wns": "Yo poko jwenn li an Florid: ajans eta a pou bèt sovaj pa t jwenn li nan gwòt Florid yo rive 2015, e yon etid 2023 sou chovsourit gwòt Florid di yo toujou pa detekte chanpiyon an, sa ki fè eta a yon refij posib pou chovsourit trikolò a",
+   "found": [
+    [
+     "Fòmasyon",
+     "Stalaktit, stalagmit, kolòn, wòch koule ak rido wòch"
+    ],
+    [
+     "Yon bagay ki ra",
+     "Sèl pak eta nan Florid kote vizitè ka fè yon vizit ak gid nan yon gwo sistèm gwòt"
+    ],
+    [
+     "Fèt alamen",
+     "Nan ane 1930 yo, travayè Civilian Conservation Corps te elaji pasaj yo alamen epi yo te bati sant vizitè a"
+    ],
+    [
+     "Lavi nan gwòt la",
+     "Sous nou an pa dekri chovsourit ak lòt bèt gwòt la; nou poko ajoute yo"
+    ]
+   ],
+   "land": "Nò Florid ak Panhandle",
+   "care": "Florida State Parks (Florida Department of Environmental Protection)"
+  },
+  "mammoth-cave": {
+   "n": "Gwòt Mammoth",
+   "where": "Mammoth Cave National Park, Kentucky",
+   "formed": "Li fòme nan kouch wòch kalkè, nan peyi kars sou longè rivyè Green.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Yon pak nasyonal. Gade paj pak la pou vizit ak kondisyon aktyèl yo.",
+   "wns": "Sendwòm nen blan an, yon maladi chanpiyon k ap touye chovsourit nan Amerik di Nò, nan gwòt la. Kèk espès chovsourit pèdi plis pase 90%. Tout moun ki soti nan yon vizit netwaye soulye yo sou yon tapi byosekirite pou yo pa pote espò yo nan lòt gwòt",
+   "found": [
+    [
+     "Gwosè",
+     "Gwòt ki pi long yo konnen nan mond lan: 426 mil yo trase sou kat jiska prezan"
+    ],
+    [
+     "Pwason san je",
+     "Pwason san je ap viv nan pati ki pi fon e ki pi fènwa nan gwòt la"
+    ],
+    [
+     "Kribich gwòt Kentucky",
+     "Yon kribich gwòt ap viv isit la"
+    ],
+    [
+     "Chovsourit",
+     "Ti chovsourit mawon repoze nan gwòt la"
+    ],
+    [
+     "Pak la",
+     "Yo te kreye l an 1941; prèske 53,000 acres"
+    ],
+    [
+     "Pwofondè",
+     "Soti 412 pye anwo nivo lanmè nan Echo River rive 810 pye anwo Elevator Shaft la"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay kantite espès ki nan gwòt la"
+    ]
+   ],
+   "land": "Kast Kentucky",
+   "care": "National Park Service"
+  },
+  "howe-caverns": {
+   "n": "Kavèn Howe",
+   "where": "Howes Cave, New York",
+   "formed": "Sous nou an pa di kijan gwòt la te fòme.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Se prive ki jere l, ak vizit ak gid. Tikè yo rezève sou entènèt; rive 15 a 30 minit pi bonè. Kèk vizit fèt sèlman nan jiyè ak out.",
+   "wns": "Premye fwa yo te dokimante sendwòm nen blan an nan Amerik di Nò se te nan konte Schoharie, New York, kote Howe Caverns ye, an 2006, e non gwòt la parèt nan premye dosye maladi a. Ajans New York pou bèt sovaj di depi lè sa a li touye plis pase 90 pousan chovsourit nan kote yo pase sezon fredi nan eta a. Apresye chovsourit yo de lwen",
+   "found": [
+    [
+     "Pwofondè",
+     "Anviwon 156 pye anba tè"
+    ],
+    [
+     "Tanperati",
+     "52 °F ki pa chanje tout ane a"
+    ],
+    [
+     "Vizit la",
+     "Yon mache 1.25 mil ak yon pwomnad nan bato sou yon lak anba tè"
+    ],
+    [
+     "Kote ki gen non",
+     "River Styx, Balancing Rock, Titan's Temple, Pipe Organ ak Lake of Venus, pami lòt"
+    ],
+    [
+     "Lavi nan gwòt la",
+     "Sous nou an pa dekri chovsourit ak lòt bèt gwòt la; nou poko ajoute yo"
+    ]
+   ],
+   "care": "Howe Caverns (prive)",
+   "land": "Hudson Valley ak Catskills"
+  },
+  "carlsbad-caverns": {
+   "n": "Kavèn Carlsbad",
+   "where": "Carlsbad Caverns National Park, Carlsbad, New Mexico",
+   "formed": "Dlo ki chaje ak silfi idwojèn te monte nan fant wòch kalkè Capitan an. Kote li rankontre dlo lapli, li fè asid silfirik, ki fonn wòch la, sa gen ant kat ak sis milyon ane.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Yon pak nasyonal. Gade paj pak la pou vizit, tikè ak kondisyon aktyèl yo. Lè vizitè yo rive, yo poze yo kèk kesyon pou kenbe sendwòm nen blan an deyò gwòt la.",
+   "wns": "An me 2024 yo jwenn chanpiyon ki bay sendwòm nen blan an sou chovsourit myotis gwòt nan Carlsbad Cavern ak toupre Rattlesnake Springs. Pak la pa di chovsourit yo malad. Chovsourit ke lib brezilyen li yo pa dòmi sezon fredi e yo pa atann yo soufri menm jan. Kounye a pak la netwaye ekipman gwòt anvan ak apre moun antre, ansanm ak soulye vizitè yo. Maladi a pa fè moun mal",
+   "found": [
+    [
+     "Chovsourit",
+     "17 kalite chovsourit ap viv nan pak la. Koloni prensipal nan kavèn nan se chovsourit ke lib brezilyen: anviwon 400,000 nan ete 2005, ak anviwon 793,000 ki t ap pase nan prentan ak otòn ane sa a"
+    ],
+    [
+     "Lòt chovsourit",
+     "Chovsourit myotis gwòt ak myotis ki gen franj sèvi ak kavèn nan tou"
+    ],
+    [
+     "Vòl aswè",
+     "Plizyè santèn milye chovsourit ke lib brezilyen ap viv nan kavèn nan soti avril rive oktòb, epi yo soti an foul chak aswè pou y al manje. Nan fen oktòb oswa kòmansman novanm yo vole al Meksik pou sezon fredi a"
+    ],
+    [
+     "Lechuguilla Cave",
+     "Gwòt ki pi long nan pak la, plis pase 140 mil longè"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay kantite gwòt yo, gwosè Big Room nan, ni tanperati gwòt la"
+    ]
+   ],
+   "land": "Dezè Chihuahua",
+   "care": "National Park Service"
+  },
+  "kartchner-caverns": {
+   "n": "Kavèn Kartchner",
+   "where": "Kartchner Caverns State Park, anviwon 9 mil nan sid Benson, Arizona",
+   "formed": "Sous nou an pa di kijan gwòt la te fòme.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Vizit ak gid; tikè pou vizit gwòt la ka rezève sou entènèt.",
+   "wns": "Chanpiyon an pito gwòt ki pi frèt pase Kartchner, men an 2018 yo te montre chovsourit myotis gwòt tankou sa yo ka pran maladi a. Pak la konte koloni li chak semèn soti avril rive oktòb pou veye sante l",
+   "found": [
+    [
+     "Fòmasyon",
+     "Yon gwo kolòn yo rele Kubla Khan nan Throne Room nan, ak fòmasyon mens yo rele 'pay soda'"
+    ],
+    [
+     "Kijan yo te jwenn li",
+     "Gary Tenen ak Randy Tufts te jwenn li an novanm 1974 pandan yo t ap chèche yon gwòt pèsonn pa t janm jwenn. Yo te di mèt tè yo, James ak Lois Kartchner, sa an fevriye 1978"
+    ],
+    [
+     "Lavi nan gwòt la",
+     "Sous nou an pa dekri chovsourit li yo ni mwa pepinyè chovsourit la fèmen pou vizit; nou poko ajoute sa"
+    ],
+    [
+     "Pepinyè chovsourit",
+     "Plis pase 1,000 femèl chovsourit myotis gwòt rive nan fen avril konsa, epi chak fè yon sèl pitit nan fen jen oswa kòmansman jiyè; koloni an ap sèvi ak gwòt sa yo depi anviwon 45,000 ane. Big Room nan fèmen soti mitan avril rive mitan oktòb pou yo pa deranje manman yo"
+    ]
+   ],
+   "land": "Sid Arizona",
+   "care": "Arizona State Parks"
+  },
+  "oregon-caves": {
+   "n": "Gwòt Oregon",
+   "where": "Oregon Caves National Monument and Preserve, Cave Junction, Oregon",
+   "formed": "Dlo fouye gwòt yo nan mab solid.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Yon moniman nasyonal. Gade paj pak la pou vizit ak kondisyon aktyèl yo.",
+   "wns": "Pak la teste chovsourit li yo pou maladi a; sous nou yo pa bay yon rezilta aktyèl",
+   "found": [
+    [
+     "Chovsourit",
+     "Chovsourit ap viv nan gwòt yo, e pak la teste yo pou sendwòm nen blan an"
+    ],
+    [
+     "Anwo tè a",
+     "Yon vye forè antoure gwòt yo; chipmunk Siskiyou yo komen sou chemen yo"
+    ],
+    [
+     "Lavi nan gwòt la",
+     "Uit kalite chovsourit pran abri isit la; chovsourit gwo zòrèy Townsend yo pi komen nan sezon fredi. Anpil bèt gwòt pa viv okenn lòt kote, pami yo yon ensèk griloblatid (Grylloblatta siskiyouensis)"
+    ],
+    [
+     "River Styx",
+     "Yon bout Cave Creek anndan gwòt la, premye pati anba tè nan Wild and Scenic River System peyi a"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay fosil yo ni detay vizit yo"
+    ]
+   ],
+   "land": "Kòt Pasifik ak Coast Ranges",
+   "care": "National Park Service"
+  },
+  "lava-beds-caves": {
+   "n": "Gwòt tinèl lav Lava Beds",
+   "where": "Lava Beds National Monument, toupre Tulelake, Kalifòni",
+   "formed": "Vòlkan Medicine Lake aktif depi anviwon 500,000 an; eripsyon dous li yo kouvri kote l yo ak lav bazalt, ki gen anpil gwòt tinèl lav.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Yon moniman nasyonal ki gen anpil gwòt ouvè pou vizitè. Si ou te antre nan gwòt oswa min nan lès Mòn Rocheuses yo, nan Kanada, Ewòp oswa Lachin, li konsèy pak la sou sendwòm nen blan an anvan ou antre.",
+   "wns": "Pak la mande vizitè ki te antre nan lòt gwòt pou yo swiv konsèy li pou yo pa pote chanpiyon an antre",
+   "found": [
+    [
+     "Chovsourit",
+     "Chovsourit hoary a pami chovsourit yo anrejistre isit la"
+    ],
+    [
+     "Vòlkan an",
+     "Medicine Lake Volcano, aktif depi anviwon 500,000 ane"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay kantite gwòt yo ni koloni chovsourit yo"
+    ]
+   ],
+   "land": "Cascades Sid (nò Kalifòni)",
+   "care": "National Park Service"
+  },
+  "linville-caverns": {
+   "n": "Kavèn Linville",
+   "where": "Toupre Linville Falls, McDowell County, North Carolina, sou U.S. 221",
+   "formed": "Yon gwòt kalkè aktif anndan Humpback Mountain, ak yon ti rivyè k ap koule ladan l.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Yon gwòt touristik ki se pwopriyete prive, ak vizit ak gid. Gade pwòp paj li pou orè.",
+   "wns": "Poko ajoute: sous nou yo pa bay eta gwòt sa a",
+   "found": [
+    [
+     "Sèl gwòt touristik North Carolina",
+     "Eta a gen anviwon 900 gwòt natirèl; Linville Caverns te louvri pou piblik la 1 jiyè 1939"
+    ],
+    [
+     "Kijan yo te jwenn li",
+     "Pechè nan zòn nan te jwenn li an 1822"
+    ],
+    [
+     "Chovsourit",
+     "Pipistrèl lès ak ti chovsourit mawon"
+    ],
+    [
+     "Twit",
+     "Twit ap naje nan ti rivyè anba tè li a"
+    ]
+   ],
+   "care": "Pwopriyete prive",
+   "land": "Blue Ridge Mountains"
+  },
+  "lehman-caves": {
+   "n": "Gwòt Lehman",
+   "where": "Great Basin National Park, toupre Baker, Nevada",
+   "formed": "Li fòme nèt nan mab, pa nan wòch kalkè, dapre sa jewològ pak la jwenn. Dlo asid, pwobableman ni silfirik ni kabonik, te fouye wòch la.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Yo wè l sèlman nan vizit gad pak la ap dirije. Gade paj pak la pou vizit ak kondisyon aktyèl yo.",
+   "wns": "Ou oblije pase yon kontwòl nan Lehman Caves Visitor Center. Kite tout bagay ki te nan yon lòt gwòt, epi mache sou tapi netwayaj la anvan ou antre",
+   "found": [
+    [
+     "Boukliye",
+     "Yo te konte plis pase 500 boukliye gwòt nan yon envantè 2020, yon kalite fòmasyon ki ra ki fèt ak de plak plat; kèk rive jiska 10 pye lajè"
+    ],
+    [
+     "Li pran tan pou l geri",
+     "Pay soda k ap pouse sou fòmasyon ki te kase ant 1885 ak 1922 pifò gen mwens pase yon pous longè, anviwon yon syèk apre"
+    ],
+    [
+     "Lavi nan gwòt la",
+     "Se kay bèt yo pa jwenn okenn lòt kote, tankou pseudoskòpyon gwòt Great Basin ak milpat Snake Range, ansanm ak yon koloni pepinyè chovsourit gwo zòrèy lwès"
+    ]
+   ],
+   "land": "Great Basin (Snake Range)",
+   "care": "National Park Service"
+  },
+  "ape-cave": {
+   "n": "Ape Cave",
+   "where": "Mount St. Helens National Volcanic Monument, anviwon 9 mil nan lès Cougar, Washington",
+   "formed": "Yon tinèl lav: sa gen prèske 2,000 an, lav bazalt ki koule fasil te desann sou bò sid mòn St. Helens; yon kwout te vin di anlè pandan lav la t ap kontinye deplase anba, epi lè li fin vide, tinèl la rete vid.",
+   "status": "Fèmen nan sezon fredi",
+   "statusNote": "Sèvis Forè a di li ap relouvri an me 2027, ak tikè pa lè soti nan mitan me rive 31 oktòb. Pote de limyè pou chak moun (limyè telefòn pa klere ase), rad cho menm nan ete ak soulye solid. Gwòt anba a gen anviwon twa ka mil e li byen fasil. Gwòt anwo a gen anviwon 1.5 mil, ak yon miray wòch uit pye pou monte, pil wòch pou janbe ak yon mache 1.5 mil sou tè a pou tounen. Pa mennen bèt kay.",
+   "wns": "Poko ajoute: Sèvis Forè a bay lyen pou konsèy sou sendwòm nen blan an, men sous nou yo pa bay eta gwòt sa a",
+   "found": [
+    [
+     "Longè",
+     "Anviwon 2.5 mil, twazyèm tib lav ki pi long nan Amerik di Nò"
+    ],
+    [
+     "Anndan",
+     "42°F (5.6°C) tout ane a, e fènwa nèt"
+    ],
+    [
+     "Lavi nan gwòt la",
+     "Labou glise ki sou miray gwòt la se baz chèn manje ti bèt ki viv la yo. Tanpri pa manyen miray yo ni plafon an"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay espès chovsourit yo ni lòt bèt gwòt ki gen non"
+    ]
+   ],
+   "land": "Cascades",
+   "care": "U.S. Forest Service (Gifford Pinchot National Forest)"
+  },
+  "lost-river-boulder-caves": {
+   "n": "Lost River Gorge ak Boulder Caves",
+   "where": "Lost River Reservation, Kinsman Notch, Woodstock, New Hampshire",
+   "formed": "Gwo dlo glas fonn glasye Epòk Glas la te bay gwòt gwo wòch yo fòm, li poli yo epi li fouye gwo twou awondi nan granit la.",
+   "status": "Ouvè pou vizit",
+   "statusNote": "Ouvè soti me rive oktòb; se operatè atraksyon an ki vann tikè yo. Se pa yon gwòt kalkè: se espas nan mitan gwo blòk granit nan yon ravin etwat, kote ou rive ak eskalye ak nechèl.",
+   "wns": "Poko ajoute: sous nou yo pa bay eta gwòt sa a",
+   "found": [
+    [
+     "Rivyè a",
+     "Ti rivyè ki pran dlo bout sid Kinsman Notch la disparèt anba tè nan mitan gwo wòch yo, e se sa ki bay Lost River non li"
+    ],
+    [
+     "Yo pran swen l",
+     "Yo te achte l an 1912 pou sove l anba koupe bwa, premye rezèv forè Forest Society a; 157 acres"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay lavi nan gwòt la, chovsourit yo, ni konsèy sekirite"
+    ]
+   ],
+   "care": "Society for the Protection of New Hampshire Forests (pwopriyetè); White Mountains Attractions Association (operatè)",
+   "land": "North Woods (ME, NH, VT, Adirondacks)"
+  },
+  "timpanogos-cave": {
+   "n": "Gwòt Timpanogos",
+   "where": "Timpanogos Cave National Monument, American Fork Canyon, Utah",
+   "formed": "Twa gwòt kalkè, Hansen Cave, Middle Cave ak Timpanogos Cave, byen wo sou miray yon kanyon anba mòn Timpanogos.",
+   "status": "Selon sezon",
+   "statusNote": "Li konn ouvè soti me rive oktòb, e li ka fèmen akòz tan an ak eta chemen an (Visit Utah). Sèl fason pou antre se yon chemen asfalte difisil 1.5 mil ki monte 1,092 pye rive 6,730 pye; mache a ak vizit la pran anviwon 3.5 èdtan. Chemen an ka cho anpil nan ete e li travèse pant kote wòch ka tonbe. Rete sou chemen an epi pa janm voye wòch. Nan yon ijans rele 911.",
+   "wns": "Pou kenbe maladi a deyò, moniman an mande vizitè yo pa pote okenn soulye, rad oswa ekipman (kamera tou) ki te janm antre nan nenpòt gwòt oswa min",
+   "found": [
+    [
+     "Fòmasyon",
+     "Eliktit blan briyan nan Chimes Chamber, antodit, ak Great Heart of Timpanogos, yon fòmasyon jeyan stalaktit ki kole ansanm ak rido wòch"
+    ],
+    [
+     "Yo pran swen l",
+     "Yo te deklare l moniman nasyonal 14 oktòb 1922, katòz mwa apre yo te redekouvri gwòt la; 250 acres"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou yo pa bay chovsourit yo ni lòt lavi nan gwòt la"
+    ]
+   ],
+   "land": "Wasatch Range (nò Utah)",
+   "care": "National Park Service"
+  },
+  "lewis-and-clark-caverns": {
+   "n": "Kavèn Lewis and Clark",
+   "where": "Lewis and Clark Caverns State Park, Whitehall, Montana",
+   "formed": "Yon gwòt kalkè. Sous nou an pa di ni kijan ni kilè li te fòme.",
+   "status": "Selon sezon",
+   "statusNote": "Gen vizit soti me rive septanm, ak vizit ak limyè bouji nan desanm; rezève davans epi rive 30 minit pi bonè. Vizit Classic la mwayennman difisil: de zèdtan ak de mil, yon monte 300 pye, plis pase 100 mach pou monte ak plis pase 500 pou desann. Vizit Paradise la fasil: anviwon 1.5 èdtan ak yon mil, prèske tout plat. Gwòt yo mouye e yo glise. Nan sezon fredi wout yo ka gen glas; mete plizyè kouch rad ak soulye enpèmeyab ki kenbe byen.",
+   "wns": "Pou pwoteje chovsourit yo: si ou te antre nan nenpòt gwòt oswa min nan senk dènye ane yo, pa mete menm rad, soulye oswa akseswa yo nan vizit la. Si ou pa ka evite sa, mande anplwaye yo yon sèvyèt dezenfektan jou a (Montana State Parks). Paj la pa di si yo jwenn sendwòm nen blan an isit la.",
+   "found": [
+    [
+     "Fòmasyon",
+     "Pak la dekri l kòm youn nan kavèn kalkè ki pi byen dekore nan Amerik di Nò"
+    ],
+    [
+     "Pak la",
+     "Premye pak eta Montana, 3,015 acres"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay tanperati anndan an, espès chovsourit yo, ni laj gwòt la"
+    ]
+   ],
+   "land": "Rocheuses Nò",
+   "care": "Montana Fish, Wildlife & Parks (Montana State Parks)"
+  }
+ },
+ "karst": {
+  "tag-karst": {
+   "n": "Kast TAG (Tennessee–Alabama–Georgia)",
+   "facts": [
+    [
+     "Gwòt yo konnen",
+     "Plis pase 14,000: anviwon 9,200 nan Tennessee, 4,800 nan Alabama ak 600 nan Georgia"
+    ],
+    [
+     "Lavi nan gwòt",
+     "Yo konsidere nòdès Alabama kòm kote ki pi enpòtan nan Amerik di Nò pou bèt gwòt"
+    ],
+    [
+     "Yon redekouvèt",
+     "Kribich dlo dous Shelta Cave la, yo te pè li te disparèt e yo pa t wè l depi 1988, yo te wè l ankò an 2022"
+    ],
+    [
+     "Kijan li fòme",
+     "Dlo lapli ki yon ti jan asid fonn wòch kalkè a, li fouye gwòt, twou nan tè ak ti rivyè ki disparèt"
+    ]
+   ]
+  }
+ }
+}

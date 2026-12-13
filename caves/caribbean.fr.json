@@ -1,0 +1,487 @@
+{
+ "meta": {
+  "seasonsText": "Les îles n'ont ni printemps, ni été, ni automne, ni hiver. Les mois les plus secs vont en général de décembre à mars, les pluies sont plus régulières d'avril à novembre et la saison des ouragans va du 1er juin au 30 novembre. À El Yunque, il pleut toute l'année.",
+  "ancList": "Rien n'a encore été ajouté au-delà des noms en usage. Les savoirs taïnos et des autres peuples caribéens viendront uniquement de sources publiées et nommées, attribuées au peuple concerné.",
+  "ancEntry": "Rien n'a encore été ajouté.",
+  "checked": "Vérifié le 24 novembre 2026.",
+  "warnNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "ancNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "firstSet": "Première série.",
+  "contentNote": "Seuls les textes d'introduction sont traduits ; les faits détaillés sont encore en anglais.",
+  "about": "Les hauteurs et les creux de Porto Rico et des Îles Vierges des États-Unis : sommets de forêt de nuages, un nord calcaire plein de grottes et de petites îles escarpées.",
+  "pilot": "Sept zones de montagne, le karst du nord, cinq sites de grottes à Porto Rico, l'île de Mona et les grottes et refuges de chauves-souris des îles Vierges. Les photos suivront.",
+  "kindTitle": "Comment aider",
+  "foot": "Cet atlas sert à apprendre, ce n'est pas un guide pour entrer dans les grottes ou grimper. Obtenez une formation, l'accord du propriétaire et les conditions du moment avant d'y aller.",
+  "anc": [
+   "Sur la côte nord de St. John, à Cinnamon Bay, des archéologues ont trouvé un site cérémoniel Taíno utilisé pendant quelque 500 ans, d'environ 1000 à 1490. C'est un lieu sacré ; il est nommé ici, non décrit."
+  ]
+ },
+ "entries": {
+  "cordillera-central": {
+   "intro": "L'épine dorsale montagneuse qui parcourt Porto Rico d'un bout à l'autre et sépare le nord humide du sud sec.",
+   "kind": "Montagnes",
+   "pill": "Les plus hauts sommets",
+   "facts": [
+    [
+     "Point culminant",
+     "Cerro de Punta, 4,389 ft (1,338 m), le plus haut sommet de Porto Rico"
+    ],
+    [
+     "Le relief de l'île",
+     "L'altitude moyenne est de moins de 500 ft dans les plaines côtières, environ 1,000 ft sur les contreforts et environ 3,000 ft dans les montagnes"
+    ],
+    [
+     "Ombre pluviométrique",
+     "La chaîne arrête la pluie des alizés : c'est pourquoi la côte sud et la forêt de Guánica sont sèches"
+    ]
+   ],
+   "warn": [
+    "Les routes de montagne sont raides et étroites, et les fortes pluies amènent glissements de terrain et crues soudaines. Consultez la météo et ne traversez jamais une route ou une rivière inondée."
+   ]
+  },
+  "sierra-de-luquillo": {
+   "intro": "Les premières montagnes que rencontrent les alizés, et la seule forêt tropicale humide du réseau des forêts nationales des États-Unis.",
+   "kind": "Montagnes",
+   "pill": "Forêt tropicale humide",
+   "facts": [
+    [
+     "Altitude",
+     "D'environ 330 ft à 3,533 ft ; le plus haut sommet est El Toro"
+    ],
+    [
+     "Pluie",
+     "Environ 120 pouces par an en moyenne, jusqu'à 250 relevés"
+    ],
+    [
+     "La vie selon l'altitude : en bas",
+     "Forêt de tabonuco, au-dessous d'environ 2,000 ft : grands arbres, la zone la plus chaude"
+    ],
+    [
+     "La vie selon l'altitude : au milieu",
+     "Forêt de palo colorado, au-dessus d'environ 2,000 ft, sur sols humides ; forêt de palmiers de sierra sur les pentes raides et le long des ruisseaux"
+    ],
+    [
+     "La vie selon l'altitude : au sommet",
+     "Forêt de nuages (naine) sur les sommets : arbres courts, tordus et moussus"
+    ],
+    [
+     "Arbres",
+     "Plus de 240 espèces d'arbres indigènes ; 23 ne poussent qu'ici"
+    ]
+   ],
+   "warn": [
+    "Ici, les rivières montent en quelques minutes après la pluie en amont. Si l'eau devient brune ou monte, sortez tout de suite.",
+    "Les sentiers sont glissants et frais en haut ; emportez de quoi vous protéger de la pluie et de l'eau."
+   ]
+  },
+  "vi-high-points": {
+   "intro": "Saint-Thomas et Saint-John sont accidentées du rivage aux crêtes ; les collines de Sainte-Croix sont regroupées sur sa côte nord.",
+   "kind": "Montagnes",
+   "pill": "Îles escarpées",
+   "facts": [
+    [
+     "Saint-Thomas",
+     "Crown Mountain, environ 1,555 ft (474 m), le point le plus haut des Îles Vierges des États-Unis"
+    ],
+    [
+     "Saint-John",
+     "Bordeaux Mountain, 1,277 ft selon Britannica (1,286 ft dans d'autres sources), dans le parc national des Îles Vierges"
+    ],
+    [
+     "Sainte-Croix",
+     "Mount Eagle. Les hauteurs publiées ne concordent pas : 1,088 ft selon Britannica, 1,160 ft ailleurs"
+    ]
+   ],
+   "warn": [
+    "Les sentiers sont chauds et exposés. Emportez plus d'eau que vous ne pensez en avoir besoin ; les îles n'ont presque pas de ruisseaux pour se ravitailler."
+   ],
+   "anc": [
+    "Des sites cérémoniels Taíno se trouvent à Cinnamon Bay et Trunk Bay, sous les crêtes de St. John. Nommés, non décrits."
+   ],
+   "n": "Points culminants des îles Vierges"
+  },
+  "northern-karst": {
+   "intro": "Une bande de calcaire au nord de Porto Rico, dissoute en dolines, grottes et rivières souterraines. Elle renferme l'aquifère le plus riche de l'île.",
+   "kind": "Karst",
+   "pill": "Terre creuse",
+   "facts": [
+    [
+     "Grottes",
+     "Le seul réseau du Río Camuy compte plus de 220 grottes cartographiées, et on pense qu'il en contient bien d'autres"
+    ],
+    [
+     "La vie",
+     "C'est dans les grottes du karst que les boas chassent les chauves-souris, et ses forêts abritent grenouilles, lézards et serpents"
+    ],
+    [
+     "L'eau",
+     "Voir l'atlas de l'eau : l'aquifère calcaire de la côte nord traverse cette roche"
+    ],
+    [
+     "Syndrome du nez blanc",
+     "Une analyse de l'USGS suggère que cette maladie des chauves-souris ne s'étendrait peut-être pas jusqu'à Porto Rico"
+    ]
+   ],
+   "warn": [
+    "Les grottes peuvent tuer sans formation ni équipement : crues, chutes, se perdre et air vicié. N'y allez jamais seul, dites à quelqu'un votre plan, emportez trois lampes.",
+    "Les grottes chaudes à chauves-souris sont dangereusement chaudes et pauvres en bon air. N'y entrez pas, pour vous comme pour les chauves-souris.",
+    "Les concrétions mettent des milliers d'années à se former. Ne prenez rien, ne laissez rien, aucune marque sur les parois.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose).",
+    "Une grande partie du karst est privée. Demandez au propriétaire avant d'y aller ; les lieux restent ouverts quand les propriétaires peuvent faire confiance aux visiteurs."
+   ],
+   "anc": [
+    "Les grottes étaient des lieux sacrés pour les Taíno. Beaucoup de grottes de Puerto Rico portent des pétroglyphes Taíno et furent des lieux de cérémonie et de sépulture. Nous le nommons sans décrire les cérémonies."
+   ]
+  },
+  "rio-camuy-caves": {
+   "intro": "Un parc à Camuy, Hatillo et Lares où le Río Camuy coule sous terre à travers d'immenses salles calcaires.",
+   "status": "Visites guidées ; il a rouvert en février 2023 après sa fermeture due à l'ouragan Fiona. Jours et horaires changent : renseignez-vous auprès du parc avant de partir.",
+   "kind": "Grotte · grotte touristique, emplacement publié",
+   "pill": "Ouvert à la visite",
+   "facts": [
+    [
+     "La rivière",
+     "Le Río Camuy, souvent décrit comme l'une des plus grandes rivières souterraines du monde"
+    ],
+    [
+     "Cueva Clara",
+     "La principale grotte ouverte aux visiteurs ; une salle sous une doline fait plus de 700 ft de large"
+    ],
+    [
+     "Chauves-souris",
+     "Des chauves-souris vivent dans les grottes. Les chiffres publiés et le nombre d'espèces ne concordent pas, donc aucun n'est donné ici"
+    ],
+    [
+     "Les peuples",
+     "Connues des premiers peuples de l'île bien avant l'exploration de 1958 qui les a rendues célèbres"
+    ],
+    [
+     "Le parc",
+     "268 acres, créé en 1987"
+    ]
+   ],
+   "warn": [
+    "Les sentiers sont mouillés et glissants et la marche est raide. Portez des chaussures qui accrochent.",
+    "Les concrétions mettent des milliers d'années à se former. Ne prenez rien, ne laissez rien, aucune marque sur les parois.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose)."
+   ]
+  },
+  "cueva-de-los-culebrones": {
+   "intro": "Une grotte chaude du karst du nord où, chaque soir, un tourbillon de chauves-souris sort devant des boas suspendus à l'affût.",
+   "status": "Un site d'étude, pas une grotte à visiter. Demandez d'abord aux gestionnaires du terrain, et attendez-vous à un refus.",
+   "kind": "Grotte · site d'étude dans le karst du nord",
+   "pill": "Demander d'abord",
+   "facts": [
+    [
+     "La grotte",
+     "182 mètres de long, avec une entrée d'environ 5 mètres de large"
+    ],
+    [
+     "Chauves-souris",
+     "Plusieurs centaines de milliers de chauves-souris de plusieurs espèces"
+    ],
+    [
+     "Boas",
+     "Les boas de Porto Rico pendent des lianes à l'entrée pour attraper les chauves-souris en vol"
+    ],
+    [
+     "Autres vies alentour",
+     "Une étude ici et dans une grotte voisine a trouvé 4 amphibiens, 7 lézards, 3 serpents et 8 espèces de chauves-souris"
+    ]
+   ],
+   "warn": [
+    "Les grottes peuvent tuer sans formation ni équipement : crues, chutes, se perdre et air vicié. N'y allez jamais seul, dites à quelqu'un votre plan, emportez trois lampes.",
+    "Les grottes chaudes à chauves-souris sont dangereusement chaudes et pauvres en bon air. N'y entrez pas, pour vous comme pour les chauves-souris.",
+    "Les concrétions mettent des milliers d'années à se former. Ne prenez rien, ne laissez rien, aucune marque sur les parois.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose)."
+   ],
+   "n": "Grotte des boas"
+  },
+  "vi-caves-and-roosts": {
+   "intro": "Les Îles Vierges sont des îles volcaniques escarpées, avec peu de calcaire, et les vraies grottes y sont rares. Les chauves-souris se contentent de petites grottes de falaise, de fissures dans la roche et de vieux bâtiments en pierre.",
+   "status": "Les emplacements exacts des grottes et dortoirs ne sont pas indiqués. La plupart sont sur des terrains privés ou dans le parc national ; demandez avant de vous en approcher.",
+   "kind": "Grottes · zones générales seulement",
+   "pill": "Demander d'abord",
+   "facts": [
+    [
+     "Saint-John",
+     "Peu de grottes à chauves-souris à cause du relief ; il y a quelques grottes sur les côtes sud-est, sud et ouest, et de nombreux dortoirs sur la rive sud"
+    ],
+    [
+     "Sainte-Croix",
+     "La plus grande colonie connue vit dans une ancienne rhumerie ; des centaines de chauves-souris des grottes antillaises dorment dans une vieille tour de puits que la St. Croix Environmental Association garde pour elles"
+    ],
+    [
+     "Saint-Thomas",
+     "Un dortoir connu sur la côte nord abrite environ 30 chauves-souris"
+    ],
+    [
+     "Après les tempêtes",
+     "Certaines grottes étaient vides juste après les ouragans de 2017, puis à nouveau pleines de chauves-souris plus tard"
+    ],
+    [
+     "Voir les chauves-souris",
+     "La St. Croix Environmental Association organise des soirées pour regarder les chauves-souris quitter la tour"
+    ]
+   ],
+   "warn": [
+    "Les grottes peuvent tuer sans formation ni équipement : crues, chutes, se perdre et air vicié. N'y allez jamais seul, dites à quelqu'un votre plan, emportez trois lampes.",
+    "Les concrétions mettent des milliers d'années à se former. Ne prenez rien, ne laissez rien, aucune marque sur les parois.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose).",
+    "Les grottes marines s'inondent avec les vagues et les marées. N'entrez jamais dans l'une d'elles depuis l'eau ni à marée montante."
+   ],
+   "n": "Grottes et gîtes de chauves-souris des îles Vierges",
+   "local": "Grottes et gîtes de chauves-souris"
+  },
+  "carite-forest": {
+   "n": "Forêt d'État de Carite",
+   "intro": "Une forêt d'État dans la Sierra de Cayey, les montagnes du sud-est de Porto Rico, le long de la Ruta Panorámica.",
+   "facts": [
+    [
+     "Taille et altitude",
+     "Environ 6 500 acres ; son sommet, le Cerro La Santa, culmine à 2 962 pieds (903 m), le point le plus haut de la Sierra de Cayey"
+    ],
+    [
+     "Communes",
+     "Caguas, Cayey, Guayama, Patillas et San Lorenzo"
+    ],
+    [
+     "Protégée",
+     "Réservée par proclamation en 1935 ; gérée par le DRNA"
+    ],
+    [
+     "Animaux rares",
+     "Le DRNA y classe en danger critique la buse de Porto Rico, l'épervier de Porto Rico et le coquí d'Eneida"
+    ]
+   ],
+   "kind": "Forêt de montagne",
+   "pill": "Forêt de montagne",
+   "warn": [
+    "Les routes de montagne sont raides et étroites, et les fortes pluies amènent glissements de terrain et crues soudaines. Consultez la météo et ne traversez jamais une route ou une rivière inondée."
+   ]
+  },
+  "maricao-forest": {
+   "n": "Forêt d'État de Maricao",
+   "intro": "Une forêt de montagne de l'ouest de Porto Rico, aussi appelée Monte del Estado, qui pousse sur un rare sol de serpentine.",
+   "facts": [
+    [
+     "Le sol",
+     "Presque tout vient de la serpentinite, une roche pauvre en nutriments ; beaucoup de plantes et d'animaux d'ici ne vivent nulle part ailleurs"
+    ],
+    [
+     "Taille et âge",
+     "La plus grande des forêts d'État de Porto Rico, réservée en 1919"
+    ],
+    [
+     "Paruline d'Angela",
+     "Le lieu le plus sûr de l'île pour voir cet oiseau, décrit par la science en 1974 seulement ; le tangara de Porto Rico y est aussi commun"
+    ],
+    [
+     "Deux parulines ensemble",
+     "La seule forêt où la paruline d'Adélaïde et la paruline d'Angela vivent côte à côte ; 73 espèces d'oiseaux recensées"
+    ],
+    [
+     "Épervier",
+     "L'épervier de Porto Rico a été découvert ici, en 1912"
+    ]
+   ],
+   "kind": "Forêt de montagne",
+   "pill": "Forêt de montagne",
+   "warn": [
+    "Les routes de montagne sont raides et étroites, et les fortes pluies amènent glissements de terrain et crues soudaines. Consultez la météo et ne traversez jamais une route ou une rivière inondée."
+   ]
+  },
+  "toro-negro-forest": {
+   "n": "Forêt d'État de Toro Negro",
+   "intro": "La forêt de nuages la plus haute de Porto Rico, sur les trois plus hauts sommets de la Cordillera Central.",
+   "facts": [
+    [
+     "Les sommets",
+     "Cerro de Punta, Cerro Jayuya et Cerro Rosa, les trois plus hauts de l'île ; le Cerro de Punta fait environ 4 390 pieds (1 338 m)"
+    ],
+    [
+     "Le lac le plus haut",
+     "Le Lago Guineo, le lac le plus haut de l'île"
+    ],
+    [
+     "Cascade",
+     "Le Salto de Doña Juana, environ 200 pieds"
+    ],
+    [
+     "Taille",
+     "7 968 acres en sept morceaux séparés, entre Ponce, Jayuya, Orocovis, Ciales et Juana Díaz"
+    ],
+    [
+     "Rapaces",
+     "Avec Maricao, longtemps le principal bastion de la buse et de l'épervier de Porto Rico"
+    ]
+   ],
+   "kind": "Forêt de montagne",
+   "pill": "Les plus hauts sommets",
+   "warn": [
+    "Les routes de montagne sont raides et étroites, et les fortes pluies amènent glissements de terrain et crues soudaines. Consultez la météo et ne traversez jamais une route ou une rivière inondée.",
+    "Le chemin qui monte au Cerro de Punta est court mais très raide. Allez lentement et faites demi-tour en cas de forte pluie."
+   ]
+  },
+  "guilarte-forest": {
+   "n": "Forêt d'État de Guilarte",
+   "intro": "Une forêt d'État autour du Monte Guilarte à Adjuntas, en haut de la Cordillera Central.",
+   "facts": [
+    [
+     "Taille et altitude",
+     "4 822 acres ; le Monte Guilarte monte à environ 3 950 pieds (1 200 m)"
+    ],
+    [
+     "Communes",
+     "Adjuntas, Guayanilla, Peñuelas et Yauco"
+    ],
+    [
+     "Les débuts",
+     "En 1935, l'Administration de reconstruction de Porto Rico a acheté 3 500 acres autour du Monte Guilarte pour les garder en forêt"
+    ],
+    [
+     "Épervier",
+     "L'une des rares forêts de montagne où l'épervier de Porto Rico niche encore"
+    ]
+   ],
+   "kind": "Forêt de montagne",
+   "pill": "Forêt de montagne",
+   "warn": [
+    "Les routes de montagne sont raides et étroites, et les fortes pluies amènent glissements de terrain et crues soudaines. Consultez la météo et ne traversez jamais une route ou une rivière inondée."
+   ]
+  },
+  "cueva-ventana": {
+   "n": "Grotte de la Fenêtre (Cueva Ventana)",
+   "intro": "Une grotte en haut d'une falaise calcaire à Arecibo, dont l'entrée s'ouvre comme une fenêtre sur la vallée du Río Grande de Arecibo.",
+   "status": "Gérée par une entreprise privée, en visite guidée seulement. Elle a rouvert le 20 mai 2024. Réservez et vérifiez les horaires avant de partir.",
+   "facts": [
+    [
+     "Où",
+     "Au bord de la route 10, près de la limite entre Arecibo et Utuado"
+    ],
+    [
+     "La visite",
+     "Une marche guidée dans la grotte jusqu'à la fenêtre, casque et lampe fournis"
+    ],
+    [
+     "Deux grottes",
+     "On peut entrer dans deux grottes, l'une à côté de l'autre"
+    ],
+    [
+     "Chauves-souris",
+     "Une colonie de chauves-souris vit dans les grottes"
+    ]
+   ],
+   "kind": "Grotte · ouverte au public",
+   "pill": "Ouvert à la visite",
+   "warn": [
+    "Les sentiers sont mouillés et glissants et la marche est raide. Portez des chaussures qui accrochent.",
+    "Les concrétions mettent des milliers d'années à se former. Ne prenez rien, ne laissez rien, aucune marque sur les parois.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose)."
+   ]
+  },
+  "cueva-del-indio": {
+   "n": "Cueva del Indio, Arecibo",
+   "intro": "Une grotte marine dans les falaises calcaires de la côte atlantique d'Arecibo, nommée pour les pétroglyphes taïnos de ses parois.",
+   "status": "Réserve naturelle du DRNA sur la côte ouverte. Le DRNA a retiré l'échelle de la grotte en 2017 par sécurité ; la grotte est ouverte sur le ciel et se voit d'en haut.",
+   "facts": [
+    [
+     "Protégée",
+     "La réserve naturelle Cueva del Indio, gérée par le DRNA ; la mer devant elle est devenue réserve marine en 2015"
+    ],
+    [
+     "Pétroglyphes",
+     "Elle en compterait plus que tout autre site de la côte"
+    ],
+    [
+     "La côte",
+     "Des arches naturelles de roche bordent le rivage autour de la grotte"
+    ],
+    [
+     "Dégâts",
+     "Des visiteurs ont marqué certaines parois"
+    ]
+   ],
+   "kind": "Grotte marine · réserve naturelle",
+   "pill": "Lieu sacré",
+   "warn": [
+    "Les vagues déferlent sur ces falaises sans prévenir et la roche est coupante. Restez loin du bord et ne tournez jamais le dos à la mer.",
+    "Ne touchez, ne marquez et ne décalquez jamais les pétroglyphes."
+   ],
+   "anc": [
+    "Les pétroglyphes ont été faits par les Taíno. C'est un lieu sacré ; il est nommé ici, non décrit."
+   ]
+  },
+  "aguas-buenas-caves": {
+   "n": "Grottes d'Aguas Buenas",
+   "intro": "Un réseau de grottes et de cavernes dans les collines d'Aguas Buenas et de Cidra, là où naît le Río Cagüitas.",
+   "status": "Réserve naturelle gérée par le DRNA. Les grottes n'ont aucun aménagement pour les visiteurs. Demandez au DRNA avant d'y aller.",
+   "facts": [
+    [
+     "Protégée",
+     "Déclarée réserve naturelle en octobre 2002"
+    ],
+    [
+     "Taille",
+     "Environ 1 800 cuerdas de bassin qui alimentent le Río Cagüitas"
+    ],
+    [
+     "L'eau sous terre",
+     "La pluie s'infiltre et circule en surface et sous terre à travers les grottes"
+    ],
+    [
+     "Chauves-souris",
+     "L'une des plus anciennes zones karstiques de l'île et un refuge important pour les chauves-souris"
+    ],
+    [
+     "Les voisins",
+     "Un comité de citoyens, le Comité de Ciudadanos Pro Cuevas de Aguas Buenas, œuvre à protéger les grottes et la réserve"
+    ]
+   ],
+   "kind": "Grottes · réserve naturelle",
+   "pill": "Demander d'abord",
+   "warn": [
+    "Les grottes peuvent tuer sans formation ni équipement : crues, chutes, se perdre et air vicié. N'y allez jamais seul, dites à quelqu'un votre plan, emportez trois lampes.",
+    "Les concrétions mettent des milliers d'années à se former. Ne prenez rien, ne laissez rien, aucune marque sur les parois.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose)."
+   ]
+  },
+  "mona-island": {
+   "n": "Île de Mona",
+   "intro": "Une île calcaire inhabitée dans le passage de la Mona : un plateau plat entouré de falaises et criblé de grottes.",
+   "status": "Réserve naturelle du DRNA. Adressez-vous au DRNA avant d'y aller camper, randonner, pêcher ou chasser ; c'est lui qui veille sur l'île. On y arrive en bateau affrété. Seuls des gardes et des chercheurs y vivent.",
+   "facts": [
+    [
+     "L'île",
+     "Toute l'île est un plateau calcaire bordé de falaises presque verticales"
+    ],
+    [
+     "Grottes",
+     "Environ 200 grottes ; le Service des parcs nationaux classe ses grottes marines parmi les plus grandes et les plus insolites du monde"
+    ],
+    [
+     "Guano",
+     "Les déjections de chauves-souris et d'oiseaux marins ont été extraites des grottes comme engrais jusqu'en 1927"
+    ],
+    [
+     "Iguane de Mona",
+     "Il ne vit nulle part ailleurs et s'abrite dans les grottes et les fentes. Les cochons, chèvres et chats introduits sont sa principale menace"
+    ],
+    [
+     "Protégée",
+     "38 893 acres de terre et de mer, la plus grande aire naturelle protégée de Porto Rico"
+    ]
+   ],
+   "kind": "Île · plateau et grottes",
+   "pill": "Demandez au DRNA",
+   "warn": [
+    "Il n'y a ni magasin, ni eau, ni secours sur l'île. Apportez toute votre nourriture et votre eau, et plus d'eau que vous ne pensez en avoir besoin.",
+    "Les grottes peuvent tuer sans formation ni équipement : crues, chutes, se perdre et air vicié. N'y allez jamais seul, dites à quelqu'un votre plan, emportez trois lampes.",
+    "La poussière des fientes de chauves-souris peut causer une infection pulmonaire (histoplasmose)."
+   ],
+   "anc": [
+    "Les grottes de Mona portent des pétroglyphes Taíno et d'autres marques. Ce sont des lieux sacrés ; ils sont nommés ici, non décrits."
+   ]
+  }
+ }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mountain &amp; Cave Atlas · Movement Therapy Turtle Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: same Atlas family, field-guide plain
+   IDEA: the shape of the land, from the high peaks to the hollow ground
+   PICTURE: tiered facts with their source on every line
+   COLOUR and TYPE: Site brights on warm paper, Archivo Black + Inter (single theme, as the Plant Atlas)
+   LAYOUT: one mobile column, cards, chips */
+:root{color-scheme:light;--bg:#FFFBF2;--ink:#111;--pink:#FF5FB0;--yellow:#FFD400;--cyan:#00B8F0;--violet:#B9A0FF;--green:#7BD88F;--white:#fff;--disp:'Archivo Black',Inter,sans-serif;--body:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-direction:column;gap:22px}
+h1,h2,.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;margin:0;line-height:1.05}
+h1{font-size:clamp(32px,9.5vw,50px);text-wrap:balance}h2{font-size:20px;margin-top:6px;text-wrap:balance}
+h3{margin:0;font-size:16px}
+p{margin:0}a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,.back{height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;font-family:var(--disp);font-size:13px;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.back{background:var(--white)}
+.card{border:3px solid var(--ink);border-radius:18px;background:var(--white);box-shadow:5px 5px 0 var(--ink);padding:18px}
+.hero{display:flex;flex-direction:column;gap:10px;padding:22px}
+.sci{font-style:italic;font-weight:600}
+.search{display:flex;align-items:center;gap:10px;height:60px;padding:0 18px;border:3px solid var(--ink);border-radius:30px;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.search input{flex:1;height:100%;border:0;outline:0;font:inherit;font-size:17px;background:transparent;color:inherit}
+.search:focus-within{outline:3px solid var(--cyan);outline-offset:2px}
+label.lab,.eyebrow{font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:22px;background:var(--white);font-weight:700;text-decoration:none;font-size:15px;cursor:pointer;font-family:inherit;color:inherit}
+.chip small{font-weight:500;margin-left:6px;opacity:.7}
+.chip.on{background:var(--ink);color:#fff}
+.chip.off{border-style:dashed;opacity:.6;cursor:default}
+.pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);border-radius:12px;background:var(--white);font-size:12px;font-weight:700}
+.y{background:var(--yellow)}.c{background:var(--cyan)}.p{background:var(--pink)}.v{background:var(--violet)}.g{background:var(--green)}
+.list{display:flex;flex-direction:column;gap:14px}
+.item{display:block;text-decoration:none}
+.item .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.item .nm{font-family:var(--disp);font-size:19px;text-transform:uppercase;line-height:1.1;overflow-wrap:anywhere}
+.item p{font-size:15px}
+ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+td{padding:10px 12px;border-top:2px solid var(--ink);vertical-align:top}tr:first-child td{border-top:0}
+td:last-child{text-align:right}
+.tbl{padding:0;overflow:hidden}
+.note{font-size:13px;border:2px dashed var(--ink);border-radius:14px;padding:12px 14px}
+.sec{display:flex;flex-direction:column;gap:10px}
+.warn{background:#FFF1C2}
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.mo{min-height:48px;border:3px solid var(--ink);border-radius:12px;background:var(--white);font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:inherit}
+.mo.now{background:var(--yellow)}.mo.on{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--pink)}
+.mo:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.strip{display:flex;flex-direction:column;gap:12px}
+.crow{display:flex;flex-direction:column;gap:4px}
+.crow .lbl{font-weight:700;font-size:14px}.crow small{display:block;font-weight:500;opacity:.8;font-size:12.5px}
+.bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.bar i{height:22px;border:2px solid var(--ink);border-radius:6px;background:var(--white)}
+.bar span{font-size:11px;font-weight:700;text-align:center}
+.k-spawn{background:var(--pink)!important}.k-young{background:var(--yellow)!important}.k-up{background:var(--cyan)!important}.k-down{background:var(--violet)!important}.k-hold{background:var(--green)!important}
+.key{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px}
+.key b{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:4px}
+.hap{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden}
+.hap a{display:flex;gap:10px;align-items:flex-start;padding:12px 16px;border-top:2px solid var(--ink);text-decoration:none}
+.hap a:first-child{border-top:0}
+.hap b{flex:0 0 14px;height:14px;margin-top:4px;border:2px solid var(--ink);border-radius:4px}
+.count{font-weight:700}
+.srcs{font-size:13px;display:flex;flex-direction:column;gap:6px;padding-left:20px}
+.links{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:8px 18px;border:3px solid var(--ink);border-radius:14px;background:var(--white);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.mo.on{transition:box-shadow .2s}}
+.fact{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-top:2px solid var(--ink)}.fact:first-child{border-top:0}
+.fact small{font-size:12.5px;opacity:.8;font-style:italic}
+
+/* button spacing on narrow phones (2026-12-01): months in 4 columns, seasons in 3, words never touch the border */
+.mo{padding:0 4px;line-height:1.15}
+.tab{padding:6px 6px}
+@media(max-width:420px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chip{padding:6px 16px;max-width:100%;flex-wrap:wrap;row-gap:2px}.chip small{margin-inline-start:8px}
+a.card{overflow-wrap:anywhere}a.card *{min-width:0;overflow-wrap:anywhere;hyphens:auto}a.card .nm{max-width:100%;overflow-wrap:anywhere!important}
+</style>
+</head>
+<body>
+<script src="homebar.js"></script><script src="../train/save.js" defer></script><script src="../train/sitemenu.js" defer></script>
+<main id="app"><p>Loading the Atlas…</p></main>
+<script src="i18n.js"></script>
+<script src="cb.js"></script>
+<script>
+{
+const QS=[["Southeast",1],["Northeast",0],["Southwest",0],["Northwest",0],["Caribbean",0]];
+const RANGES=[["Blue Ridge (incl. Black Mountains)",0],["Great Smoky Mountains",1],["Unaka & Southern Blue Ridge escarpment",0],["Ridge-and-Valley",0],["Cumberland Plateau & Mountains",1],["Piedmont monadnocks",0],["Ozark & Ouachita uplands",0]];
+const KARST=[["Cumberland Plateau escarpments",0],["Highland Rim & Nashville Basin",0],["Appalachian Valley & Ridge",0],["TAG karst",1],["Florida karst (springs belt)",0],["Ozark karst",0]];
+const ST={"Open to visit":"g","Ask first":"y","Closed":"p","Status unknown":""};
+let D;let Q="se";const QN={Southeast:"se",Northeast:"ne",Southwest:"sw",Northwest:"nw"};const QL={se:"Southeast",ne:"Northeast",sw:"Southwest",nw:"Northwest"};const inQ=x=>(x.area||"se")===Q;
+const e=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const app=document.getElementById("app");
+const top=(back)=>`<div class="top">${back?`<a class="back" href="#home">&larr; Atlas</a>`:``}<a class="logo" href="#home">Land</a></div>`;
+const foot=`<p class="note">This atlas is for learning, not a guide to entering caves or climbing. Get training, the owner's OK and current conditions before you go.</p>`;
+const ul=a=>`<ul>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ul>`;
+const facts=a=>`<div class="card tbl">${a.map(f=>`<div class="fact"><strong>${e(f[0])}</strong><span>${e(f[1])}</span><small>${e(f[2])}</small></div>`).join("")}</div>`;
+const srcs=a=>`<div class="sec"><h2>Sources</h2><ul class="srcs">${a.map(s=>`<li><a href="${e(s[1])}">${e(s[0])}</a></li>`).join("")}</ul><p style="font-size:13px">Checked 24 November 2026.</p></div>`;
+const btn=(t,u)=>`<a class="btn" href="${e(u)}">${e(t)}<span aria-hidden="true">&rarr;</span></a>`;
+const caveCare=`<div class="card warn sec"><h2>Before you go underground</h2>${ul([
+ "Caves can kill without training and gear: rain miles away can flood a cave, and cold water, falls, getting lost and bad air are all real risks. Never go alone, tell someone where you are and when you'll be back, carry three lights and check the weather.",
+ "Bats: where a cave lists bats, stay out while they hibernate in winter or raise young in summer, even if the cave is open. Waking a hibernating bat burns the fat it needs to live through winter; disturbing a nursery can make mothers drop their young.",
+ "White-nose syndrome has killed millions of bats. Clean or change your clothes and gear between caves so you don't carry the fungus.",
+ "Formations take thousands of years to grow and stop growing where they are touched. Take nothing, leave nothing, no marks on the walls.",
+ "Many caves are on someone's land. Ask the owner before you go; caves stay open to visitors only as long as owners can trust them.",
+ "Dust from bat and bird droppings can cause a lung infection (histoplasmosis).",
+ "Old mines are not caves: they collapse, flood and hold bad air. Stay out."])}<div class="links">${btn("National Speleological Society: caving safely","https://caves.org/")}${btn("White-nose syndrome map (by county)","https://www.whitenosesyndrome.org/where-is-white-nose-syndrome")}${btn("Cleaning gear between caves","https://www.whitenosesyndrome.org/")}${btn("Histoplasmosis (CDC)","https://www.cdc.gov/histoplasmosis/")}${btn("Stay Out–Stay Alive (abandoned mines)","https://www.msha.gov/training-education/stay-out-stay-alive")}</div></div>`;
+const chips=(a,href)=>`<div class="chips">${a.map(([l,on])=>on?`<a class="chip on" href="${href(l)}">${e(l)}</a>`:`<span class="chip off">${e(l)}<small>soon</small></span>`).join("")}</div>`;
+function home(){
+  app.innerHTML=top()+`<div class="sec"><h1>Mountain &amp; Cave Atlas</h1><p>The shape of the land: the mountains the rivers start in, how life changes as you climb, and the hollow ground below, with what is found in each cave.</p><p class="note">${QL[Q]} so far: ${D.ranges.filter(inQ).length} mountain areas and ${D.caves.filter(inQ).length} caves that welcome visitors. Wild caves, photos and the other areas come next.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Quarter of America</p><div class="chips">${QS.map(([l,on])=>QN[l]?`<button class="chip ${Q===QN[l]?"on":""}" aria-pressed="${Q===QN[l]}" data-q="${QN[l]}">${l}</button>`:on?`<span class="chip on">${l}</span>`:`<span class="chip off">${l}<small>soon</small></span>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Mountains</p><div class="chips">${D.ranges.filter(inQ).map(r=>`<a class="chip on" href="#r-${r.id}">${e(r.n)}</a>`).join("")}${Q==="se"?RANGES.filter(r=>!r[1]).map(r=>`<span class="chip off">${e(r[0])}<small>soon</small></span>`).join(""):""}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Karst (hollow ground)</p>${Q==="se"?chips(KARST,()=>"#k-tag-karst"):`<p class="note">No karst pages for this area yet.</p>`}</div>`
+  +`<div class="sec"><h2>Caves</h2><div class="list">${D.caves.filter(inQ).map(c=>`<a class="card item" href="#c-${c.id}"><div class="hd"><span class="nm">${e(c.n)}</span><span class="pill ${ST[c._status||c.status]}">${e(c.status)}</span></div><p>${e(c.where)}</p><p style="font-size:14px;margin-top:6px"><strong>Found here:</strong> ${e(c.found.map(f=>f[0]).join(" · "))}</p></a>`).join("")}</div><p style="font-size:13px">Every cave shows where its location comes from. All of these are show caves and parks that publish their own locations.</p></div>`
+  +caveCare+foot;
+  app.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{Q=b.dataset.q;home()});
+}
+function range(id){
+  const r=D.ranges.find(x=>x.id===id); if(!r) return home();
+  const cv=D.caves.filter(c=>c.range===id);
+  app.innerHTML=top(1)+`<div class="card hero y"><div class="chips" style="gap:6px"><span class="pill">Mountains</span><span class="pill"><span>Region:</span> ${e(r.region)}</span></div><h1 style="overflow-wrap:anywhere">${e(r.n)}</h1>${r._n&&r.n!==r._n?`<p style="margin:0;font-size:14px;opacity:.8">${e(r._n)}</p>`:""}<p><span>Cared for by:</span> ${e(r.care)}.</p></div>`
+  +`<div class="sec"><h2>The land</h2>${facts(r.facts)}</div>`
+  +(cv.length?`<div class="sec"><h2>Caves here</h2><div class="chips">${cv.map(c=>`<a class="chip" href="#c-${c.id}">${e(c.n)}</a>`).join("")}</div></div>`:"")
+  +`<div class="card warn sec"><h2>Stay safe up here</h2>${ul(r.safe)}${r.links.length?`<div class="links">${r.links.map(l=>btn(l[0],l[1])).join("")}</div>`:""}</div>`
+  +(r.anc?`<div class="sec"><h2>Ancestral knowledge</h2>${r.anc.map(q=>`<div class="card"><p>${e(q[0])}</p><p style="font-size:13px"><em>${e(q[1])}</em></p></div>`).join("")}</div>`:"")
+  +(r.anc?"":`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet beyond names the nations publish. Entries come only from published, named sources, credited to the specific nation. Sacred places are named as sacred, never with directions.</p></div>`)
+  +srcs(r.src)+foot;
+}
+function karst(id){
+  const k=D.karst.find(x=>x.id===id); if(!k) return home();
+  app.innerHTML=top(1)+`<div class="card hero v"><div class="chips" style="gap:6px"><span class="pill">Karst</span></div><h1 style="overflow-wrap:anywhere">${e(k.n)}</h1>${k._n&&k.n!==k._n?`<p style="margin:0;font-size:14px;opacity:.8">${e(k._n)}</p>`:""}<p>Some of the most cave-filled ground on Earth, where the Cumberland Plateau's limestone edges meet three states.</p></div>`
+  +`<div class="sec"><h2>The hollow ground</h2>${facts(k.facts)}</div>`
+  +`<div class="sec"><h2>Show caves here</h2><div class="chips">${D.caves.filter(c=>c.karst===undefined||c.karst).map(c=>`<a class="chip" href="#c-${c.id}">${e(c.n)}</a>`).join("")}</div><p style="font-size:14px">Thousands of wild caves here will appear as the atlas grows, each with a pin only where we have the right to publish its location.</p></div>`
+  +caveCare+srcs(k.src)+foot;
+}
+function cave(id){
+  const c=D.caves.find(x=>x.id===id); if(!c) return home();
+  app.innerHTML=top(1)+`<div class="card hero v"><div class="chips" style="gap:6px"><span class="pill ${ST[c._status||c.status]}">${e(c.status)}</span><span class="pill">Show cave · published location</span></div><h1 style="overflow-wrap:anywhere">${e(c.n)}</h1>${c._n&&c.n!==c._n?`<p style="margin:0;font-size:14px;opacity:.8">${e(c._n)}</p>`:""}<p>${e(c.where)}</p><p><span>Cared for by:</span> ${e(c.care)}.</p></div>`
+  +`<div class="card sec"><h2>${e(c.status)}</h2><p>${e(c.statusNote)}</p><div class="links">${btn(c.link[0],c.link[1])}</div></div>`
+  +`<div class="sec"><h2>What's found here</h2>${facts(c.found)}</div>`
+  +`<div class="sec"><h2>How it formed</h2><p>${e(c.formed)}</p></div>`
+  +`<div class="sec"><h2>White-nose syndrome</h2><p>${e(c.wns)}.</p></div>`
+  +`<div class="sec"><h2>On the land</h2><div class="chips">${c.range?`<a class="chip" href="#r-${c.range}">${e(D.ranges.find(r=>r.id===c.range).n)}</a>`:""}${c.karst===undefined||c.karst?`<a class="chip" href="#k-tag-karst">TAG karst</a>`:""}${c.land?`<span class="pill">${e(c.land)}</span>`:""}</div></div>`
+  +caveCare
+  +`<div class="sec"><h2>Ancestral knowledge</h2><p class="note">Nothing added yet. Burial, ceremonial and ancestral places inside caves are described only as the managing agency or the nation publishes them.</p></div>`
+  +srcs(c.src)+foot;
+}
+function route(){const h=location.hash.slice(1); if(h.startsWith("r-")) range(h.slice(2)); else if(h.startsWith("k-")) karst(h.slice(2)); else if(h.startsWith("c-")) cave(h.slice(2)); else home(); window.scrollTo(0,0)}
+/* Rule 4: ordinary descriptions may be shown in the reader's language from mc.<lang>.json. Safety, closures, findings and ancestral text stay English. */
+const TR={},TF={karst:["n","facts"],ranges:["n","region","safe","facts","care","anc"],caves:["n","where","formed","status","statusNote","wns","found","care","land"]};
+const lang=()=>{let l="";try{l=localStorage.getItem("nfb-lang")||""}catch(_){}if(!["en","es","ht","fr","he"].includes(l)){l=(navigator.language||"en").slice(0,2).toLowerCase();if(l==="iw")l="he";if(!["es","ht","fr","he"].includes(l))l="en"}return l};
+const overlay=d=>{for(const g in TF)(d[g]||[]).forEach(x=>TF[g].forEach(f=>{const en=x[f];if(Array.isArray(en)&&en.length&&en.every(y=>Array.isArray(y))){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?en.map((r,i)=>[v[i][0]||r[0],v[i][1]||r[1]].concat(r.slice(2))):en}});return}if(Array.isArray(en)&&en.length&&en.every(y=>typeof y==="string")){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?v:en}});return}if(typeof en!=="string")return;Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return v||en}})}))};
+Promise.all(["es","ht","fr","he"].map(l=>fetch(`mc.${l}.json`).then(r=>r.ok?r.json():null).then(d=>{if(d){TR[l]=d;if(d.notice)(window.NFB_TNOTE=window.NFB_TNOTE||{})[l]=d.notice}}).catch(()=>{}))).then(()=>fetch("mc.json")).then(r=>r.json()).then(d=>{overlay(d);D=d;window.addEventListener("hashchange",route);route()}).catch(()=>{app.innerHTML='<p>The Atlas could not load. Please refresh the page.</p>'});
+}
+</script>
+</body>
+</html>

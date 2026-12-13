@@ -1,0 +1,2083 @@
+{
+ "notice": "Tradiksyon otomatik: paj sa a, ansanm ak konsèy sekirite li yo, se yon machin ki tradui l e pèsonn ki metrize lang lan poko revize l. Si yon bagay pa klè, gade paj angle a. Kèk detay toujou an angle.",
+ "rivers": {
+  "hudson-river": {
+   "n": "Rivyè Hudson",
+   "where": "Lès New York, depi lak Tear of the Clouds nan Adirondacks rive nan pò New York",
+   "facts": [
+    [
+     "Longè",
+     "315 mil; 153 mil anba yo, soti Troy rive nan pò New York, se yon estyè ki gen mare"
+    ],
+    [
+     "Basen vèsan",
+     "Prèske 13,400 mil kare"
+    ],
+    [
+     "Dlo pou bwè",
+     "Estyè a se sous dlo pou bwè pou plis pase 100,000 moun nan sèt vil ak bouk, pami yo Poughkeepsie, Hyde Park ak Rhinebeck"
+    ]
+   ],
+   "notes": [
+    "Anpil kominote nan basen an pran dlo pou bwè yo nan ti rivyè li yo; 50 gen plan k ap fèt oswa ki fini pou pwoteje sous sa yo (DEC, 2021–2025)."
+   ]
+  },
+  "delaware-river": {
+   "n": "Rivyè Delaware",
+   "where": "New York, Pennsylvania, New Jersey ak Delaware, depi Hancock, New York, rive Delaware Bay",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 330 mil, san okenn baraj sou kou prensipal li"
+    ],
+    [
+     "Basen",
+     "13,539 mil kare nan kat eta"
+    ],
+    [
+     "Dlo pou bwè",
+     "Anviwon 14.2 milyon moun depann de dlo basen li (done 2020), ladan l anviwon mwatye dlo vil New York"
+    ],
+    [
+     "Dlo yo retire",
+     "Anviwon 6.1 milya galon dlo anba tè ak dlo sou tè pa jou (2022)"
+    ]
+   ],
+   "notes": [
+    "Rezèvwa sou ti rivyè ki tonbe ladan l yo lage dlo nan peryòd sèk pou rivyè a kontinye koule e pou kenbe dlo sale estyè a lwen priz dlo pou bwè yo.",
+    "Lanmè k ap monte menase pouse sèl la pi lwen anwo rivyè a, bò priz dlo pou bwè yo."
+   ]
+  },
+  "connecticut-river": {
+   "n": "Rivyè Connecticut",
+   "where": "New Hampshire, Vermont, Massachusetts ak Connecticut, depi lak Fourth Connecticut rive Long Island Sound",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 410 mil, rivyè ki pi long nan New England"
+    ],
+    [
+     "Basen vèsan",
+     "Anviwon 11,000 mil kare nan kat eta"
+    ],
+    [
+     "Pwason",
+     "Plis pase 142 kalite pwason, 14 ladan yo se pwason ki vwayaje"
+    ],
+    [
+     "Long Island Sound",
+     "Li bay prèske 70 pousan dlo dous ki koule antre nan Sound la"
+    ]
+   ],
+   "notes": [
+    "Nechèl pou pwason nan plizyè baraj ap relouvri ansyen kote pou ponn ze pou pwason ki soti nan lanmè."
+   ],
+   "care": "U.S. Fish & Wildlife Service (Silvio O. Conte National Fish and Wildlife Refuge kouvri tout basen an)"
+  },
+  "columbia-river": {
+   "n": "Rivyè Columbia",
+   "where": "Depi lak Columbia nan British Columbia, atravè Washington epi sou limit Oregon, rive nan Pasifik la",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 1,243 mil"
+    ],
+    [
+     "Basen",
+     "Anviwon 259,000 mil kare nan sèt eta ak British Columbia, apeprè gwosè Lafrans"
+    ],
+    [
+     "Baraj",
+     "14 baraj sou kou prensipal la, soti Bonneville rive Mica, ak plis pase 450 nan basen an; ansanm ak baraj rivyè Snake yo, yo fè mwatye elektrisite yo sèvi nan Nòdwès la"
+    ]
+   ],
+   "notes": [
+    "Rezèvwa li yo bay dlo pou gwo sistèm irigasyon sou Plato Columbia."
+   ],
+   "care": "Northwest Power and Conservation Council; ajans federal ki jere baraj"
+  },
+  "rio-grande": {
+   "n": "Rio Grande",
+   "where": "Depi mòn San Juan nan Colorado, atravè New Mexico epi sou fwontyè Texas ak Meksik, rive nan Gòlf la",
+   "facts": [
+    [
+     "Longè",
+     "Prèske 1,900 mil; anviwon 1,250 mil fòme fwontyè ant Etazini ak Meksik"
+    ],
+    [
+     "Ki moun li sèvi",
+     "Prèske 6 milyon moun, ak anviwon 2 milyon acres tè yo wouze"
+    ],
+    [
+     "Agrikilti",
+     "Anviwon twa ka debi li yo pran pou agrikilti"
+    ],
+    [
+     "Li konn sèch",
+     "Nan Fort Quitman, Texas, yon rapò USGS 2021 te jwenn debi a anviwon 95% anba eta natirèl rivyè a"
+    ]
+   ],
+   "notes": [
+    "Albuquerque ak El Paso trete dlo Rio Grande pou yon pati nan dlo pou bwè yo.",
+    "Pafwa sa moun mande rivyè a ka plis pase sa li bay."
+   ],
+   "care": "Plizyè eta, de nasyon ak gwoup endijèn pataje l"
+  },
+  "colorado-river": {
+   "n": "Rivyè Colorado",
+   "where": "Atravè sèt eta ak 30 nasyon tribi, depi Rocky Mountains rive Meksik",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 1,450 mil"
+    ],
+    [
+     "Ki moun li sèvi",
+     "Anviwon 40 milyon moun, anviwon 5 milyon acres tè agrikòl, ak kouran idwoelektrik pou plizyè milyon moun"
+    ],
+    [
+     "Agrikilti",
+     "Anviwon 70% dlo li wouze tè agrikòl"
+    ],
+    [
+     "Yo sèvi ak plis pase sa li bay",
+     "Pandan 25 dènye ane yo, sa moun sèvi depase sa rivyè a bay chak ane, an mwayèn pa anviwon yon milyon acre-pye"
+    ]
+   ],
+   "notes": [
+    "Gwo baraj li yo gen ladan Hoover, Glen Canyon, Flaming Gorge, Navajo, Davis ak Parker."
+   ],
+   "care": "U.S. Bureau of Reclamation, ansanm ak sèt eta basen an, tribi yo ak Meksik"
+  },
+  "chattahoochee-river": {
+   "n": "Rivyè Chattahoochee",
+   "where": "Nò Georgia, atravè lak Lanier ak zòn Atlanta, epi nan sid rive sou limit Florid",
+   "facts": [
+    [
+     "Dlo pou bwè",
+     "Li bay anviwon 70% dlo pou bwè zòn metwopolitèn Atlanta, plis pase 300 milyon galon pa jou"
+    ],
+    [
+     "Poukisa rivyè a enpòtan konsa",
+     "Zòn metwopolitèn Atlanta gen ti kras dlo anba tè akòz granit ki anba l; rivyè a ak de rezèvwa bay anviwon 80% dlo rejyon an"
+    ],
+    [
+     "Ti sous anwo",
+     "Se sèlman anviwon sis pousan basen li ki anwo Lake Lanier, kidonk lak la plen dousman"
+    ],
+    [
+     "Sa yo jwenn",
+     "Yon etid USGS te jwenn anpil pwodui moun fabrike nan dlo rivyè a nan priz dlo Atlanta an 2004–05, kèk ladan yo te toujou la apre tretman"
+    ]
+   ],
+   "notes": [
+    "Gadyen rivyè yo rapòte dlo tiyo ki gen gou mwazi alantou Lake Lanier ak zòn metwopolitèn Atlanta."
+   ],
+   "safe": [
+    "Gade nivo bakteri yo afiche pou rivyè a anvan ou naje oswa mache ladan l."
+   ]
+  },
+  "mississippi-river": {
+   "n": "Rivyè Mississippi",
+   "where": "Depi lak Itasca nan Minnesota, atravè dis eta, rive nan Gòlf la anba New Orleans",
+   "facts": [
+    [
+     "Longè",
+     "Ajans yo pa dakò: USGS bay 2,300 mil, EPA 2,320, zòn National Park Service la 2,350"
+    ],
+    [
+     "Basen",
+     "Anviwon 1.2 milyon mil kare, tout oswa yon pati nan 31 eta ak de pwovens Kanada, anviwon 40% nan 48 eta ki kole yo"
+    ],
+    [
+     "Dlo pou bwè",
+     "Prèske 20 milyon moun depann de li kòm sous dlo yo"
+    ],
+    [
+     "Vitès",
+     "Anviwon 1.2 mil alè nan tèt rivyè a ak anviwon 3 nan New Orleans"
+    ]
+   ],
+   "notes": [
+    "Kominote bò rivyè a pran dlo dous ladan l e yo lage dechè vil ak faktori yo ladan l tou.",
+    "Chif 18 milyon moun yo site souvan an soti nan yon etid 1982; kont ki pi resan yo toupre 20 milyon."
+   ],
+   "care": "National Park Service (Mississippi National River and Recreation Area); anpil sistèm dlo eta ak vil"
+  },
+  "tennessee-river": {
+   "n": "Rivyè Tennessee",
+   "where": "Depi Knoxville, atravè Tennessee ak nò Alabama, tounen nan Tennessee, rive nan rivyè Ohio nan Paducah, Kentucky",
+   "facts": [
+    [
+     "Longè",
+     "652 mil, ak 13 pòt pou bato (ekliz) sou wout li"
+    ],
+    [
+     "Dlo pou bwè",
+     "Anviwon 5 milyon moun jwenn dlo yo nan rivyè a ak ti rivyè ki tonbe ladan l chak jou"
+    ],
+    [
+     "Dlo yo retire",
+     "Plis pase 10 milya galon pa jou, yo rale nan anviwon 700 priz dlo vil ak faktori"
+    ],
+    [
+     "Baraj",
+     "29 baraj idwoelektrik sou sistèm rivyè a; yo jere 34 baraj pou kenbe inondasyon"
+    ]
+   ],
+   "notes": [
+    "Rivyè a refwadi santral elektrik chabon ak nikleyè tou."
+   ]
+  },
+  "savannah-river": {
+   "n": "Rivyè Savannah",
+   "where": "Sou prèske tout limit Georgia ak South Carolina, depi rivyè Seneca ak Tugaloo rive sou kòt la nan Savannah",
+   "facts": [
+    [
+     "Dlo pou bwè",
+     "Plis pase 1.5 milyon moun depann de rivyè a ak rezèvwa li yo, pami yo moun Beaufort ak Hilton Head, South Carolina"
+    ],
+    [
+     "Sa yo jwenn",
+     "Planifikatè Georgia yo mete ti kantite oksijèn nan rivyè a ak pò a kòm youn nan gwo enkyetid yo"
+    ]
+   ],
+   "care": "Georgia ak South Carolina; rezèvwa U.S. Army Corps of Engineers"
+  },
+  "potomac-river": {
+   "n": "Rivyè Potomac",
+   "where": "Maryland, Virginia, West Virginia, Pennsylvania ak Washington, D.C., rive Chesapeake Bay",
+   "facts": [
+    [
+     "Dlo pou bwè",
+     "Li bay anviwon twa ka dlo zòn Washington, D.C., pou apeprè senk milyon moun"
+    ],
+    [
+     "Sèl sous",
+     "Sèl sous dlo pou bwè pou Washington, D.C., ak konte Arlington"
+    ],
+    [
+     "Rezèv pou sechrès",
+     "De rezèvwa anwo rivyè a, Jennings Randolph ak Little Seneca, ka lage dlo lè rivyè a ba"
+    ],
+    [
+     "Gade devan",
+     "Etid 2025 la jwenn gen anpil dlo pifò ane, men chans pou dlo manke ap monte rive 2050; sant done yo ta ka sèvi jiska 80 milyon galon nan jou ki pi chaje yo"
+    ]
+   ]
+  },
+  "snake-river": {
+   "n": "Rivyè Snake",
+   "where": "Depi Wyoming, atravè sid Idaho epi sou limit Idaho ak Oregon, rive nan Columbia nan Washington",
+   "facts": [
+    [
+     "Longè",
+     "1,078 mil, li desann plis pase 9,400 pye"
+    ],
+    [
+     "Basen",
+     "92,960 mil kare, anviwon 36% basen Columbia a, e pifò se peyi sèk"
+    ],
+    [
+     "Irigasyon",
+     "Anwo Milner Dam toupre Burley, Idaho, prèske tout debi a yo ponpe l oswa yo devye l"
+    ],
+    [
+     "Tè agrikòl",
+     "Plis pase 2.5 milyon acres yo wouze nan pati Idaho basen an (chif 1964)"
+    ]
+   ],
+   "care": "Northwest Power and Conservation Council; operatè baraj federal ak prive"
+  },
+  "sacramento-river": {
+   "n": "Rivyè Sacramento",
+   "where": "Depi mòn Klamath toupre mòn Shasta, desann nan sid nan vale Sacramento rive nan Delta a ak San Francisco Bay",
+   "facts": [
+    [
+     "Gwosè",
+     "Pi gwo rivyè Kalifòni, ak anviwon yon tyè dlo k ap koule nan eta a"
+    ],
+    [
+     "Apwovizyònman dlo",
+     "Ansanm ak ti rivyè ki tonbe ladan l yo, anviwon 35% dlo Kalifòni devlope pou sèvi"
+    ],
+    [
+     "Ki kote dlo a ale",
+     "Jiska anviwon 6 milyon acre-pye pa ane kite basen an, sitou pou sid Kalifòni"
+    ],
+    [
+     "Dlo anba tè",
+     "Li bay anviwon 22% dlo vale a; nan kèk kote ki gen tè ki kite dlo pase fasil, nitrat ka sal li"
+    ]
+   ],
+   "notes": [
+    "Sous yo bay longè li kòm 327, 400 oswa 447 mil, selon kote yo fè l kòmanse."
+   ],
+   "care": "State Water Project Kalifòni ak Central Valley Project federal la"
+  },
+  "cumberland-river": {
+   "n": "Rivyè Cumberland",
+   "where": "Depi pye mòn Appalachian yo nan Harlan, Kentucky, pase Nashville ak Clarksville, Tennessee, rive nan rivyè Ohio nan Smithland, Kentucky",
+   "facts": [
+    [
+     "Longè",
+     "688 mil"
+    ],
+    [
+     "Basen",
+     "Plis pase 18,000 mil kare atravè Tennessee ak Kentucky"
+    ],
+    [
+     "Dlo pou bwè",
+     "Rezèvwa li yo bay dlo pou plis pase 70 sistèm tretman dlo vil ak faktori k ap sèvi plizyè milyon moun"
+    ],
+    [
+     "Baraj",
+     "10 baraj ap travay pou kontwole inondasyon, pou bato pase, pou kouran ak pou bay dlo; nèf ladan yo fè elektrisite. Wolf Creek Dam nan Lake Cumberland se pi gwo nan sis rezèvwa pou kontwole inondasyon"
+    ]
+   ]
+  },
+  "mobile-river-basin": {
+   "n": "Basen rivyè Mobile (rivyè Alabama ak Tombigbee)",
+   "where": "Alabama, Georgia, Mississippi ak Tennessee; yo kontre pou fè rivyè Mobile anwo Mobile Bay",
+   "facts": [
+    [
+     "Gwosè",
+     "44,000 mil kare, prèske de tyè nan Alabama; sizyèm pi gwo basen rivyè Ozetazini e katriyèm selon debi"
+    ],
+    [
+     "Lavi",
+     "Youn nan ekosistèm dlo ki pi rich nan mond lan, petèt sa ki gen plis kalite pwason ak pi gwo varyete moul, kalmason dlo ak kribich dlo dous"
+    ],
+    [
+     "Dlo pou bwè",
+     "Rezèvwa sou rivyè Alabama ak Tombigbee ak ti rivyè ki tonbe ladan yo sèvi pou dlo pou bwè"
+    ],
+    [
+     "Pwason ki an risk",
+     "Dis pwason nan sistèm rivyè Alabama a, sèt ladan yo pa egziste okenn lòt kote, an risk, e ekspè yo konte omwen 28 lòt ki frajil"
+    ]
+   ]
+  },
+  "susquehanna-river": {
+   "n": "Rivyè Susquehanna",
+   "where": "Depi lak Otsego nan Cooperstown, New York, atravè Pennsylvania, rive Chesapeake Bay nan Havre de Grace, Maryland",
+   "facts": [
+    [
+     "Longè",
+     "444 mil, pi gwo rivyè ki tout antye Ozetazini e ki koule al nan Atlantik la"
+    ],
+    [
+     "Basen",
+     "27,510 mil kare, mwatye Pennsylvania plis kèk pati New York ak Maryland, ak plis pase 49,000 mil ti rivyè"
+    ],
+    [
+     "Bè Chesapeake",
+     "Li bay anviwon mwatye dlo dous bè a"
+    ],
+    [
+     "Dlo pou bwè",
+     "Plis pase 6.1 milyon moun jwenn dlo pou bwè yo nan basen an"
+    ],
+    [
+     "Sante",
+     "L ap amelyore an jeneral; mwens pase 14% mil ti rivyè li yo te domaje pou lavi nan dlo (2013)"
+    ]
+   ]
+  },
+  "willamette-river": {
+   "n": "Rivyè Willamette",
+   "where": "Nòdwès Oregon, monte nan nò pase Eugene, Salem ak Portland rive nan Columbia",
+   "facts": [
+    [
+     "Longè",
+     "Kou prensipal la anviwon 187 mil"
+    ],
+    [
+     "Moun",
+     "70% moun Oregon ap viv nan basen an"
+    ],
+    [
+     "Dlo pou bwè",
+     "Dlo li se sous dlo pou bwè pou de milyon moun, e li wouze fèm toupatou nan vale a"
+    ],
+    [
+     "Pwason",
+     "Abita pou 34 espès pwason natif natal"
+    ],
+    [
+     "Debi",
+     "Parapò ak gwosè tè li, plis dlo soti ladan l pase nan nenpòt lòt gwo basen rivyè Ozetazini"
+    ]
+   ]
+  },
+  "san-joaquin-river": {
+   "n": "Rivyè San Joaquin",
+   "where": "Depi sid Sierra Nevada, atravè vale San Joaquin, rive nan Delta a",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 366 mil"
+    ],
+    [
+     "Li konn sèch",
+     "Apre yo te bati Friant Dam nan ane 1940 yo, anviwon 60 mil kabann rivyè a te sèch pifò ane"
+    ],
+    [
+     "Somon",
+     "Somon Chinook prentan an te disparèt nan zòn restorasyon an pandan plis pase 60 ane apre yo te devye dlo a pou agrikilti"
+    ],
+    [
+     "Y ap tounen",
+     "Lage dlo pou restorasyon soti Friant Dam te kòmanse an 2009, e chak ane depi 2011 yo lage jèn somon elvaj, sou 150 mil rivyè"
+    ]
+   ],
+   "notes": [
+    "Li bay fèm nan vale a dlo pou irigasyon e li bay kèk vil nan vale a dlo pou bwè."
+   ],
+   "care": "San Joaquin River Restoration Program (U.S. Bureau of Reclamation, U.S. Fish & Wildlife Service ak patnè)"
+  },
+  "merrimack-river": {
+   "n": "Rivyè Merrimack",
+   "where": "Depi nò New Hampshire, pase Manchester, Nashua, Lowell ak Lawrence, rive nan Atlantik la nan Newburyport, Massachusetts",
+   "facts": [
+    [
+     "Dlo pou bwè",
+     "Sous dlo pou bwè pou anviwon 600,000 moun nan New Hampshire ak Massachusetts; senk vil Massachusetts (Lowell, Methuen, Andover, Tewksbury ak Lawrence) depann de li"
+    ],
+    [
+     "Sa ki antre ladan l",
+     "Li resevwa tou dlo sal ki trete, dlo lapli epi, lè gen anpil lapli, dlo ki debòde nan egou konbine"
+    ],
+    [
+     "Vye egou",
+     "Sis sistèm egou, yo tout anwo priz dlo pou bwè, toujou gen vye egou konbine ki lage dlo egou ki pa trete lè gwo lapli tonbe; yo tout sis dakò ak EPA pou yo fini ak debòdman sa yo"
+    ]
+   ],
+   "care": "U.S. EPA New England; ajans anviwònman eta yo",
+   "safe": [
+    "Apre gwo lapli, dlo egou ki pa trete ka rive nan rivyè a. Gade avi lokal yo anvan ou naje, monte bato oswa peche."
+   ]
+  },
+  "klamath-river": {
+   "n": "Rivyè Klamath",
+   "where": "Depi sid Oregon, atravè nò Kalifòni, rive nan Pasifik la",
+   "facts": [
+    [
+     "Baraj yo retire",
+     "Kat baraj idwoelektrik (Iron Gate, Copco 1 ak 2, ak J.C. Boyle) te fin retire nèt rive 2 oktòb 2024, pi gwo retire baraj nan istwa Etazini"
+    ],
+    [
+     "Abita somon",
+     "Somon ka rive ankò nan anviwon 400 mil abita ki te bloke pandan plizyè dizèn ane"
+    ],
+    [
+     "Sa li te ye",
+     "Lontan, se te twazyèm rivyè ki te bay plis somon sou Kòt Lwès la"
+    ],
+    [
+     "Premye retou",
+     "An oktòb 2024 yo te wè yon somon Chinook otòn nan yon ti rivyè Oregon, premye ki tounen la depi 1916"
+    ]
+   ],
+   "notes": [
+    "Restore 2,200 acres tè ki te anba rezèvwa yo ap pran plizyè ane ankò."
+   ],
+   "care": "Klamath River Renewal Corporation; NOAA Fisheries; nasyon tribal basen an"
+  },
+  "pecos-river": {
+   "n": "Rivyè Pecos",
+   "where": "Depi nò New Mexico desann nan sid, atravè lès New Mexico ak lwès Texas, rive nan Rio Grande",
+   "facts": [
+    [
+     "Longè",
+     "926 mil, pi gwo rivyè ki tonbe nan Rio Grande"
+    ],
+    [
+     "Sèl",
+     "Sèl k ap ogmante se yon gwo enkyetid; li monte ant Acme ak Artesia, New Mexico, ak ant Orla ak Grandfalls, Texas"
+    ],
+    [
+     "Ki jan li sale",
+     "Nan 1991–2000 sèl la te an mwayèn anviwon 3,500 mg pa lit nan Malaga, New Mexico, ak plis pase 12,000 nan Girvin, Texas"
+    ],
+    [
+     "Poukisa",
+     "Dlo sale ki koule antre nan Malaga Bend ak Bottomless Lakes, ak anpil mwens debi depi fen ane 1930 yo pou delye l"
+    ]
+   ],
+   "care": "USGS ansanm ak New Mexico Interstate Stream Commission ak ajans dlo Texas yo"
+  },
+  "apalachicola-river": {
+   "n": "Rivyè Apalachicola",
+   "where": "Depi limit Georgia nan Chattahoochee, Florid, desann nan sid rive Apalachicola Bay",
+   "facts": [
+    [
+     "Debi",
+     "Pi gwo rivyè Florid selon debi; plis pase 80% dlo li soti nan rivyè Chattahoochee ak Flint"
+    ],
+    [
+     "Basen",
+     "Basen Apalachicola–Chattahoochee–Flint lan kouvri anviwon 20,000 mil kare nan twa eta e plis pase 7 milyon moun ap viv ladan l, anpil ladan yo nan Atlanta"
+    ],
+    [
+     "Zwit",
+     "Kantite zwit yo pran nan bè a te tonbe anpil apre out 2012, pandan rivyè a te ba"
+    ],
+    [
+     "Poukisa",
+     "Etid sou efondreman an lonje dwèt sou debi rivyè a ki ba, anpil predatè, twò piti kokiy pou jèn zwit yo kole sou yo, ak jèn zwit ki pa siviv byen"
+    ]
+   ]
+  },
+  "penobscot-river": {
+   "n": "Rivyè Penobscot",
+   "where": "Depi North Woods nan Maine rive Penobscot Bay",
+   "facts": [
+    [
+     "Gwosè",
+     "Dezyèm pi gwo sistèm rivyè nan New England; basen li kouvri 8,570 mil kare"
+    ],
+    [
+     "Baraj",
+     "Yo te bati plis pase 100 baraj sou de syèk, ki te bloke somon, aloz, zangi ak alewife"
+    ],
+    [
+     "Relouvri",
+     "Yo te retire Great Works Dam an 2012 ak Veazie Dam an 2013, e yo te bati yon pasaj pou pwason bò kote Howland Dam, sa ki rekonekte prèske 1,000 mil abita"
+    ],
+    [
+     "Pwason k ap tounen",
+     "An 2016 plis pase 1.7 milyon aran rivyè te pase anwo baraj yo te retire yo, alòske anvan se te sèlman kèk milye"
+    ]
+   ],
+   "notes": [
+    "Li gen pi gwo monte somon Atlantik ki rete Ozetazini (gade Atlas Migrasyon Pwason an)."
+   ],
+   "care": "Patnè Penobscot River Restoration Trust; U.S. Fish & Wildlife Service"
+  },
+  "gila-river": {
+   "n": "Rivyè Gila",
+   "where": "Depi Gila Wilderness nan New Mexico, atravè Arizona, nan direksyon rivyè Colorado nan Yuma",
+   "facts": [
+    [
+     "Basen",
+     "Prèske 60,000 mil kare, anviwon mwatye Arizona; prèske tout gwo rivyè nan eta a koule al ladan l"
+    ],
+    [
+     "Li konn sèch",
+     "Nan Ashurst-Hayden Dam yo pran tout debi a pou wouze jaden; anba l rivyè a sèch sof lè gen gwo tanpèt"
+    ],
+    [
+     "Nan mitan Phoenix",
+     "Kanal la se sab sèch pifò ane a e li rive nan Colorado sèlman lè gen inondasyon"
+    ],
+    [
+     "Dlo ankò",
+     "Nan lwès Phoenix, dlo sal ki trete yo remèt nan rivyè Salt koule al nan Gila, kote patnè ap restore koridò rivyè a"
+    ]
+   ],
+   "care": "Anpil moun pataje l; Lower Gila River Collaborative ap travay sou pati ki nan lwès Phoenix"
+  },
+  "yakima-river": {
+   "n": "Rivyè Yakima",
+   "where": "Depi Cascades yo, atravè mitan Washington, rive nan Columbia",
+   "facts": [
+    [
+     "Sechrès",
+     "2026 se katriyèm ane sechrès youn dèyè lòt nan basen an; eta a te deklare yon ijans sechrès 8 avril"
+    ],
+    [
+     "Nèj la enpòtan",
+     "Se sèlman 15% basen an ki pase nan yon rezèvwa; li depann de nèj ki anpile pou plis pase 60% bezwen li"
+    ],
+    [
+     "2025",
+     "Rezèvwa yo te fini 6 oktòb 2025 e yo te desann nan 8% plen, anviwon yon ka sa ki nòmal pou epòk sa a"
+    ],
+    [
+     "2026",
+     "Y ap separe dlo a selon priyorite depi 21 me; nan 1 out rezèvwa yo te 57% plen"
+    ]
+   ],
+   "notes": [
+    "Yo diminye itilizasyon dlo lè li manke prèske chak ane, menm nan ane ki pa gen sechrès."
+   ],
+   "care": "U.S. Bureau of Reclamation (senk rezèvwa); Washington Department of Ecology"
+  },
+  "pearl-river": {
+   "n": "Rivyè Pearl",
+   "where": "Depi Neshoba County, Mississippi, pase Jackson rive nan Gòlf la; li fè pati anba limit Mississippi ak Louisiana",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 490 mil; basen 8,760 mil kare"
+    ],
+    [
+     "Moun",
+     "Prèske yon milyon moun ap viv nan basen an, plis pase yon tyè Mississippi"
+    ],
+    [
+     "Dlo pou bwè",
+     "Basen an gen Ross Barnett Reservoir, pi gwo sous dlo pou bwè sou tè nan Mississippi; Pearl la se sèl sous dlo piblik pou bwè pou 150,000 moun Jackson yo"
+    ],
+    [
+     "2022",
+     "Lè youn nan de izin tretman Jackson yo te tonbe an pàn, moun yo te pase plizyè mwa san dlo pwòp pou bwè"
+    ]
+   ]
+  },
+  "kennebec-river": {
+   "n": "Rivyè Kennebec",
+   "where": "Depi zòn lak Moosehead nan North Woods Maine, desann nan sid pase Augusta rive nan Gulf of Maine",
+   "facts": [
+    [
+     "Edwards Dam",
+     "Yo te bati l an 1837 nan Augusta e yo te demonte l 1 jiyè 1999, apre gouvènman federal la te bay lòd pou retire l"
+    ],
+    [
+     "Abita ki tounen",
+     "Retire l la te relouvri 17 mil abita pou ponn ze ak pou elve ti pwason"
+    ],
+    [
+     "Pwason k ap tounen",
+     "Nan mwens pase yon ane, plis pase yon milyon pwason ki soti nan lanmè te rive nan rivyè Sebasticook, yon ti rivyè ki tonbe nan Kennebec; pita kantite a te depase 5 milyon, pi gwo monte alewife Ozetazini"
+    ],
+    [
+     "Toujou bloke",
+     "Retou somon, aloz, aran do ble ak lanprè lanmè sou rivyè prensipal la an reta, sitou paske pa gen pasaj pou pwason monte nan baraj ki anwo Waterville yo"
+    ]
+   ]
+  },
+  "salt-river": {
+   "n": "Rivyè Salt",
+   "where": "Depi White Mountains nan Arizona ale nan lwès, jis kote li kontre ak rivyè Verde nan lès Phoenix",
+   "facts": [
+    [
+     "Rezèvwa",
+     "Kat rezèvwa pou estoke dlo sou Salt la fòme yon chenn lak ki prèske 60 mil longè"
+    ],
+    [
+     "Ki kote li soti",
+     "Se nèj sezon fredi anwo Mogollon Rim ki ba l dlo; dife, lapli mouson ak tanpèt sezon fredi chanje kantite dlo ki rive ak jan li pwòp"
+    ],
+    [
+     "Roosevelt Lake",
+     "Li kenbe jiska 1.6 milyon acre-pye e li bay plis pase mwatye dlo Vale a chak ane"
+    ],
+    [
+     "Moun",
+     "Rezèvwa Salt ak Verde yo bay dlo pou anviwon 2 milyon moun nan zòn metwopolitèn Phoenix"
+    ],
+    [
+     "Nan sechrès",
+     "Lè rezèvwa yo bese apre plizyè ane sèk, yo ponpe plis dlo anba tè pou konble diferans lan"
+    ]
+   ]
+  },
+  "spokane-river": {
+   "n": "Rivyè Spokane",
+   "where": "Depi lak Coeur d'Alene, Idaho, ale nan lwès pase Spokane rive nan Columbia nan lak Roosevelt",
+   "facts": [
+    [
+     "Pwason",
+     "Pwason rivyè Spokane gen PCB ak PBDE (pwodui ki ralanti dife), yo danjere si ou manje plis pase kantite yo konseye a"
+    ],
+    [
+     "Pati ki gen avi",
+     "Avi sou manje pwason an ale soti Long Lake Dam rive nan fwontyè Idaho; yo te jwenn PCB, PBDE ak plon"
+    ],
+    [
+     "Anba rivyè a",
+     "Rivyè a mare ak Spokane Valley–Rathdrum Prairie Aquifer: li bay akifè a dlo epi li reprann anpil nan dlo li"
+    ],
+    [
+     "Dlo pou bwè",
+     "Akifè sa a se sèl sous dlo pou bwè pou plis pase 400,000 moun nan konte Spokane, Washington, ak konte Bonner ak Kootenai, Idaho"
+    ]
+   ],
+   "safe": [
+    "Anvan ou manje pwason rivyè Spokane, li avi Washington State Department of Health pou pati sa a. Li konseye manje pwason ki pi jèn e pi piti, kwit pwason sou yon griy pou grès la koule, epi pa manje tèt, trip, grès oswa po a.",
+    "Fanm ki ansent oswa ki ka vin ansent, manman k ap bay tete ak timoun piti dwe fè atansyon espesyal ak avi a."
+   ]
+  },
+  "st-johns-river": {
+   "n": "Rivyè St. Johns",
+   "where": "Depi marekaj zèb nan Indian River County monte nan nò, rive nan Atlantik la nan Mayport, Jacksonville",
+   "facts": [
+    [
+     "Longè",
+     "Anviwon 310 mil, rivyè ki pi long nan Florid, li koule al nan nò"
+    ],
+    [
+     "Desant",
+     "Li desann mwens pase 30 pye antou, anviwon yon pous pou chak mil, youn nan rivyè ki pi lan nan mond lan"
+    ],
+    [
+     "Mare",
+     "Mare yo vire kouran li de fwa pa jou, kidonk kouran an gen difikilte pou l chase polisyon an natirèlman"
+    ],
+    [
+     "Koulè",
+     "Tanen ki soti nan plant k ap pouri bay dlo a koulè te li"
+    ]
+   ],
+   "notes": [
+    "Sou wout li, li vin laj pou fòme lak Harney, Jesup, Monroe ak George."
+   ]
+  }
+ },
+ "springs": {
+  "manatee-spring": {
+   "n": "Sous Manatee",
+   "facts": [
+    [
+     "Debi",
+     "Anviwon 140 pye kib pa segonn (91 milyon galon pa jou) nan yon kanal sous 1,200 pye"
+    ],
+    [
+     "Nitrat",
+     "L ap monte: mezi san rete yo te montre nitrat la ap monte soti 2014 rive 2025"
+    ],
+    [
+     "Objektif sante",
+     "Pi wo pase objektif nitrat 0.35 mg/L yo fikse pou Suwannee ak sous li yo"
+    ],
+    [
+     "Siveyans",
+     "USGS te sispann pran mezi nitrat san rete isit la 1 jiyè 2025"
+    ]
+   ],
+   "notes": [
+    "Lamanten sèvi ak dlo tyèd sous la kòm refij nan sezon fredi.",
+    "Lè rivyè a debòde, dlo nwa rivyè a ka tounen antre nan sous la ak nan akifè a."
+   ]
+  },
+  "fanning-springs": {
+   "n": "Sous Fanning",
+   "facts": [
+    [
+     "Nitrat",
+     "Youn nan sèt sous Suwannee ki gen twòp nitrat pou yon sous ki an sante"
+    ],
+    [
+     "Objektif sante",
+     "0.35 mg/L nitrat, mwayèn pa mwa"
+    ]
+   ],
+   "notes": [
+    "Li pataje menm basen sous (tè ki bay li dlo) ak Manatee Spring."
+   ]
+  },
+  "troy-spring": {
+   "n": "Sous Troy",
+   "facts": [
+    [
+     "Nitrat",
+     "Youn nan sèt sous Suwannee ki gen twòp nitrat pou yon sous ki an sante"
+    ],
+    [
+     "Objektif sante",
+     "0.35 mg/L nitrat, mwayèn pa mwa"
+    ]
+   ]
+  },
+  "lafayette-blue-spring": {
+   "n": "Sous Lafayette Blue",
+   "facts": [
+    [
+     "Nitrat",
+     "Youn nan sèt sous Suwannee ki gen twòp nitrat pou yon sous ki an sante"
+    ],
+    [
+     "Objektif sante",
+     "0.35 mg/L nitrat, mwayèn pa mwa"
+    ]
+   ]
+  },
+  "peacock-springs": {
+   "n": "Sous Peacock",
+   "facts": [
+    [
+     "Nitrat",
+     "Youn nan sèt sous Suwannee ki gen twòp nitrat pou yon sous ki an sante"
+    ],
+    [
+     "Objektif sante",
+     "0.35 mg/L nitrat, mwayèn pa mwa"
+    ]
+   ],
+   "notes": [
+    "Youn nan kèk sous Florid kote yo etidye zangi ameriken (gade Atlas Pwason an).",
+    "Gwòt anba dlo li yo rale moun k ap plonje nan gwòt. Pa janm antre nan yon gwòt anba dlo san fòmasyon konplè nan plonje nan gwòt."
+   ]
+  },
+  "falmouth-spring": {
+   "n": "Sous Falmouth",
+   "facts": [
+    [
+     "Nitrat",
+     "Youn nan sèt sous Suwannee ki gen twòp nitrat pou yon sous ki an sante"
+    ],
+    [
+     "Objektif sante",
+     "0.35 mg/L nitrat, mwayèn pa mwa"
+    ]
+   ],
+   "care": "Poko konfime"
+  },
+  "madison-blue-spring": {
+   "n": "Sous Madison Blue",
+   "facts": [
+    [
+     "Nitrat",
+     "Youn nan sèt sous Suwannee ki gen twòp nitrat pou yon sous ki an sante"
+    ],
+    [
+     "Objektif sante",
+     "0.35 mg/L nitrat, mwayèn pa mwa"
+    ]
+   ],
+   "trib": "Sou rivyè Withlacoochee, ki rankontre Suwannee nan Ellaville"
+  },
+  "silver-springs": {
+   "n": "Sous Silver",
+   "where": "Marion County, Florid · tèt rivyè Silver",
+   "facts": [
+    [
+     "Gwosè",
+     "Lontan se te pi gwo sous anndan tè nan Florid selon debi, ak an mwayèn 820 pye kib pa segonn"
+    ],
+    [
+     "Mwens dlo",
+     "Debi a bese anviwon 32% depi ane 1930 yo. Distri a di pifò sa a se akòz plizyè ane ti lapli ak plant dlo k ap bouche rivyè a anba sous la, ak yon pati ki pi piti akòz ponpe dlo anba tè"
+    ],
+    [
+     "Nitrat",
+     "Nitrat nan sous la monte soti nan yon nivo natirèl anviwon 0.05 mg/L rive nan plis pase 1 mg/L"
+    ],
+    [
+     "Objektif sante",
+     "Florid te fikse yon objektif nitrat 0.35 mg/L pou sous la; an 2014 li te di pou rive ladan l fòk nitrat la bese 79%"
+    ]
+   ],
+   "notes": [
+    "Sous la se kote rivyè Silver kòmanse."
+   ],
+   "aqn": "sistèm akwifè Floridan"
+  },
+  "wakulla-springs": {
+   "n": "Sous Wakulla",
+   "where": "Wakulla County, Florid · tèt rivyè Wakulla",
+   "facts": [
+    [
+     "Gwosè",
+     "Youn nan 31 sous premye gwosè Florid yo, ak an mwayèn anviwon 623 pye kib pa segonn, apeprè 400 milyon galon pa jou"
+    ],
+    [
+     "Rivyè a",
+     "Pifò dlo rivyè Wakulla soti nan sous la"
+    ],
+    [
+     "Klète",
+     "Dlo a vin tèlman twoub, pwomnad nan bato ki gen fon an vit pa fèt regilyèman ankò"
+    ]
+   ],
+   "notes": [
+    "Paske dlo li rete prèske nan menm tanperati tout ane a, lamanten pran abri isit la nan sezon fredi.",
+    "Tanen fèy yo desann nan ti rivyè ki koule nan twou nan tè epi ki soti nan sous la, sa ka fè dlo a vin nwa tankou te."
+   ],
+   "aqn": "sistèm akwifè Floridan"
+  },
+  "comal-springs": {
+   "n": "Sous Comal",
+   "where": "New Braunfels, Texas · tèt rivyè Comal",
+   "facts": [
+    [
+     "Gwosè",
+     "Pi gwo sous nan sidwès Etazini"
+    ],
+    [
+     "Debi",
+     "An mwayèn anviwon 286 pye kib pa segonn"
+    ],
+    [
+     "Li te sèch",
+     "Li pa t koule pandan 144 jou nan ete 1956, nan fen sechrès ane 1950 yo"
+    ],
+    [
+     "Nivo dlo ki pi ba",
+     "Nan 17 out 1956 akifè a te rive nan nivo ki pi ba yo janm anrejistre, 612.5 pye, nan pi J-17 nan San Antonio"
+    ]
+   ],
+   "notes": [
+    "Anpil sous soti isit la, pami yo plizyè anba Landa Lake."
+   ],
+   "care": "Edwards Aquifer Authority ap siveye debi li",
+   "aqn": "akwifè Edwards"
+  },
+  "thousand-springs": {
+   "n": "Thousand Springs (Mil Sous)",
+   "where": "Kanyon rivyè Snake, Idaho",
+   "facts": [
+    [
+     "Box Canyon Springs",
+     "Anviwon 180,000 galon pa minit"
+    ],
+    [
+     "Niagara Springs",
+     "Anviwon 250 pye kib pa segonn"
+    ],
+    [
+     "Pak la",
+     "Pati li yo gen ladan Billingsley Creek, Kelton Trail, Box Canyon, Crystal Springs, Malad Gorge, Niagara Springs ak Ritter Island"
+    ]
+   ],
+   "notes": [
+    "Akifè Snake River Plain an tounen sou sifas la isit la, nan Thousand Springs toupre Twin Falls (USGS Ground Water Atlas)."
+   ],
+   "aqn": "sistèm akwifè Snake River Plain",
+   "safe": [
+    "Wout ki desann Niagara Springs ak Ritter Island yo etwat e apik; kite machin kan ak trelè yo anwo a.",
+    "Kenbe bèt kay yo ak yon lès 6 pye."
+   ]
+  },
+  "ichetucknee-springs": {
+   "n": "Sous Ichetucknee",
+   "where": "Columbia County ak Suwannee County, Florid · tèt rivyè Ichetucknee",
+   "facts": [
+    [
+     "Sous yo",
+     "Uit gwo sous, ak anpil ti koule dlo, bay rivyè Ichetucknee dlo; premye a se Ichetucknee Headspring"
+    ],
+    [
+     "Rivyè a",
+     "Pak la pwoteje 3.5 mil rivyè a, ki kontinye yon de mil pi lwen pou l rankontre rivyè Santa Fe ki nwa e ki chaje ak tanen"
+    ],
+    [
+     "Tanperati",
+     "72°F tout ane a"
+    ],
+    [
+     "Pwoteje sous la",
+     "Yo te mete Ichetucknee Trace ki toupre a apa pou retire menas min ak polisyon dlo anba tè sou sa yo panse ki se yon gwo chemen anba tè ki mennen nan sous yo"
+    ]
+   ],
+   "notes": [
+    "Zèb anba dlo k ap balanse nan kouran an se yon pati enpòtan nan lavi anba dlo rivyè a.",
+    "Kastò, lout, pwason gar, tòti karapas mou, kodenn sovaj, kanna bwa ak zwazo limpkin ap viv nan pak la."
+   ],
+   "aqn": "sistèm akwifè Floridan",
+   "safe": [
+    "Tout moun dwe soti nan rivyè a anvan 6 è diswa."
+   ]
+  },
+  "rainbow-springs": {
+   "n": "Sous Rainbow",
+   "where": "Marion County, Florid, toupre Dunnellon · tèt rivyè Rainbow",
+   "facts": [
+    [
+     "Gwosè",
+     "Youn nan 33 sistèm sous premye gwosè Florid yo, ak an mwayèn 763 pye kib pa segonn, anviwon 493 milyon galon pa jou"
+    ],
+    [
+     "Rivyè a",
+     "Li koule anviwon 5.7 mil rive nan rivyè Withlacoochee"
+    ],
+    [
+     "Nitrat",
+     "Nitrat nan sous yo pi wo pase jan li te ye anvan. Objektif distri a se anba 0.35 mg/L; pwòp mezi li nan Rainbow Springs te monte soti anviwon 1.6 mg/L nan mitan ane 2000 yo rive prèske 3 mg/L nan dènye ane yo"
+    ],
+    [
+     "Debi",
+     "Distri a rapòte rivyè a kenbe anviwon 99% debi natirèl li"
+    ],
+    [
+     "Klète",
+     "Dlo pati anwo rivyè a klè anpil anpil, plis pase 200 pye"
+    ]
+   ],
+   "notes": [
+    "Yo te jwenn fosfat wòch di isit la an 1890 e yo te fouye l, sitou sou pati anba rivyè a."
+   ],
+   "aqn": "sistèm akwifè Floridan"
+  },
+  "san-marcos-springs": {
+   "n": "Sous San Marcos (Spring Lake)",
+   "where": "San Marcos, Texas · tèt rivyè San Marcos",
+   "facts": [
+    [
+     "Gwosè",
+     "Dezyèm pi gwo sistèm sous nan Texas; plis pase 200 sous soti nan twa gwo fant ak anpil ti ouvèti pou antre nan Spring Lake"
+    ],
+    [
+     "Li pa janm sèch",
+     "Yo pa janm sispann koule nan tout istwa ki ekri"
+    ],
+    [
+     "Debi",
+     "An mwayèn anviwon 152 pye kib pa segonn; debi ki pi ba yo anrejistre, 46, te rive an 1956"
+    ],
+    [
+     "Lavi ki ra",
+     "Uit espès ki menase oswa an danje ap viv nan sous yo ak rivyè a, pami yo diri sovaj Texas, ki pa pouse okenn lòt kote, fountain darter ak salamann avèg Texas"
+    ],
+    [
+     "Dlo yo pataje",
+     "Menm akifè Edwards la bay plis pase yon milyon moun dlo pou bwè nan sant Texas"
+    ]
+   ],
+   "notes": [
+    "Akeyològ konte tè alantou sous yo pami kote moun viv depi pi lontan nan Amerik di Nò."
+   ],
+   "aqn": "akwifè Edwards"
+  },
+  "montezuma-well": {
+   "n": "Montezuma Well (Pi Montezuma)",
+   "where": "Verde Valley, Arizona (Montezuma Castle National Monument)",
+   "facts": [
+    [
+     "Kijan li te fòme",
+     "Dlo sous la te fouye yon kavèn anba tè jiskaske plafon li te tonbe, li kite twou nan tè yo wè jodi a"
+    ],
+    [
+     "Debi",
+     "Anviwon 1.5 milyon galon dlo nèf chak jou"
+    ],
+    [
+     "Lavi yo pa jwenn okenn lòt kote",
+     "Yon anfipòd, yon sansi, yon eskòpyon dlo ak yon kalmason ap viv isit la e okenn lòt kote nan mond lan; sansi yo manje anfipòd olye yo souse san"
+    ],
+    [
+     "Dlo",
+     "Yon nivo asenik ki wo limite ki lòt lavi dlo ki ka viv isit la; dlo k ap soti a pote prèske 600 liv mineral ki fonn pa jou"
+    ]
+   ],
+   "notes": [
+    "Gen kay nan falèz sou rebò wòch yo. Pèp Hohokam, Sinagua, epi pita Yavapai ak Apache te fè kay yo nan the Well (fich Northern Arizona University)."
+   ],
+   "safe": [
+    "Pa bwè dlo sa a: li gen anpil asenik (NPS).",
+    "Bèt ki isit yo pa viv okenn lòt kote. Rete sou chemen an epi pa deranje dlo a."
+   ]
+  },
+  "metolius-springs": {
+   "n": "Sous Metolius",
+   "where": "Nan pye Black Butte, toupre Camp Sherman, Oregon (Deschutes National Forest)",
+   "facts": [
+    [
+     "Yon rivyè ki soti nan yon sous",
+     "De sous nan pye Black Butte rankontre pou fòme rivyè Metolius, ak yon debi 67 a 130 pye kib pa segonn"
+    ],
+    [
+     "Ki kote dlo a soti",
+     "Dlo a antre nan mòn vòlkanik la pa fant ki nan wòch la epi li pase anba Black Butte rive nan sous yo"
+    ],
+    [
+     "Li pa chanje",
+     "Paske se sous ki bay rivyè a dlo, tanperati mwayèn li rete toupre 48°F tout ane a"
+    ],
+    [
+     "L ap bese",
+     "Tèt rivyè a kontinye koule toupre nivo ki pi ba nan istwa malgre plizyè ane nèj prèske nòmal; ajans dlo Oregon di kantite total lapli ak nèj ki tonbe konte plis pase nèj ki anpile isit la"
+    ]
+   ],
+   "notes": [
+    "Oregon Encyclopedia nonmen rivyè a kòm yon kote sakre pou pèp Wasco, Warm Springs ak Northern Paiute nan Confederated Tribes of Warm Springs. Atlas sa a nonmen l e li pa dekri l.",
+    "Ou rive nan tèt rivyè a pa yon ti chemen kout sou tè fanmi Sam Johnson te bay Sèvis Forè a nan ane 1960 yo."
+   ]
+  },
+  "ash-meadows-springs": {
+   "n": "Sous Ash Meadows",
+   "where": "Amargosa Valley, Nye County, Nevada (Ash Meadows National Wildlife Refuge)",
+   "facts": [
+    [
+     "Dlo a",
+     "Dlo fosil ki soti nan ansyen akifè anba tè ap koule plizyè milye galon pa minit, tè a chofe l"
+    ],
+    [
+     "Crystal Spring",
+     "Anviwon 2,800 galon pa minit, apeprè 15 pye pwofondè, ak 87°F ki pa chanje"
+    ],
+    [
+     "Sous",
+     "Sèt gwo sous bay plis pase 500 galon pa minit, ak omwen 25 ki pi piti"
+    ],
+    [
+     "Lavi yo pa jwenn okenn lòt kote",
+     "Dezyèm pi gwo konsantrasyon espès andemik nan Amerik di Nò; nan sous li yo gen de kalite pupfish, yon ti pwason speckled dace, dis kalmason sous, de pinèz dlo ak yon vonvon dlo rapid"
+    ],
+    [
+     "Devils Hole",
+     "Yon kavèn plen dlo anndan refij la, kay pupfish Devils Hole la, ki pi piti e ki pi ra nan mond lan"
+    ]
+   ],
+   "notes": [
+    "Yon lè nivo dlo nan Devils Hole te kòmanse bese; pwoteje pupfish li a te ede sove oazis la, e yo te kreye refij la 18 jen 1984 (U.S. Fish & Wildlife Service)."
+   ],
+   "care": "U.S. Fish & Wildlife Service; Devils Hole se National Park Service (Death Valley) ki okipe l",
+   "aqn": "akwifè kabonat anba rezèv la (anplwaye rezèv la, PBS)",
+   "safe": [
+    "Basen sa yo gen pwason ak kalmason ki pa viv okenn lòt kote. Rete sou pasrèl yo ak chemen yo epi pa antre nan dlo a.",
+    "Se youn nan kote ki pi cho e pi sèk nan peyi a: pote anpil dlo."
+   ]
+  },
+  "saratoga-springs": {
+   "n": "Sous mineral Saratoga Spa",
+   "where": "Saratoga Spa State Park, Saratoga Springs, New York",
+   "facts": [
+    [
+     "Sous yo",
+     "Plis pase dis sous ki gen non nan pak la, soti nan State Seal ak Ferndell ki dous e ki pa gen gaz, rive nan Hathorn #3, ki pi sale e ki gen plis mineral"
+    ],
+    [
+     "Sous k ap jayi",
+     "Sous mineral k ap jayi natirèlman sou Geyser Creek; Island Spouter bati yon ti bit tuf, yon kwout mineral, anba l"
+    ],
+    [
+     "Sa ki nan Hathorn #3",
+     "Pou chak lit: anviwon 2,690 mg sodyòm, 6,470 mg klori ak 17,000 mg solid ki fonn"
+    ],
+    [
+     "Yo ponpe l",
+     "Lontan yo te konn ponpe gaz asid kabonik nan pi isit la, sa ki te fè anpil sous sispann koule"
+    ],
+    [
+     "Ki kote li soti",
+     "Sous yo monte nan fant sou Saratoga Fault, ki kouri anviwon 65 mil soti Whitehall rive Albany"
+    ]
+   ],
+   "notes": [
+    "Mohawk yo te vin sou tè sa a pou kote yo te konn fè lachas, epi, jan pak la di l, yo te byen vit dekouvri dlo mineral ki t ap bouyi soti nan fant tè a (NY State Parks)."
+   ],
+   "safe": [
+    "Plizyè sous sale anpil: Hathorn #3 gen anviwon 2,690 mg sodyòm nan yon lit (NY State Parks). Si ou dwe veye sèl, gade tablo pak la anvan ou bwè.",
+    "Gid pak la pa bay okenn lòt konsèy sante sou bwè dlo a. Goute l ti gòje pa ti gòje."
+   ]
+  },
+  "giant-springs": {
+   "n": "Giant Springs",
+   "where": "Giant Springs State Park, jis deyò Great Falls, Montana",
+   "facts": [
+    [
+     "Debi",
+     "Plis pase 156 milyon galon dlo pa jou"
+    ],
+    [
+     "Roe River",
+     "Dlo sous yo koule al nan Roe River, Guinness Book of World Records te mete l yon lè kòm rivyè ki pi kout nan mond lan"
+    ],
+    [
+     "Premye dosye ekri",
+     "Ekspedisyon Lewis ak Clark la te note sous yo an 1805"
+    ],
+    [
+     "Elvaj pwason",
+     "Giant Springs Fish Hatchery fè pati pak la; vizitè ka bay pwason manje nan basen pou moun gade a"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay tanperati dlo a, akifè li soti a, ni laj li"
+    ]
+   ],
+   "notes": [
+    "Yon pak pou lajounen sèlman, san kan (Montana State Parks)."
+   ],
+   "safe": [
+    "Paj pak la pa di anyen sou bwè dlo sous la oswa naje ladan l. Trete l tankou nenpòt dlo sifas ki pa trete: pa bwè l sof si pak la di ou kapab."
+   ]
+  },
+  "boiling-springs-pa": {
+   "n": "Sous Boiling Springs",
+   "where": "Boiling Springs, Cumberland County, Pennsylvania",
+   "facts": [
+    [
+     "Sous yo",
+     "30 sous natirèl; pi gwo a yo rele l the Bubble"
+    ],
+    [
+     "Debi",
+     "Anviwon 22 milyon galon ameriken pa jou antou"
+    ],
+    [
+     "Tanperati",
+     "Anviwon 55.5 a 55.8 °F tout ane a. 'Boiling' vle di dlo a ap pouse monte, se pa chalè: li rete fre"
+    ],
+    [
+     "Ki kote li soti",
+     "Lapli ki desann sou South Mountain tounen dlo anba tè. De miray wòch di yo rele diabaz kenbe yon pati ladan l nan yon V anba tè, epi presyon an pouse l monte"
+    ],
+    [
+     "Ki kote li ale",
+     "Sous yo bay Children's Lake dlo, epi lak la koule al nan Yellow Breeches Creek"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay sa yo mezire nan dlo a, ki moun k ap pran swen sous yo, ni okenn konsèy sou bwè l"
+    ]
+   ],
+   "notes": [
+    "Paj sa a chita sou yon sèl atik ansiklopedi. Nou toujou bezwen yon sous ajans oswa etid; nou pa t ka jwenn paj Pennsylvania Fish and Boat Commission an."
+   ],
+   "care": "Sous nou an pa nonmen l",
+   "safe": [
+    "Dapre sous nou an, anpil nan dlo anba tè isit la asid, epi li pa bay okenn konsèy sou bwè l. Pa bwè nan sous yo oswa nan lak la sou baz paj sa a; mande founisè dlo lokal la oswa eta a."
+   ]
+  }
+ },
+ "aquifers": {
+  "floridan-aquifer-system": {
+   "n": "Sistèm akifè Floridan",
+   "rock": "Wòch kalkè ak dolomit",
+   "intro": "Youn nan akifè ki bay plis dlo nan peyi a, anba tout Florid ak yon pati nan twa lòt eta.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anba anviwon 100,000 mil kare: tout Florid, sid Alabama, sidès Georgia ak sid South Carolina"
+    ],
+    [
+     "Wòch la",
+     "Wòch kalkè ak dolomit epè, anviwon 250 pye epesè nan sant-sid Georgia ak anviwon 3,000 pye nan sid Florid"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 3 milya galon dlo dous pa jou"
+    ],
+    [
+     "Ki moun ki bwè l",
+     "Savannah, Brunswick, Jacksonville, Tallahassee, Orlando ak St. Petersburg, pami lòt, plis fèm ak endistri"
+    ],
+    [
+     "Sous",
+     "Florid gen 27 nan 78 pi gwo sous (premye gwosè) peyi a, e yo tout soti nan akifè Upper Floridan"
+    ],
+    [
+     "Nivo k ap bese",
+     "Presyon dlo a te bese plis pase 10 pye nan twa rejyon"
+    ],
+    [
+     "Dlo sale",
+     "Rive 1986 dlo sale te antre sèlman nan kèk ti zòn lokal"
+    ],
+    [
+     "Twou nan tè",
+     "Yo fòme kote dlo fonn wòch kalkè a, e gwo ponpaj ka lakòz tè a tonbe"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante konte ou a."
+   ]
+  },
+  "biscayne-aquifer": {
+   "n": "Akifè Biscayne",
+   "rock": "Wòch kalkè ki gen anpil twou",
+   "intro": "Akifè kalkè ki pa fon anba Miami ak Fort Lauderdale, epi sèl sous dlo pou bwè pou plizyè milyon moun.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anba anviwon 4,000 mil kare nan sid Florid: konte Dade ak Broward ak sidès konte Palm Beach"
+    ],
+    [
+     "Wòch la",
+     "Pifò se wòch kalkè ki gen anpil twou, kèk pye epesè sou bò lwès li ak anviwon 240 pye toupre kòt la"
+    ],
+    [
+     "Ki moun ki bwè l",
+     "Miami, Fort Lauderdale ak Hialeah; Florida Keys yo jwenn dlo li pa tiyo. Se te sèl sous dlo pou bwè pou anviwon 3 milyon moun"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 786 milyon galon pa jou, apeprè 70 pousan pou dlo piblik"
+    ],
+    [
+     "Li polye fasil",
+     "Li pa fon, li toupre sifas la e li gen anpil twou, kidonk sa ki tonbe atè rive ladan l byen vit"
+    ],
+    [
+     "Dlo sale",
+     "Kanal drenaj ak chan pi yo fè dlo dous la bese e yo kite dlo sale antre pi fon nan tè a; estrikti kontwòl sou kòt la ede kenbe l"
+    ],
+    [
+     "Kanal",
+     "Kanal yo konekte dirèkteman ak akifè a, kidonk polisyon nan yon kanal ka gaye vit"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante konte ou a.",
+    "Paske akifè sa a polye fasil konsa, sa ki tonbe atè oswa ki desann nan yon kanal dlo lapli enpòtan. Pote lwil ki fin sèvi, penti ak pwodui chimik nan yon kote yo ranmase yo."
+   ]
+  },
+  "sand-and-gravel-aquifer": {
+   "n": "Akifè sab ak gravye",
+   "rock": "Sab ak gravye ak kouch ajil",
+   "intro": "Akifè ki pa fon nan lwès Panhandle Florid ak sidwès Alabama.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anviwon 6,500 mil kare nan sidwès Alabama ak bout lwès Florida Panhandle"
+    ],
+    [
+     "Tè a",
+     "Kouch sab ak gravye ak kouch ajil, ki vin epè rive anviwon 1,400 pye nan sidwès Alabama"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 150 milyon galon pa jou, 44 pousan ladan l pou dlo piblik"
+    ],
+    [
+     "Li polye fasil",
+     "Akifè ki pa fon tankou sa a polye fasil. Pati anwo li kontamine nan plizyè kote nan twa konte ki pi nan lwès Florid, pami yo ak dechè kreyozòt ki soti nan yon izin ki trete bwa toupre Pensacola"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante konte ou a."
+   ]
+  },
+  "southeastern-coastal-plain-aquifer-system": {
+   "n": "Sistèm akifè plèn kotyè Sidès la",
+   "rock": "Sab, gravye, limon ak ajil",
+   "intro": "Akifè sab anba plèn kotyè Alabama, Georgia, South Carolina ak Mississippi.",
+   "pts": [
+    [
+     "Ki kote",
+     "Alabama, Georgia ak South Carolina, li rive yon ti kras nan nò Florid ak nan lwès atravè yon gwo pati Mississippi"
+    ],
+    [
+     "Tè a",
+     "Sab, gravye, limon ak ajil; yon kouch lakre epè fèmen kèk pati ladan l nan Alabama ak Mississippi"
+    ],
+    [
+     "Akifè li yo",
+     "Yo pote non rivyè: akifè Chickasawhay River, Pearl River, Chattahoochee River ak Black Warrior River"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 574 milyon galon pa jou; dlo piblik se pi gwo itilizasyon an"
+    ],
+    [
+     "Sèl",
+     "Dlo a vin pi sale lè w ap pwoche kòt la. Anviwon yon tyè akifè Black Warrior River la gen dlo ki twò sale pou bwè san tretman"
+    ],
+    [
+     "Fè",
+     "Fè ki fonn nan dlo a wo nan bann ki kouri bò kote zòn kote akifè yo rive sou sifas la"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante konte ou a."
+   ]
+  },
+  "piedmont-and-blue-ridge-aquifers": {
+   "n": "Akifè Piedmont ak Blue Ridge",
+   "rock": "Wòch kristal di",
+   "intro": "Dlo ki rete nan tè dekonpoze ak nan fant wòch Piedmont ak Blue Ridge.",
+   "pts": [
+    [
+     "Ki kote",
+     "Sant-lès Alabama, nòdwès Georgia ak lwès South Carolina"
+    ],
+    [
+     "Wòch la",
+     "Gnays, chis, kwatzit, mab, granit ak lòt wòch di"
+    ],
+    [
+     "Ki kote dlo a ye",
+     "Pifò ladan l rete nan kouch wòch ki dekonpoze anwo wòch fon an; wòch fon an menm kenbe dlo sitou nan fant"
+    ],
+    [
+     "Pi",
+     "Yon pi òdinè bay anviwon 15 a 20 galon pa minit"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Anviwon 100 milyon galon pa jou, pifò ladan l se kay ak ti biznis ki gen pwòp pi yo"
+    ],
+    [
+     "Kalite",
+     "An jeneral li bon pou bwè, menm si fliyorid, fè, manganèz e pafwa silfat ka wo. Yo ka trete fè ak manganèz la anjeneral"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante konte ou a.",
+    "Pifò dlo isit la soti nan pi prive. Si ou gen youn, se ou menm ki pou teste l: omwen yon fwa pa ane."
+   ]
+  },
+  "cape-cod-aquifer": {
+   "n": "Akifè glasye Cape Cod",
+   "rock": "Sab ak gravye glasye",
+   "intro": "Sab ak gravye kouch glas la kite, ki kenbe tout dlo dous anba tè Cape Cod.",
+   "pts": [
+    [
+     "Tè a",
+     "Pifò se gwo sab ak gravye glas k ap fonn te charye, ak kouch ajil, limon ak till. Depo glasye yo gen 100 a anviwon 1,000 pye epesè"
+    ],
+    [
+     "Konbyen yo rale",
+     "16 milyon galon pa jou, pifò ladan l pou kay ak biznis"
+    ],
+    [
+     "Kalite",
+     "An jeneral li bon pou pifò itilizasyon, ak fè, manganèz ak silfi idwojèn nan kèk kote"
+    ],
+    [
+     "Sa ki menase l",
+     "Azòt ki soti nan dlo egou, fòs septik, gaz ak angrè; sèl yo mete sou wout; pil fatra; ak dlo sale k ap antre"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Sou Cape la, azòt ki soti nan fòs septik ak angrè rive nan dlo pou bwè a. Sèvi ak ti kras angrè epi kenbe fòs septik ou an bon eta."
+   ]
+  },
+  "long-island-aquifers": {
+   "n": "Akifè Long Island",
+   "rock": "Sab ak gravye an kouch",
+   "intro": "Akifè sab ak gravye youn sou lòt ki prèske sèl sous dlo Long Island.",
+   "pts": [
+    [
+     "Ki kote",
+     "Long Island, New York: konte Kings, Queens, Nassau ak Suffolk"
+    ],
+    [
+     "Kouch yo",
+     "Sab ak gravye glasye anwo (jiska anviwon 600 pye), apre sa sab Magothy (jiska 1,000 pye) ak sab ak gravye Lloyd (jiska 500 pye)"
+    ],
+    [
+     "Ki moun ki bwè l",
+     "Anviwon 2.8 milyon moun; dlo anba tè se te prèske sèl sous dlo yo"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 469 milyon galon pa jou, 71 pousan pou dlo piblik"
+    ],
+    [
+     "Dlo sale",
+     "Dlo sale antre e li fè yon gwo pati nan dlo anba tè Kings ak Queens pa bon pou bwè"
+    ],
+    [
+     "Polisyon",
+     "Fòs septik, lwil ak gazolin ki tonbe atè ak pestisid kontamine akifè glasye anwo a nan Nassau ak lwès Suffolk"
+    ],
+    [
+     "Dlo ki wonje",
+     "Dlo a souvan asid (pH anba 6), sa ki fè l wonje tiyo, e li gen anpil fè nan kèk kote"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Dlo sa a wonje tiyo. Si kay ou gen vye tiyo, mande moun ki ba ou dlo a ki sa pou teste."
+   ]
+  },
+  "northeast-carbonate-rock-aquifers": {
+   "n": "Akifè wòch kabonat New York ak New England",
+   "rock": "Wòch kalkè, dolomit ak mab",
+   "intro": "Akifè kalkè ak mab nan lwès New York ak nan vale lwès New England.",
+   "pts": [
+    [
+     "Ki kote",
+     "Kèk pati nan lwès New York (basen Lake Erie–Niagara River) ak lwès Massachusetts (basen anwo rivyè Housatonic), pami lòt zòn"
+    ],
+    [
+     "Ki kote dlo a ye",
+     "Nan fant ak ant kouch wòch la, ak nan ouvèti ki vin pi laj pandan dlo ap fonn li"
+    ],
+    [
+     "Pi",
+     "Pifò pi nan wòch kalkè toupre Lake Erie bay anviwon 30 galon pa minit; nan basen Housatonic valè mitan an se anviwon 9"
+    ],
+    [
+     "Kalite",
+     "Dlo ki di anpil. Toupre Lake Erie, silfat ak klori souvan wo e dlo a vin pi mal lè w ap desann pi fon"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay konbyen yo rale ni ki moun ki sèvi ak li"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "mid-atlantic-valley-fill-aquifers": {
+   "n": "Akifè ranpli vale nan Pennsylvania, New Jersey ak West Virginia",
+   "rock": "Sab ak gravye nan vale rivyè",
+   "intro": "Pòch sab ak gravye separe sou longè gwo vale rivyè yo, glasye ak ti rivyè kite.",
+   "pts": [
+    [
+     "Ki kote",
+     "Kèk pati nan Pennsylvania, New Jersey ak West Virginia, sitou bò rivyè Allegheny, Ohio, Susquehanna, Kanawha ak Monongahela"
+    ],
+    [
+     "Tè a",
+     "Sab ak gravye ki soti nan dlo glasye k ap fonn ak ti rivyè, nan ranpli vale ki pifò pa konekte youn ak lòt"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 320 milyon galon pa jou; kay ak biznis sèvi ak plis, apre sa dlo piblik"
+    ],
+    [
+     "Kalite",
+     "An jeneral li bon pou bay vil dlo men li di, ak fè, klori, silfat ak nitrat ki wo nan kèk kote. Nitrat la soti sou sifas tè a"
+    ],
+    [
+     "Li polye fasil",
+     "Akifè ki pa fon tankou sa yo ekspoze ak kontaminasyon ki soti anwo"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "northern-piedmont-and-blue-ridge-aquifers": {
+   "n": "Akifè Piedmont ak Blue Ridge (Mid-Atlantic)",
+   "rock": "Wòch kristal, sedimantè ak kabonat",
+   "intro": "Dlo nan tè dekonpoze ak nan wòch fann Piedmont ak Blue Ridge, depi Pennsylvania rive North Carolina.",
+   "pts": [
+    [
+     "Ki kote",
+     "Piedmont ak Blue Ridge nan kèk pati Pennsylvania, New Jersey, Maryland, Virginia ak North Carolina"
+    ],
+    [
+     "Ki kote dlo a ye",
+     "Pifò ladan l estoke nan kouch wòch ki dekonpoze anwo wòch fon an; wòch fon an kenbe l nan fant, e wòch kalkè kenbe l nan ouvèti dlo fouye"
+    ],
+    [
+     "Pi",
+     "Pi nan wòch kristalin bay an mwayèn 18 galon pa minit; pi nan grè anviwon 80, nan chis ajil anviwon 12"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 634 milyon galon pa jou antou"
+    ],
+    [
+     "Kalite",
+     "Fè, manganèz ak silfat bay pwoblèm nan kèk kote, e pi fon nan ansyen basen yo ka sale"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "basin-and-range-aquifers-az-ut-nm": {
+   "n": "Akifè Basin and Range (Arizona, Utah, New Mexico)",
+   "rock": "Sab ak gravye ki ranpli basen dezè",
+   "intro": "Dlo ki rete nan gravye ak sab ki ranpli anviwon 120 basen dezè ant chenn mòn.",
+   "pts": [
+    [
+     "Ki kote",
+     "Sid Arizona, lwès Utah ak sidwès New Mexico"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Sitou fèm, ak yon pati k ap grandi pou vil yo. Ponpaj la pi fò toupre Phoenix, Tucson, Salt Lake City ak Provo"
+    ],
+    [
+     "Dlo k ap bese",
+     "Rive 1980 nivo dlo a te bese plis pase 450 pye nan kèk pati Arizona, ak plis pase 70 pye nan kèk pati Utah"
+    ],
+    [
+     "Tè k ap desann",
+     "Anviwon 3,000 mil kare nan Arizona te desann, nan kèk kote plis pase 15 pye, e fant yo rele fisi tè te louvri"
+    ],
+    [
+     "Kalite",
+     "Pifò dlo a dous, men li sale nan mitan kèk basen, e fliyorid nan kèk pati Arizona rive jiska senk fwa limit pou dlo pou bwè"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Nivo dlo isit la bese kote yo ponpe anpil. Dlo ou ekonomize lakay rete nan akifè a.",
+    "Kote fliyorid wo natirèlman, mèt pi prive dwe mande depatman sante yo sou tès, sitou pou dlo timoun ap bwè."
+   ]
+  },
+  "basin-and-range-aquifers-nv-ca": {
+   "n": "Akifè Basin and Range (dezè Nevada ak Kalifòni)",
+   "rock": "Ranpli basen, wòch kalkè ak wòch vòlkan",
+   "intro": "Akifè dezè anba pifò Nevada ak pati sèk nan lès ak sid Kalifòni.",
+   "pts": [
+    [
+     "Ki kote",
+     "Pifò Nevada ak kèk pati nan lès ak sid Kalifòni, li rive nan eta vwazen yo"
+    ],
+    [
+     "Wòch la",
+     "Sab ak gravye ki ranpli basen yo, wòch kalkè ak dolomit, ak wòch vòlkanik"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 1,760,000 acre-pye pa ane: anviwon 77 pousan pou fèm yo wouze ak 18 pousan pou dlo piblik"
+    ],
+    [
+     "Dlo k ap bese",
+     "Gwo bès nan Antelope Valley nan Kalifòni; anviwon 100 pye nan Pahrump Valley; prèske 80 pye toupre Palm Springs ant 1936 ak 1967"
+    ],
+    [
+     "Sèl",
+     "Dlo anba kabann lak sèk ka yon ti jan sale, e nan twou tankou Death Valley li ka pi sale pase lanmè"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Nivo dlo isit la bese kote yo ponpe anpil. Dlo ou ekonomize lakay rete nan akifè a."
+   ]
+  },
+  "rio-grande-aquifer-system": {
+   "n": "Sistèm akifè Rio Grande",
+   "rock": "Ranpli basen sab ak gravye",
+   "intro": "Akifè sou longè Rio Grande kote Albuquerque, Santa Fe ak Las Cruces pran dlo.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anviwon 70,000 mil kare nan sid Colorado, sant New Mexico ak lwès Texas"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 1,200,000 acre-pye dlo dous pa ane: 77 pousan pou fèm ak 15 pousan pou dlo piblik, sitou Albuquerque, Las Cruces ak Santa Fe"
+    ],
+    [
+     "Dlo k ap bese",
+     "Anviwon 60 pye toupre Albuquerque (1907–1979), anviwon 100 pye toupre Santa Fe (1947–1982), ak plis pase 80 pye nan basen Animas"
+    ],
+    [
+     "Sèl",
+     "Kote nivo dlo anba tè a pa fon, evaporasyon konsantre sèl yo. Irigasyon kite yon kouch yon ti jan sale anwo akifè a toupre Las Cruces"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Nivo dlo isit la bese kote yo ponpe anpil. Dlo ou ekonomize lakay rete nan akifè a."
+   ]
+  },
+  "colorado-plateaus-aquifers": {
+   "n": "Akifè Plato Colorado yo",
+   "rock": "Grè ak lòt wòch an kouch",
+   "intro": "Kat akifè wòch anba peyi kanyon kote Colorado, Utah, Arizona ak New Mexico kontre.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anviwon 110,000 mil kare nan lwès Colorado, lès Utah, nòdès Arizona ak nòdwès New Mexico"
+    ],
+    [
+     "Akifè li yo",
+     "Uinta-Animas, Mesaverde, sistèm Dakota-Glen Canyon ak Coconino-De Chelly"
+    ],
+    [
+     "Sous Grand Canyon",
+     "Sous ki soti nan Redwall Limestone nan Grand Canyon jwenn yon pati nan dlo yo nan akifè Coconino-De Chelly"
+    ],
+    [
+     "Kalite",
+     "Li ase bon pou fèm ak kay nan yon gwo pati rejyon an, men li sale anpil nan kèk pati akifè Mesaverde ak Glen Canyon"
+    ],
+    [
+     "Sa ki menase l",
+     "Dlo sale k ap monte nan fant, twou tès petwòl ki mal bouche ak pi enjeksyon k ap koule gate kèk dlo; efè min sou akifè Mesaverde a bay enkyetid"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Nivo dlo isit la bese kote yo ponpe anpil. Dlo ou ekonomize lakay rete nan akifè a."
+   ]
+  },
+  "south-platte-valley-aquifer": {
+   "n": "Akifè vale rivyè South Platte",
+   "rock": "Gravye, sab, limon ak ajil rivyè",
+   "intro": "Yon bann gravye rivyè anba vale South Platte nan lès Colorado.",
+   "pts": [
+    [
+     "Ki kote",
+     "Bò rivyè South Platte sou anviwon 200 mil, soti nan zòn Denver rive bò fwontyè Nebraska"
+    ],
+    [
+     "Tè a",
+     "Gravye ki pa kole, sab, limon ak ajil, 20 a 200 pye epesè"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 847,000 acre-pye pa ane, anviwon 94 pousan pou irigasyon"
+    ],
+    [
+     "Dlo k ap bese",
+     "Jiska 35 pye nan kèk kote ant 1947 ak 1970"
+    ],
+    [
+     "Kalite",
+     "Li di anpil e li chaje ak mineral, plis toujou anba rivyè a bò Sterling, ak fè, nitrat oswa klori nan kèk kote ki chanje gou li e ki fè l mwens bon pou bwè"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "central-valley-aquifer-system": {
+   "n": "Sistèm akifè Central Valley",
+   "rock": "Sab ak gravye melanje ak limon ak ajil",
+   "intro": "Akifè anba Central Valley Kalifòni, yo ponpe sitou pou wouze jaden.",
+   "pts": [
+    [
+     "Ki kote",
+     "Li plen Vale Santral la, yon basen long anviwon 400 mil"
+    ],
+    [
+     "Konbyen yo rale",
+     "10.1 milyon acre-pye an 1985, pifò ladan l pou wouze rekòt; li te rive nan pi wo nivo li, 15 milyon, an 1977"
+    ],
+    [
+     "Dlo k ap bese",
+     "Jiska 400 pye nan kèk kote nan ane 1960 ak 1970 yo, sitou nan San Joaquin Valley"
+    ],
+    [
+     "Tè k ap desann",
+     "Rive 1977 anviwon 5,200 mil kare te desann omwen yon pye. Nan sidwès Mendota tè a te desann prèske 30 pye"
+    ],
+    [
+     "Li desann ankò",
+     "Tè a te desann ankò lè dlo rivyè te manke e ponpaj la te monte: an 1976–77, 1986–92, 2007–09 ak 2012–2015. Yo jwenn nouvo desant tè toupre Madera"
+    ],
+    [
+     "Sa desant tè a koute",
+     "Ponpaj depi anviwon ane 1920 yo peze akifè a tèlman li pap janm ka kenbe menm kantite dlo ankò. Desant tè a diminye kantite dlo Delta-Mendota Canal ak California Aqueduct ka pote"
+    ],
+    [
+     "Kalite",
+     "Selenyòm wo anpil nan dlo anba tè ki pa fon sou bò lwès San Joaquin Valley, e gen bò, nitrat ak pestisid DBCP nan kèk pati sistèm nan"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Si w ap bwè dlo yon pi prive nan zòn agrikòl, mande konte ou sou tès pou nitrat, sitou si yon tibebe ap bwè lèt an poud ki fèt ak dlo a."
+   ]
+  },
+  "high-plains-aquifer-southern": {
+   "n": "Akifè High Plains (Ogallala), Texas ak Oklahoma",
+   "rock": "Gravye, sab, limon ak ajil",
+   "intro": "Pwent sid gwo akifè anba Plèn yo, ki bese sitou paske yo wouze jaden.",
+   "pts": [
+    [
+     "Ki kote",
+     "Panhandle Texas ak Oklahoma yo; yon pati nan yon akifè ki pi gwo anpil nan nò"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 4.5 milya galon pa jou, sitou pou wouze rekòt"
+    ],
+    [
+     "Dlo k ap bese",
+     "Nivo yo te bese 50 a plis pase 100 pye nan pati nò Southern High Plains Texas ak 10 a 50 pye nan pifò lòt kote; nan kèk kote yo te monte"
+    ],
+    [
+     "Sous",
+     "Li vide natirèlman nan ti koule dlo ak sous sou bò lès li ak sou rivyè Canadian"
+    ],
+    [
+     "Kalite",
+     "Pifò dous, li vin gen plis mineral lè w ap desann nan sid"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Nivo dlo isit la bese kote yo ponpe anpil. Dlo ou ekonomize lakay rete nan akifè a."
+   ]
+  },
+  "edwards-trinity-aquifer-system": {
+   "n": "Sistèm akifè Edwards-Trinity",
+   "rock": "Wòch kalkè, grè ak chis",
+   "intro": "Akifè kalkè nan mitan Texas, sous dlo San Antonio ak sous Comal ak San Marcos.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anviwon 77,000 mil kare soti nan lwès Texas rive nan sidès Oklahoma, an twa pati: akifè Edwards-Trinity, Edwards ak Trinity"
+    ],
+    [
+     "Ki moun ki bwè l",
+     "San Antonio te pran tout dlo li nan Edwards; Austin, Dallas–Fort Worth ak Waco depann de akifè sa yo tou"
+    ],
+    [
+     "Konbyen yo rale",
+     "Anviwon 794 milyon galon pa jou, plis pase mwatye soti nan Edwards"
+    ],
+    [
+     "Sous",
+     "Comal Springs ak San Marcos Springs soti nan Edwards. Comanche Springs nan Fort Stockton te sispann koule akòz ponpaj"
+    ],
+    [
+     "Dlo k ap bese",
+     "Plis pase 700 pye toupre Waco (1900–1988) ak plis pase 550 pye nan lès konte Tarrant (1955–1976)"
+    ],
+    [
+     "Sèl",
+     "Dlo dous Edwards la vin sale lòt bò yon limit yo rele liy move dlo a, e sechrès fè moun pè dlo sale a antre"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Nivo dlo isit la bese kote yo ponpe anpil. Dlo ou ekonomize lakay rete nan akifè a."
+   ]
+  },
+  "snake-river-plain-aquifer": {
+   "n": "Sistèm akifè plèn rivyè Snake",
+   "rock": "Lav bazalt ak depo rivyè",
+   "intro": "Akifè anba plèn lav sid Idaho, ki tounen sou sifas nan sous ki gwo anpil.",
+   "pts": [
+    [
+     "Ki kote",
+     "Sid Idaho, soti toupre Yellowstone rive nan fwontyè Oregon"
+    ],
+    [
+     "Wòch la",
+     "Sitou lav bazalt ak kouch sediman anba plèn lès la; sitou depo rivyè ki pa kole anba plèn lwès la"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Anviwon 5,300 pi te wouze anviwon yon milyon acres tè agrikòl; li bay vil, kay, endistri ak elvaj pwason dlo tou"
+    ],
+    [
+     "Sous",
+     "Li tounen sou sifas la nan zòn American Falls (anviwon 1.1 milyon galon pa minit) ak nan Thousand Springs toupre Twin Falls"
+    ],
+    [
+     "Monte desann",
+     "Toupre Twin Falls nivo dlo anba tè a te monte jiska 200 pye pandan dlo irigasyon t ap antre nan tè a. Ant Twin Falls ak rivyè Raft li te bese tèlman, yo te oblije limite ponpaj la"
+    ],
+    [
+     "Kalite",
+     "Kèk pi nan depo ki gen ti grenn fen lage silfi idwojèn ak metàn"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "northwest-sand-and-gravel-aquifers": {
+   "n": "Akifè sab ak gravye Idaho, Oregon ak Washington",
+   "rock": "Sab ak gravye",
+   "intro": "Akifè sab ak gravye nan vale rivyè ak basen Nòdwès la, tankou sa ki anba zòn Puget Sound ak vale Spokane.",
+   "pts": [
+    [
+     "Ki kote",
+     "Sou longè vale ti rivyè ak nan basen atravè Idaho, Oregon ak Washington"
+    ],
+    [
+     "Tè a",
+     "Sitou sab ak gravye, jiska anviwon 5,500 pye epesè nan kèk basen; 500 pye anwo yo se sa ki kite dlo pase pi fasil anjeneral"
+    ],
+    [
+     "Pi ki bay anpil",
+     "Yo rapòte pi nan depo glasye nan zòn Puget Sound ak Spokane Valley bay jiska 10,000 ak 19,000 galon pa minit"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Vil, kay, biznis, endistri ak fèm"
+    ],
+    [
+     "Dlo sale",
+     "Gen dlo sale nan basen fèmen nan sant-sid Oregon, ak sou kòt la kote gwo ponpaj rale dlo lanmè antre. Lè yo diminye ponpaj la, sa ka limite dega a"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa bay konbyen yo rale ni chanjman nan nivo dlo yo"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "northwest-volcanic-rock-aquifers": {
+   "n": "Akifè wòch vòlkan Idaho, Oregon ak Washington",
+   "rock": "Bazalt ak lòt wòch vòlkan",
+   "intro": "Dlo ki rete nan lav, sann ak eskori nan lès Cascades yo ak nan tout sid Idaho.",
+   "pts": [
+    [
+     "Ki kote",
+     "Bazalt nan lès chenn mòn Cascade nan Oregon ak Washington; lòt wòch vòlkanik nan sid Idaho ak sidès Oregon"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Anviwon mwatye ale nan fèm, sitou pou irigasyon, anviwon 30 pousan pou dlo piblik ak anviwon 20 pousan pou kay ak biznis"
+    ],
+    [
+     "Dlo cho",
+     "Pi fon nan Boise rive nan dlo ki cho natirèlman nan wòch sa yo, kote gwo fay koupe yo"
+    ],
+    [
+     "Sous",
+     "Gwo sous soti nan wòch vòlkanik nan nòdès Idaho"
+    ],
+    [
+     "Kalite",
+     "An jeneral dous, sale nan kèk kote"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "northern-great-plains-aquifer-system": {
+   "n": "Sistèm akifè nò Great Plains",
+   "rock": "Grè ak wòch kalkè",
+   "intro": "Akifè fon grè ak kalkè anba Dakota yo ak yon pati nan Montana ak Wyoming.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anba pifò North Dakota ak South Dakota ak kèk pati Montana ak Wyoming"
+    ],
+    [
+     "Wòch la",
+     "Grè ak wòch kalkè, pami yo Dakota Sandstone ak Madison Limestone"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Irigasyon, kay ak bèt, ak vil"
+    ],
+    [
+     "Kalite",
+     "Kote akifè yo antere byen fon, dlo a sale oswa se dlo sale nèt. Dlo cho ki soti nan fon an souvan gen plis sodyòm, silfat, klori ak fè pase sa limit pou dlo pou bwè admèt"
+    ],
+    [
+     "Nivo dlo",
+     "Yo pa rapòte gwo bès toupatou, sèlman ti bès lokal"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Dlo pi fon isit la ka chaje ak mineral. Fè teste yon pi prive anvan ou bwè ladan l."
+   ]
+  },
+  "columbia-plateau-aquifer-system": {
+   "n": "Sistèm akifè Plato Columbia",
+   "rock": "Lav bazalt, ak depo lach anlè",
+   "intro": "Akifè nan gwo koule lav anndan Nòdwès la, yo sèvi ak li pou wouze jaden ak bay vil dlo.",
+   "pts": [
+    [
+     "Ki kote",
+     "Anviwon 50,600 mil kare nan nò Idaho, nòdès Oregon ak sidès Washington"
+    ],
+    [
+     "Wòch la",
+     "Sitou lav bazalt ki rive jiska 15,000 pye epesè. Depo ki pa kole ki anwo l yo souvan gen plis pase 200 pye epesè"
+    ],
+    [
+     "Ki moun ki sèvi ak li",
+     "Anviwon 3,500 pi te wouze anviwon 500,000 acres an 1984; li bay vil, kay ak endistri tou"
+    ],
+    [
+     "Monte desann",
+     "Nivo dlo yo te monte jiska 300 pye nan kèk pati Washington. Yo te bese jiska 300 pye nan Oregon ak 150 pye nan Washington. Toupre Pendleton, Oregon, yo te bese 2 a 5 pye pa ane depi 1966"
+    ],
+    [
+     "Poko ajoute",
+     "Sous nou an pa pale sou kalite dlo a, e nivo dlo jodi a poko ajoute"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a."
+   ]
+  },
+  "puget-willamette-trough-aquifer-system": {
+   "n": "Sistèm akifè Puget-Willamette Trough",
+   "rock": "Sab ak gravye glasye ak rivyè, ak bazalt",
+   "intro": "Akifè anba long tè ba ki soti Puget Sound rive nan vale Willamette.",
+   "pts": [
+    [
+     "Ki kote",
+     "Yon basen long soti toupre fwontyè Kanada nan Washington desann nan sid rive nan sant Oregon"
+    ],
+    [
+     "Wòch la",
+     "Depo glasye anviwon 3,000 pye epesè toupre Seattle; plis pase 800 pye depo ki pa kole toupre Portland; anviwon 200 pye toupre Salem e pi mens nan sid"
+    ],
+    [
+     "Konbyen pi yo bay",
+     "1,000 a 9,000 galon pa minit toupre Tacoma, ak jiska 10,000 nan kèk pi nan Portland"
+    ],
+    [
+     "Dlo sale",
+     "Dlo lanmè k ap antre nan pi se yon pwoblèm nan San Juan Islands. Pi fon sou bò lwès Willamette Valley anjeneral bay dlo sale"
+    ],
+    [
+     "Dlo k ap bese",
+     "Nivo yo bese anpil nan Cooper-Bull Mountain ak Salem Heights nan Oregon; sous la pa bay ane"
+    ]
+   ],
+   "care": [
+    "Paj sa a dekri akifè a an jeneral, se pa dlo ki nan tiyo ou oswa nan pi ou. Mande konpayi dlo ou a rapò li chak ane, oswa fè teste yon pi prive atravè depatman sante ou a.",
+    "Sou zile yo ak toupre rivaj la, yon pi ki kòmanse gen gou sale dwe teste; mande depatman sante konte ou a."
+   ]
+  }
+ },
+ "tops": {
+  "upper-floridan-aquifer": {
+   "n": "Akifè Upper Floridan",
+   "rock": "Wòch kalkè ki plen twou ak kanal (kast)",
+   "pts": [
+    [
+     "Sous prensipal dlo pou bwè",
+     "Akifè Floridan an bay pifò dlo pou bwè nan rejyon Suwannee a."
+    ],
+    [
+     "Sous yo se fenèt ki louvri sou li",
+     "Kalite dlo yon sous montre eta akifè li soti ladan l lan."
+    ],
+    [
+     "Rivyè a ak akifè a boukante dlo",
+     "Lè rivyè a ba, sous yo ak ti koule dlo bay rivyè a dlo. Lè gen inondasyon, rivyè a pouse dlo tounen nan akifè a."
+    ],
+    [
+     "Lè inondasyon vire kouran an",
+     "Lè rivyè a monte pi vit pase akifè a, sous yo koule alanvè e dlo nwa rivyè a ki chaje ak tanen plen yo. Sanble sa ap rive pi souvan, e yon etid 2026 sou 62 sous Suwannee ak Santa Fe te jwenn plant anba dlo pèdi kote sa rive souvan."
+    ],
+    [
+     "Nitrat",
+     "Nitrat ap monte depi plizyè dizèn ane nan anpil gwo sous Florid; yon etid USGS sou 12 gwo sous te jwenn 0.50 a 4.2 mg/L azòt sou fòm nitrat."
+    ]
+   ]
+  },
+  "river": {
+   "pts": [
+    [
+     "Twòp nitrat",
+     "Pati anba ak pati mitan Suwannee pote plis nitrat pase objektif 0.35 mg/L yo fikse pou rivyè a ak sous li yo. Yo te adopte yon plan pou diminye azòt an 2018 e yo te mete l ajou an jen 2025."
+    ],
+    [
+     "Ki kote nitrat la antre",
+     "Sou yon bout 33 mil anba Dowling Park, sous yo te pote anviwon mwatye nitrat ki ajoute a e lòt dlo anba tè te pote rès la."
+    ],
+    [
+     "Mèki nan pwason",
+     "Plizyè pwason nan sistèm Suwannee a gen avi sou mèki. Tcheke konsèy Florida Department of Health pou dlo egzak la anvan ou manje (gade Atlas Pwason an)."
+    ],
+    [
+     "Sou lis siveyans nasyonal la",
+     "American Rivers te nonmen Suwannee youn nan America's Most Endangered Rivers 2026, akòz polisyon azòt nan rivyè a ak nan sous yo."
+    ]
+   ]
+  },
+  "well": {
+   "pts": [
+    "Done piblik sou dlo pa dekri pwòp pi ou. Si ou gen yon pi prive, se ou menm ki pou teste l.",
+    "Florida Department of Health rekòmande pou teste yon pi prive omwen yon fwa pa ane pou bakteri ak nitrat, epi mande depatman sante konte ou a ki lòt bagay pou teste.",
+    "Teste ankò pou bakteri apre nenpòt inondasyon oswa reparasyon pi a.",
+    "Nitrat enpòtan plis pou tibebe: si yon tibebe ap bwè lèt an poud ki fèt ak dlo pi, teste pou nitrat.",
+    "Sèvi ak yon laboratwa eta a sètifye; anpil depatman sante konte aksepte echantiyon."
+   ]
+  }
+ },
+ "segments": {
+  "suwannee-mouth": {
+   "n": "Bouch rivyè a ak estyè a",
+   "d": "Kote Suwannee rankontre Gòlf la, alantou vil Suwannee ak Cedar Keys yo."
+  },
+  "suwannee-lower": {
+   "n": "Suwannee anba",
+   "d": "Soti nan estyè a monte rive nan rivyè Santa Fe, li pase bò Fanning Springs ak Manatee Springs."
+  },
+  "suwannee-middle": {
+   "n": "Suwannee mitan",
+   "d": "Soti nan rivyè Santa Fe monte, li pase bò Branford ak Dowling Park, rive Ellaville."
+  },
+  "suwannee-upper": {
+   "n": "Suwannee anwo",
+   "d": "Soti Ellaville monte rive White Springs ak fwontyè Georgia."
+  }
+ }
+}

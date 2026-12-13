@@ -1,0 +1,1484 @@
+{
+ "meta": {
+  "seasonsText": "Les îles n'ont ni printemps, ni été, ni automne, ni hiver. Les mois les plus secs vont en général de décembre à mars, les pluies sont plus régulières d'avril à novembre et la saison des ouragans va du 1er juin au 30 novembre. À El Yunque, il pleut toute l'année.",
+  "ancList": "Rien n'a encore été ajouté au-delà des noms en usage. Les savoirs taïnos et des autres peuples caribéens viendront uniquement de sources publiées et nommées, attribuées au peuple concerné.",
+  "ancEntry": "Rien n'a encore été ajouté.",
+  "checked": "Vérifié le 24 novembre 2026.",
+  "warnNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "ancNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "firstSet": "Première série.",
+  "contentNote": "Seuls les textes d'introduction sont traduits ; les faits détaillés sont encore en anglais.",
+  "about": "Plantes comestibles et médicinales indigènes de Porto Rico et des Îles Vierges des États-Unis. Quelques-unes poussent aussi dans le sud de la Floride ; la plupart forment leur propre monde tropical.",
+  "pilot": "Trente-cinq plantes : aliments, tisanes de brousse et remèdes, et plantes à connaître et à ne jamais toucher. Les photos viendront plus tard.",
+  "foot": "À titre éducatif seulement. Ceci n'est pas un avis médical. Ne mangez jamais une plante sauvage à moins d'être certain de ce que c'est. Demandez à un médecin ou à un pharmacien avant d'utiliser une plante comme remède.",
+  "anc": [
+   "Les grains d'amidon restés sur des outils et des dents anciens montrent que les gens de Puerto Rico précolonial, les Taïnos et ceux qui les ont précédés, cultivaient et mangeaient du maïs, du piment, de l'arrow-root, de la patate douce et d'autres racines."
+  ]
+ },
+ "entries": {
+  "mamey": {
+   "intro": "Un grand et bel arbre aux fruits bruns presque ronds, de 3 à 10 pouces, à la chair orange et sucrée.",
+   "status": "Indigène des Antilles et apparemment de la forêt côtière humide de Porto Rico ; commun au bord des routes et des clôtures. Aux Îles Vierges, c'est un arbre planté.",
+   "kind": "Arbre fruitier",
+   "facts": [
+    [
+     "Usages au-delà du fruit",
+     "Ombrage et brise-vent ; dans les îles françaises, on distille une liqueur à partir des fleurs"
+    ],
+    [
+     "À la ferme",
+     "À Porto Rico, on enroule des feuilles de mamey autour des jeunes plants de tomate pour éloigner courtilières et vers gris"
+    ],
+    [
+     "Pour 100 g cru : énergie",
+     "51 kcal"
+    ],
+    [
+     "Pour 100 g cru : autres",
+     "Protéines 0.5 g · lipides 0.5 g · glucides 12.5 g · fibres 3.0 g · potassium 47 mg · sodium 15 mg"
+    ],
+    [
+     "Un fruit entier",
+     "Environ 846 g de chair comestible, avec environ 118 mg de vitamine C"
+    ],
+    [
+     "Région",
+     "Little & Wadsworth le disent apparemment indigène de la forêt côtière humide de Puerto Rico et planté à St. Croix, St. Thomas et St. John ; ils ne nomment aucune région précise de Puerto Rico."
+    ],
+    [
+     "Sosie",
+     "Ce n'est pas la même chose que le mamey sapote (Pouteria sapota), un fruit sans parenté qui lui ressemble et qu'on appelle aussi mamey ; celui-ci est parfois appelé mamey jaune pour les distinguer."
+    ],
+    [
+     "Culture",
+     "Les graines germent en 1 à 4 mois, et les plants sont prêts à être mis en terre 3 à 5 mois après le semis. Les arbres sont mâles ou femelles ; on préfère donc greffer pour éviter d'élever des arbres mâles et pour avoir des fruits plus tôt ; les arbres issus de semis donnent leurs premiers fruits à 8 à 13 ans."
+    ]
+   ],
+   "cal": [
+    [
+     "Fleurs",
+     "De mai à octobre aux Antilles",
+     "Antilles"
+    ],
+    [
+     "Fruits mûrs",
+     "De juillet à février ; un fruit met jusqu'à un an à mûrir",
+     "Antilles"
+    ]
+   ],
+   "kindly": [
+    "Ramassez les fruits tombés ou mûrs ; demandez avant de cueillir sur un arbre qui pousse sur le terrain de quelqu'un."
+   ],
+   "warn": [
+    "Ne mangez que la chair mûre. Les feuilles et les autres parties servent à éloigner les insectes et ne sont pas de la nourriture."
+   ],
+   "anc": [
+    "Mamey est un mot passé en espagnol depuis la langue taïno."
+   ]
+  },
+  "acerola": {
+   "intro": "Un arbuste ou petit arbre de 2 à 3 m, aux cerises rouge vif aigres-douces, célèbres pour leur vitamine C.",
+   "status": "Indigène de Porto Rico et favori des jardins familiaux de toute l'île.",
+   "kind": "Arbuste fruitier",
+   "facts": [
+    [
+     "Vitamine C",
+     "Décrite dans la littérature scientifique comme la plus riche source naturelle connue de vitamine C"
+    ],
+    [
+     "Fructification",
+     "Fleurit quelle que soit la durée du jour, et peut donc donner plusieurs récoltes par an"
+    ],
+    [
+     "Climat",
+     "Supporte de longues sécheresses mais pas un sol détrempé"
+    ],
+    [
+     "Pour 100 g cru : énergie",
+     "32 kcal"
+    ],
+    [
+     "Pour 100 g cru : vitamine C",
+     "1,677.6 mg"
+    ],
+    [
+     "Pour 100 g cru : autres",
+     "Protéines 0.4 g · lipides 0.3 g · glucides 7.69 g · fibres 1.1 g · vitamine A 38 µg EAR · magnésium 18 mg · calcium 12 mg · fer 0.2 mg"
+    ],
+    [
+     "Région",
+     "Indigène à Puerto Rico et cultivée dans les jardins de toute l'île ; aucune source lue ne la situe dans des régions précises (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Les boutures donnent des plantes fidèles à la plante mère et ont été la méthode choisie pour les sélections de Puerto Rico riches en vitamine ; on peut aussi écussonner ou greffer. Les plants sont espacés de 3 à 4 m."
+    ]
+   ],
+   "kindly": [
+    "Facile à cultiver chez soi ; plantez-en un plutôt que de dépouiller les arbustes sauvages. Les oiseaux mangent aussi les fruits."
+   ],
+   "cal": [
+    [
+     "Fleurs et fruits",
+     "Peut fleurir et fructifier n'importe quel mois, par cycles qui suivent les pluies ; le fruit mûrit 3 à 4 semaines après la floraison",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  "bay-rum-tree": {
+   "intro": "Un arbre toujours vert dont les feuilles coriaces sentent fortement les épices. L'huile de ses feuilles a fait le célèbre bay rum des Îles Vierges.",
+   "status": "Indigène de Porto Rico. À Saint-John, il est commun en forêt humide et a été beaucoup planté ; les botanistes ne savent pas s'il y est indigène.",
+   "kind": "Feuilles pour parfum et assaisonnement",
+   "facts": [
+    [
+     "Bay rum",
+     "Les feuilles étaient distillées avec du rhum pour faire une lotion apaisante pour la peau et les cheveux, sans doute créée d'abord aux Îles Vierges"
+    ],
+    [
+     "Où à Saint-John",
+     "Signalé à Bordeaux et Gift Hill"
+    ],
+    [
+     "Fruits",
+     "Petites baies rondes qui passent du vert au noir"
+    ],
+    [
+     "Au fil de l'année",
+     "La fiche de la Flore de Saba indique des fruits en mars ; aucune donnée de mois n'a été trouvée pour Puerto Rico ni les îles Vierges (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Le piment de la Jamaïque (Pimenta dioica) lui ressemble ; les feuilles du bois d'Inde sont plus arrondies au bout."
+    ],
+    [
+     "Culture",
+     "Se cultive surtout à partir de graines semées dès que le fruit est mûr ; les boutures et les autres méthodes sont moins utilisées et réussissent moins bien."
+    ]
+   ],
+   "kindly": [
+    "Cueillez des feuilles, pas des branches, et ne dépouillez jamais un arbre."
+   ],
+   "warn": [
+    "Le bay rum et l'huile de bay sont pour la peau et les cheveux. Ne les buvez pas, et gardez-les loin des enfants."
+   ]
+  },
+  "sea-grape": {
+   "intro": "L'arbre aux larges feuilles rondes de toutes les plages, aux grappes de fruits violets, presque tout en graine sous une fine peau aigre-douce.",
+   "status": "Indigène et commun sur les côtes de Porto Rico et sur toutes les Îles Vierges.",
+   "kind": "Arbuste fruitier du littoral",
+   "facts": [
+    [
+     "Noms",
+     "Uva de playa, uva de mar et uvero à Porto Rico ; simplement « grape » aux Îles Vierges"
+    ],
+    [
+     "Aux Îles Vierges",
+     "Le service des parcs y indique qu'il porte ses fruits à la fin de l'été, du vert au violet ; les périodes de fructification varient selon le lieu et l'année"
+    ],
+    [
+     "Où",
+     "Fronts de mer et plages de sable, et aussi à l'intérieur en forêt sèche ; présent sur toutes les Îles Vierges"
+    ],
+    [
+     "À manger",
+     "Cru, ou cuit en gelée et en confiture"
+    ],
+    [
+     "Arbres mâles et femelles",
+     "Les fruits ne se forment que sur les arbres femelles, et seulement s'il y a un arbre mâle à proximité"
+    ],
+    [
+     "Nutriments",
+     "Aucune fiche USDA trouvée"
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Se cultive par bouture ou par graine. Les plantes sont mâles ou femelles et seules les femelles fructifient ; pour avoir des fruits, prenez donc des boutures sur une plante femelle. Les graines ne survivent pas au stockage ; semez-les fraîches."
+    ]
+   ],
+   "cal": [
+    [
+     "Meilleurs fruits",
+     "Il peut y avoir des fruits toute l'année ; la meilleure récolte vient en mars et avril, à la fin de la courte saison sèche",
+     "Caraïbes"
+    ]
+   ],
+   "kindly": [
+    "Le raisinier retient le sable des plages et protège les nids de tortues de la lumière des bâtiments. Cueillez les fruits ; ne coupez ni ne dépouillez jamais les arbres."
+   ]
+  },
+  "cocoplum": {
+   "intro": "Un arbuste des côtes de sable blanc aux prunes qui mûrissent rosées ou violet foncé, transformées en douceurs et confitures.",
+   "status": "Indigène de Porto Rico, où il abonde près des côtes, et signalé à Saint-Thomas, Saint-John et Sainte-Croix.",
+   "kind": "Arbuste fruitier",
+   "facts": [
+    [
+     "Le fruit",
+     "Chair sucrée et pulpeuse, utilisée depuis longtemps pour des douceurs et des conserves"
+    ],
+    [
+     "La graine",
+     "La graine dans le noyau dur se mange aussi et donne une huile"
+    ],
+    [
+     "Où",
+     "Basses altitudes près des côtes, surtout les zones de sable blanc de la plaine côtière du nord"
+    ],
+    [
+     "Taille",
+     "Un arbuste ou petit arbre jusqu'à 5 m"
+    ],
+    [
+     "Nutriments",
+     "Aucune fiche USDA trouvée"
+    ],
+    [
+     "Au fil de l'année",
+     "Fleurit par intermittence toute l'année, surtout à la fin du printemps. Cela décrit la plante en général ; aucune donnée de mois n'a été trouvée pour Puerto Rico ni les îles Vierges (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Se cultive par graine, bouture ou marcottage aérien. Il existe une forme côtière, basse et étalée, et une forme de l'intérieur, plus haute et plus rapide."
+    ]
+   ],
+   "kindly": [
+    "Prenez les fruits sur des plants qui en ont beaucoup ; les oiseaux et d'autres animaux en mangent aussi."
+   ]
+  },
+  "genipap": {
+   "intro": "Un grand arbre aux gros fruits bruns. Mûr, on en fait des boissons et des confitures ; vert, son jus teint la peau en bleu-noir.",
+   "status": "Indigène de Cuba aux Îles Vierges ; à Porto Rico, il pousse dans les bois, les plaines et les coteaux des zones humides et à Vieques.",
+   "kind": "Arbre fruitier et teinture",
+   "facts": [
+    [
+     "Aliment",
+     "Le fruit mûr sert à faire des boissons fraîches, des confitures et des conserves"
+    ],
+    [
+     "La teinture",
+     "Le jus du fruit vert devient une tache bleu foncé durable, utilisée pour peindre et tatouer le corps et pour éloigner les insectes"
+    ],
+    [
+     "Combien de temps dure la tache",
+     "La couleur fonce pendant plusieurs jours et s'efface à mesure que la peau se renouvelle, souvent en une à deux semaines"
+    ],
+    [
+     "Abeilles",
+     "Une plante mellifère"
+    ],
+    [
+     "Nutriments",
+     "Pas encore ajoutés"
+    ],
+    [
+     "Au fil de l'année",
+     "Dans la plus grande partie du bassin amazonien, il fleurit de mai à septembre et fructifie de septembre à avril, et un fruit met jusqu'à un an à mûrir ; aucune donnée de mois n'a été trouvée pour Puerto Rico ni les îles Vierges (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Se cultive par graine, qui se conserve bien. L'arbre demande peu de soins ; pour les fruits, on espace les arbres d'environ 10 sur 15 m."
+    ]
+   ],
+   "kindly": [
+    "Ramassez les fruits mûrs tombés ; demandez avant de cueillir sur l'arbre de quelqu'un."
+   ],
+   "warn": [
+    "Le jus du fruit vert tache la peau, les vêtements et les mains en bleu-noir, et ne part pas au lavage. Portez des gants pour manipuler le fruit vert coupé, et gardez-le loin des mains et du visage des enfants."
+   ]
+  },
+  "leren": {
+   "intro": "Une plante feuillue aux petits tubercules, comme de petites pommes de terre, qui restent croquants à la cuisson. Son nom est un mot taïno.",
+   "status": "Indigène de Porto Rico. Rarement vendu aujourd'hui sur les marchés, on le trouve plutôt à l'état sauvage.",
+   "kind": "Racine comestible",
+   "facts": [
+    [
+     "Indigène",
+     "Indigène de Porto Rico"
+    ],
+    [
+     "Cuisson",
+     "En général bouilli 15 à 60 minutes ; il reste croquant"
+    ],
+    [
+     "Culture",
+     "Pousse à l'ombre ou à mi-ombre, ou au soleil avec assez d'eau"
+    ],
+    [
+     "Nutriments",
+     "Aucune fiche USDA trouvée"
+    ],
+    [
+     "Au fil de l'année",
+     "Pousse avec les premières pluies et grandit vite ; on déterre les tubercules quand les feuilles commencent à faner, huit ou neuf mois après la levée. Aucun mois du calendrier n'est donné."
+    ],
+    [
+     "Région",
+     "Indigène à Puerto Rico (Acevedo-Rodríguez & Strong 2005, d'après USDA GRIN) ; aucune source lue ne le situe dans des régions précises (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Le lerén disparaît des fermes. Le cultiver chez soi, à partir de tubercules, le garde en vie."
+   ],
+   "warn": [
+    "Cuisez les tubercules avant de les manger."
+   ],
+   "anc": [
+    "Les Taïnos cultivaient le lerén à Puerto Rico, et le nom lerén vient de la langue taïno."
+   ]
+  },
+  "lignum-vitae": {
+   "intro": "Un arbre de forêt sèche à croissance lente, aux fleurs bleues et au bois parmi les plus durs. Son nom veut dire « bois de vie », pour son ancien usage médicinal.",
+   "status": "En danger. Coupé pendant des siècles pour son bois et ses remèdes ; disparu ou presque de plusieurs îles caribéennes.",
+   "kind": "Arbre médicinal",
+   "facts": [
+    [
+     "Où à Porto Rico",
+     "Le sud et le sud-ouest secs, sur les plaines et les coteaux bas, et à Vieques et Culebra"
+    ],
+    [
+     "Aux Îles Vierges",
+     "Signalé à Saint-John, Saint-Thomas et Sainte-Croix"
+    ],
+    [
+     "Remède",
+     "Son bois et sa résine servaient contre de nombreuses maladies, d'où sa surexploitation"
+    ],
+    [
+     "Son retour",
+     "Le département des ressources naturelles de Porto Rico et le Conservation Trust le cultivent pour le replanter"
+    ]
+   ],
+   "cal": [
+    [
+     "Fleurs",
+     "Environ un mois de floraison, du début du printemps à l'automne",
+     "Porto Rico"
+    ]
+   ],
+   "kindly": [
+    "Laissez les arbres sauvages entiers. Si vous en voulez un, plantez un arbre de pépinière."
+   ],
+   "warn": [
+    "N'utilisez pas le bois ni la résine de guayacán comme remède sans l'avis d'un médecin."
+   ]
+  },
+  "hog-plum": {
+   "intro": "Un grand arbre des forêts humides et des bords de guts, aux petites prunes jaunes aigres-douces qu'on ramasse par terre.",
+   "status": "Indigène des Antilles et de Saint-John ; autrefois planté au bord des routes des Îles Vierges, surtout à Sainte-Croix.",
+   "kind": "Arbre fruitier",
+   "facts": [
+    [
+     "Le fruit",
+     "3 à 4 cm de long, jaune ou orange clair, avec un seul noyau"
+    ],
+    [
+     "À manger",
+     "Cru ; parent de la mangue, au goût aigre-doux"
+    ],
+    [
+     "Un repère de saison",
+     "Dans la tradition des Îles Vierges, la saison des hog plums annonçait la fin de l'été"
+    ],
+    [
+     "Où",
+     "Forêt humide à Saint-John ; le long des ruisseaux et des guts dans toutes les Îles Vierges"
+    ],
+    [
+     "Le nom",
+     "On donnait autrefois les fruits aux cochons pour les engraisser"
+    ],
+    [
+     "Plante ressemblante",
+     "La prune violette et la prune de septembre sont des cousines cultivées dans les jardins, pas sauvages"
+    ],
+    [
+     "Nutriments",
+     "Pas encore ajoutés"
+    ],
+    [
+     "Culture",
+     "Pousse à partir de graines, et les boutures reprennent presque toujours, car l'écorce elle-même fabrique de la nourriture à partir de la lumière ; c'est pourquoi on le plante souvent en haie vive."
+    ]
+   ],
+   "kindly": [
+    "Les fruits tombés nourrissent les gens, les oiseaux et d'autres animaux ; prenez ce que vous mangerez."
+   ],
+   "cal": [
+    [
+     "Fleurs",
+     "De mars à juin, parfois en décembre",
+     "West Indies"
+    ],
+    [
+     "Fruits mûrs",
+     "D'avril à août, parfois en décembre",
+     "West Indies"
+    ]
+   ]
+  },
+  "dillen-prickly-pear": {
+   "intro": "Un cactus épineux des broussailles côtières sèches, aux fleurs jaunes et aux fruits rouges en forme de poire.",
+   "status": "Indigène, et l'un des figuiers de Barbarie les plus communs des broussailles côtières sèches de Saint-John.",
+   "kind": "Fruits et raquettes de cactus",
+   "facts": [
+    [
+     "Aliment",
+     "Le fruit rouge et les raquettes se mangent tous les deux"
+    ],
+    [
+     "Fleurs",
+     "Jaunes, de 2 à 3 pouces de large"
+    ],
+    [
+     "Pas le même que sur le continent",
+     "Une espèce différente du figuier de Barbarie de l'Est de la liste du Sud-Est"
+    ],
+    [
+     "Nutriments",
+     "Pas encore ajoutés"
+    ],
+    [
+     "Miss Blyden",
+     "Une boisson de Noël autrefois courante dans les endroits secs comme East End, à Saint-John : le fruit macéré dans le rhum et sucré, souvent enterré pour vieillir et déterré à Noël"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Les raquettes s'enracinent facilement. Coupez une raquette d'au moins six mois, laissez sécher la coupe une ou deux semaines, puis plantez-la debout à environ un pouce de profondeur dans un sol sableux en plein soleil, sans l'arroser pendant environ un mois."
+    ]
+   ],
+   "kindly": [
+    "Prenez quelques fruits ou raquettes sur une grande plante ; laissez les petites plantes entières."
+   ],
+   "warn": [
+    "Le fruit et les raquettes portent de minuscules épines comme des cheveux (glochides) qui se logent dans la peau et les lèvres. Manipulez avec des pinces ou des gants épais et brûlez ou pelez les épines avant de manger."
+   ]
+  },
+  "worrywine": {
+   "intro": "Une herbe rampante des bords de route aux longs épis de petites fleurs bleues, utilisée dans les tisanes des Îles Vierges.",
+   "status": "Indigène de toute la Caraïbe. Cultivée à l'Université des Îles Vierges, à Sainte-Croix, comme herbe médicinale locale.",
+   "kind": "Herbe à tisane",
+   "facts": [
+    [
+     "Tisane",
+     "Les feuilles fraîches vont dans la tisane comme tonique « rafraîchissant »"
+    ],
+    [
+     "À la ferme",
+     "L'Université des Îles Vierges a testé le worrywine avec l'inflammation bush et le japana dans des essais d'herbes en petites fermes à Sainte-Croix"
+    ],
+    [
+     "Où il pousse",
+     "Bords de route, dunes et terrains remués"
+    ],
+    [
+     "Plante ressemblante",
+     "Un proche parent, Stachytarpheta cayennensis, est souvent confondu avec lui"
+    ],
+    [
+     "Au fil de l'année",
+     "Fleurit plus ou moins toute l'année (sources de Floride ; aucun calendrier des îles Vierges trouvé, vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Pousse à partir de graines ou de boutures de tige ; les boutures s'enracinent dans l'eau ou la terre. Plein soleil ou mi-ombre, sol bien drainé. Une plante vit environ 5 ans."
+    ]
+   ],
+   "kindly": [
+    "Cueillez les feuilles sur des plants qui en ont beaucoup, et laissez les épis de fleurs aux papillons."
+   ],
+   "warn": [
+    "Ne l'utilisez pas pendant la grossesse : les relevés populaires la citent comme une plante utilisée pour mettre fin à une grossesse.",
+    "Dans des tests sur des animaux, sa tisane a fait baisser la tension et causé une légère toxicité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous prenez un médicament contre la tension."
+   ]
+  },
+  "guavaberry": {
+   "intro": "Un petit arbre à l'écorce lisse dont les minuscules baies jaune orangé ou violet foncé donnent le rhum de guavaberry, la boisson de Noël des Îles Vierges.",
+   "status": "Indigène des forêts de Cuba à la Martinique et du sud du Mexique au Brésil ; recensé à Saint-John, Saint-Thomas et Sainte-Croix. Plus difficile à trouver que beaucoup d'arbres fruitiers.",
+   "cal": [
+    [
+     "Fleurs",
+     "Au printemps, après les premières fortes pluies qui terminent la saison sèche",
+     "Saint-John"
+    ],
+    [
+     "Baies mûres",
+     "À partir de fin septembre, si la pluie continue tout l'été",
+     "Saint-John"
+    ],
+    [
+     "Rhum de guavaberry",
+     "Noël",
+     "Îles Vierges"
+    ]
+   ],
+   "facts": [
+    [
+     "Deux couleurs",
+     "Baies jaune orangé et violet foncé ; à l'aveugle, aucune différence de goût, mais les violettes colorent mieux tartes et rhum"
+    ],
+    [
+     "Rhum de guavaberry",
+     "Rhum, guavaberries et sucre vieillis dans des dames-jeannes de verre vert jusqu'à Noël, ou mieux jusqu'au décembre suivant ; beaucoup de recettes familiales ajoutent muscade et cannelle"
+    ],
+    [
+     "Chants de Noël",
+     "Des groupes allaient de maison en maison dès l'aube du jour de Noël et recevaient rhum de guavaberry, pain sucré et gâteau ; la « Guavaberry Song » de Bill La Motta se chante encore"
+    ],
+    [
+     "Autres usages",
+     "Confiture, tartes et vin ; on congèle souvent les petites baies jusqu'à en avoir assez"
+    ],
+    [
+     "Famille",
+     "Saint-John compte 20 plantes indigènes de la famille du myrte, plusieurs à fruits comestibles ; aucune n'est autant utilisée que le guavaberry"
+    ],
+    [
+     "Nutriments",
+     "Pas encore ajoutés"
+    ],
+    [
+     "Pas la même chose",
+     "Le guavaberry n'est pas la goyave. C'est un proche parent du camu camu."
+    ],
+    [
+     "Culture",
+     "Se cultive à partir de graines. L'arbre pousse lentement et peut atteindre 12 à 20 mètres ; il se plaît dans les lieux secs ou humides et peut rester petit."
+    ]
+   ],
+   "kindly": [
+    "Le bois est solide et les branches difficiles à secouer ; cueillez à la main sans casser de branches.",
+    "Laissez des baies aux oiseaux."
+   ],
+   "kind": "Arbre fruitier"
+  },
+  "black-wattle": {
+   "intro": "Un arbuste d'ombre de la famille du poivre dont les feuilles ovales à l'odeur forte parfument une agréable tisane.",
+   "status": "Commun dans les basses terres ombragées de presque toute la côte nord de Saint-John.",
+   "facts": [
+    [
+     "Tisane",
+     "Les feuilles, souvent séchées, servent à faire de la tisane"
+    ],
+    [
+     "Remède contre la toux",
+     "Mélangé à d'autres feuilles, il entrait dans un remède contre la toux ; la source ne nomme pas les autres feuilles"
+    ],
+    [
+     "Noms",
+     "Black wattle, soot-soot, crab wood"
+    ],
+    [
+     "Bois",
+     "Cité aussi parmi les plantes de Saint-John utilisées pour leur bois"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Puerto Rico compte plus de dix sortes de Piper. Celui-ci a des feuilles lisses ou finement poilues dessous, des épis de fleurs de 3 cm ou plus sur un pédoncule épais, et des fruits en forme d'œuf avec une pointe visible."
+    ],
+    [
+     "Culture",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Prenez quelques feuilles par plant et laissez l'arbuste debout."
+   ],
+   "kind": "Herbe à tisane",
+   "warn": [
+    "À titre éducatif seulement : ces sources ne donnent ni dose ni test de sécurité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous êtes enceinte ou prenez un médicament."
+   ]
+  },
+  "manchineel": {
+   "intro": "Un arbre de plage aux feuilles luisantes et aux petits fruits verts comme des pommes. Toutes ses parties sont toxiques ; apprenez à le reconnaître avant de marcher sur une plage des Caraïbes.",
+   "status": "Indigène des Caraïbes. À Porto Rico, il ne pousse que sur la plaine côtière ; aux Îles Vierges, il pousse près des plages, notamment dans le parc national des Îles Vierges, à Buck Island et à Salt River Bay.",
+   "facts": [
+    [
+     "Le reconnaître",
+     "Feuilles luisantes en forme de cœur à nervures jaunes ; petit fruit vert comme une pomme sauvage ; certains arbres portent des anneaux rouges peints ou des panneaux"
+    ],
+    [
+     "Où",
+     "Sur les plages et à proximité, et dans les marais saumâtres parmi les mangroves"
+    ],
+    [
+     "Noms",
+     "Manzanillo, « petite pomme » en espagnol ; les hommes de Colomb appelaient ses fruits pommes de la mort"
+    ],
+    [
+     "Pour la plage",
+     "Ses racines retiennent le sable et il coupe le vent, ce qui freine l'érosion"
+    ],
+    [
+     "Pour la faune",
+     "Il offre abri et sites de nidification à certains oiseaux"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Apprenez aux enfants à le reconnaître et montrez-le aux visiteurs. Laissez l'arbre debout ; il tient la plage."
+   ],
+   "kind": "Arbre toxique",
+   "pill": "Toxique",
+   "warn": [
+    "Ne mangez jamais le fruit : le manger peut tuer. Si quelqu'un a mangé une partie de l'arbre, obtenez de l'aide d'urgence tout de suite.",
+    "N'en touchez aucune partie, et ne vous tenez jamais dessous sous la pluie : la sève laiteuse de toutes ses parties brûle la peau et y fait des cloques, et la pluie qui ruisselle sur les feuilles l'emporte.",
+    "La sève dans les yeux peut causer une cécité temporaire. Lavez la peau à l'eau et au savon et obtenez des soins médicaux pour les yeux ou une réaction forte."
+   ]
+  },
+  "christmas-bush": {
+   "intro": "Un petit arbuste indigène aux feuilles sombres comme du houx qui rougissent, au bord des sentiers. Le toucher peut causer une éruption comme le sumac vénéneux.",
+   "status": "Indigène des Caraïbes et présent dans tout Saint-John.",
+   "facts": [
+    [
+     "Le reconnaître",
+     "Petit arbuste aux feuilles vert foncé pouvant paraître rougeâtres et ressembler au houx, dans les lieux ouverts et au bord des sentiers"
+    ],
+    [
+     "Le nom",
+     "Son mélange de petites feuilles rouges et vertes lui a sans doute valu le nom de Christmas bush"
+    ],
+    [
+     "Autre nom",
+     "Poison ash"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Arbuste toxique",
+   "pill": "Toxique",
+   "warn": [
+    "N'y touchez pas. Le contact cause brûlure, démangeaison, gonflement et une éruption qui peut durer plusieurs semaines ; les crèmes contre les démangeaisons peuvent aider, et consultez un médecin si c'est grave ou près des yeux."
+   ]
+  },
+  "mabi": {
+   "n": "Mabi",
+   "intro": "Un petit arbre à l'écorce lisse qui s'exfolie. L'écorce est bouillie puis fermentée avec du sucre pour faire le mabi, une boisson sucrée, fraîche et pétillante.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS). À Porto Rico, il pousse surtout dans le sud-ouest.",
+   "facts": [
+    [
+     "Une très vieille boisson",
+     "Le mabi était déjà une boisson populaire à Porto Rico au XVIe siècle"
+    ],
+    [
+     "Comment on le fait",
+     "On fait bouillir l'écorce, on filtre, on mélange avec de l'eau sucrée au sucre roux et un peu de la fournée précédente (le « pie »), on laisse environ 48 heures et on sert frais"
+    ],
+    [
+     "Ce que c'est",
+     "Une fermentation naturelle par bactéries et levures : acide, très sucrée et peu alcoolisée"
+    ],
+    [
+     "L'arbre",
+     "Environ 10 à 15 pieds de haut à Porto Rico, surtout dans le sud-ouest"
+    ],
+    [
+     "Pourquoi soldierwood",
+     "Son fruit mûr, gros comme un grain de poivre, éclate et projette ses graines avec un bruit de mousquet"
+    ],
+    [
+     "Au fil de l'année",
+     "Fleurit toute l'année, avec des fruits orange à rouges (source de Floride ; aucun calendrier de Puerto Rico trouvé, vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Nutriments",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Colubrina arborescens est une plante semblable."
+    ],
+    [
+     "Culture",
+     "Se cultive à partir de graines. Plein soleil ou soleil partiel, sur sable ou calcaire à pH élevé ; supporte un peu de vent salé mais pas les embruns directs."
+    ]
+   ],
+   "kindly": [
+    "Prélevez l'écorce en petites bandes sur plusieurs arbres, jamais en anneau autour du tronc ; cela tue l'arbre."
+   ],
+   "kind": "Écorce pour boisson",
+   "warn": [
+    "Le mabí est fermenté et contient un peu d'alcool ; pensez-y pour les enfants et pour quiconque évite l'alcool."
+   ]
+  },
+  "ausubo": {
+   "n": "Ausubo",
+   "intro": "Un géant de la forêt humide, au bois de cœur rouge très dur et aux petits fruits sucrés.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; arbre de la canopée de la forêt de Luquillo, il peut vivre 300 à 400 ans.",
+   "facts": [
+    [
+     "Où",
+     "Forêts humides côtières et calcaires et forêts de basse montagne, du niveau de la mer à environ 2 000 pieds"
+    ],
+    [
+     "Taille et âge",
+     "Jusqu'à environ 100 pieds de haut et 4 pieds de diamètre ; il peut vivre 300 à 400 ans"
+    ],
+    [
+     "Fruit",
+     "Une baie d'environ un pouce, à pulpe sucrée et comestible autour d'une graine noire ; elle tombe surtout en hiver et au début du printemps"
+    ],
+    [
+     "Bois",
+     "Sans doute l'arbre à bois le plus important de Porto Rico : très dur, solide et résistant aux termites"
+    ],
+    [
+     "Latex",
+     "Les entailles laissent couler un latex blanc, la balata ; une saignée excessive peut tuer l'arbre"
+    ],
+    [
+     "Nutriments",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Plusieurs proches parents du genre Manilkara en Amérique centrale et du Sud sont confondus avec l'ausubo. Le zapote de costa (Manilkara pleeana) pousse en forêt côtière humide à Puerto Rico, Vieques, St. John et Tortola."
+    ],
+    [
+     "Culture",
+     "Les graines lèvent de façon inégale, certaines seulement la deuxième année, et les graines conservées perdent leur pouvoir de germer. Le mieux est de semer le fruit là où l'arbre restera, ou d'utiliser des plants en pot. Au plein soleil, les plants ont poussé environ deux fois plus haut qu'à l'ombre en 10 mois."
+    ]
+   ],
+   "kindly": [
+    "Ramassez les fruits tombés ; n'entaillez pas le tronc."
+   ],
+   "kind": "Arbre forestier à fruits comestibles",
+   "cal": [
+    [
+     "Fleurs",
+     "Surtout de mai à fin août, parfois de nouveau en fin d'automne ; les fruits tombent surtout en hiver et au début du printemps",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  "uvilla": {
+   "n": "Uvilla",
+   "intro": "Un cousin du raisinier bord de mer, aux rameaux annelés, aux feuilles rondes et coriaces et aux fruits comestibles rouge foncé à violets.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; il vit dans les forêts calcaires humides et sèches de Porto Rico, de Mona et de Vieques.",
+   "facts": [
+    [
+     "Fruit",
+     "Charnu, comestible, rouge foncé ou violet ; la pulpe sert à faire de la gelée"
+    ],
+    [
+     "Où",
+     "Forêts calcaires humides et sèches de Porto Rico, de Mona et de Vieques"
+    ],
+    [
+     "Taille",
+     "Un arbre toujours vert d'environ 30 pieds"
+    ],
+    [
+     "Autres usages",
+     "Plante mellifère ; son bois a servi de piquets de clôture"
+    ],
+    [
+     "Robuste",
+     "Il supporte le vent, le sel et la sécheresse"
+    ],
+    [
+     "Au fil de l'année",
+     "Fleurit toute l'année, surtout au printemps et en été ; le fruit mûrit en fin d'automne et en hiver (sources de Floride ; aucun calendrier de Puerto Rico trouvé, vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Nutriments",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Se cultive à partir de graines ; plein soleil ou soleil partiel."
+    ]
+   ],
+   "kindly": [
+    "Cueillez les fruits mûrs et laissez-en beaucoup aux oiseaux."
+   ],
+   "kind": "Arbre fruitier"
+  },
+  "guacima": {
+   "n": "Guácima",
+   "intro": "Un petit arbre étalé des pâturages, aux fruits ligneux et verruqueux au goût doux et léger, comme du miel ou du granola.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; commun dans les pâturages et les forêts perturbées.",
+   "facts": [
+    [
+     "Nom",
+     "Connu sous le nom de guácima à Porto Rico"
+    ],
+    [
+     "Fruit",
+     "Le fruit ligneux et croquant et ses graines se mangent crus ou cuits, au goût doux et léger"
+    ],
+    [
+     "Pour les animaux",
+     "À Porto Rico, ses jeunes fruits et ses feuilles nourrissent le bétail, et ses fruits les porcs"
+    ],
+    [
+     "Saisons",
+     "À Porto Rico, il fleurit de mars à octobre et produit des graines toute l'année"
+    ],
+    [
+     "Remède populaire",
+     "Une boisson de graines écrasées et trempées a servi contre la diarrhée, les rhumes et la toux"
+    ],
+    [
+     "Nutriments",
+     "Fruit vert séché d'Amérique centrale, pour 100 g : 8.4 g d'humidité, 7.9 g de protéines, 3.5 g de lipides, 30.4 g de fibres brutes, 5.0 g de cendres. Aucune valeur en vitamines ou minéraux trouvée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Il existe trois sortes de Guazuma, toutes indigènes de l'Amérique tropicale. Aucune source lue n'explique comment les distinguer par le fruit (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Une couche gélatineuse sur la graine freine la levée : seules 5 graines sur 100 non traitées ont germé, mais 87 sur 100 après un bain de 30 secondes dans l'eau bouillante. Il pousse aussi de boutures, et les souches repartent si facilement qu'il est difficile de l'ôter des pâturages."
+    ]
+   ],
+   "kindly": [
+    "Laissez les guácimas debout dans les pâturages ; ils donnent ombre et nourriture aux animaux."
+   ],
+   "kind": "Arbre fruitier et fourrager",
+   "warn": [
+    "À titre éducatif seulement : ces sources ne donnent ni dose ni test de sécurité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous êtes enceinte ou prenez un médicament."
+   ],
+   "cal": [
+    [
+     "Fleurs",
+     "Irrégulière, en général d'avril à octobre",
+     "Puerto Rico"
+    ]
+   ]
+  },
+  "sea-purslane": {
+   "n": "Pourpier de mer",
+   "intro": "Une plante rampante du littoral, aux feuilles charnues et aux petites fleurs roses, qui pousse sur le sable, les vasières et les bords des marais salés.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS).",
+   "facts": [
+    [
+     "Où",
+     "Côtes et mangroves, sur sable ou argile, estrans et marais salés"
+    ],
+    [
+     "Aspect",
+     "Tiges jusqu'à 1 m, feuilles charnues et brillantes de 1 à 7 cm, fleurs roses à violettes qui se ferment la nuit"
+    ],
+    [
+     "Comme aliment",
+     "Consommé aux Philippines, surtout en pickles"
+    ],
+    [
+     "Au fil de l'année",
+     "De petites fleurs roses apparaissent toute l'année, chacune ouverte seulement quelques heures par jour."
+    ],
+    [
+     "Nutriments",
+     "Feuilles, pour 100 g de partie comestible : 25 kcal, 92.1 g d'eau, 1.8 g de protéines, 0.4 g de lipides, 3.6 g de glucides, 2.7 g de fibres, 16 mg de calcium, 1.7 mg de fer, 113 mg de potassium, 225 mg de sodium, 2926 µg de bêta-carotène, 0 mg de vitamine C (table alimentaire des Philippines)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Pousse à partir de graines ou de boutures de tige. Très facile en sol sableux au plein soleil, et supporte la sécheresse comme les inondations."
+    ]
+   ],
+   "kindly": [
+    "Coupez les pointes et laissez les racines ; il tient le rivage."
+   ],
+   "kind": "Légume du littoral",
+   "warn": [
+    "Ne cueillez que sur des rivages propres, loin des égouts, des ports et des routes."
+   ]
+  },
+  "palma-real": {
+   "n": "Palmier royal de Porto Rico",
+   "intro": "Un grand palmier lisse et gris, de 40 à 60 pieds, dont les feuilles, les gaines et l'écorce servent depuis longtemps à construire.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; indigène d'Hispaniola, de Porto Rico (y compris Vieques), de St. Croix et de St. John.",
+   "facts": [
+    [
+     "Noms",
+     "Palma real puertorriqueña, palma de yagua"
+    ],
+    [
+     "Taille",
+     "Généralement 40 à 60 pieds ; le record est de 87 pieds"
+    ],
+    [
+     "Pour construire",
+     "Feuilles pour les toits, gaines pour les murs et écorce du tronc comme bardage"
+    ],
+    [
+     "Fruit",
+     "Petits fruits à une graine mangés par les oiseaux, le bétail et les porcs ; le pigeon à couronne blanche disperse les graines"
+    ],
+    [
+     "Où",
+     "À Porto Rico, sous environ 300 m, là où il tombe 1 250 à 2 500 mm de pluie par an"
+    ],
+    [
+     "Au fil de l'année",
+     "Peut fleurir toute l'année ; les arbres peuvent commencer à fleurir vers sept ans."
+    ]
+   ],
+   "kindly": [
+    "Ramassez feuilles et gaines tombées ; ne coupez jamais le cœur, cela tue le palmier."
+   ],
+   "kind": "Palmier indigène"
+  },
+  "maricao": {
+   "n": "Maricao",
+   "intro": "Un bel arbre de taille moyenne de la forêt humide secondaire, qui a donné son nom à la ville de Maricao.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS).",
+   "facts": [
+    [
+     "Noms",
+     "Maricao, doncella, bois tan, golden spoon"
+    ],
+    [
+     "Où",
+     "Forêt humide, surtout secondaire, des Antilles et du nord de l'Amérique du Sud"
+    ],
+    [
+     "L'arbre d'une ville",
+     "Arbre éponyme et emblème floral de Maricao, à Porto Rico, présent sur ses armoiries"
+    ],
+    [
+     "Au fil de l'année",
+     "Chaque arbre fleurit une fois par an, mais on trouve des arbres en fleur presque toute l'année ; le fruit mûrit environ 5 mois après la floraison."
+    ]
+   ],
+   "kindly": [
+    "Laissez-le debout ; il a donné son nom à une ville de Porto Rico."
+   ],
+   "kind": "Arbre indigène"
+  },
+  "anamu": {
+   "n": "Anamú",
+   "intro": "Une herbe basse aux épis de petites fleurs blanches et à forte odeur d'ail. Sa racine est un remède populaire bien connu à Porto Rico.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; pousse à l'état sauvage à moyenne altitude à Porto Rico.",
+   "facts": [
+    [
+     "Où",
+     "Sauvage à moyenne altitude à Porto Rico ; aussi dans les Antilles et l'Amérique tropicale"
+    ],
+    [
+     "Usage populaire",
+     "Une tisane de la racine a servi contre les crampes, l'inflammation de la vessie et des articulations, et l'asthme"
+    ],
+    [
+     "Odeur",
+     "Toute la plante sent fortement l'ail"
+    ],
+    [
+     "Auto-stoppeuse",
+     "Ses graines à crochets s'accrochent au pelage et aux vêtements"
+    ],
+    [
+     "Au fil de l'année",
+     "Fleurit toute l'année dans le sud de son aire, et du printemps à l'automne plus au nord."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "S'enracine bien à partir de morceaux de tige plantés en terre ; les morceaux du milieu de la tige ont le mieux raciné et repoussé, et le sable a mieux marché que le terreau."
+    ]
+   ],
+   "kindly": [
+    "Prenez seulement ce qu'il vous faut et laissez les plantes faire leurs graines."
+   ],
+   "kind": "Herbe médicinale",
+   "warn": [
+    "À titre éducatif seulement : ces sources ne donnent ni dose ni test de sécurité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous êtes enceinte ou prenez un médicament."
+   ]
+  },
+  "curia": {
+   "n": "Curía",
+   "intro": "Une petite herbe aux feuilles et fleurs à l'odeur caractéristique ; à Porto Rico, on en fait une tisane contre la toux.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS).",
+   "facts": [
+    [
+     "Usage populaire",
+     "Une tisane de la plante sert d'expectorant et à faire baisser la tension"
+    ],
+    [
+     "Odeur",
+     "Ses feuilles et ses fleurs ont une odeur caractéristique"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Région",
+     "Aucune source lue ne le situe dans des régions précises (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Pousse mieux en plein soleil avec un arrosage régulier ; il reste à environ 2 pieds de haut en couvre-sol ou atteint environ 5 pieds en arbuste, et ne supporte pas le gel."
+    ]
+   ],
+   "kindly": [
+    "Cueillez quelques tiges par touffe."
+   ],
+   "kind": "Herbe médicinale",
+   "warn": [
+    "À titre éducatif seulement : ces sources ne donnent ni dose ni test de sécurité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous êtes enceinte ou prenez un médicament.",
+    "Si vous prenez un médicament contre la tension, demandez d'abord à votre médecin ; l'usage populaire dit qu'il fait baisser la tension."
+   ]
+  },
+  "almacigo": {
+   "n": "Gommier rouge",
+   "intro": "Un arbre à l'écorce rouge, luisante et qui pèle ; en anglais on l'appelle tourist tree, car l'écorce ressemble à une peau brûlée par le soleil.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS).",
+   "facts": [
+    [
+     "Noms",
+     "Almácigo, gumbo limbo, turpentine tree, naked Indian, tourist tree"
+    ],
+    [
+     "Usage populaire",
+     "Ses feuilles donnent une tisane médicinale ; chez l'animal, des extraits de feuilles ont réduit l'inflammation"
+    ],
+    [
+     "Résine",
+     "Utilisée comme colle, vernis et encens"
+    ],
+    [
+     "Haies vives",
+     "Planté en haies vives et en brise-vent pour les cultures et les routes"
+    ],
+    [
+     "Pour les oiseaux",
+     "Ses fruits sont une nourriture importante pour de nombreux oiseaux"
+    ],
+    [
+     "Région",
+     "Surtout à basse altitude près des côtes, et en forêt sèche sur les collines calcaires ; des peuplements sont nommés à Cambalache et Guánica."
+    ],
+    [
+     "Au fil de l'année",
+     "Les fleurs viennent en général avec les nouvelles feuilles à la fin de la saison sèche ; les graines mûrissent au milieu ou à la fin de la saison sèche. Cela varie selon les lieux."
+    ],
+    [
+     "Sosie",
+     "Aucun sosie n'est nommé. La couleur de l'écorce et la forme de l'arbre varient tant que certains botanistes soupçonnent plus d'une espèce (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Facile de boutures : des branches jusqu'à 10 cm d'épaisseur s'enracinent quand on enfonce un bout dans le sol. Environ 40 graines sur 100 peuvent germer en 20 jours, mais deux essais à Puerto Rico ont échoué."
+    ]
+   ],
+   "kindly": [
+    "Prenez des feuilles, pas l'écorce ; l'arracher blesse l'arbre."
+   ],
+   "kind": "Arbre médicinal",
+   "warn": [
+    "À titre éducatif seulement : ces sources ne donnent ni dose ni test de sécurité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous êtes enceinte ou prenez un médicament."
+   ]
+  },
+  "tuatua": {
+   "n": "Tuatúa",
+   "intro": "Un arbuste de trois pieds aux grappes de fleurs violettes. Ses feuilles sont un remède populaire ; ses graines sont toxiques.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; pousse à l'état sauvage sur les collines de basse et moyenne altitude à Porto Rico.",
+   "facts": [
+    [
+     "Noms",
+     "Tuatúa, higuereta cimarrona"
+    ],
+    [
+     "Où",
+     "Sauvage sur les collines de basse et moyenne altitude à Porto Rico"
+    ],
+    [
+     "Usage populaire",
+     "Ses feuilles ont servi à soulager rhumes et ulcères de l'estomac"
+    ],
+    [
+     "Danger",
+     "Les graines sont toxiques pour l'homme"
+    ],
+    [
+     "Au fil de l'année",
+     "Fleurit toute l'année là où il y a assez d'humidité et de chaleur, surtout en fin d'été et en automne."
+    ],
+    [
+     "Région",
+     "Aucune source lue ne le situe dans des régions précises (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Sosie",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Culture",
+     "Considérée comme une mauvaise herbe nuisible à Puerto Rico. Aucun guide de culture trouvé (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Gardez-le loin des aires de jeu des enfants."
+   ],
+   "kind": "Arbuste médicinal",
+   "warn": [
+    "Ne mangez jamais les graines ; elles sont toxiques. Gardez-les loin des enfants.",
+    "À titre éducatif seulement : ces sources ne donnent ni dose ni test de sécurité. Demandez à un médecin ou à un pharmacien avant de l'utiliser, surtout si vous êtes enceinte ou prenez un médicament."
+   ]
+  },
+  "carrasco": {
+   "n": "Carrasco",
+   "pill": "Toxique",
+   "intro": "Un arbuste parent du sumac vénéneux, aux feuilles bordées d'épines qui irritent la peau.",
+   "status": "Indigène de Porto Rico (USDA PLANTS) ; cité parmi les plantes toxiques d'El Yunque.",
+   "facts": [
+    [
+     "Autres noms",
+     "Chicharrón, guao, maíz tostado"
+    ],
+    [
+     "Danger",
+     "Ses feuilles épineuses irritent la peau"
+    ],
+    [
+     "Où",
+     "Cité parmi les plantes toxiques d'El Yunque"
+    ],
+    [
+     "Parent",
+     "Proche du Christmas bush de St. John (Comocladia dodonaea)"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Arbuste toxique",
+   "warn": [
+    "N'y touchez pas. Si vous y touchez, lavez la peau à l'eau et au savon, et consultez un médecin si la réaction est grave ou près des yeux."
+   ]
+  },
+  "papayo": {
+   "n": "Papayo",
+   "pill": "Toxique",
+   "intro": "Un arbre dont la sève brûle la peau, parent du sumac vénéneux.",
+   "status": "Indigène de Porto Rico (USDA PLANTS).",
+   "facts": [
+    [
+     "Autres noms",
+     "Cedro prieto, almendrón ; poisonwood en anglais"
+    ],
+    [
+     "Danger",
+     "Sa sève irrite la peau"
+    ],
+    [
+     "Région",
+     "Récolté sur l'île de Mona, où c'est l'un des principaux arbres du plateau, et dans un fourré côtier rocheux à Guayanilla."
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Arbre toxique",
+   "warn": [
+    "Ne touchez ni l'écorce, ni les feuilles, ni la sève. Si vous y touchez, lavez la peau à l'eau et au savon, et consultez un médecin si la réaction est grave ou près des yeux."
+   ]
+  },
+  "ortiga-brava": {
+   "n": "Ortie brava",
+   "pill": "Toxique",
+   "intro": "Un arbuste ou petit arbre jusqu'à 5 m, couvert d'épines et de poils urticants, aux grandes feuilles dentées.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; cité parmi les plantes toxiques d'El Yunque.",
+   "facts": [
+    [
+     "Danger",
+     "Couvert d'épines et de poils urticants"
+    ],
+    [
+     "Où",
+     "Cité parmi les plantes toxiques d'El Yunque, avec l'ortiga (Urera chlorocarpa)"
+    ],
+    [
+     "Pour les oiseaux",
+     "Ses fruits juteux sont parmi les premiers à mûrir après un ouragan, une nourriture importante pour les oiseaux"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Arbuste urticant",
+   "warn": [
+    "Ne la frôlez pas ; les poils piquent. Si vous y touchez, lavez la peau à l'eau et au savon, et consultez un médecin si la réaction est grave ou près des yeux."
+   ]
+  },
+  "tabaiba": {
+   "n": "Tabaiba",
+   "pill": "Toxique",
+   "intro": "Un arbre forestier qui laisse couler beaucoup de sève laiteuse quand on le coupe.",
+   "status": "Indigène de Porto Rico (USDA PLANTS) ; cité parmi les plantes toxiques d'El Yunque.",
+   "facts": [
+    [
+     "Noms",
+     "Tabaiba, hinchahuevos"
+    ],
+    [
+     "Sève",
+     "Produit une sève laiteuse abondante"
+    ],
+    [
+     "Où",
+     "Lisières et bords de route, des collines karstiques à Cerro de Punta, Maricao et El Yunque"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Arbre à sève irritante",
+   "warn": [
+    "Gardez sa sève laiteuse loin de votre peau et de vos yeux. Si vous y touchez, lavez la peau à l'eau et au savon, et consultez un médecin si la réaction est grave ou près des yeux."
+   ]
+  },
+  "pica-pica": {
+   "n": "Pois à gratter",
+   "pill": "Toxique",
+   "intro": "Une liane grimpante aux grappes de fleurs violettes et aux gousses couvertes de poils orange qui provoquent de fortes démangeaisons.",
+   "status": "L'USDA la considère indigène de Porto Rico et des îles Vierges ; d'autres sources la disent venue d'Afrique et d'Asie.",
+   "facts": [
+    [
+     "Danger",
+     "Les poils des gousses contiennent de la sérotonine et de la mucunaïne et provoquent de fortes démangeaisons et des boutons rouges enflés"
+    ],
+    [
+     "Yeux",
+     "Se gratter étend la démangeaison ; dans les yeux, cela peut rendre aveugle"
+    ],
+    [
+     "Graines",
+     "Les graines crues contiennent de la L-DOPA et peuvent causer nausées, vomissements et battements de cœur irréguliers"
+    ],
+    [
+     "Où",
+     "Citée parmi les plantes toxiques d'El Yunque"
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Liane à démangeaisons",
+   "warn": [
+    "Ne touchez pas les gousses, et ne vous frottez jamais les yeux après avoir touché la liane. Lavez à l'eau et au savon, et consultez un médecin si cela atteint les yeux."
+   ],
+   "cal": [
+    [
+     "Fleurs",
+     "Récoltée en fleur d'août à avril",
+     "Puerto Rico and Virgin Islands"
+    ],
+    [
+     "Gousses qui grattent",
+     "Récoltée en fruit d'octobre à janvier : ce sont les poils des gousses qui grattent",
+     "Puerto Rico and Virgin Islands"
+    ]
+   ]
+  },
+  "dumbcane": {
+   "n": "Canne des muets",
+   "pill": "Toxique",
+   "intro": "Une plante en forme de canne aux grandes feuilles vertes, sauvage dans les forêts de Porto Rico et courante comme plante d'intérieur.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS) ; cité parmi les plantes toxiques d'El Yunque.",
+   "facts": [
+    [
+     "Noms",
+     "Rábano à Porto Rico ; dumbcane en anglais"
+    ],
+    [
+     "Danger",
+     "Toutes ses parties, sève comprise, sont toxiques ; elle est pleine de cristaux d'oxalate de calcium"
+    ],
+    [
+     "Si on la mange",
+     "Les effets peuvent être graves, jusqu'à l'arrêt respiratoire"
+    ],
+    [
+     "Taille",
+     "Jusqu'à environ 10 pieds"
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Plante toxique",
+   "warn": [
+    "Ne mâchez et ne mangez jamais aucune partie, et gardez-la loin des enfants et des animaux de compagnie. Si quelque chose est mangé, obtenez de l'aide médicale tout de suite."
+   ]
+  },
+  "indio-desnudo": {
+   "n": "Indio desnudo",
+   "pill": "Toxique",
+   "intro": "Une euphorbe dont le latex laiteux irrite la peau.",
+   "status": "Indigène de Porto Rico et des îles Vierges américaines (USDA PLANTS).",
+   "facts": [
+    [
+     "Noms",
+     "Rascaso, manchineel berry, broad-leaved spurge"
+    ],
+    [
+     "Danger",
+     "Son latex irrite la peau ; avalé, il irrite l'estomac et l'intestin"
+    ],
+    [
+     "Région",
+     "Un spécimen d'herbier vient de l'île de Mona ; aucune autre région trouvée (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Arbuste toxique",
+   "warn": [
+    "Gardez le latex loin de votre peau et n'en mangez jamais aucune partie. Si vous y touchez, lavez la peau à l'eau et au savon, et consultez un médecin si la réaction est grave ou près des yeux."
+   ]
+  },
+  "st-john-trail-plants": {
+   "n": "Plantes urticantes et épineuses des sentiers",
+   "pill": "Toxique",
+   "intro": "Deux plantes indigènes des sentiers de St. John qui blessent au contact : une liane urticante et un arbre épineux.",
+   "status": "Les deux sont indigènes de Porto Rico et des îles Vierges (USDA PLANTS).",
+   "facts": [
+    [
+     "Fireman (ortie)",
+     "Une liane aux poils urticants comme l'ortie ; douleur et brûlure immédiates, éruption et parfois cloques"
+    ],
+    [
+     "Casha",
+     "Un arbre épineux dont les épines causent des piqûres profondes, un gonflement douloureux et des infections"
+    ],
+    [
+     "Soin d'une piqûre",
+     "Les crèmes anti-démangeaisons peuvent aider"
+    ],
+    [
+     "Soin d'une plaie",
+     "Nettoyez la plaie et consultez un médecin si elle s'infecte"
+    ],
+    [
+     "Au fil de l'année",
+     "Le fireman fleurit et fructifie presque toute l'année, et ses capsules à graines sont aussi couvertes de poils urticants. Aucun calendrier trouvé pour la casha (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Restez sur les sentiers et éloignez-en enfants et animaux."
+   ],
+   "kind": "Plantes urticantes et épineuses",
+   "warn": [
+    "Restez sur le sentier et regardez où vous mettez les mains. Nettoyez toute blessure d'épine et consultez un médecin si elle devient rouge, chaude ou gonflée."
+   ]
+  },
+  "introduced-poison-plants": {
+   "n": "Plantes introduites toxiques",
+   "pill": "Toxique",
+   "intro": "Quatre plantes courantes venues d'ailleurs et toxiques. Elles ne sont pas indigènes ; elles figurent ici pour qu'on les reconnaisse et les évite.",
+   "status": "Toutes quatre sont listées comme introduites à Porto Rico et aux îles Vierges (USDA PLANTS).",
+   "facts": [
+    [
+     "Ricin (higuereta)",
+     "Ses graines contiennent de la ricine ; mâcher quatre à huit graines est considéré comme mortel pour un adulte"
+    ],
+    [
+     "Pourghère (tártago)",
+     "Les graines et l'huile sont toxiques et provoquent de forts vomissements et diarrhées ; en 2023, dix enfants sont tombés malades après en avoir mangé"
+    ],
+    [
+     "Algodón de seda",
+     "Sa sève laiteuse contient des poisons cardiaques ; des enfants se sont blessé les yeux après avoir touché la sève et s'être frotté les yeux"
+    ],
+    [
+     "Datura (jimson weed)",
+     "Extrêmement toxique ; fleurs blanches en trompette au bord des routes et sur les terrains perturbés"
+    ],
+    [
+     "Région",
+     "Aucune source lue ne le situe dans des régions précises (vérifié le 28 novembre 2026)."
+    ],
+    [
+     "Au fil de l'année",
+     "Pas encore trouvé dans une source nommée (vérifié le 28 novembre 2026)."
+    ]
+   ],
+   "kindly": [
+    "Ne les plantez pas là où jouent les enfants."
+   ],
+   "kind": "Plantes toxiques introduites",
+   "warn": [
+    "Ne mangez jamais aucune partie de ces plantes, et apprenez aux enfants à ne pas le faire. Si quelqu'un avale des graines ou des feuilles, obtenez de l'aide médicale tout de suite.",
+    "Gardez leur sève loin de votre peau et de vos yeux."
+   ]
+  }
+ }
+}

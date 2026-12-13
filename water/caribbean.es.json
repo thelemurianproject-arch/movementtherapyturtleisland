@@ -1,0 +1,744 @@
+{
+ "meta": {
+  "seasonsText": "En las islas no hay primavera, verano, otoño e invierno. Los meses más secos suelen ser de diciembre a marzo, las lluvias son más constantes de abril a noviembre y la temporada de huracanes va del 1 de junio al 30 de noviembre. En El Yunque llueve todo el año.",
+  "ancList": "Todavía no se ha añadido nada más allá de los nombres en uso. El conocimiento taíno y de otros pueblos caribeños vendrá solo de fuentes publicadas y con nombre, reconocidas al pueblo específico.",
+  "ancEntry": "Todavía no se ha añadido nada.",
+  "checked": "Revisado el 24 de noviembre de 2026.",
+  "warnNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "firstSet": "Primer grupo.",
+  "about": "El agua sobre y bajo la tierra en Puerto Rico y las Islas Vírgenes de EE. UU.: acuíferos de caliza, embalses en la montaña e islas que viven de la lluvia que cae en el techo.",
+  "pilot": "Siete entradas, incluidas las cisternas de las casas y las charcas saladas. Luego vendrán los ríos, embalses, sistemas de agua potable por pueblo y lugares en limpieza.",
+  "kindTitle": "Cómo ayudar",
+  "ancNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "foot": "Para aprender, no para analizar. Este atlas nunca dice que el agua sea segura para beber o bañarse. Consulte a su compañía de agua, al departamento de salud o a un laboratorio certificado. Que aquí no haya alerta no significa que no haya problema.",
+  "anc": [
+   "La palabra hurricane viene, a través del español huracán, de la lengua Taíno."
+  ]
+ },
+ "entries": {
+  "pr-water": {
+   "kind": "Suministro de agua",
+   "pill": "Mayormente de embalses",
+   "intro": "La mayoría de la gente en Puerto Rico bebe agua guardada en embalses de la montaña. Dos grandes acuíferos, uno bajo cada costa, suplen buena parte del resto.",
+   "facts": [
+    [
+     "De dónde viene el agua",
+     "La mayor parte de la población se abastece de embalses de agua superficial"
+    ],
+    [
+     "Los acuíferos principales",
+     "El sistema acuífero de Caliza de la Costa Norte y el acuífero del Llano Aluvial de la Costa Sur son los más extensos y los más usados"
+    ],
+    [
+     "Quién lo vigila",
+     "El USGS mantiene unas 929 estaciones de agua en tiempo real en Florida, Puerto Rico y las Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "warn": [
+    "Después de un huracán o una inundación, siga los avisos de su compañía de agua y del departamento de salud antes de beber agua del grifo o de pozo.",
+    "No beba agua de río o de manantial sin tratar, por clara que se vea."
+   ],
+   "n": "El agua de Puerto Rico de un vistazo"
+  },
+  "north-coast-limestone-aquifer": {
+   "kind": "Acuífero",
+   "pill": "Se han hallado solventes",
+   "intro": "Agua que corre por las cuevas y canales del carso del norte de Puerto Rico. La misma apertura que la hace rica en agua deja que los derrames viajen lejos.",
+   "facts": [
+    [
+     "Cuánto aporta",
+     "El agua subterránea del carso dio el 8 por ciento de la producción de agua de Puerto Rico en 2005"
+    ],
+    [
+     "Qué se ha encontrado",
+     "Se detectaron solventes industriales (compuestos clorados como TCE y PCE) en 471 de 615 sitios muestreados (76 por ciento) entre 1982 y 2013"
+    ],
+    [
+     "Sobre el límite de salud",
+     "319 de los 615 sitios (52 por ciento) tuvieron al menos una lectura sobre el límite de salud para agua potable en ese periodo"
+    ],
+    [
+     "Dónde",
+     "Se destacan dos grupos, cerca del lugar en limpieza Upjohn y de los pozos públicos de Vega Alta; los niveles han ido bajando"
+    ],
+    [
+     "Por qué dura",
+     "El carso guarda la contaminación y la suelta poco a poco por mucho tiempo"
+    ],
+    [
+     "En el agua del grifo y de pozo",
+     "Un estudio posterior encontró mezclas de nitrato, ftalatos y solventes en muestras de agua subterránea y de grifo de la región"
+    ]
+   ],
+   "warn": [
+    "Si usa un pozo privado en el carso del norte, hágalo analizar en un laboratorio certificado; nadie más lo analiza por usted.",
+    "Si está embarazada o tiene un bebé en casa, pida a su compañía de agua su informe más reciente de calidad del agua."
+   ],
+   "n": "Sistema acuífero de caliza de la Costa Norte"
+  },
+  "south-coast-aquifer": {
+   "kind": "Acuífero",
+   "pill": "Bajo presión",
+   "intro": "Arena y grava bajo el llano seco del sur, bombeadas para fincas y pueblos.",
+   "facts": [
+    [
+     "Niveles bajos",
+     "Un estudio de 55 pozos en 2014 halló una hondonada de niveles de agua bajos cerca de Santa Isabel, y otra más pequeña y más honda al oeste"
+    ],
+    [
+     "Cuánto dependen los pueblos",
+     "Daba cerca de la mitad del agua pública de la costa sur"
+    ],
+    [
+     "Niveles de hoy",
+     "El USGS publica la profundidad del agua en los pozos de observación de la Costa Sur"
+    ]
+   ],
+   "warn": [
+    "Cerca de la costa, el bombeo intenso puede meter agua salada en los pozos. Si el agua del pozo se vuelve salada, deje de beberla y hágala analizar."
+   ],
+   "n": "Acuífero de la Costa Sur"
+  },
+  "vi-water": {
+   "kind": "Suministro de agua",
+   "pill": "Siempre escasa",
+   "intro": "Las Islas Vírgenes casi no tienen ríos. La gente vive de la lluvia recogida de los techos en cisternas, del agua de mar desalinizada y de un poco de agua subterránea.",
+   "facts": [
+    [
+     "Tres fuentes",
+     "La captación de lluvia, el agua subterránea y la desalinización juntas cubren las necesidades de las islas"
+    ],
+    [
+     "La parte del agua subterránea",
+     "Los pozos dieron el 18 por ciento del agua usada"
+    ],
+    [
+     "St. John",
+     "En St. John el agua siempre ha escaseado"
+    ],
+    [
+     "Calidad",
+     "Gran parte del agua subterránea es demasiado salada o mineral para cumplir las normas de salud del agua potable sin tratamiento"
+    ]
+   ],
+   "warn": [
+    "El agua de la cisterna es lluvia de su techo. Pregunte al Department of Health de las Islas Vírgenes cómo mantener limpia una cisterna y cómo tratar el agua antes de beberla.",
+    "Después de una tormenta, revise la cisterna por si hay salitre, basura o animales muertos antes de usar el agua."
+   ],
+   "n": "El agua en las Islas Vírgenes",
+   "local": "Cisternas, pozos y el mar"
+  },
+  "kingshill-aquifer": {
+   "kind": "Acuífero",
+   "pill": "Pequeño y salobre",
+   "local": "Acuífero Kingshill · St. Croix",
+   "intro": "Caliza blanda bajo el centro y el suroeste de St. Croix, y el único acuífero de tamaño real en las Islas Vírgenes de EE. UU.",
+   "facts": [
+    [
+     "Qué da",
+     "Poca agua y de calidad marginal, pero una parte grande del suministro público e industrial de St. Croix"
+    ],
+    [
+     "Reserva salobre",
+     "Con la desalinización, su agua salobre pasó a ser una fuente posible (unos 35 mil millones de galones recuperables, según un estimado)"
+    ]
+   ],
+   "warn": [
+    "No beba agua de pozo en St. Croix sin tratar ni analizar."
+   ],
+   "n": "Acuífero Kingshill"
+  },
+  "vi-cisterns": {
+   "intro": "La mayoría de las casas de las Islas Vírgenes beben lluvia recogida del techo y guardada en una cisterna bajo o junto a la casa. Esa agua no está tratada a menos que usted la trate.",
+   "status": "Cerca del 90 por ciento de las casas dependen de cisternas. En un estudio de 400 casas en 2019, cerca de cuatro de cada cinco cisternas tenían E. coli.",
+   "facts": [
+    [
+     "Cuántas casas",
+     "Cerca del 90 por ciento de las casas de las Islas Vírgenes de EE. UU. dependen de cisternas de agua de lluvia como su principal fuente de agua"
+    ],
+    [
+     "Lo que halló el estudio de 2019",
+     "Cerca del 80 por ciento de las cisternas, y el 58 por ciento de las muestras del grifo de la cocina conectado a cisternas, dieron positivo a E. coli"
+    ],
+    [
+     "Gérmenes hallados",
+     "En 47 casas analizadas más a fondo: Cryptosporidium en el 36 por ciento, Salmonella en el 32, Naegleria en el 30, contaminación de aguas negras o pozo séptico en el 9 y Leptospira en el 6"
+    ],
+    [
+     "Beberla sin tratar",
+     "Estudios anteriores del Departamento de Salud hallaron que cerca del 18 por ciento de los hogares beben el agua de cisterna sin tratar"
+    ],
+    [
+     "Después de tormentas",
+     "Las inundaciones y huracanes pueden arrastrar gérmenes o químicos a las cisternas"
+    ]
+   ],
+   "kindly": [
+    "Mantenga limpios los canales del techo, el filtro de entrada y el desviador de primeras aguas; quite la basura cada 7 días o cuando la vea.",
+    "Antes de una tormenta, llene la cisterna y ciérrela al agua de la tormenta.",
+    "Para ayuda, llame al DPNR al 340-773-1082."
+   ],
+   "kind": "Abasto de agua",
+   "pill": "Tratar antes de beber",
+   "warn": [
+    "No use agua de cisterna sin tratar para beber, lavar frutas y verduras, cepillarse los dientes, enjuagarse la nariz, lavar heridas abiertas ni bañarse. Trátela o use agua embotellada.",
+    "Para tratar poca cantidad: hierva un minuto, o añada 8 gotas (1/8 de cucharadita) de cloro casero sin aroma por galón de agua clara (16 gotas si está turbia), revuelva y espere 30 minutos. Trate un galón o menos cada vez.",
+    "Los filtros comunes de sedimento, de nevera, de grifo y de jarra no eliminan estos gérmenes. Un sistema UV bien mantenido sí funciona; un sistema de cloración mata la mayoría de los gérmenes, pero no Cryptosporidium.",
+    "Después de un huracán o una inundación, el agua puede no ser segura aunque se vea clara; limpie y desinfecte la cisterna antes de volver a usarla."
+   ],
+   "n": "Cisternas de las casas",
+   "local": "Cisternas"
+  },
+  "vi-salt-ponds": {
+   "intro": "Charcas poco profundas detrás de la playa, separadas de la bahía por una barra de cascajo de arrecife y arena de tormenta, rodeadas de mangle. Atrapan el lodo que baja de las lomas antes de que llegue al arrecife.",
+   "status": "Muchas están amenazadas por construcciones, rellenos y la erosión de obras cuesta arriba.",
+   "facts": [
+    [
+     "Cómo se forman",
+     "Una bahía se va cerrando con una barra de cascajo de arrecife; la arena de las tormentas se acumula y el mangle crece encima. Luego la charca se conecta al mar sobre todo por filtración subterránea"
+    ],
+    [
+     "Qué hay en el agua",
+     "Las charcas de St. John son sobre todo agua de mar evaporada; las de las Islas Vírgenes Británicas eran casi todas más saladas que el mar (más de 50 partes por mil) y cambiaban mucho con la lluvia y la sequía"
+    ],
+    [
+     "Guardianas del arrecife",
+     "Atrapan sedimentos, nitratos y fosfatos antes de que lleguen al mar, y protegen los arrecifes de coral"
+    ],
+    [
+     "Vida",
+     "Mangles, moscas de salmuera, caracoles, cangrejos, lisas, murciélagos y aves como playeros patiamarillos, viudas, chorlitos de Wilson y patos quijada colorada"
+    ],
+    [
+     "Amortiguan tormentas",
+     "Las charcas y los mangles suavizan la marejada ciclónica de los huracanes"
+    ],
+    [
+     "Construcción",
+     "En St. John, las bahías y arrecifes bajo lomas urbanizadas recibieron más sedimento que los que están bajo lomas sin urbanizar"
+    ]
+   ],
+   "kindly": [
+    "No rellene, drene ni bote basura en una charca salada.",
+    "Al construir cuesta arriba, evite que la tierra baje; el lodo llena las charcas y asfixia los arrecifes.",
+    "Mire las aves desde la orilla; viudas y chorlitos anidan en la ribera."
+   ],
+   "kind": "Charca salada",
+   "pill": "Más salada que el mar",
+   "n": "Estanques salados",
+   "local": "Estanques salados"
+  },
+  "pr-san-juan-reservoirs": {
+   "n": "Los embalses de San Juan",
+   "intro": "Dos lagos represados en las lomas al sur de San Juan que dan el agua de las casas del área metropolitana.",
+   "status": "Ambos son para uso doméstico del área metropolitana. El fango que baja de las lomas sigue reduciendo cuánto pueden guardar.",
+   "facts": [
+    [
+     "Lago Loíza (Carraízo)",
+     "Construido en 1953 por la Autoridad de Acueductos y Alcantarillados en Trujillo Alto; sirve al área metropolitana"
+    ],
+    [
+     "Lago La Plata",
+     "Construido en 1974 en Comerío; unas 7 millas de largo y hasta 100 pies de hondo; también sirve al área metropolitana"
+    ],
+    [
+     "De dónde viene el agua del Lago Loíza",
+     "El Río Grande de Loíza y el Río Gurabo traen cerca del 89 por ciento del agua que entra"
+    ],
+    [
+     "Perdiendo espacio por el fango",
+     "En 1994 el Lago Loíza guardaba el 53 por ciento de lo que guardaba en 1953; pierde cerca del 1.1 por ciento al año"
+    ],
+    [
+     "Dragado",
+     "Se dragó en 1997; un estudio de 2004 halló más espacio que en 1994"
+    ],
+    [
+     "En toda la isla",
+     "Catorce embalses estudiados por el USGS han perdido entre el 12 y el 81 por ciento de su espacio original"
+    ]
+   ],
+   "kindly": [
+    "Mantenga la tierra en las lomas: cubra el suelo pelado y vuelva a sembrar después de desmontar, para que llegue menos fango a los ríos y embalses.",
+    "Ahorre agua en las sequías, cuando bajan los embalses."
+   ],
+   "kind": "Embalse",
+   "pill": "Llenándose de fango"
+  },
+  "pr-supply-reservoirs": {
+   "n": "Los otros embalses principales de Puerto Rico",
+   "intro": "Los otros lagos principales de agua potable de la isla, desde las lomas del noroeste hasta la costa sur.",
+   "status": "El USGS nombra ocho embalses principales de agua potable, que dan casi el 45 por ciento del suministro público. El fango los está llenando.",
+   "facts": [
+    [
+     "Cuánto aportan",
+     "Casi el 45 por ciento del suministro público sale de los ocho embalses principales"
+    ],
+    [
+     "Guajataca",
+     "Construido de 1919 a 1928 en Isabela; sirve a casi todo el noroeste de Puerto Rico y a un sistema de riego"
+    ],
+    [
+     "Caonillas y Dos Bocas",
+     "Caonillas (1948, Utuado) genera electricidad y luego su agua pasa al Lago Dos Bocas"
+    ],
+    [
+     "Toa Vaca",
+     "Terminado en 1972 en Villalba; unas 4 millas de largo y hasta 150 pies de hondo"
+    ],
+    [
+     "Cerrillos",
+     "En Ponce, comenzado en 1983 por el Cuerpo de Ingenieros del Ejército de EE. UU. para agua de las casas y control de inundaciones"
+    ],
+    [
+     "Cidra",
+     "Unas 3 millas de largo; sirve a la población metropolitana"
+    ],
+    [
+     "Se llenan más rápido de lo previsto",
+     "El Lago Dos Bocas, igual que el Lago Loíza, se llena de sedimento más rápido de lo que se calculó al construirlo"
+    ],
+    [
+     "Huracanes",
+     "Los huracanes Hortense y Georges redujeron mucho la capacidad de Caonillas y Dos Bocas"
+    ]
+   ],
+   "kindly": [
+    "Mantenga la tierra en las lomas: cubra el suelo pelado y vuelva a sembrar después de desmontar, para que llegue menos fango a los ríos y embalses.",
+    "Ahorre agua en las sequías, cuando bajan los embalses."
+   ],
+   "kind": "Embalse",
+   "pill": "Llenándose de fango"
+  },
+  "rio-de-la-plata": {
+   "intro": "El río más largo de Puerto Rico. Nace en la Sierra de Cayey y corre al norte hasta el mar en Dorado.",
+   "status": "En su camino llena el Lago Carite y el Lago La Plata. Los pueblos a su orilla, sobre todo Comerío, se inundan con lluvias fuertes.",
+   "facts": [
+    [
+     "El más largo",
+     "El río más largo de Puerto Rico; pasa por Cayey, Comerío, Naranjito, Toa Alta, Toa Baja y Dorado, entre otros"
+    ],
+    [
+     "Dónde nace",
+     "En la ladera oeste del Monte Santa, en la Sierra de Cayey"
+    ],
+    [
+     "Embalses",
+     "Su parte alta alimenta el Lago Carite; más abajo forma el Lago La Plata"
+    ],
+    [
+     "Inundaciones",
+     "Una tormenta dejó 17.5 pulgadas de lluvia en Comerío, casi todas en unas 24 horas, con inundaciones y derrumbes a lo largo del río"
+    ],
+    [
+     "Puente antiguo",
+     "El Puente de las Arenas en Cayey, de acero, de 1894, todavía se usa"
+    ]
+   ],
+   "kindly": [
+    "Deje los árboles y matorrales en las orillas; sus raíces sujetan la tierra.",
+    "No bote basura en ríos, quebradas ni zanjas; termina en los embalses y en el mar."
+   ],
+   "kind": "Río",
+   "pill": "Crece rápido",
+   "warn": [
+    "Los ríos de aquí crecen rápido y sin aviso cuando llueve en las montañas, incluso con el cielo despejado. Salga del agua a la primera señal de que sube, se enturbia o trae escombros, y nunca cruce una carretera o un vado inundados.",
+    "El agua de ríos y quebradas puede llevar leptospirosis, un germen que se propaga por la orina de animales; el riesgo es mayor después de lluvias fuertes e inundaciones. Cubra las cortaduras, no trague agua de río ni meta la cabeza, y vea a un médico si luego tiene fiebre, dolores u ojos rojos."
+   ]
+  },
+  "rio-grande-de-loiza": {
+   "intro": "El río más caudaloso de Puerto Rico. Nace en la Sierra de Cayey, sobre San Lorenzo, y llega al mar en Loíza.",
+   "status": "Llena el Lago Loíza, el embalse principal del área de San Juan, y se desborda en Caguas con lluvias fuertes.",
+   "facts": [
+    [
+     "El más caudaloso",
+     "El río de mayor caudal de Puerto Rico"
+    ],
+    [
+     "La cuenca más grande",
+     "Su cuenca, de unos 751 kilómetros cuadrados, es la mayor de la isla"
+    ],
+    [
+     "Su recorrido",
+     "Unos 64 km por San Lorenzo, Caguas, Gurabo, Trujillo Alto, Carolina, Canóvanas y Loíza"
+    ],
+    [
+     "El agua de San Juan",
+     "Junto al Río Gurabo trae cerca del 89 por ciento del agua que entra al Lago Loíza"
+    ],
+    [
+     "Mapas de inundación",
+     "El USGS ha trazado mapas de inundación de 2.7 millas del río en Caguas"
+    ]
+   ],
+   "kindly": [
+    "Deje los árboles y matorrales en las orillas; sus raíces sujetan la tierra.",
+    "No bote basura en ríos, quebradas ni zanjas; termina en los embalses y en el mar."
+   ],
+   "kind": "Río",
+   "pill": "El más caudaloso",
+   "warn": [
+    "Los ríos de aquí crecen rápido y sin aviso cuando llueve en las montañas, incluso con el cielo despejado. Salga del agua a la primera señal de que sube, se enturbia o trae escombros, y nunca cruce una carretera o un vado inundados.",
+    "El agua de ríos y quebradas puede llevar leptospirosis, un germen que se propaga por la orina de animales; el riesgo es mayor después de lluvias fuertes e inundaciones. Cubra las cortaduras, no trague agua de río ni meta la cabeza, y vea a un médico si luego tiene fiebre, dolores u ojos rojos."
+   ]
+  },
+  "rio-grande-de-arecibo": {
+   "intro": "Un río de las montañas del centro que abre un cañón hondo por el carso del norte hasta llegar al mar en Arecibo.",
+   "status": "Las represas de Caonillas y Dos Bocas retienen su agua. El cetí todavía entra desde el mar por su desembocadura.",
+   "facts": [
+    [
+     "Tamaño",
+     "Segundo en caudal después del Loíza y cuarto más largo de Puerto Rico"
+    ],
+    [
+     "El cañón",
+     "Pasa por un cañón de unos 200 m de hondo y de 800 a 1,200 m de ancho"
+    ],
+    [
+     "Represas",
+     "La represa y el embalse de Dos Bocas (1943) están unidos al embalse de Caonillas, más grande, río arriba"
+    ],
+    [
+     "Corrida de cetí",
+     "Una corrida de peces jóvenes en su desembocadura se calculó en 7.3 a 9.4 millones"
+    ]
+   ],
+   "kindly": [
+    "Deje los árboles y matorrales en las orillas; sus raíces sujetan la tierra.",
+    "No bote basura en ríos, quebradas ni zanjas; termina en los embalses y en el mar."
+   ],
+   "kind": "Río",
+   "pill": "Represado arriba",
+   "warn": [
+    "Los ríos de aquí crecen rápido y sin aviso cuando llueve en las montañas, incluso con el cielo despejado. Salga del agua a la primera señal de que sube, se enturbia o trae escombros, y nunca cruce una carretera o un vado inundados.",
+    "El agua de ríos y quebradas puede llevar leptospirosis, un germen que se propaga por la orina de animales; el riesgo es mayor después de lluvias fuertes e inundaciones. Cubra las cortaduras, no trague agua de río ni meta la cabeza, y vea a un médico si luego tiene fiebre, dolores u ojos rojos."
+   ]
+  },
+  "rio-grande-de-anasco": {
+   "intro": "Un río del oeste que nace en la Cordillera Central, al oeste de Adjuntas, y llega al Canal de la Mona al norte de Mayagüez.",
+   "status": "Su agua a menudo no cumple las normas de calidad, y el llano costero se inunda en las tormentas grandes.",
+   "facts": [
+    [
+     "Su recorrido",
+     "Unas 40 millas (64 km) al oeste hasta el Canal de la Mona, 4 millas al norte de Mayagüez"
+    ],
+    [
+     "Pueblos",
+     "Pasa por Las Marías, San Sebastián, Añasco y Mayagüez"
+    ],
+    [
+     "Su cuenca",
+     "Drena unos 468 kilómetros cuadrados, sobre todo fincas, pastos y bosque"
+    ],
+    [
+     "Calidad del agua",
+     "Un estudio universitario informa que el río no cumple las normas de calidad del agua"
+    ],
+    [
+     "Nombre taíno",
+     "Los taínos lo llamaban Río Guaorabo"
+    ]
+   ],
+   "kindly": [
+    "Deje los árboles y matorrales en las orillas; sus raíces sujetan la tierra.",
+    "No bote basura en ríos, quebradas ni zanjas; termina en los embalses y en el mar."
+   ],
+   "kind": "Río",
+   "pill": "Crece rápido",
+   "warn": [
+    "Los ríos de aquí crecen rápido y sin aviso cuando llueve en las montañas, incluso con el cielo despejado. Salga del agua a la primera señal de que sube, se enturbia o trae escombros, y nunca cruce una carretera o un vado inundados.",
+    "El agua de ríos y quebradas puede llevar leptospirosis, un germen que se propaga por la orina de animales; el riesgo es mayor después de lluvias fuertes e inundaciones. Cubra las cortaduras, no trague agua de río ni meta la cabeza, y vea a un médico si luego tiene fiebre, dolores u ojos rojos."
+   ]
+  },
+  "laguna-tortuguero": {
+   "intro": "Una laguna llana detrás de las dunas de la costa norte, entre Vega Baja y Manatí; es la laguna natural de agua dulce más grande de la isla.",
+   "status": "Reserva natural desde 1979. Un estudio del USGS publicado en 2006 halló que su agua cumplía las normas de calidad de Puerto Rico.",
+   "facts": [
+    [
+     "Tamaño",
+     "Unas 220 hectáreas y cerca de 1.2 m de hondo en promedio; de algo salobre a dulce"
+    ],
+    [
+     "Poco común",
+     "Una de solo dos lagunas naturales de agua dulce en Puerto Rico"
+    ],
+    [
+     "Cuánta agua",
+     "Unos 708 millones de galones"
+    ],
+    [
+     "Reserva",
+     "Designada en 1979 por el programa de zona costanera de Puerto Rico"
+    ],
+    [
+     "Quién la usa",
+     "La pesca recreativa es una de las actividades principales"
+    ]
+   ],
+   "kindly": [
+    "Llévese su basura.",
+    "Pesque para la mesa y tome solo lo que necesita."
+   ],
+   "kind": "Laguna",
+   "pill": "Laguna de agua dulce"
+  },
+  "cano-tiburones": {
+   "intro": "Un gran pantano en la costa norte, entre el Río Grande de Arecibo y el Río Grande de Manatí, alimentado por el carso.",
+   "status": "Parte es reserva natural. Tras el huracán María recibió agua de crecida de ambos ríos y amortiguó las inundaciones en los pueblos costeros cercanos.",
+   "facts": [
+    [
+     "Tamaño",
+     "Unas 7,000 cuerdas; uno de los humedales estuarinos más grandes de Puerto Rico"
+    ],
+    [
+     "Agua dulce",
+     "Alberga el humedal de agua dulce más extenso de Puerto Rico"
+    ],
+    [
+     "Reserva",
+     "3,805 cuerdas fueron designadas reserva natural el 16 de octubre de 1998"
+    ],
+    [
+     "Tras María",
+     "Recibió mucha agua de los ríos Manatí y Arecibo y amortiguó las inundaciones en pueblos como Barceloneta"
+    ],
+    [
+     "Recién llegados",
+     "Allí viven ahora caimanes de anteojos y pitones reticuladas introducidos"
+    ]
+   ],
+   "kindly": [
+    "Observe las aves desde los caminos y la orilla; no entre al pantano a pie ni en vehículo.",
+    "No bote basura en ríos, quebradas ni zanjas; termina en los embalses y en el mar."
+   ],
+   "kind": "Humedal",
+   "pill": "Amortigua inundaciones",
+   "warn": [
+    "En estas aguas viven caimanes. Mantenga a los niños y las mascotas lejos de la orilla, y no los alimente ni se les acerque."
+   ]
+  },
+  "vega-alta-wells": {
+   "n": "Pozos públicos de Vega Alta",
+   "intro": "El campo de pozos que da agua a Vega Alta. En 1983 se halló que todos sus pozos tenían solventes industriales.",
+   "status": "En la lista nacional de limpieza de la EPA desde 1984. El agua subterránea se bombea y se trata mientras sigue la limpieza.",
+   "facts": [
+    [
+     "Lo que se halló",
+     "En 1983 los cinco pozos que servían a 28,500 personas tenían solventes clorados; el pozo Ponderosa se cerró ese enero"
+    ],
+    [
+     "El campo de pozos",
+     "Unos 15 pozos activos y 6 inactivos en 50 cuerdas, que dan unos 11 millones de galones al día"
+    ],
+    [
+     "Tratamiento",
+     "Se tratan unos 20 millones de galones cada mes"
+    ],
+    [
+     "Bajo vigilancia",
+     "La EPA comenzó su quinta revisión quinquenal en octubre de 2018"
+    ]
+   ],
+   "kind": "Lugar en limpieza",
+   "pill": "Agua tratada",
+   "warn": [
+    "Si usa un pozo privado cerca de Vega Alta, hágalo analizar antes de beber de él."
+   ]
+  },
+  "barceloneta-landfill": {
+   "n": "Vertedero de Barceloneta",
+   "intro": "Un vertedero cerrado en Florida Afuera, Barceloneta, donde desechos peligrosos acabaron en sumideros del carso.",
+   "status": "Se sacaron desechos, se tapó el vertedero y se sigue vigilando el agua subterránea, porque las casas cercanas toman agua pública de pozos.",
+   "facts": [
+    [
+     "Lo que hay",
+     "Unas 300 toneladas de desechos peligrosos en tres sumideros sin revestir"
+    ],
+    [
+     "De dónde vino",
+     "Recibió basura municipal y desechos industriales y farmacéuticos que contaminaron el suelo y el agua subterránea"
+    ],
+    [
+     "Limpieza",
+     "Remoción de desechos, vigilancia del agua subterránea y una cubierta; en la lista nacional de limpieza de la EPA desde 1983"
+    ],
+    [
+     "Vecinos",
+     "Las casas cercanas reciben agua pública sacada de pozos"
+    ],
+    [
+     "Uso futuro",
+     "La EPA ha estudiado un proyecto solar de 4.1 megavatios en el lugar"
+    ]
+   ],
+   "kind": "Lugar en limpieza",
+   "pill": "Tapado"
+  },
+  "cabo-rojo-groundwater": {
+   "n": "Agua subterránea de Cabo Rojo",
+   "intro": "Solventes de tintorerías y de una imprenta llegaron a pozos públicos de Cabo Rojo.",
+   "status": "La EPA dice que el agua de pozo que hoy llega a las casas cumple las normas de agua potable. Se trabaja en las fuentes.",
+   "facts": [
+    [
+     "Lo que se halló",
+     "Pruebas de la AAA de 2002 a 2006 hallaron los solventes PCE y TCE en pozos públicos, sobre todo en el pozo Ana María"
+    ],
+    [
+     "A quién sirve",
+     "Los seis pozos del sistema Cabo Rojo Urbano servían a unas 48,500 personas"
+    ],
+    [
+     "Fuentes probables",
+     "Se hallaron solventes en dos tintorerías y una imprenta"
+    ],
+    [
+     "Plan de limpieza",
+     "Escogido en 2019; el trabajo de campo en la antigua tintorería y la imprenta empezó en 2023"
+    ],
+    [
+     "Revisión de salud",
+     "La ATSDR informó niveles bajos de estos químicos en pozos municipales (2012)"
+    ]
+   ],
+   "kind": "Lugar en limpieza",
+   "pill": "En limpieza"
+  },
+  "vega-baja-waste-site": {
+   "n": "Antiguo vertedero de Vega Baja",
+   "intro": "Hay casas sobre y alrededor de un antiguo vertedero en el barrio Río Abajo de Vega Baja. El plomo en el suelo es la mayor preocupación.",
+   "status": "En 2025 la EPA muestreó 41 propiedades y halló 8 que necesitan que se les saque el plomo; ese trabajo está planificado.",
+   "facts": [
+    [
+     "En la lista",
+     "Añadido a la lista nacional final de limpieza de la EPA en 1999"
+    ],
+    [
+     "Trabajo anterior",
+     "Se movió a un área no residencial el suelo con más de 450 ppm de plomo de 25 propiedades y montículos de basura"
+    ],
+    [
+     "Límite más estricto",
+     "En enero de 2024 la EPA bajó su nivel de detección de plomo a 200 ppm"
+    ],
+    [
+     "Muestreo de 2025",
+     "41 propiedades muestreadas; 8 necesitan limpieza"
+    ]
+   ],
+   "kind": "Lugar en limpieza",
+   "pill": "Plomo en el suelo",
+   "warn": [
+    "El plomo en el suelo daña sobre todo a los niños pequeños. No deje que los niños jueguen en la tierra pelada, lave manos y juguetes a menudo, y deje los zapatos en la puerta."
+   ]
+  },
+  "vieques-navy-range": {
+   "n": "Antiguo campo de la Marina en Vieques",
+   "intro": "Por décadas la Marina de EE. UU. usó el este y el oeste de Vieques, sobre todo para bombardeos y prácticas de tiro.",
+   "status": "Las antiguas áreas de la Marina están en la lista nacional de limpieza de la EPA. Gran parte del terreno es hoy un refugio de vida silvestre, y quedan municiones sin explotar.",
+   "facts": [
+    [
+     "Lo que fue",
+     "Desde la Segunda Guerra Mundial, partes de Vieques las usó la Marina de EE. UU."
+    ],
+    [
+     "Municiones",
+     "Hay muchas municiones explotadas y sin explotar en las áreas de tiro y en sus aguas"
+    ],
+    [
+     "Químicos",
+     "Pueden incluir mercurio, plomo, perclorato, TNT, napalm y uranio empobrecido"
+    ],
+    [
+     "Aguas",
+     "Preocupan las aguas del este de Vieques, los fondeaderos al norte y las aguas cerca del Muelle Mosquito"
+    ],
+    [
+     "Gente y vida silvestre",
+     "Unas 9,300 personas viven en Vieques; gran parte del terreno afectado es un refugio con al menos 25 especies en peligro"
+    ],
+    [
+     "Culebra",
+     "Las antiguas áreas de práctica en Culebra se trataron por separado"
+    ]
+   ],
+   "kind": "Lugar en limpieza",
+   "pill": "Municiones sin explotar",
+   "warn": [
+    "Quedan municiones sin explotar en tierra y en el agua. No entre en zonas cercadas o señalizadas, y nunca toque, mueva ni se quede con objetos de metal; déjelos donde están y avise a las autoridades locales."
+   ]
+  },
+  "pr-tap-water": {
+   "n": "El agua de la llave en Puerto Rico",
+   "intro": "La mayoría de las casas en Puerto Rico reciben agua de la llave de la Autoridad de Acueductos y Alcantarillados (AAA).",
+   "status": "Los informes han hallado muchos problemas con las pruebas y el tratamiento. Siga los avisos de hervir el agua, sobre todo después de tormentas.",
+   "facts": [
+    [
+     "Límites de salud",
+     "En 2015, el 69.4 por ciento de los residentes recibía agua de sistemas con contaminantes por encima de los límites federales de salud, como solventes, bacterias coliformes y subproductos de la desinfección"
+    ],
+    [
+     "Pruebas",
+     "La mayoría de los problemas fueron no hacer pruebas al agua o no informar los resultados"
+    ],
+    [
+     "Plomo",
+     "Antes del huracán María, el 97.2 por ciento de la gente recibía agua de sistemas con problemas bajo la regla federal del plomo"
+    ],
+    [
+     "Tras María",
+     "Más de un tercio de las plantas de aguas negras no podían funcionar, y aguas negras crudas llegaron a aguas que la gente usaba para beber y bañarse"
+    ],
+    [
+     "Plantas de tratamiento",
+     "La AAA opera 114 plantas de tratamiento de agua potable"
+    ]
+   ],
+   "kindly": [
+    "Informe a la AAA los salideros y tubos rotos."
+   ],
+   "kind": "Suministro de agua",
+   "pill": "Atento a los avisos",
+   "warn": [
+    "Durante un aviso de hervir el agua, después de un huracán o cuando vuelve el servicio tras un corte, hierva el agua del grifo un minuto o use agua embotellada para beber, cocinar y cepillarse los dientes."
+   ]
+  },
+  "vi-desalination": {
+   "n": "Agua desalinizada de las Islas Vírgenes",
+   "local": "Agua de WAPA",
+   "intro": "El agua pública de la llave en St. Thomas y St. Croix es agua de mar hecha dulce por ósmosis inversa.",
+   "status": "Seven Seas Water opera las plantas para WAPA con contratos a largo plazo. Muchas casas usan sus propias cisternas.",
+   "facts": [
+    [
+     "Quién la recibe",
+     "Unas 7,100 cuentas de agua de WAPA en St. Croix y 6,900 en St. Thomas y St. John"
+    ],
+    [
+     "Cuánta",
+     "La planta de St. Croix puede hacer 3.7 millones de galones al día (uso pico de unos 2.7); la de St. Thomas, 3.3 millones (pico de unos 2.9)"
+    ],
+    [
+     "Del mar",
+     "Cada 100 galones de agua de mar dan unos 40 de agua potable; el resto vuelve al mar como salmuera"
+    ],
+    [
+     "Desde 2013",
+     "La planta de ósmosis inversa de St. Croix reemplazó la desalinización térmica que funcionó 30 años"
+    ],
+    [
+     "Sargazo",
+     "El sargazo puede tapar las rejillas de toma y obstruir coladores y filtros"
+    ],
+    [
+     "Entrega",
+     "El agua llega por tuberías y por surtidores públicos"
+    ]
+   ],
+   "kindly": [
+    "Ahorre agua cuando WAPA lo pida; las plantas trabajan cerca de la demanda máxima.",
+    "Vea Cisternas del hogar para tratar el agua de lluvia en casa."
+   ],
+   "kind": "Suministro de agua",
+   "pill": "Hecha de agua de mar"
+  }
+ }
+}

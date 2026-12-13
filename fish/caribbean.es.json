@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "seasonsText": "En las islas no hay primavera, verano, otoño e invierno. Los meses más secos suelen ser de diciembre a marzo, las lluvias son más constantes de abril a noviembre y la temporada de huracanes va del 1 de junio al 30 de noviembre. En El Yunque llueve todo el año.",
+  "ancList": "Todavía no se ha añadido nada más allá de los nombres en uso. El conocimiento taíno y de otros pueblos caribeños vendrá solo de fuentes publicadas y con nombre, reconocidas al pueblo específico.",
+  "ancEntry": "Todavía no se ha añadido nada.",
+  "checked": "Revisado el 24 de noviembre de 2026.",
+  "warnNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "firstSet": "Primer grupo.",
+  "about": "Los peces nativos de los ríos de Puerto Rico y las Islas Vírgenes de EE. UU. Todos necesitan tanto el río como el mar, así que un río separado del mar pierde sus peces.",
+  "pilot": "Seis peces y los guts de las Islas Vírgenes. Luego vendrán las fechas de corrida por río, fotos, nutrición y consejos de salud por cuerpo de agua.",
+  "ancNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "healthTitle": "Antes de comer pescado de río",
+  "foot": "Solo con fines educativos. Pregunte al departamento de salud local antes de comer pescado de cualquier río o quebrada (gut), y pregunte a un médico sobre el pescado durante el embarazo o para niños.",
+  "anc": [
+   "Los relatos españoles registran que los Taíno pescaban con anzuelo y sedal, nasas, redes y corrales, barreras que retienen a los peces con la marea baja."
+  ],
+  "health": [
+   "No se encontraron consejos vigentes sobre comer pescado de los ríos, quebradas o embalses de Puerto Rico ni de las Islas Vírgenes de parte de sus agencias de salud o ambiente (búsqueda del 24 de noviembre de 2026). Eso no significa que el pescado esté limpio. Pregunte al Departamento de Salud de Puerto Rico o al Department of Planning and Natural Resources de las Islas Vírgenes antes de comer el pescado que atrape.",
+   "Un estudio de 13 ríos de Puerto Rico halló que en general no están muy contaminados, porque las crecidas los limpian a menudo. Los ríos que pasan por pueblos y ciudades tenían más PCB, pesticidas y mercurio, y algunos peces allí superaban las guías de la EPA sobre cuántas veces se pueden comer.",
+   "La leptospirosis, una enfermedad que se propaga por la orina de animales en el agua y el lodo, siempre está presente en Puerto Rico y aumenta después de las inundaciones; 156 personas enfermaron en las 15 semanas después del huracán Fiona. No beba, nade ni se lave en ríos y quebradas después de lluvias fuertes o inundaciones, y vea a un médico si le da fiebre después de estar en agua de río.",
+   "Cerca de la costa: la barracuda y otros grandes depredadores del arrecife pueden tener ciguatera, un veneno del pescado. St. Thomas y St. John están entre los lugares donde es más común. Pregunte a los pescadores locales qué peces y lugares evitar."
+  ],
+  "kindTitle": "Pescar con respeto"
+ },
+ "entries": {
+  "sirajo-goby": {
+   "kind": "Mar ↔ río",
+   "intro": "Un gobio pequeño y colorido con una ventosa en el vientre para trepar por aguas rápidas. Las crías, llamadas cetí, entran desde el mar en corridas enormes; los adultos, llamados olivo, viven bajo las piedras del río.",
+   "status": "Donde se ha medido, la corrida de cetí sigue siendo grande y la pesca se lleva una parte pequeña. Las represas y las desembocaduras tapadas son el mayor peligro. Tome poco.",
+   "cal": [
+    [
+     "Cetí subiendo el río",
+     "Los cardúmenes entran a las desembocaduras alrededor de la luna menguante de cada ciclo, de junio a enero",
+     "Estudiado en Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Tamaño de la corrida",
+     "En el Río Grande de Arecibo se estimó una corrida de 7.3 a 9.4 millones de crías (unos 926 a 1,184 kg)"
+    ],
+    [
+     "Cuánto se pesca",
+     "Alrededor del 6 al 7 por ciento de esa corrida"
+    ],
+    [
+     "Dónde se pesca el cetí",
+     "En las desembocaduras de las costas oeste y norte de Puerto Rico, cada mes, con equipo sencillo de mano"
+    ],
+    [
+     "En las Islas Vírgenes",
+     "Los gobios viven en las pozas de agua dulce de los guts"
+    ],
+    [
+     "Guts de St. Thomas",
+     "Hallado en los guts Neltjeberg y Dorothea, hasta seis en una poza; en septiembre de 2006 se vieron machos con colores de cría en Dorothea"
+    ],
+    [
+     "Cuatro especies",
+     "Lo que antes se llamaba un solo gobio, Sicydium plumieri, es un grupo de especies; se han propuesto cuatro para Puerto Rico, entre ellas S. gilberti"
+    ]
+   ],
+   "kindly": [
+    "La corrida alimenta todo el río: las crías llevan alimento del mar río arriba. Deje la mayor parte.",
+    "Los peces necesitan un camino abierto del mar a la montaña. Apoye que se quiten o abran represas viejas y desembocaduras tapadas."
+   ],
+   "warn": [
+    "Las desembocaduras tienen corrientes fuertes e inundaciones repentinas después de llover río arriba. Mantenga a los niños cerca y no entre cuando el río esté creciendo."
+   ]
+  },
+  "mountain-mullet": {
+   "kind": "Mar ↔ río",
+   "intro": "Un pez plateado y rápido de las quebradas claras de montaña, apreciado por los pescadores de río.",
+   "status": "Todavía no se ha confirmado aquí cómo están sus poblaciones.",
+   "facts": [
+    [
+     "Después del huracán María",
+     "Su número cambió en un río estudiado al año siguiente del huracán"
+    ],
+    [
+     "Problema con un recién llegado",
+     "Un cíclido no nativo, el diablo rojo, cambia dónde se queda el dajao y cómo se comporta"
+    ],
+    [
+     "En las Islas Vírgenes",
+     "Vive en las pozas de agua dulce de los guts"
+    ],
+    [
+     "Contaminantes",
+     "En un río urbano, el dajao tenía PCB por encima de la guía de la EPA para una comida al mes"
+    ],
+    [
+     "Guts de St. Thomas",
+     "Hallado en el gut Neltjeberg y en Turpentine Run, en grupos de hasta seis por poza; los más grandes medían menos de 12 cm"
+    ]
+   ],
+   "kindly": [
+    "Nunca suelte peces de acuario o de estanque en un río o gut. Los peces no nativos han desplazado a los nativos de tramos enteros de río."
+   ],
+   "warn": [
+    "No coma dajao de ríos que pasan por pueblos y ciudades: en un sitio urbano tenían PCB por encima de la guía de la EPA para una comida al mes. Pregunte al departamento de salud por otros ríos."
+   ]
+  },
+  "bigmouth-sleeper": {
+   "kind": "Mar ↔ río",
+   "intro": "Un depredador de boca grande que descansa en el fondo de los ríos de Puerto Rico.",
+   "status": "Todavía no se ha confirmado aquí cómo están sus poblaciones.",
+   "facts": [
+    [
+     "Uno de nueve",
+     "Puerto Rico tiene nueve peces nativos de agua dulce, y todos necesitan el mar en alguna etapa de su vida"
+    ],
+    [
+     "Para comer",
+     "Su carne magra tenía pocos contaminantes químicos; los investigadores la llamaron posiblemente el mejor pez de río para comer en toda la isla"
+    ],
+    [
+     "Mercurio",
+     "En un sitio urbano su mercurio pasaba la guía de la EPA de tres comidas al mes"
+    ]
+   ],
+   "kindly": [
+    "Mantenga el río abierto al mar."
+   ],
+   "warn": [
+    "De ríos en pueblos y ciudades, no coma guavina más de tres veces al mes; las embarazadas y los niños pequeños deben elegir pescado de ríos lejos de los pueblos."
+   ]
+  },
+  "river-goby": {
+   "kind": "Mar ↔ río",
+   "intro": "Un gobio color arena del fondo de los ríos.",
+   "status": "Todavía no se ha confirmado aquí cómo están sus poblaciones.",
+   "facts": [
+    [
+     "Vida entre río y mar",
+     "Sus crías entran desde el mar junto con los otros peces de río"
+    ]
+   ],
+   "kindly": [
+    "Mantenga el río abierto al mar."
+   ]
+  },
+  "spinycheek-sleeper": {
+   "kind": "Mar ↔ río",
+   "intro": "Un pez oscuro y tranquilo de los ríos bajos y las desembocaduras.",
+   "status": "Todavía no se ha confirmado aquí cómo están sus poblaciones.",
+   "facts": [
+    [
+     "Nativo de los ríos de Puerto Rico",
+     "Uno de los peces nativos de mar y río de la isla"
+    ]
+   ],
+   "kindly": [
+    "Mantenga el río abierto al mar."
+   ]
+  },
+  "american-eel": {
+   "kind": "Río → mar para desovar",
+   "intro": "La misma anguila del continente: nace en el mar de los Sargazos, crece en los ríos de la isla y regresa al mar a desovar una sola vez.",
+   "status": "En declive en toda su área y una prioridad de conservación en el Caribe. Tome pocas, o ninguna.",
+   "facts": [
+    [
+     "Dónde están en el río",
+     "Hay más anguilas cerca de la desembocadura; las que están muy río arriba son más grandes"
+    ],
+    [
+     "Hembras y machos",
+     "Las hembras medían en promedio 463 mm y los machos 260 mm"
+    ],
+    [
+     "En las Islas Vírgenes",
+     "Aún no confirmado por una fuente con nombre"
+    ],
+    [
+     "Contaminantes",
+     "En un río urbano, las anguilas tenían PCB por encima de la guía de la EPA para una comida al mes, y el plaguicida dieldrina por encima de la guía más alta de la EPA"
+    ]
+   ],
+   "kindly": [
+    "Las represas impiden que las anguilas jóvenes suban y que las adultas bajen. Los ríos abiertos las traen de vuelta."
+   ],
+   "warn": [
+    "No coma anguilas de ríos aguas abajo de pueblos y ciudades, y los niños y las embarazadas no deben comerlas en absoluto hasta que el departamento de salud diga lo contrario: las anguilas urbanas tenían PCB y el pesticida dieldrín por encima de las guías de la EPA.",
+    "Cocine la anguila por completo."
+   ]
+  },
+  "vi-guts": {
+   "kind": "Aguas",
+   "pill": "En declive",
+   "intro": "En las Islas Vírgenes a las quebradas se les llama guts: cauces empinados que llevan la lluvia de las lomas al mar. Muchos antes corrían todo el año.",
+   "status": "El caudal de todo el año ha bajado mucho en las últimas décadas.",
+   "facts": [
+    [
+     "Qué vive allí",
+     "Un estudio de 59 sitios encontró 7,336 animales y todos los peces y camarones nativos de agua dulce conocidos en las islas"
+    ],
+    [
+     "Camarones",
+     "Cinco tipos de camarón nativo viven en los guts de St. Thomas; los más grandes llegan al tamaño de una langosta joven"
+    ],
+    [
+     "Donde el gut llega al mar",
+     "Las bocas de agua salobre son criaderos de lisas, róbalos y sábalos jóvenes"
+    ],
+    [
+     "Recién llegados",
+     "Se han soltado tilapias y gupis en los guts"
+    ],
+    [
+     "Guts más limpios, más nativos",
+     "En St. Thomas, el gut menos urbanizado estudiado (Neltjeberg) tenía siete especies nativas y ninguna recién llegada; Turpentine Run, el más urbanizado, tenía cuatro nativas más guppys y tilapias"
+    ],
+    [
+     "Gobios de St. Croix",
+     "Cuatro especies de gobios Sicydium viven en las aguas interiores de St. Croix"
+    ]
+   ],
+   "kindly": [
+    "Lo que entra a un gut en lo alto de la loma llega al mar. No eche basura, aceite ni jabón.",
+    "Los animales del gut tienen que llegar al mar para completar su vida. Mantenga los guts abiertos, sin rellenar ni entubar."
+   ],
+   "warn": [
+    "Las quebradas (guts) se inundan rápido después de llover. No entre en ellas durante una tormenta."
+   ],
+   "n": "Los guts de las Islas Vírgenes"
+  },
+  "fat-sleeper": {
+   "n": "Dormilón manchado",
+   "intro": "Un dormilón de cuerpo grueso, cabeza plana y una mancha azul detrás de las agallas. Descansa sobre el fango blando en desembocaduras, lagunas y manglares.",
+   "status": "Clasificado como de preocupación menor porque vive en una zona muy amplia. Los peligros son la pérdida de manglares y pantanos y las barreras en los ríos.",
+   "kind": "Mar ↔ río",
+   "pill": "Preocupación menor",
+   "facts": [
+    [
+     "Nativo de aquí",
+     "Uno de los tres dormilones nativos señalados para Puerto Rico y las Islas Vírgenes de EE. UU."
+    ],
+    [
+     "Encontrado en Puerto Rico",
+     "Recolectado en una quebrada de agua dulce en la playa Córcega, en la costa oeste"
+    ],
+    [
+     "Tamaño",
+     "Hasta unos 15 cm"
+    ],
+    [
+     "Dónde vive",
+     "De agua dulce a salada: ríos costeros, charcas, manglares y zanjas, sobre fango blando y en cuevas de cangrejo"
+    ],
+    [
+     "Ciclo de vida",
+     "Pone los huevos en desembocaduras y lagunas; las larvas van al mar y los jóvenes regresan río arriba"
+    ],
+    [
+     "Alimento",
+     "Come plantas acuáticas, fango, animalitos y materia muerta"
+    ],
+    [
+     "Cómo se esconde",
+     "Cuando se asusta, se entierra en el fango blando"
+    ]
+   ],
+   "kindly": [
+    "Deje en pie los manglares y las orillas de pantano; son su criadero.",
+    "Mantenga el río abierto al mar."
+   ]
+  }
+ }
+}

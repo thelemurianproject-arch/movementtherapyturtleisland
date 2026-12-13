@@ -1,0 +1,3673 @@
+{
+ "segments": [
+  {
+   "id": "suwannee-mouth",
+   "n": "Mouth and estuary",
+   "d": "Where the Suwannee meets the Gulf, around the town of Suwannee and the Cedar Keys.",
+   "g": []
+  },
+  {
+   "id": "suwannee-lower",
+   "n": "Lower Suwannee",
+   "d": "From the estuary up to the Santa Fe River, past Fanning and Manatee Springs.",
+   "g": [
+    [
+     "Suwannee River near Wilcox",
+     "02323500",
+     "flow and level"
+    ],
+    [
+     "Suwannee River near Bell",
+     "02323000",
+     "water temperature"
+    ]
+   ]
+  },
+  {
+   "id": "suwannee-middle",
+   "n": "Middle Suwannee",
+   "d": "From the Santa Fe River up past Branford and Dowling Park to Ellaville.",
+   "g": [
+    [
+     "Suwannee River at Branford",
+     "02320500",
+     "flow and level"
+    ]
+   ]
+  },
+  {
+   "id": "suwannee-upper",
+   "n": "Upper Suwannee",
+   "d": "From Ellaville up to White Springs and the Georgia line.",
+   "g": [
+    [
+     "Suwannee River at White Springs",
+     "02315500",
+     "flow and level"
+    ]
+   ]
+  }
+ ],
+ "springs": [
+  {
+   "id": "manatee-spring",
+   "n": "Manatee Spring",
+   "seg": "suwannee-lower",
+   "care": "Manatee Springs State Park",
+   "facts": [
+    [
+     "Flow",
+     "About 140 cubic feet per second (91 million gallons a day) into a 1,200-foot spring run",
+     "USGS 2003 · old data, may be out of date"
+    ],
+    [
+     "Nitrate",
+     "Rising: continuous readings showed nitrate climbing from 2014 to 2025",
+     "Measured here · USGS / WUFT 2025"
+    ],
+    [
+     "Health goal",
+     "Above the 0.35 mg/L nitrate goal set for the Suwannee and its springs",
+     "Florida DEP 2018, updated 2025"
+    ],
+    [
+     "Monitoring",
+     "The USGS stopped continuous nitrate readings here on July 1, 2025",
+     "WUFT 2025"
+    ]
+   ],
+   "notes": [
+    "Manatees use the spring's warm water as a winter refuge.",
+    "When the river floods, dark river water can push back into the spring and the aquifer."
+   ],
+   "src": [
+    [
+     "USGS Fact Sheet 008-03: Florida Springs Interdisciplinary Science Study",
+     "https://webarchive.library.unt.edu/eot2008/20080920135326/http://fl.water.usgs.gov/PDF_files/fs008_03_katz.pdf"
+    ],
+    [
+     "WUFT: USGS to remove some water quality monitors from Outstanding Florida Springs (2025)",
+     "https://www.wuft.org/environment/2025-07-17/usgs-to-remove-some-water-quality-monitors-from-outstanding-florida-springs"
+    ],
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ],
+    [
+     "UF/IFAS Nature Coast: springs and manatees",
+     "https://blogs.ifas.ufl.edu/ncbs/?p=3381"
+    ]
+   ]
+  },
+  {
+   "id": "fanning-springs",
+   "n": "Fanning Springs",
+   "seg": "suwannee-lower",
+   "care": "Fanning Springs State Park",
+   "facts": [
+    [
+     "Nitrate",
+     "One of seven Suwannee springs with too much nitrate for a healthy spring",
+     "Florida DEP BMAP"
+    ],
+    [
+     "Health goal",
+     "0.35 mg/L nitrate, monthly average",
+     "Florida DEP BMAP"
+    ]
+   ],
+   "notes": [
+    "Shares one springshed (the land that drains into it) with Manatee Spring."
+   ],
+   "src": [
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ],
+    [
+     "Florida DEP: Priority focus area for Fanning and Manatee Springs (draft, 2017)",
+     "https://floridadep.gov/sites/default/files/SUWA%20PFAs%20combined.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "troy-spring",
+   "n": "Troy Spring",
+   "seg": "suwannee-middle",
+   "care": "Troy Spring State Park",
+   "facts": [
+    [
+     "Nitrate",
+     "One of seven Suwannee springs with too much nitrate for a healthy spring",
+     "Florida DEP BMAP"
+    ],
+    [
+     "Health goal",
+     "0.35 mg/L nitrate, monthly average",
+     "Florida DEP BMAP"
+    ]
+   ],
+   "notes": [],
+   "src": [
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ]
+   ]
+  },
+  {
+   "id": "lafayette-blue-spring",
+   "n": "Lafayette Blue Spring",
+   "seg": "suwannee-middle",
+   "care": "Lafayette Blue Springs State Park",
+   "facts": [
+    [
+     "Nitrate",
+     "One of seven Suwannee springs with too much nitrate for a healthy spring",
+     "Florida DEP BMAP"
+    ],
+    [
+     "Health goal",
+     "0.35 mg/L nitrate, monthly average",
+     "Florida DEP BMAP"
+    ]
+   ],
+   "notes": [],
+   "src": [
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ]
+   ]
+  },
+  {
+   "id": "peacock-springs",
+   "n": "Peacock Springs",
+   "seg": "suwannee-middle",
+   "care": "Peacock Springs State Park",
+   "facts": [
+    [
+     "Nitrate",
+     "One of seven Suwannee springs with too much nitrate for a healthy spring",
+     "Florida DEP BMAP"
+    ],
+    [
+     "Health goal",
+     "0.35 mg/L nitrate, monthly average",
+     "Florida DEP BMAP"
+    ]
+   ],
+   "notes": [
+    "One of the few Florida springs where American eels have been studied (see the Fish Atlas).",
+    "Its underwater caves draw cave divers. Never enter an underwater cave without full cave-diving training."
+   ],
+   "src": [
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ],
+    [
+     "FWC: American eel FAQ",
+     "https://myfwc.com/research/freshwater/species-assessments/american-eels/faq/"
+    ]
+   ]
+  },
+  {
+   "id": "falmouth-spring",
+   "n": "Falmouth Spring",
+   "seg": "suwannee-middle",
+   "care": "Not yet confirmed",
+   "facts": [
+    [
+     "Nitrate",
+     "One of seven Suwannee springs with too much nitrate for a healthy spring",
+     "Florida DEP BMAP"
+    ],
+    [
+     "Health goal",
+     "0.35 mg/L nitrate, monthly average",
+     "Florida DEP BMAP"
+    ]
+   ],
+   "notes": [],
+   "src": [
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ]
+   ]
+  },
+  {
+   "id": "madison-blue-spring",
+   "n": "Madison Blue Spring",
+   "seg": "suwannee-upper",
+   "care": "Madison Blue Spring State Park",
+   "trib": "On the Withlacoochee River, which joins the Suwannee at Ellaville",
+   "facts": [
+    [
+     "Nitrate",
+     "One of seven Suwannee springs with too much nitrate for a healthy spring",
+     "Florida DEP BMAP"
+    ],
+    [
+     "Health goal",
+     "0.35 mg/L nitrate, monthly average",
+     "Florida DEP BMAP"
+    ]
+   ],
+   "notes": [],
+   "src": [
+    [
+     "Florida DEP: Suwannee River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+    ]
+   ]
+  },
+  {
+   "id": "silver-springs",
+   "area": "se",
+   "n": "Silver Springs",
+   "where": "Marion County, Florida · head of the Silver River",
+   "care": "Silver Springs State Park",
+   "aq": "floridan-aquifer-system",
+   "aqn": "Floridan aquifer system",
+   "pill": [
+    "Less water, too much nitrate",
+    "y"
+   ],
+   "facts": [
+    [
+     "Size",
+     "Once the largest inland spring in Florida by flow, averaging 820 cubic feet per second",
+     "St. Johns River Water Management District"
+    ],
+    [
+     "Less water",
+     "Flow has dropped about 32% since the 1930s. The district puts most of this down to years of low rainfall and to water plants choking the river below the spring, and a smaller share to groundwater pumping",
+     "St. Johns River Water Management District"
+    ],
+    [
+     "Nitrate",
+     "Nitrate in the spring has risen from a natural level of about 0.05 mg/L to over 1 mg/L",
+     "University of Florida researchers, 2014"
+    ],
+    [
+     "Health goal",
+     "Florida set a nitrate goal of 0.35 mg/L for the spring; in 2014 it said reaching it would take a 79% cut in nitrate",
+     "Florida DEP"
+    ]
+   ],
+   "notes": [
+    "The spring is the source of the Silver River."
+   ],
+   "src": [
+    [
+     "St. Johns River Water Management District: Silver Springs",
+     "https://www.sjrwmd.com/?p=10113"
+    ],
+    [
+     "Florida DEP: Silver Springs and Upper Silver River BMAP StoryMap",
+     "https://storymaps.arcgis.com/stories/9a6de5f4956348e19941f5d762eb0326"
+    ],
+    [
+     "Florida DEP news release, 23 April 2014",
+     "https://content.govdelivery.com/accounts/FLDEP/bulletins/b2f0c3"
+    ],
+    [
+     "Parsimonious hydrologic and nitrate response models for Silver Springs (EGU 2014)",
+     "https://opac.geologie.ac.at/ais312/dokumente/EGU/EGU2014-10876.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "wakulla-springs",
+   "area": "se",
+   "n": "Wakulla Springs",
+   "where": "Wakulla County, Florida · head of the Wakulla River",
+   "care": "Edward Ball Wakulla Springs State Park",
+   "aq": "floridan-aquifer-system",
+   "aqn": "Floridan aquifer system",
+   "pill": [
+    "Water often murky",
+    "y"
+   ],
+   "facts": [
+    [
+     "Size",
+     "One of Florida's 31 first-magnitude springs, averaging about 623 cubic feet per second, roughly 400 million gallons a day",
+     "Northwest Florida Water Management District"
+    ],
+    [
+     "The river",
+     "Most of the Wakulla River's water comes from the spring",
+     "Northwest Florida Water Management District"
+    ],
+    [
+     "Clarity",
+     "The water has turned so murky that the glass-bottom boat tours no longer run regularly",
+     "WUSF 2022"
+    ]
+   ],
+   "notes": [
+    "Because its water stays nearly the same temperature all year, manatees shelter here in winter.",
+    "Leaves' tannins wash into streams that drain into sinkholes and come out at the spring, which can tint the water dark like tea."
+   ],
+   "src": [
+    [
+     "Northwest Florida Water Management District: Wakulla Springs",
+     "https://nwfwater.com/water-resources/springs/featured-springs/wakulla-springs/"
+    ],
+    [
+     "Northwest Florida Water Management District: Wakulla Springs features",
+     "https://nwfwater.com/?p=746"
+    ],
+    [
+     "WUSF: Dirty water has grounded Wakulla Springs' glass bottom boats (2022)",
+     "https://www.wusf.org/environment/2022-08-08/wake-up-now-dirty-water-grounded-wakulla-springs-glass-bottom-boats"
+    ],
+    [
+     "WFSU: Wakulla Springs' waters are clear for now",
+     "https://blog.wfsu.org/blog-coastal-health/?p=17533"
+    ]
+   ]
+  },
+  {
+   "id": "comal-springs",
+   "area": "sw",
+   "n": "Comal Springs",
+   "where": "New Braunfels, Texas · head of the Comal River",
+   "care": "Edwards Aquifer Authority watches its flow",
+   "aq": "edwards-trinity-aquifer-system",
+   "aqn": "Edwards aquifer",
+   "pill": [
+    "Can run dry in drought",
+    "y"
+   ],
+   "facts": [
+    [
+     "Size",
+     "The largest springs in the southwestern United States",
+     "USGS"
+    ],
+    [
+     "Flow",
+     "Averages about 286 cubic feet per second",
+     "Edwards Aquifer Authority, as cited in The Edwards Aquifer (Groundwater Project)"
+    ],
+    [
+     "Ran dry",
+     "Did not flow for 144 days in the summer of 1956, at the end of the 1950s drought",
+     "Edwards Aquifer Authority"
+    ],
+    [
+     "Lowest water",
+     "On 17 August 1956 the aquifer reached its record low, 612.5 feet, at the J-17 well in San Antonio",
+     "Edwards Aquifer Authority"
+    ]
+   ],
+   "notes": [
+    "Many springs rise here, including several under Landa Lake."
+   ],
+   "src": [
+    [
+     "USGS: About the Springs (Comal and San Marcos)",
+     "https://webapps.usgs.gov/spring_calc/about.html"
+    ],
+    [
+     "The Edwards Aquifer, 6.2: Edwards Aquifer Authority (Groundwater Project)",
+     "https://books.gw-project.org/the-edwards-aquifer/?p=82"
+    ],
+    [
+     "Edwards Aquifer Authority: History timeline",
+     "https://www.edwardsaquifer.org/about/history/timeline/"
+    ]
+   ]
+  },
+  {
+   "id": "thousand-springs",
+   "area": "nw",
+   "n": "Thousand Springs",
+   "where": "Snake River canyon, Idaho",
+   "care": "Thousand Springs State Park (Idaho Parks and Recreation)",
+   "aq": "snake-river-plain-aquifer",
+   "aqn": "Snake River Plain aquifer system",
+   "pill": [
+    "Big springs",
+    "g"
+   ],
+   "facts": [
+    [
+     "Box Canyon Springs",
+     "About 180,000 gallons a minute",
+     "Idaho Parks and Recreation"
+    ],
+    [
+     "Niagara Springs",
+     "About 250 cubic feet per second",
+     "Idaho Parks and Recreation"
+    ],
+    [
+     "The park",
+     "Its units include Billingsley Creek, Kelton Trail, Box Canyon, Crystal Springs, Malad Gorge, Niagara Springs and Ritter Island",
+     "Idaho Parks and Recreation"
+    ]
+   ],
+   "notes": [
+    "The Snake River Plain aquifer comes back to the surface here, at Thousand Springs near Twin Falls (USGS Ground Water Atlas)."
+   ],
+   "safe": [
+    "The roads down to Niagara Springs and Ritter Island are narrow and steep; leave motorhomes and trailers above.",
+    "Keep pets on a 6-foot leash."
+   ],
+   "src": [
+    [
+     "Idaho Parks and Recreation: Thousand Springs State Park",
+     "https://parksandrecreation.idaho.gov/parks/thousand-springs/"
+    ],
+    [
+     "USGS Ground Water Atlas (HA 730-H): Snake River Plain",
+     "https://pubs.usgs.gov/ha/ha730/ch_h/H-text8.html"
+    ]
+   ]
+  },
+  {
+   "id": "ichetucknee-springs",
+   "area": "se",
+   "n": "Ichetucknee Springs",
+   "where": "Columbia and Suwannee counties, Florida · head of the Ichetucknee River",
+   "care": "Ichetucknee Springs State Park",
+   "aq": "floridan-aquifer-system",
+   "aqn": "Floridan aquifer system",
+   "pill": [
+    "Clear spring run",
+    "c"
+   ],
+   "facts": [
+    [
+     "The springs",
+     "Eight major springs, and many seeps, feed the Ichetucknee River; the first is the Ichetucknee Headspring",
+     "Florida State Parks"
+    ],
+    [
+     "The river",
+     "The park protects 3.5 miles of the river, which flows a couple of miles beyond to meet the dark, tannic Santa Fe River",
+     "Florida State Parks"
+    ],
+    [
+     "Temperature",
+     "72°F all year",
+     "Wikipedia"
+    ],
+    [
+     "Protecting the source",
+     "The nearby Ichetucknee Trace was set aside to remove the threat of mining and groundwater pollution along what is thought to be a main underground path to the springs",
+     "Florida DEP park plan"
+    ]
+   ],
+   "notes": [
+    "The eelgrass waving in the current is a key part of the river's underwater life.",
+    "Beavers, otters, gar, softshell turtles, wild turkeys, wood ducks and limpkins live in the park."
+   ],
+   "safe": [
+    "Everyone must be off the river by 6 p.m."
+   ],
+   "src": [
+    [
+     "Florida State Parks: Springs of Ichetucknee",
+     "https://www.floridastateparks.org/index.php/learn/springs-ichetucknee"
+    ],
+    [
+     "Florida State Parks: Ichetucknee Springs State Park",
+     "https://www.floridastateparks.org/index.php/parks-and-trails/ichetucknee-springs-state-park"
+    ],
+    [
+     "Florida State Parks: Ichetucknee tubing information",
+     "https://www.floridastateparks.org/index.php/parks-and-trails/ichetucknee-springs-state-park/tubing-information"
+    ],
+    [
+     "Florida DEP: Ichetucknee Springs State Park plan, park chapter",
+     "https://floridadep.gov/sites/default/files/Ichetucknee%20Springs%20-%20Park%20Chapter_1.pdf"
+    ],
+    [
+     "Wikipedia: Ichetucknee River",
+     "https://en.wikipedia.org/wiki/Ichetucknee_River"
+    ]
+   ]
+  },
+  {
+   "id": "rainbow-springs",
+   "area": "se",
+   "n": "Rainbow Springs",
+   "where": "Marion County, Florida, near Dunnellon · head of the Rainbow River",
+   "care": "Rainbow Springs State Park",
+   "aq": "floridan-aquifer-system",
+   "aqn": "Floridan aquifer system",
+   "pill": [
+    "Too much nitrate",
+    "y"
+   ],
+   "facts": [
+    [
+     "Size",
+     "One of Florida's 33 first-magnitude spring systems, averaging 763 cubic feet per second, about 493 million gallons a day",
+     "Southwest Florida Water Management District"
+    ],
+    [
+     "The river",
+     "Flows about 5.7 miles to the Withlacoochee River",
+     "Southwest Florida Water Management District"
+    ],
+    [
+     "Nitrate",
+     "Nitrate in the springs is higher than it used to be. The district's goal is below 0.35 mg/L; its own readings at Rainbow Springs rose from about 1.6 mg/L in the mid-2000s to nearly 3 mg/L in recent years",
+     "Southwest Florida Water Management District"
+    ],
+    [
+     "Flow",
+     "The district reports the river keeping about 99% of its natural flow",
+     "Southwest Florida Water Management District"
+    ],
+    [
+     "Clarity",
+     "The upper river's water is exceptionally clear, more than 200 feet",
+     "Southwest Florida Water Management District"
+    ]
+   ],
+   "notes": [
+    "Hard-rock phosphate was found here in 1890 and mined, mostly along the lower river."
+   ],
+   "src": [
+    [
+     "Southwest Florida Water Management District: Rainbow River fact sheet",
+     "https://www.swfwmd.state.fl.us/sites/default/files/medias/documents/Rainbow_River_Fact_Sheet.pdf"
+    ],
+    [
+     "Southwest Florida Water Management District: About the springs (Rainbow)",
+     "https://www.swfwmd.state.fl.us/projects/springs/rainbow"
+    ],
+    [
+     "Southwest Florida Water Management District: Rainbow River objectives update",
+     "https://www.swfwmd.state.fl.us/sites/default/files/calendar/Item%205%20-%20QO%20Updates%20Rainbow.pdf"
+    ],
+    [
+     "Southwest Florida Water Management District: Springs Management Plan",
+     "https://www.swfwmd.state.FL.us/sites/default/files/medias/documents/Springs_Management_Plan.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "san-marcos-springs",
+   "area": "sw",
+   "n": "San Marcos Springs (Spring Lake)",
+   "where": "San Marcos, Texas · head of the San Marcos River",
+   "care": "Texas State University (Spring Lake)",
+   "aq": "edwards-trinity-aquifer-system",
+   "aqn": "Edwards aquifer",
+   "pill": [
+    "Never known to stop",
+    "g"
+   ],
+   "facts": [
+    [
+     "Size",
+     "The second-largest spring system in Texas; more than 200 springs rise from three large fissures and many smaller openings into Spring Lake",
+     "Texas State University"
+    ],
+    [
+     "Never dry",
+     "They have never stopped flowing in recorded history",
+     "Texas State University"
+    ],
+    [
+     "Flow",
+     "Averages about 152 cubic feet per second; the lowest flow on record, 46, came in 1956",
+     "Wikipedia"
+    ],
+    [
+     "Rare life",
+     "Eight threatened or endangered species live in the springs and river, among them Texas wild rice, which grows nowhere else, the fountain darter and the Texas blind salamander",
+     "Texas Parks & Wildlife magazine"
+    ],
+    [
+     "Shared water",
+     "The same Edwards aquifer gives drinking water to more than a million people in Central Texas",
+     "Texas Observer"
+    ]
+   ],
+   "notes": [
+    "Archaeologists count the land around the springs among the longest-lived places of human life in North America."
+   ],
+   "src": [
+    [
+     "Texas State University: Spring Lake management plan",
+     "https://docs.gato.txst.edu/311489/slmp.pdf"
+    ],
+    [
+     "Texas State University: Drought and the San Marcos River",
+     "https://sustainability.txst.edu/resa/river-threats/drought.html"
+    ],
+    [
+     "Texas Parks & Wildlife magazine: Spring Lake (2019)",
+     "https://tpwmagazine.com/archive/2019/jun/ed_2_springlake"
+    ],
+    [
+     "Wikipedia: San Marcos Springs",
+     "https://en.wikipedia.org/wiki/San_Marcos_Springs"
+    ],
+    [
+     "Texas Observer: San Marcos Spring Lake",
+     "https://www.texasobserver.org/?p=192788"
+    ],
+    [
+     "Edwards Aquifer website (Gregg Eckhardt): San Marcos Springs",
+     "https://edwardsaquifer.net/sanmarcos.html"
+    ]
+   ]
+  },
+  {
+   "id": "montezuma-well",
+   "area": "sw",
+   "n": "Montezuma Well",
+   "where": "Verde Valley, Arizona (Montezuma Castle National Monument)",
+   "care": "National Park Service",
+   "pill": [
+    "Found nowhere else",
+    "g"
+   ],
+   "facts": [
+    [
+     "How it formed",
+     "Spring water carved an underground cavern until its roof collapsed, leaving the sinkhole seen today",
+     "NPS"
+    ],
+    [
+     "Flow",
+     "About 1.5 million gallons of new water every day",
+     "NPS"
+    ],
+    [
+     "Life found nowhere else",
+     "An amphipod, a leech, a water scorpion and a snail live here and nowhere else in the world; the leeches eat amphipods instead of sucking blood",
+     "NPS"
+    ],
+    [
+     "Water",
+     "A high arsenic level limits what other water life can live here; the outflow carries almost 600 pounds of dissolved minerals a day",
+     "NPS"
+    ]
+   ],
+   "notes": [
+    "Cliff dwellings sit on ledges along the rim. The Hohokam, Sinagua, and later Yavapai and Apache people made their home at the Well (Northern Arizona University fact sheet)."
+   ],
+   "safe": [
+    "Do not drink this water: it carries a high level of arsenic (NPS).",
+    "The animals here live nowhere else. Stay on the trail and leave the water undisturbed."
+   ],
+   "src": [
+    [
+     "NPS: Montezuma Castle, Springs and seeps",
+     "https://www.nps.gov/moca/learn/nature/springs-and-seeps.htm"
+    ],
+    [
+     "NPS: Exploring Montezuma Well",
+     "https://www.nps.gov/moca/planyourvisit/exploring-montezuma-well.htm"
+    ],
+    [
+     "Northern Arizona University: Montezuma Well prehistory fact sheet",
+     "https://swvirtualmuseum.nau.edu/docs/factsheets/Well_Prehist_Overview_032614.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "metolius-springs",
+   "area": "nw",
+   "n": "Metolius Springs",
+   "where": "Base of Black Butte, near Camp Sherman, Oregon (Deschutes National Forest)",
+   "care": "U.S. Forest Service (Deschutes National Forest)",
+   "pill": [
+    "Flowing near record lows",
+    "y"
+   ],
+   "facts": [
+    [
+     "A river from a spring",
+     "Two springs at the base of Black Butte come together to form the Metolius River, flowing 67 to 130 cubic feet per second",
+     "Oregon Encyclopedia"
+    ],
+    [
+     "Where the water comes from",
+     "Water seeps into the volcanic mountain through fractures in the rock and passes under Black Butte to the springs",
+     "Oregon Encyclopedia"
+    ],
+    [
+     "Steady",
+     "Because the river is spring-fed, its average temperature stays near 48°F all year",
+     "Oregon Encyclopedia"
+    ],
+    [
+     "Running low",
+     "The headwaters keep flowing near historic lows despite several near-average snowpack years; Oregon's water agency says total precipitation matters more than snowpack here",
+     "Bend Bulletin (Oregon Water Resources Department)"
+    ]
+   ],
+   "notes": [
+    "The river is named by the Oregon Encyclopedia as a sacred place for the Wasco, Warm Springs and Northern Paiute peoples of the Confederated Tribes of Warm Springs. This atlas names it and does not describe it.",
+    "The headwaters are reached by a short trail on land the Sam Johnson family gave to the Forest Service in the 1960s."
+   ],
+   "src": [
+    [
+     "Oregon Encyclopedia (Oregon Historical Society): Metolius River",
+     "https://oregonencyclopedia.org/articles/metolius_river"
+    ],
+    [
+     "Bend Bulletin via Deschutes River Conservancy: Metolius headwaters remain near historic lows",
+     "https://www.deschutesriver.org/in-the-media/bend-bulletin-metolius-headwaters-remain-near-historic-lows"
+    ]
+   ]
+  },
+  {
+   "id": "ash-meadows-springs",
+   "area": "sw",
+   "n": "Ash Meadows springs",
+   "where": "Amargosa Valley, Nye County, Nevada (Ash Meadows National Wildlife Refuge)",
+   "care": "U.S. Fish & Wildlife Service; Devils Hole by the National Park Service (Death Valley)",
+   "aqn": "carbonate aquifer beneath the refuge (refuge staff, PBS)",
+   "pill": [
+    "Found nowhere else",
+    "g"
+   ],
+   "facts": [
+    [
+     "The water",
+     "Fossil water from ancient underground aquifers pours out thousands of gallons a minute, warmed by the earth",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Crystal Spring",
+     "About 2,800 gallons a minute, roughly 15 feet deep, and a steady 87°F",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Springs",
+     "Seven major springs flow more than 500 gallons a minute, with at least 25 smaller ones",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Life found nowhere else",
+     "The second greatest concentration of endemic species in North America; in its springs live two kinds of pupfish, a speckled dace, ten spring snails, two water bugs and a riffle beetle",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Devils Hole",
+     "A water-filled cavern inside the refuge, home to the Devils Hole pupfish, the smallest and rarest pupfish in the world",
+     "U.S. Fish & Wildlife Service"
+    ]
+   ],
+   "notes": [
+    "Water levels in Devils Hole once began to drop; protecting its pupfish helped save the oasis, and the refuge was set up on 18 June 1984 (U.S. Fish & Wildlife Service)."
+   ],
+   "safe": [
+    "These pools hold fish and snails that live nowhere else. Stay on the boardwalks and trails and keep out of the water.",
+    "It is one of the hottest, driest places in the country: carry plenty of water."
+   ],
+   "src": [
+    [
+     "U.S. Fish & Wildlife Service: Ash Meadows, visit us",
+     "https://www.fws.gov/refuge/ash-meadows/visit-us"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: Ash Meadows, about us",
+     "https://www.fws.gov/refuge/ash-meadows/about-us"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: Ash Meadows is the Galapagos of the Mojave Desert",
+     "https://www.fws.gov/story/ash-meadows-galapagos-mojave-desert"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: What we can learn from Ash Meadows (2024)",
+     "https://fws.gov/story/2024-05/what-we-can-learn-ash-meadows"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: refuge water report (ServCat)",
+     "https://ecos.fws.gov/ServCat/DownloadFile/55801"
+    ],
+    [
+     "PBS: Down the Devils Hole",
+     "https://www.pbs.org/video/down-the-devils-hole-kz8qdf"
+    ]
+   ]
+  },
+  {
+   "id": "saratoga-springs",
+   "area": "ne",
+   "n": "Saratoga Spa mineral springs",
+   "where": "Saratoga Spa State Park, Saratoga Springs, New York",
+   "care": "New York State Office of Parks, Recreation and Historic Preservation",
+   "pill": [
+    "Very salty water",
+    "y"
+   ],
+   "facts": [
+    [
+     "The springs",
+     "More than ten named springs in the park, from fresh, uncarbonated State Seal and Ferndell to Hathorn #3, the saltiest and most mineral-rich",
+     "NY State Parks"
+    ],
+    [
+     "Spouters",
+     "Naturally spouting mineral springs along Geyser Creek; Island Spouter has built up a mound of tufa, a mineral crust, beneath it",
+     "NY State Parks"
+    ],
+    [
+     "What's in Hathorn #3",
+     "Per litre: about 2,690 mg sodium, 6,470 mg chloride and 17,000 mg of dissolved solids",
+     "NY State Parks"
+    ],
+    [
+     "Pumped out",
+     "Carbonic acid gas was once pumped from wells here, which stopped the flow of many springs",
+     "NY State Parks"
+    ],
+    [
+     "Where it comes from",
+     "The springs rise through cracks along the Saratoga Fault, which runs about 65 miles from Whitehall to Albany",
+     "Wikipedia"
+    ]
+   ],
+   "notes": [
+    "The Mohawk came to this land for its hunting grounds, and, in the park's words, they soon discovered the mineral waters bubbling from cracks in the earth (NY State Parks)."
+   ],
+   "safe": [
+    "Several springs are very salty: Hathorn #3 has about 2,690 mg of sodium in a litre (NY State Parks). If you need to watch your salt, check the park's table before you drink.",
+    "The park's guide gives no other health advice about drinking the water. Taste in small sips."
+   ],
+   "src": [
+    [
+     "NY State Parks: Saratoga Spa State Park mineral springs guide",
+     "https://parks.ny.gov/documents/parks/SaratogaSpaSpaParkMineralSpringsBrochure.pdf"
+    ],
+    [
+     "NY State Parks: Creekside Classroom, Saratoga Spa State Park",
+     "https://www.parks.ny.gov/environment/nature-centers/21/getting-there.aspx"
+    ],
+    [
+     "Wikipedia: Saratoga Spa State Park",
+     "https://en.wikipedia.org/wiki/Saratoga_Spa_State_Park"
+    ]
+   ]
+  },
+  {
+   "id": "giant-springs",
+   "area": "nw",
+   "n": "Giant Springs",
+   "where": "Giant Springs State Park, just outside Great Falls, Montana",
+   "care": "Montana Fish, Wildlife & Parks",
+   "facts": [
+    [
+     "Flow",
+     "Over 156 million gallons of water a day",
+     "Montana State Parks"
+    ],
+    [
+     "The Roe River",
+     "The springs' water runs into the Roe River, once listed by the Guinness Book of World Records as the world's shortest river",
+     "Montana State Parks"
+    ],
+    [
+     "First written record",
+     "The Lewis and Clark Expedition recorded the springs in 1805",
+     "Montana State Parks"
+    ],
+    [
+     "Fish hatchery",
+     "The Giant Springs Fish Hatchery is part of the park; visitors can feed fish in the show pond",
+     "Montana State Parks"
+    ],
+    [
+     "Not yet added",
+     "The water's temperature, its source aquifer and its age are not given by our source",
+     "—"
+    ]
+   ],
+   "notes": [
+    "A day-use park with no camping (Montana State Parks)."
+   ],
+   "safe": [
+    "The park's page says nothing about drinking the spring water or swimming in it. Treat it like any untreated surface water: do not drink it unless the park says you can."
+   ],
+   "src": [
+    [
+     "Montana State Parks (Montana Fish, Wildlife & Parks): Giant Springs State Park",
+     "https://fwp.mt.gov/stateparks/giant-springs"
+    ]
+   ],
+   "chk": "27 November 2026"
+  },
+  {
+   "id": "boiling-springs-pa",
+   "area": "ne",
+   "n": "Boiling Springs",
+   "where": "Boiling Springs, Cumberland County, Pennsylvania",
+   "care": "Not named by our source",
+   "pill": [
+    "Big springs",
+    "g"
+   ],
+   "facts": [
+    [
+     "The springs",
+     "30 natural springs; the largest is known as the Bubble",
+     "Wikipedia"
+    ],
+    [
+     "Flow",
+     "About 22 million U.S. gallons a day in all",
+     "Wikipedia"
+    ],
+    [
+     "Temperature",
+     "About 55.5 to 55.8 °F all year. 'Boiling' describes the water pushing up, not heat: it stays cool",
+     "Wikipedia"
+    ],
+    [
+     "Where it comes from",
+     "Rain running down South Mountain becomes groundwater. Two walls of hard diabase rock trap some of it in an underground V, and the pressure pushes it up",
+     "Wikipedia"
+    ],
+    [
+     "Where it goes",
+     "The springs feed Children's Lake, which drains into Yellow Breeches Creek",
+     "Wikipedia"
+    ],
+    [
+     "Not yet added",
+     "What has been measured in the water, who looks after the springs and any advice on drinking it are not given by our source",
+     "—"
+    ]
+   ],
+   "notes": [
+    "This page rests on one encyclopedia article. An agency or survey source is still needed; the Pennsylvania Fish and Boat Commission page could not be fetched."
+   ],
+   "safe": [
+    "Much of the groundwater here is acidic, our source says, and it gives no advice on drinking it. Do not drink from the springs or the lake on the strength of this page; ask the local water supplier or the state."
+   ],
+   "src": [
+    [
+     "Wikipedia: Boiling Springs, Pennsylvania",
+     "https://en.wikipedia.org/wiki/Boiling_Springs,_Pennsylvania"
+    ]
+   ],
+   "chk": "27 November 2026"
+  }
+ ],
+ "aquifer": {
+  "id": "upper-floridan-aquifer",
+  "n": "Upper Floridan aquifer",
+  "rock": "Limestone full of holes and channels (karst)",
+  "pts": [
+   [
+    "Main source of drinking water",
+    "The Floridan aquifer supplies most of the drinking water in the Suwannee region.",
+    "SRWMD"
+   ],
+   [
+    "Springs are windows into it",
+    "A spring's water quality reflects the condition of the aquifer it flows from.",
+    "SRWMD"
+   ],
+   [
+    "River and aquifer trade water",
+    "At low flow, springs and seeps feed the river. In floods, the river pushes water back into the aquifer.",
+    "USGS"
+   ],
+   [
+    "Flood reversals",
+    "When the river rises faster than the aquifer, springs run backward and dark, tannic river water fills them. These events appear to be happening more often, and a 2026 survey of 62 Suwannee and Santa Fe springs found lost underwater plants where they are frequent.",
+    "UF/IFAS 2017, 2026"
+   ],
+   [
+    "Nitrate",
+    "Nitrate has been rising in many of Florida's large springs for decades; a USGS study of 12 large springs found 0.50 to 4.2 mg/L of nitrate-nitrogen.",
+    "USGS"
+   ]
+  ],
+  "src": [
+   [
+    "SRWMD: Springs and the Floridan aquifer",
+    "https://www.mysuwanneeriver.com/DocumentView.aspx?DID=929"
+   ],
+   [
+    "USGS Circular 1151: Nitrate and the lower Suwannee River",
+    "https://pubs.usgs.gov/circ/circ1151/nawqa91.5.html"
+   ],
+   [
+    "Florida Water Resources Journal: Suwannee spring flow reversals (2023)",
+    "https://issuu.com/fwrj/docs/0223_fwrj_web/s/18435035"
+   ],
+   [
+    "AGU: Episodic flow reversals in Florida's springs",
+    "https://agu.confex.com/agu/17chapman1/webprogram/Paper201066.html"
+   ],
+   [
+    "UF News: Flood intrusion to Florida springs (2026)",
+    "https://news.ufl.edu/2026/05/flood-intrusion-to-florida-springs/"
+   ],
+   [
+    "USGS: Sources of nitrate in large karstic springs",
+    "https://www.usgs.gov/publications/sources-nitrate-contamination-and-age-water-large-karstic-springs-florida"
+   ]
+  ]
+ },
+ "river": {
+  "pts": [
+   [
+    "Too much nitrate",
+    "The Lower and Middle Suwannee carry more nitrate than the 0.35 mg/L goal set for the river and its springs. A plan to cut nitrogen was adopted in 2018 and updated in June 2025.",
+    "Florida DEP"
+   ],
+   [
+    "Where the nitrate enters",
+    "On one 33-mile stretch below Dowling Park, springs carried about half of the added nitrate and other groundwater the rest.",
+    "USGS 1997"
+   ],
+   [
+    "Mercury in fish",
+    "Several fish in the Suwannee system carry mercury advice. Check the Florida Department of Health advice for the exact water before eating (see the Fish Atlas).",
+    "FDOH"
+   ],
+   [
+    "On the national watch list",
+    "American Rivers named the Suwannee one of America's Most Endangered Rivers of 2026, citing nitrogen pollution in the river and springs.",
+    "American Rivers 2026"
+   ]
+  ],
+  "src": [
+   [
+    "Florida DEP: Suwannee River BMAP StoryMap",
+    "https://storymaps.arcgis.com/stories/bd88f78538554b858f301ad507f7515f"
+   ],
+   [
+    "Florida DEP: Lower and Middle Suwannee River BMAP (June 2025)",
+    "https://floridadep.gov/sites/default/files/25-1047.pdf"
+   ],
+   [
+    "USGS WRI 97-4152: Nitrate loads, Dowling Park to Branford",
+    "https://pubs.usgs.gov/wri/1997/4152/report.pdf"
+   ],
+   [
+    "Florida Department of Health: fish advisories",
+    "https://www.floridahealth.gov/programs-and-services/prevention/healthy-weight/nutrition/seafood-consumption/fish-advisories-page.html"
+   ],
+   [
+    "American Rivers: Most Endangered Rivers 2026, Suwannee",
+    "https://www.americanrivers.org/wp-content/uploads/2026/04/AR_2026-Most-Endangered-Rivers-SUWANNEE.pdf"
+   ]
+  ]
+ },
+ "well": {
+  "pts": [
+   "Public water data does not describe your own well. If you have a private well, you are the one who tests it.",
+   "The Florida Department of Health recommends testing a private well at least once a year for bacteria and nitrate, and asking your county health department what else to test for.",
+   "Test again for bacteria after any flood or well repair.",
+   "Nitrate matters most for babies: if an infant drinks formula made with well water, test for nitrate.",
+   "Use a state-certified laboratory; many county health departments accept samples."
+  ],
+  "src": [
+   [
+    "Florida Department of Health: Private well testing",
+    "https://floridahealth.gov/wellstest"
+   ],
+   [
+    "Florida Department of Health: Drinking water, is yours safe?",
+    "https://www.doh.state.fl.us/environmental-health/private-well-testing/_documents/DrinkingWater-IsYoursSafe.pdf"
+   ],
+   [
+    "UF/IFAS: Test your well water once a year",
+    "https://nwdistrict.ifas.ufl.edu/nat/2024/03/22/test-your-well-water-once-a-year-to-help-ensure-its-safe-to-drink/"
+   ]
+  ]
+ },
+ "aquifers": [
+  {
+   "id": "floridan-aquifer-system",
+   "n": "Floridan aquifer system",
+   "rock": "Limestone and dolomite",
+   "intro": "One of the most productive aquifers in the country, under all of Florida and parts of three more states.",
+   "pts": [
+    [
+     "Where",
+     "Under about 100,000 square miles: all of Florida, southern Alabama, southeastern Georgia and southern South Carolina",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Thick limestone and dolomite, about 250 feet thick in south-central Georgia and about 3,000 feet in southern Florida",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 3 billion gallons of fresh water a day",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Who drinks it",
+     "Savannah, Brunswick, Jacksonville, Tallahassee, Orlando and St. Petersburg, among others, plus farms and industry",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Springs",
+     "Florida has 27 of the nation's 78 largest (first-magnitude) springs, and all of them flow from the Upper Floridan aquifer",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Falling levels",
+     "Water pressure had dropped more than 10 feet in three regions",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Salt water",
+     "Salt water had moved in only in a few local areas as of 1986",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Sinkholes",
+     "They form where water dissolves the limestone, and heavy pumping can trigger a collapse",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your county health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-G): Floridan aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_g/G-text6.html"
+    ]
+   ]
+  },
+  {
+   "id": "biscayne-aquifer",
+   "n": "Biscayne aquifer",
+   "rock": "Very porous limestone",
+   "intro": "The shallow limestone aquifer under Miami and Fort Lauderdale, and the only drinking-water source for millions of people.",
+   "pts": [
+    [
+     "Where",
+     "Under about 4,000 square miles of southern Florida: Dade and Broward Counties and southeastern Palm Beach County",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Mostly very porous limestone, a few feet thick at its western edge and about 240 feet near the coast",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who drinks it",
+     "Miami, Fort Lauderdale and Hialeah; the Florida Keys get its water by pipeline. It was the only drinking-water source for about 3 million people",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "How much is drawn",
+     "About 786 million gallons a day, roughly 70 percent for public supply",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Easily polluted",
+     "It is shallow, close to the surface and very porous, so what is spilled on the ground reaches it quickly",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Salt water",
+     "Drainage canals and well fields lower the fresh water and let salt water move inland; control structures at the coast help hold it back",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Canals",
+     "Canals connect straight to the aquifer, so pollution in a canal can spread fast",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your county health department.",
+    "Because this aquifer is so easily polluted, what goes on the ground or down a storm drain matters. Take used oil, paint and chemicals to a collection site."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-G): Biscayne aquifer",
+     "https://pubs.usgs.gov/ha/ha730/ch_g/G-text4.html"
+    ]
+   ]
+  },
+  {
+   "id": "sand-and-gravel-aquifer",
+   "n": "Sand and gravel aquifer",
+   "rock": "Sand and gravel with clay beds",
+   "intro": "The shallow aquifer of the western Florida Panhandle and southwestern Alabama.",
+   "pts": [
+    [
+     "Where",
+     "About 6,500 square miles of southwestern Alabama and the westernmost Florida Panhandle",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The ground",
+     "Layers of sand and gravel with beds of clay, thickening to about 1,400 feet in southwestern Alabama",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 150 million gallons a day, 44 percent of it for public supply",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Easily polluted",
+     "Shallow aquifers like this one are readily polluted. Its upper zone has been contaminated at several sites in Florida's three westernmost counties, among them creosote waste from a wood-treating plant near Pensacola",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your county health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-G): Sand and gravel aquifer",
+     "https://pubs.usgs.gov/ha/ha730/ch_g/G-text3.html"
+    ]
+   ]
+  },
+  {
+   "id": "southeastern-coastal-plain-aquifer-system",
+   "n": "Southeastern Coastal Plain aquifer system",
+   "rock": "Sand, gravel, silt and clay",
+   "intro": "Sandy aquifers under the Coastal Plain of Alabama, Georgia, South Carolina and Mississippi.",
+   "pts": [
+    [
+     "Where",
+     "Alabama, Georgia and South Carolina, reaching a short way into northern Florida and west through much of Mississippi",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The ground",
+     "Sand, gravel, silt and clay; thick chalk seals parts of it in Alabama and Mississippi",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Its aquifers",
+     "Named for rivers: the Chickasawhay River, Pearl River, Chattahoochee River and Black Warrior River aquifers",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 574 million gallons a day; public supply is the largest use",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Salt",
+     "The water grows saltier toward the coast. About a third of the Black Warrior River aquifer holds water too salty to drink untreated",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Iron",
+     "Dissolved iron is high in bands that run alongside the areas where the aquifers reach the surface",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your county health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-G): Southeastern Coastal Plain aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_g/G-text7.html"
+    ]
+   ]
+  },
+  {
+   "id": "piedmont-and-blue-ridge-aquifers",
+   "n": "Piedmont and Blue Ridge aquifers",
+   "rock": "Hard crystalline rock",
+   "intro": "Water held in the weathered ground and rock cracks of the Piedmont and the Blue Ridge.",
+   "pts": [
+    [
+     "Where",
+     "East-central Alabama, northwestern Georgia and western South Carolina",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Gneiss, schist, quartzite, marble, granite and other hard rock",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Where the water is",
+     "Most is held in the weathered layer above the bedrock; the bedrock itself holds water mainly in cracks",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Wells",
+     "A typical well gives about 15 to 20 gallons a minute",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "About 100 million gallons a day, most of it by homes and small businesses on their own wells",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Quality",
+     "Generally fit to drink, though fluoride, iron, manganese and sometimes sulfate can run high. Iron and manganese can usually be treated",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your county health department.",
+    "Most water here comes from private wells. If you have one, you are the one who tests it: at least once a year."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-G): Piedmont and Blue Ridge aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_g/G-text8.html"
+    ]
+   ]
+  },
+  {
+   "id": "cape-cod-aquifer",
+   "n": "Cape Cod glacial aquifer",
+   "rock": "Glacial sand and gravel",
+   "intro": "The sand and gravel left by the ice sheet that holds all of Cape Cod's fresh groundwater.",
+   "pts": [
+    [
+     "The ground",
+     "Mostly coarse sand and gravel washed out from the melting ice, with layers of clay, silt and till. The glacial deposits are 100 to about 1,000 feet thick",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "16 million gallons a day, most of it for homes and businesses",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Quality",
+     "Generally fit for most uses, with iron, manganese and hydrogen sulfide in places",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "What threatens it",
+     "Nitrogen from sewage, septic systems, fuel and fertilizer; road salt; landfills; and salt water moving in",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "On the Cape, nitrogen from septic systems and fertilizer reaches the drinking water. Use fertilizer sparingly and keep your septic system in good repair."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-M): Cape Cod glacial aquifer",
+     "https://pubs.usgs.gov/ha/ha730/ch_m/M-text2.html"
+    ]
+   ],
+   "area": "ne"
+  },
+  {
+   "id": "long-island-aquifers",
+   "n": "Long Island aquifers",
+   "rock": "Sand and gravel in layers",
+   "intro": "The stacked sand and gravel aquifers that are nearly the only water supply for Long Island.",
+   "pts": [
+    [
+     "Where",
+     "Long Island, New York: Kings, Queens, Nassau and Suffolk counties",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The layers",
+     "Glacial sand and gravel on top (up to about 600 feet), then the Magothy sand (up to 1,000 feet) and the Lloyd sand and gravel (up to 500 feet)",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who drinks it",
+     "About 2.8 million people; groundwater was nearly their only supply",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "How much is drawn",
+     "About 469 million gallons a day, 71 percent for public supply",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Salt water",
+     "Salt water has moved in and made much of the groundwater in Kings and Queens undrinkable",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Pollution",
+     "Septic systems, oil and gasoline spills and pesticides have contaminated the upper glacial aquifer in Nassau and western Suffolk",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Corrosive water",
+     "The water is often acidic (pH below 6), which makes it corrosive to pipes, and is high in iron in places",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "This water is corrosive to pipes. If your home has old plumbing, ask your water supplier what to test for."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-M): Long Island aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_m/M-text3.html"
+    ]
+   ],
+   "area": "ne"
+  },
+  {
+   "id": "northeast-carbonate-rock-aquifers",
+   "n": "Carbonate-rock aquifers of New York and New England",
+   "rock": "Limestone, dolomite and marble",
+   "intro": "Limestone and marble aquifers in western New York and the valleys of western New England.",
+   "pts": [
+    [
+     "Where",
+     "Parts of western New York (the Lake Erie–Niagara River basin) and western Massachusetts (the upper Housatonic River basin), among other areas",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Where the water is",
+     "In cracks and bedding planes in the rock, and in openings widened as water dissolves it",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Wells",
+     "Most limestone wells near Lake Erie give about 30 gallons a minute; in the Housatonic basin the middle value is about 9",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Quality",
+     "Very hard water. Near Lake Erie, sulfate and chloride are often high and the water gets worse with depth",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Not yet added",
+     "How much is drawn and who uses it are not given by our source",
+     "—"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-M): Carbonate-rock aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_m/M-text4.html"
+    ]
+   ],
+   "area": "ne"
+  },
+  {
+   "id": "mid-atlantic-valley-fill-aquifers",
+   "n": "Valley-fill aquifers of Pennsylvania, New Jersey and West Virginia",
+   "rock": "Sand and gravel in river valleys",
+   "intro": "Separate pockets of sand and gravel along the big river valleys, left by glaciers and streams.",
+   "pts": [
+    [
+     "Where",
+     "Parts of Pennsylvania, New Jersey and West Virginia, most of all along the Allegheny, Ohio, Susquehanna, Kanawha and Monongahela Rivers",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The ground",
+     "Sand and gravel from glacial meltwater and streams, in valley fills that mostly do not connect to each other",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 320 million gallons a day; homes and businesses use the most, then public supply",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Quality",
+     "Generally fit for town supplies but hard, with iron, chloride, sulfate and nitrate high in places. The nitrate comes from the land surface",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Easily polluted",
+     "Shallow aquifers like these are open to contamination from above",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-L): Surficial aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_l/L-text2.html"
+    ]
+   ],
+   "area": "ne"
+  },
+  {
+   "id": "northern-piedmont-and-blue-ridge-aquifers",
+   "n": "Piedmont and Blue Ridge aquifers (Mid-Atlantic)",
+   "rock": "Crystalline, sedimentary and carbonate rock",
+   "intro": "Water in the weathered ground and cracked bedrock of the Piedmont and Blue Ridge from Pennsylvania to North Carolina.",
+   "pts": [
+    [
+     "Where",
+     "The Piedmont and Blue Ridge in parts of Pennsylvania, New Jersey, Maryland, Virginia and North Carolina",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Where the water is",
+     "Most is stored in the weathered layer above the bedrock; the bedrock holds it in cracks, and limestone holds it in dissolved openings",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Wells",
+     "Wells in crystalline rock average 18 gallons a minute; sandstone wells about 80, shale about 12",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 634 million gallons a day in all",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Quality",
+     "Iron, manganese and sulfate are a nuisance in places, and deep wells in the old basins can be salty",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-L): Piedmont and Blue Ridge aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_l/L-text4.html"
+    ]
+   ],
+   "area": "ne"
+  },
+  {
+   "id": "basin-and-range-aquifers-az-ut-nm",
+   "n": "Basin and Range aquifers (Arizona, Utah, New Mexico)",
+   "rock": "Sand and gravel filling desert basins",
+   "intro": "Water held in the gravel and sand that fill about 120 desert basins between mountain ranges.",
+   "pts": [
+    [
+     "Where",
+     "Southern Arizona, western Utah and southwestern New Mexico",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "Mostly farms, with a growing share for towns. Pumping is heaviest near Phoenix, Tucson, Salt Lake City and Provo",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Falling water",
+     "Water levels had dropped more than 450 feet in parts of Arizona by 1980, and more than 70 feet in parts of Utah",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Sinking land",
+     "About 3,000 square miles of Arizona had sunk, in places by more than 15 feet, and cracks called earth fissures had opened",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Quality",
+     "Most of the water is fresh, but it is salty in the centers of some basins, and fluoride in parts of Arizona runs up to five times the drinking-water limit",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Water levels here have fallen where pumping is heavy. Water saved at home stays in the aquifer.",
+    "Where fluoride is naturally high, private well owners should ask their health department about testing, most of all for children's drinking water."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-C): Basin and Range aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_c/C-text3.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "basin-and-range-aquifers-nv-ca",
+   "n": "Basin and Range aquifers (Nevada and California deserts)",
+   "rock": "Basin fill, limestone and volcanic rock",
+   "intro": "The desert aquifers under most of Nevada and the dry east and south of California.",
+   "pts": [
+    [
+     "Where",
+     "Most of Nevada and parts of eastern and southern California, reaching into neighboring states",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Sand and gravel basin fill, limestone and dolomite, and volcanic rock",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 1,760,000 acre-feet a year: about 77 percent for irrigated farms and 18 percent for public supply",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Falling water",
+     "Severe declines in California's Antelope Valley; about 100 feet in Pahrump Valley; nearly 80 feet near Palm Springs between 1936 and 1967",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Salt",
+     "Water under dry lake beds can be brackish, and in sinks such as Death Valley it can be saltier than the sea",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Water levels here have fallen where pumping is heavy. Water saved at home stays in the aquifer."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-B): Basin and Range aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_b/B-text2.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "rio-grande-aquifer-system",
+   "n": "Rio Grande aquifer system",
+   "rock": "Sand and gravel basin fill",
+   "intro": "The aquifer along the Rio Grande that Albuquerque, Santa Fe and Las Cruces draw on.",
+   "pts": [
+    [
+     "Where",
+     "About 70,000 square miles of southern Colorado, central New Mexico and western Texas",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 1,200,000 acre-feet of fresh water a year: 77 percent for farms and 15 percent for public supply, mainly Albuquerque, Las Cruces and Santa Fe",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Falling water",
+     "About 60 feet near Albuquerque (1907–1979), about 100 feet near Santa Fe (1947–1982), and more than 80 feet in the Animas basin",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Salt",
+     "Where the water table is shallow, evaporation concentrates salts. Irrigation has left a slightly salty layer at the top of the aquifer near Las Cruces",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Water levels here have fallen where pumping is heavy. Water saved at home stays in the aquifer."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-C): Rio Grande aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_c/C-text4.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "colorado-plateaus-aquifers",
+   "n": "Colorado Plateaus aquifers",
+   "rock": "Sandstone and other layered rock",
+   "intro": "Four rock aquifers under the canyon country where Colorado, Utah, Arizona and New Mexico meet.",
+   "pts": [
+    [
+     "Where",
+     "About 110,000 square miles of western Colorado, eastern Utah, northeastern Arizona and northwestern New Mexico",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Its aquifers",
+     "The Uinta-Animas, the Mesaverde, the Dakota-Glen Canyon system and the Coconino-De Chelly",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Grand Canyon springs",
+     "Springs flowing from the Redwall Limestone in the Grand Canyon are fed partly by the Coconino-De Chelly aquifer",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Quality",
+     "Good enough for farms and homes in much of the region, but very salty in parts of the Mesaverde and Glen Canyon aquifers",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "What threatens it",
+     "Brine rising through cracks, poorly plugged oil-test holes and leaking injection wells has spoiled some water; the effects of mining on the Mesaverde aquifer are a concern",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Water levels here have fallen where pumping is heavy. Water saved at home stays in the aquifer."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-C): Colorado Plateaus aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_c/C-text8.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "south-platte-valley-aquifer",
+   "n": "South Platte River valley aquifer",
+   "rock": "River gravel, sand, silt and clay",
+   "intro": "A ribbon of river gravel under the South Platte valley of eastern Colorado.",
+   "pts": [
+    [
+     "Where",
+     "Along the South Platte River for about 200 miles, from the Denver area toward the Nebraska line",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The ground",
+     "Loose gravel, sand, silt and clay, 20 to 200 feet thick",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 847,000 acre-feet a year, about 94 percent for irrigation",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Falling water",
+     "Up to 35 feet in places between 1947 and 1970",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Quality",
+     "Very hard and mineral-rich, more so downstream toward Sterling, with iron, nitrate or chloride in places that affect its taste and fitness to drink",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-C): South Platte River valley surficial aquifer",
+     "https://pubs.usgs.gov/ha/ha730/ch_c/C-text2.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "central-valley-aquifer-system",
+   "n": "Central Valley aquifer system",
+   "rock": "Sand and gravel mixed with silt and clay",
+   "intro": "The aquifer under California's Central Valley, pumped mostly to water crops.",
+   "pts": [
+    [
+     "Where",
+     "Fills the Central Valley, a trough about 400 miles long",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "10.1 million acre-feet in 1985, most of it to water crops; it peaked at 15 million in 1977",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Falling water",
+     "Up to 400 feet in places in the 1960s and 1970s, mainly in the San Joaquin Valley",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Sinking land",
+     "By 1977 about 5,200 square miles had sunk at least a foot. Southwest of Mendota the ground dropped nearly 30 feet",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Sinking again",
+     "The ground sank again when river water ran short and pumping rose: in 1976–77, 1986–92, 2007–09 and 2012–2015. New sinking has been found near Madera",
+     "USGS California Water Science Center"
+    ],
+    [
+     "What sinking costs",
+     "Pumping since about the 1920s has squeezed the aquifer so that it can never again hold as much water. The sinking has cut how much the Delta-Mendota Canal and the California Aqueduct can carry",
+     "USGS California Water Science Center"
+    ],
+    [
+     "Quality",
+     "Selenium is very high in shallow groundwater on the west side of the San Joaquin Valley, and boron, nitrate and the pesticide DBCP occur in parts of the system",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "If you drink from a private well in farm country, ask your county about testing for nitrate, most of all if a baby drinks formula made with the water."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-B): Central Valley aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_b/B-text3.html"
+    ],
+    [
+     "USGS: Land subsidence in the San Joaquin Valley",
+     "https://www.usgs.gov/centers/land-subsidence-in-california/science/land-subsidence-san-joaquin-valley"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "high-plains-aquifer-southern",
+   "n": "High Plains (Ogallala) aquifer, Texas and Oklahoma",
+   "rock": "Gravel, sand, silt and clay",
+   "intro": "The southern end of the great aquifer under the Plains, drawn down mostly to water crops.",
+   "pts": [
+    [
+     "Where",
+     "The Texas and Oklahoma panhandles; part of a much larger aquifer to the north",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much is drawn",
+     "About 4.5 billion gallons a day, mostly for crop irrigation",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Falling water",
+     "Levels fell 50 to more than 100 feet in the northern part of Texas's Southern High Plains and 10 to 50 feet in most other places; in a few they rose",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Springs",
+     "It drains naturally through seeps and springs along its eastern edge and the Canadian River",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Quality",
+     "Mostly fresh, growing more mineral-rich toward the south",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Water levels here have fallen where pumping is heavy. Water saved at home stays in the aquifer."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-E): High Plains aquifer",
+     "https://pubs.usgs.gov/ha/ha730/ch_e/E-text5.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "edwards-trinity-aquifer-system",
+   "n": "Edwards-Trinity aquifer system",
+   "rock": "Limestone, sandstone and shale",
+   "intro": "The limestone aquifers of central Texas, source of San Antonio's water and of the Comal and San Marcos Springs.",
+   "pts": [
+    [
+     "Where",
+     "About 77,000 square miles from western Texas to southeastern Oklahoma, in three parts: the Edwards-Trinity, the Edwards and the Trinity aquifers",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who drinks it",
+     "San Antonio drew its entire supply from the Edwards; Austin, Dallas–Fort Worth and Waco also depend on these aquifers",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "How much is drawn",
+     "About 794 million gallons a day, more than half from the Edwards",
+     "USGS Ground Water Atlas, 1985 figures · old data, may be out of date"
+    ],
+    [
+     "Springs",
+     "Comal Springs and San Marcos Springs flow from the Edwards. Comanche Springs at Fort Stockton stopped flowing because of pumping",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Falling water",
+     "More than 700 feet near Waco (1900–1988) and more than 550 feet in eastern Tarrant County (1955–1976)",
+     "USGS Ground Water Atlas · figures from the 1940s to 1980s, may be out of date"
+    ],
+    [
+     "Salt",
+     "Fresh Edwards water turns salty across a boundary called the bad-water line, and drought raises the worry that salty water will move in",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Water levels here have fallen where pumping is heavy. Water saved at home stays in the aquifer."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-E): Edwards-Trinity aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_e/E-text8.html"
+    ]
+   ],
+   "area": "sw"
+  },
+  {
+   "id": "snake-river-plain-aquifer",
+   "n": "Snake River Plain aquifer system",
+   "rock": "Basalt lava and river deposits",
+   "intro": "The aquifer under southern Idaho's lava plain, which comes back to the surface at very large springs.",
+   "pts": [
+    [
+     "Where",
+     "Southern Idaho, from near Yellowstone to the Oregon line",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Mainly basalt lava with layers of sediment under the eastern plain; mainly loose river deposits under the western plain",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "About 5,300 wells watered about a million acres of farmland; it also supplies towns, homes, industry and fish farms",
+     "USGS Ground Water Atlas · figures from about 1980, may be out of date"
+    ],
+    [
+     "Springs",
+     "It comes back to the surface in the American Falls area (about 1.1 million gallons a minute) and at Thousand Springs near Twin Falls",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Rising and falling",
+     "Near Twin Falls the water table rose as much as 200 feet as irrigation water soaked in. Between Twin Falls and the Raft River it fell enough that pumping had to be limited",
+     "USGS Ground Water Atlas · figures from about 1980, may be out of date"
+    ],
+    [
+     "Quality",
+     "Some wells in fine-grained deposits give off hydrogen sulfide and methane",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-H): Snake River Plain regional aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_h/H-text8.html"
+    ]
+   ],
+   "area": "nw"
+  },
+  {
+   "id": "northwest-sand-and-gravel-aquifers",
+   "n": "Sand and gravel aquifers of Idaho, Oregon and Washington",
+   "rock": "Sand and gravel",
+   "intro": "The sand and gravel aquifers of the Northwest's river valleys and basins, among them those under Puget Sound country and the Spokane Valley.",
+   "pts": [
+    [
+     "Where",
+     "Along stream valleys and in basins across Idaho, Oregon and Washington",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The ground",
+     "Mostly sand and gravel, up to about 5,500 feet thick in some basins; the top 500 feet usually lets water through most easily",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Strong wells",
+     "Wells in glacial outwash in the Puget Sound area and the Spokane Valley are reported to give as much as 10,000 and 19,000 gallons a minute",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "Towns, homes, businesses, industry and farms",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Salt water",
+     "Salty water occurs in closed basins in south-central Oregon, and on the coast where heavy pumping draws sea water in. Easing the pumping can limit the damage",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Not yet added",
+     "How much is drawn, and changes in water levels, are not given by our source",
+     "—"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-H): Unconsolidated-deposit aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_h/H-text2.html"
+    ]
+   ],
+   "area": "nw"
+  },
+  {
+   "id": "northwest-volcanic-rock-aquifers",
+   "n": "Volcanic-rock aquifers of Idaho, Oregon and Washington",
+   "rock": "Basalt and other volcanic rock",
+   "intro": "Water held in lava, ash and cinders east of the Cascades and across southern Idaho.",
+   "pts": [
+    [
+     "Where",
+     "Basalt east of the Cascade Range in Oregon and Washington; other volcanic rock in southern Idaho and southeastern Oregon",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "About half goes to farms, mostly for irrigation, about 30 percent to public supply and about 20 percent to homes and businesses",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Hot water",
+     "Deep wells at Boise reach naturally hot water in these rocks, which occurs where major faults cut them",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Springs",
+     "Large springs flow from volcanic rock in northeastern Idaho",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Quality",
+     "Generally fresh, salty in places",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-H): Volcanic- and sedimentary-rock aquifers",
+     "https://pubs.usgs.gov/ha/ha730/ch_h/H-text4.html"
+    ]
+   ],
+   "area": "nw"
+  },
+  {
+   "id": "northern-great-plains-aquifer-system",
+   "n": "Northern Great Plains aquifer system",
+   "rock": "Sandstone and limestone",
+   "intro": "Deep sandstone and limestone aquifers under the Dakotas and parts of Montana and Wyoming.",
+   "pts": [
+    [
+     "Where",
+     "Under most of North Dakota and South Dakota and parts of Montana and Wyoming",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Sandstones and limestones, among them the Dakota Sandstone and the Madison Limestone",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "Irrigation, homes and livestock, and towns",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Quality",
+     "Where the aquifers are deeply buried the water is salty or a brine. Hot water from depth often carries more sodium, sulfate, chloride and iron than drinking-water limits allow",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Water levels",
+     "No broad declines are reported, only local dips",
+     "USGS Ground Water Atlas"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "Deep well water here can be mineral-rich. Have a private well tested before you drink from it."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-I): Regional aquifer systems",
+     "https://pubs.usgs.gov/ha/ha730/ch_i/I-text2.html"
+    ],
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-I): Geothermal water",
+     "https://pubs.usgs.gov/ha/ha730/ch_i/I-text3.html"
+    ]
+   ],
+   "area": "nw"
+  },
+  {
+   "id": "columbia-plateau-aquifer-system",
+   "n": "Columbia Plateau aquifer system",
+   "rock": "Basalt lava, with loose deposits on top",
+   "intro": "The aquifer in the great lava flows of the inland Northwest, drawn on to water crops and supply towns.",
+   "pts": [
+    [
+     "Where",
+     "About 50,600 square miles of northern Idaho, northeastern Oregon and southeastern Washington",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Mainly basalt lava as much as 15,000 feet thick. The loose deposits above it are often more than 200 feet thick",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Who uses it",
+     "About 3,500 wells watered about 500,000 acres in 1984; it also supplies towns, homes and industry",
+     "USGS Ground Water Atlas, 1984 figures · old data, may be out of date"
+    ],
+    [
+     "Rising and falling",
+     "Water levels rose as much as 300 feet in parts of Washington. They fell as much as 300 feet in Oregon and 150 feet in Washington. Near Pendleton, Oregon, they fell 2 to 5 feet a year from 1966",
+     "USGS Ground Water Atlas · figures from the 1960s to 1980s, may be out of date"
+    ],
+    [
+     "Not yet added",
+     "Water quality is not discussed by our source, and today's water levels are still to be added",
+     "—"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-H): Columbia Plateau regional aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_h/H-text9.html"
+    ]
+   ],
+   "area": "nw"
+  },
+  {
+   "id": "puget-willamette-trough-aquifer-system",
+   "n": "Puget-Willamette Trough aquifer system",
+   "rock": "Glacial and river sand and gravel, with basalt",
+   "intro": "The aquifer under the long lowland from Puget Sound to the Willamette Valley.",
+   "pts": [
+    [
+     "Where",
+     "A long basin from near the Canadian border in Washington south to central Oregon",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "The rock",
+     "Glacial deposits about 3,000 feet thick near Seattle; more than 800 feet of loose deposits near Portland; about 200 feet near Salem and thinner to the south",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "How much wells give",
+     "1,000 to 9,000 gallons a minute near Tacoma, and as much as 10,000 from some wells at Portland",
+     "USGS Ground Water Atlas · old data, may be out of date"
+    ],
+    [
+     "Salt water",
+     "Sea water moving into wells is a problem in the San Juan Islands. Deep wells on the west side of the Willamette Valley usually give salty water",
+     "USGS Ground Water Atlas"
+    ],
+    [
+     "Falling water",
+     "Levels have fallen a good deal at Cooper-Bull Mountain and Salem Heights in Oregon; the source gives no years",
+     "USGS Ground Water Atlas · old data, may be out of date"
+    ]
+   ],
+   "care": [
+    "This page describes the aquifer as a whole, not the water at your tap or well. Ask your water utility for its yearly report, or test a private well through your health department.",
+    "On the islands and near the shore, a well that starts to taste salty should be tested; ask your county health department."
+   ],
+   "src": [
+    [
+     "USGS Ground Water Atlas of the United States (HA 730-H): Puget-Willamette Trough regional aquifer system",
+     "https://pubs.usgs.gov/ha/ha730/ch_h/H-text10.html"
+    ]
+   ],
+   "area": "nw"
+  }
+ ],
+ "rivers": [
+  {
+   "id": "hudson-river",
+   "area": "ne",
+   "n": "Hudson River",
+   "where": "Eastern New York, from Lake Tear of the Clouds in the Adirondacks to New York Harbor",
+   "care": "New York State DEC Hudson River Estuary Program",
+   "facts": [
+    [
+     "Length",
+     "315 miles; the lower 153 miles, from Troy to New York Harbor, are a tidal estuary",
+     "NY DEC"
+    ],
+    [
+     "Watershed",
+     "Nearly 13,400 square miles",
+     "NY DEC"
+    ],
+    [
+     "Drinking water",
+     "The estuary is the drinking water source for more than 100,000 people in seven towns and cities, among them Poughkeepsie, Hyde Park and Rhinebeck",
+     "Riverkeeper"
+    ]
+   ],
+   "notes": [
+    "Many communities in the watershed draw their drinking water from its streams; 50 have plans under way or done to protect those sources (DEC, 2021–2025)."
+   ],
+   "src": [
+    [
+     "NY DEC: Hudson estuary",
+     "https://dec.ny.gov/nature/waterbodies/oceans-estuaries/hudson-estuary"
+    ],
+    [
+     "NY DEC: Tributaries and watershed",
+     "https://dec.ny.gov/nature/waterbodies/oceans-estuaries/hudson-river-estuary-program/tributaries-and-watershed"
+    ],
+    [
+     "Riverkeeper: municipalities join campaign to protect Hudson River drinking water",
+     "https://riverkeeper.org/news-events/news/safeguard-drinking-water/7-municipalities-join-riverkeeper-campaign-protect-hudson-river-drinking-water-supply"
+    ],
+    [
+     "NY DEC: Hudson River Estuary Program report 2021–2025",
+     "https://dec.ny.gov/sites/default/files/2026-06/hrep_coordinatorsreport_2021-2025.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "delaware-river",
+   "area": "ne",
+   "n": "Delaware River",
+   "where": "New York, Pennsylvania, New Jersey and Delaware, from Hancock, New York, to Delaware Bay",
+   "care": "Delaware River Basin Commission",
+   "facts": [
+    [
+     "Length",
+     "About 330 miles, with no dam on its main stem",
+     "Delaware River Basin Commission"
+    ],
+    [
+     "Basin",
+     "13,539 square miles in four states",
+     "Delaware River Basin Commission"
+    ],
+    [
+     "Drinking water",
+     "About 14.2 million people rely on its basin's water (2020 data), including about half of New York City's supply",
+     "Delaware River Basin Commission"
+    ],
+    [
+     "Withdrawals",
+     "About 6.1 billion gallons of ground and surface water a day (2022)",
+     "Delaware River Basin Commission"
+    ]
+   ],
+   "notes": [
+    "Reservoirs on its tributaries release water in dry spells to keep the river flowing and to hold back salt water in the estuary from drinking-water intakes.",
+    "Rising seas threaten to push salt farther upstream toward drinking-water intakes."
+   ],
+   "src": [
+    [
+     "Delaware River Basin Commission: Basin water use",
+     "https://www.nj.gov/drbc/programs/supply/basin-water-use.html"
+    ],
+    [
+     "Delaware River Basin Commission: Flow management",
+     "https://www.nj.gov/drbc/programs/flow/index.html"
+    ],
+    [
+     "Delaware River Basin Commission: 2021 annual report",
+     "https://nj.gov/drbc/library/documents/2021AR.pdf"
+    ],
+    [
+     "Delaware River Basin Commission: DRBC 101",
+     "https://nj.gov/drbc/library/documents/Eschbach_DelValU_DRBC101.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "connecticut-river",
+   "area": "ne",
+   "n": "Connecticut River",
+   "where": "New Hampshire, Vermont, Massachusetts and Connecticut, from Fourth Connecticut Lake to Long Island Sound",
+   "care": "U.S. Fish & Wildlife Service (Silvio O. Conte National Fish and Wildlife Refuge covers the whole watershed)",
+   "facts": [
+    [
+     "Length",
+     "About 410 miles, New England's longest river",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Watershed",
+     "About 11,000 square miles in four states",
+     "U.S. EPA"
+    ],
+    [
+     "Fish",
+     "More than 142 kinds of fish, 14 of them migratory",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Long Island Sound",
+     "Supplies nearly 70 percent of the fresh water flowing into the Sound",
+     "U.S. Fish & Wildlife Service"
+    ]
+   ],
+   "notes": [
+    "Fish ladders at several dams are opening old spawning grounds to sea-run fish again."
+   ],
+   "src": [
+    [
+     "U.S. Fish & Wildlife Service: Silvio O. Conte refuge, about us",
+     "https://www.fws.gov/refuge/silvio-o-conte/about-us"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: Connecticut River Fish and Wildlife Conservation Office",
+     "https://www.fws.gov/locations/connecticut-river-fish-and-wildlife-conservation-office/about-us"
+    ],
+    [
+     "U.S. EPA (archived): Connecticut River information page",
+     "https://webarchive.library.unt.edu/eot2008/20081106112500/http://epa.gov/ne/eco/ctriver/index.html"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: Connecticut River tidelands report",
+     "https://core.ac.uk/download/46708738.pdf"
+    ],
+    [
+     "American Rivers: Connecticut River",
+     "https://www.americanrivers.org/river/connecticut-river/"
+    ]
+   ]
+  },
+  {
+   "id": "columbia-river",
+   "area": "nw",
+   "n": "Columbia River",
+   "where": "From Columbia Lake in British Columbia through Washington and along the Oregon line to the Pacific",
+   "care": "Northwest Power and Conservation Council; federal dam agencies",
+   "facts": [
+    [
+     "Length",
+     "About 1,243 miles",
+     "USGS"
+    ],
+    [
+     "Basin",
+     "About 259,000 square miles in seven states and British Columbia, about the size of France",
+     "Northwest Power and Conservation Council"
+    ],
+    [
+     "Dams",
+     "14 dams on the main stem, from Bonneville to Mica, and more than 450 in the basin; with the Snake River's dams they make half the electricity used in the Northwest",
+     "Northwest Power and Conservation Council"
+    ]
+   ],
+   "notes": [
+    "Its reservoirs water vast irrigation systems on the Columbia Plateau."
+   ],
+   "src": [
+    [
+     "USGS: Columbia River basin report",
+     "https://pubs.usgs.gov/gip/70039373/report.pdf"
+    ],
+    [
+     "Northwest Power and Conservation Council: Columbia River history",
+     "https://www.nwcouncil.org/reports/columbia-river-history/columbiariver"
+    ],
+    [
+     "Northwest Power and Conservation Council: Pocket guide 2023",
+     "https://www.nwcouncil.org/f/18631/PocketGuide_2023.pdf"
+    ],
+    [
+     "Washington State University, Center for Columbia River History",
+     "https://cdsc.libraries.wsu.edu/ccrh/?p=25"
+    ]
+   ]
+  },
+  {
+   "id": "rio-grande",
+   "area": "sw",
+   "n": "Rio Grande",
+   "where": "From the San Juan Mountains of Colorado through New Mexico and along the Texas–Mexico border to the Gulf",
+   "care": "Shared by states, two nations and Indigenous groups",
+   "pill": [
+    "Often runs dry",
+    "y"
+   ],
+   "facts": [
+    [
+     "Length",
+     "Nearly 1,900 miles; about 1,250 miles form the U.S.–Mexico border",
+     "NASA Earth Observatory"
+    ],
+    [
+     "Who it serves",
+     "Nearly 6 million people, and about 2 million acres of irrigated land",
+     "NASA Earth Observatory · U.S. EPA"
+    ],
+    [
+     "Farming",
+     "About three-quarters of its flow is taken for farming",
+     "U.S. EPA"
+    ],
+    [
+     "Running dry",
+     "At Fort Quitman, Texas, a 2021 USGS report found flow about 95% below the river's natural state",
+     "USGS, as reported by WorldAtlas"
+    ]
+   ],
+   "notes": [
+    "Albuquerque and El Paso treat Rio Grande water for part of their drinking supply.",
+    "Demand on the river can at times be greater than its supply."
+   ],
+   "src": [
+    [
+     "NASA Earth Observatory: Rio Grande runs dry, then wet",
+     "https://earthobservatory.nasa.gov/images/150244/rio-grande-runs-dry-then-wet"
+    ],
+    [
+     "U.S. EPA: Climate change connections, New Mexico (Rio Grande)",
+     "https://epa.gov/climateimpacts/climate-change-connections-new-mexico-rio-grande"
+    ],
+    [
+     "WorldAtlas: Why parts of the Rio Grande are drying up",
+     "https://www.worldatlas.com/rivers/why-parts-of-the-rio-grande-are-drying-up.html"
+    ]
+   ]
+  },
+  {
+   "id": "colorado-river",
+   "area": "sw",
+   "n": "Colorado River",
+   "where": "Through seven states and 30 Tribal Nations, from the Rocky Mountains to Mexico",
+   "care": "U.S. Bureau of Reclamation, with the seven basin states, tribes and Mexico",
+   "pill": [
+    "Overused",
+    "y"
+   ],
+   "facts": [
+    [
+     "Length",
+     "About 1,450 miles",
+     "USGS"
+    ],
+    [
+     "Who it serves",
+     "About 40 million people, about 5 million acres of farmland, and hydroelectric power for millions",
+     "USGS"
+    ],
+    [
+     "Farming",
+     "About 70% of its water irrigates farmland",
+     "U.S. Bureau of Reclamation"
+    ],
+    [
+     "More used than it gives",
+     "For the past 25 years, use has run ahead of the river's yearly supply, on average by about a million acre-feet",
+     "Public Policy Institute of California"
+    ]
+   ],
+   "notes": [
+    "Its big dams include Hoover, Glen Canyon, Flaming Gorge, Navajo, Davis and Parker."
+   ],
+   "src": [
+    [
+     "USGS: Colorado River basin (2026)",
+     "https://www.usgs.gov/publications/colorado-river-basin-0"
+    ],
+    [
+     "U.S. Bureau of Reclamation: Colorado River Basin",
+     "https://www.usbr.gov/ColoradoRiverBasin/index.html"
+    ],
+    [
+     "U.S. Bureau of Reclamation: 2021 SECURE Water Act report, Colorado basin",
+     "https://www.usbr.gov/climate/SECURE/docs/2021secure/basinreports/ColoradoBasin.pdf"
+    ],
+    [
+     "Public Policy Institute of California: The Colorado River",
+     "https://www.ppic.org/?p=87007"
+    ]
+   ]
+  },
+  {
+   "id": "chattahoochee-river",
+   "area": "se",
+   "n": "Chattahoochee River",
+   "where": "North Georgia, through Lake Lanier and metro Atlanta, then south to the Florida line",
+   "care": "National Park Service (Chattahoochee River National Recreation Area); Chattahoochee Riverkeeper",
+   "facts": [
+    [
+     "Drinking water",
+     "Supplies about 70% of metro Atlanta's drinking water, more than 300 million gallons a day",
+     "USGS"
+    ],
+    [
+     "Why the river matters so much",
+     "Metro Atlanta has little groundwater because of the granite beneath it; the river and two reservoirs give about 80% of the region's supply",
+     "Atlanta Regional Commission"
+    ],
+    [
+     "Small headwaters",
+     "Only about six percent of its basin lies above Lake Lanier, so the lake fills slowly",
+     "Metropolitan North Georgia Water Planning District"
+    ],
+    [
+     "What has been found",
+     "A USGS study found many man-made compounds in river water at Atlanta's intake in 2004–05, some of them still present after treatment",
+     "USGS"
+    ]
+   ],
+   "notes": [
+    "Riverkeepers have reported musty-tasting tap water around Lake Lanier and metro Atlanta."
+   ],
+   "safe": [
+    "Check the river's posted bacteria readings before you swim or wade."
+   ],
+   "src": [
+    [
+     "USGS: Chattahoochee River bacteria sites",
+     "https://ga.water.usgs.gov/bacteria/chat-sites.php"
+    ],
+    [
+     "Atlanta Regional Commission: Tri-state water overview",
+     "https://atlantaregional.org/what-we-do/natural-resources/tri-state-water-wars-overview/"
+    ],
+    [
+     "USGS: Organic compounds in Chattahoochee River water used for public supply (2011)",
+     "https://pubs.usgs.gov/fs/2011/3062/pdf/fs2011-3062.pdf"
+    ],
+    [
+     "Metropolitan North Georgia Water Planning District: Metro Atlanta's water",
+     "https://www.slideshare.net/slideshow/water-2014-full/35447343"
+    ],
+    [
+     "Chattahoochee Riverkeeper",
+     "https://chattahoochee.org/?p=16317"
+    ]
+   ]
+  },
+  {
+   "id": "mississippi-river",
+   "area": "se",
+   "n": "Mississippi River",
+   "where": "From Lake Itasca in Minnesota through ten states to the Gulf below New Orleans",
+   "care": "National Park Service (Mississippi National River and Recreation Area); many state and city water systems",
+   "facts": [
+    [
+     "Length",
+     "Agencies differ: USGS gives 2,300 miles, EPA 2,320, the National Park Service area 2,350",
+     "National Park Service"
+    ],
+    [
+     "Basin",
+     "About 1.2 million square miles, all or part of 31 states and two Canadian provinces, about 40% of the lower 48",
+     "National Park Service"
+    ],
+    [
+     "Drinking water",
+     "Nearly 20 million people rely on it as their water source",
+     "American Rivers"
+    ],
+    [
+     "Speed",
+     "About 1.2 miles an hour at the headwaters and about 3 at New Orleans",
+     "National Park Service"
+    ]
+   ],
+   "notes": [
+    "Communities along the river draw fresh water from it and also release their city and factory waste into it.",
+    "The often-quoted 18 million users comes from a 1982 study; newer counts are near 20 million."
+   ],
+   "src": [
+    [
+     "National Park Service: Mississippi River facts",
+     "https://nps.gov/miss/riverfacts.htm"
+    ],
+    [
+     "American Rivers: Mississippi River report (2025)",
+     "https://americanrivers.org/wp-content/uploads/2025/04/MississippiRiverMER2025.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "tennessee-river",
+   "area": "se",
+   "n": "Tennessee River",
+   "where": "From Knoxville through Tennessee and northern Alabama, back through Tennessee, to the Ohio River at Paducah, Kentucky",
+   "care": "Tennessee Valley Authority",
+   "facts": [
+    [
+     "Length",
+     "652 miles, with 13 locks along it",
+     "Tennessee Valley Authority"
+    ],
+    [
+     "Drinking water",
+     "Some 5 million people get their water from the river and its tributaries every day",
+     "Tennessee Valley Authority"
+    ],
+    [
+     "Withdrawals",
+     "Over 10 billion gallons a day, drawn from about 700 city and factory intakes",
+     "Tennessee Valley Authority"
+    ],
+    [
+     "Dams",
+     "29 hydroelectric dams on the river system; 34 dams are run to hold back floods",
+     "Tennessee Valley Authority"
+    ]
+   ],
+   "notes": [
+    "The river also cools coal and nuclear power plants."
+   ],
+   "src": [
+    [
+     "Tennessee Valley Authority (archived): Managing the river",
+     "https://webarchive.library.unt.edu/web/20201218003946/https://www.tva.com/environment/managing-the-river"
+    ],
+    [
+     "Tennessee Valley Authority (archived): River management",
+     "https://webarchive.library.unt.edu/web/20130214002042/http://www.tva.gov/news/keytopics/river_management.htm"
+    ],
+    [
+     "Tennessee Valley Authority: Integrated river system (2015)",
+     "https://www.energy.gov/sites/default/files/2015/05/f22/fupwg_spring15_mccormick.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "savannah-river",
+   "area": "se",
+   "n": "Savannah River",
+   "where": "Along most of the Georgia–South Carolina line, from the Seneca and Tugaloo rivers to the coast at Savannah",
+   "care": "Georgia and South Carolina; U.S. Army Corps of Engineers reservoirs",
+   "facts": [
+    [
+     "Drinking water",
+     "More than 1.5 million people rely on the river and its reservoirs, among them Beaufort and Hilton Head, South Carolina",
+     "U.S. Army Corps of Engineers"
+    ],
+    [
+     "What has been found",
+     "Georgia's planners list low oxygen in the river and harbor as a main concern",
+     "Georgia Water Planning"
+    ]
+   ],
+   "src": [
+    [
+     "U.S. Army Corps of Engineers (archived): Savannah River water management questions",
+     "https://webarchive.library.unt.edu/web/20161026143711/http://balancingthebasin.armylive.dodlive.mil/faq"
+    ],
+    [
+     "Georgia Water Planning: Savannah–Upper Ogeechee region at a glance",
+     "https://waterplanning.georgia.gov/node/436"
+    ]
+   ]
+  },
+  {
+   "id": "potomac-river",
+   "area": "ne",
+   "n": "Potomac River",
+   "where": "Maryland, Virginia, West Virginia, Pennsylvania and Washington, D.C., to Chesapeake Bay",
+   "care": "Interstate Commission on the Potomac River Basin",
+   "facts": [
+    [
+     "Drinking water",
+     "Supplies about three-quarters of the Washington, D.C., area's water, for roughly five million people",
+     "Interstate Commission on the Potomac River Basin"
+    ],
+    [
+     "Only source",
+     "The only drinking-water source for Washington, D.C., and Arlington County",
+     "Interstate Commission on the Potomac River Basin"
+    ],
+    [
+     "Drought backup",
+     "Two upstream reservoirs, Jennings Randolph and Little Seneca, can release water when the river runs low",
+     "Interstate Commission on the Potomac River Basin"
+    ],
+    [
+     "Looking ahead",
+     "The 2025 study finds plenty of water most years, but a rising chance of shortages by 2050; data centers could use up to 80 million gallons on peak days",
+     "Interstate Commission on the Potomac River Basin"
+    ]
+   ],
+   "src": [
+    [
+     "Interstate Commission on the Potomac River Basin: Cooperative water supply operations",
+     "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/cooperative-water-supply-operations-on-the-potomac/"
+    ],
+    [
+     "Interstate Commission on the Potomac River Basin: 2025 water supply study news release",
+     "https://www.potomacriver.org/wp-content/uploads/2025/12/WaterSupply_PressRelease_December.2025.pdf"
+    ],
+    [
+     "Metropolitan Washington Council of Governments: ICPRB report release (2024)",
+     "https://www.mwcog.org/newsroom/2024/09/24/new-report-exposes-alarming-economic-impacts-on-dc-region-if-faced-with-water-supply-disruption/"
+    ]
+   ]
+  },
+  {
+   "id": "snake-river",
+   "area": "nw",
+   "n": "Snake River",
+   "where": "From Wyoming across southern Idaho, along the Idaho–Oregon line, to the Columbia in Washington",
+   "care": "Northwest Power and Conservation Council; federal and private dam operators",
+   "pill": [
+    "Heavily tapped",
+    "y"
+   ],
+   "facts": [
+    [
+     "Length",
+     "1,078 miles, dropping more than 9,400 feet",
+     "Northwest Power and Conservation Council"
+    ],
+    [
+     "Basin",
+     "92,960 square miles, about 36% of the Columbia basin, and mostly dry country",
+     "Northwest Power and Conservation Council"
+    ],
+    [
+     "Irrigation",
+     "Above Milner Dam near Burley, Idaho, almost the whole flow is pumped or diverted",
+     "Northwest Power and Conservation Council"
+    ],
+    [
+     "Farmland",
+     "Over 2.5 million acres irrigated in the Idaho part of the basin (1964 figure)",
+     "USGS"
+    ]
+   ],
+   "aq": "snake-river-plain-aquifer",
+   "src": [
+    [
+     "Northwest Power and Conservation Council: Snake River history",
+     "https://www.nwcouncil.org/history/SnakeRiver/"
+    ],
+    [
+     "USGS: Ground water for irrigation in the Snake River Basin in Idaho (1964)",
+     "https://www.usgs.gov/publications/ground-water-irrigation-snake-river-basin-idaho"
+    ]
+   ]
+  },
+  {
+   "id": "sacramento-river",
+   "area": "sw",
+   "n": "Sacramento River",
+   "where": "From the Klamath Mountains near Mount Shasta south through the Sacramento Valley to the Delta and San Francisco Bay",
+   "care": "California's State Water Project and the federal Central Valley Project",
+   "facts": [
+    [
+     "Size",
+     "California's largest river, with about a third of the state's runoff",
+     "USGS"
+    ],
+    [
+     "Water supply",
+     "With its tributaries, about 35% of California's developed water supply",
+     "Water Education Foundation"
+    ],
+    [
+     "Where the water goes",
+     "Up to about 6 million acre-feet a year leave the basin, mostly for southern California",
+     "USGS"
+    ],
+    [
+     "Groundwater",
+     "Gives about 22% of the valley's water; in some places with very permeable soils it can be fouled by nitrate",
+     "USGS"
+    ]
+   ],
+   "notes": [
+    "Sources give its length as 327, 400 or 447 miles, depending on where they start it."
+   ],
+   "src": [
+    [
+     "USGS: Sacramento River basin water-quality study (1994)",
+     "https://pubs.usgs.gov/fs/1994/0029/report.pdf"
+    ],
+    [
+     "Water Education Foundation: Sacramento River",
+     "https://watereducation.org/topic-sacramento-river"
+    ]
+   ]
+  },
+  {
+   "id": "cumberland-river",
+   "area": "se",
+   "n": "Cumberland River",
+   "where": "From the Appalachian foothills at Harlan, Kentucky, through Nashville and Clarksville, Tennessee, to the Ohio River at Smithland, Kentucky",
+   "care": "U.S. Army Corps of Engineers, Nashville District",
+   "facts": [
+    [
+     "Length",
+     "688 miles",
+     "U.S. Army Corps of Engineers"
+    ],
+    [
+     "Basin",
+     "More than 18,000 square miles across Tennessee and Kentucky",
+     "U.S. Army Corps of Engineers"
+    ],
+    [
+     "Drinking water",
+     "Its reservoirs feed more than 70 city and factory water treatment systems serving millions of people",
+     "U.S. Army Corps of Engineers"
+    ],
+    [
+     "Dams",
+     "10 dams run for flood control, shipping, power and water supply; nine make electricity. Wolf Creek Dam at Lake Cumberland is the largest of six flood-control reservoirs",
+     "U.S. Army Corps of Engineers"
+    ]
+   ],
+   "src": [
+    [
+     "U.S. Army Corps of Engineers: Managing the Cumberland River (2025)",
+     "https://www.army.mil/article/284227/managing_the_cumberland_river_how_the_corps_works_to_reduce_flood_risk"
+    ],
+    [
+     "U.S. Army Corps of Engineers: What National Dam Safety Day means for the Cumberland Basin (2026)",
+     "https://www.army.mil/article/292892"
+    ],
+    [
+     "U.S. Army Corps of Engineers (DVIDS): Managing the Cumberland River",
+     "https://dvidshub.net/news/494005/managing-cumberland-river-corps-works-reduce-flood-risk"
+    ],
+    [
+     "U.S. Army Corps of Engineers (archived): Twin Rivers history",
+     "https://webarchive.library.unt.edu/web/20161019170434/http://www.lrn.usace.army.mil/About/History/Twin-Rivers"
+    ]
+   ]
+  },
+  {
+   "id": "mobile-river-basin",
+   "area": "se",
+   "n": "Mobile River basin (Alabama and Tombigbee rivers)",
+   "where": "Alabama, Georgia, Mississippi and Tennessee, meeting as the Mobile River above Mobile Bay",
+   "care": "USGS; U.S. Fish & Wildlife Service",
+   "facts": [
+    [
+     "Size",
+     "44,000 square miles, almost two-thirds in Alabama; the sixth-largest river basin in the United States and fourth by flow",
+     "USGS"
+    ],
+    [
+     "Life",
+     "One of the world's richest water ecosystems, possibly with the most kinds of fish and the greatest variety of mussels, water snails and crayfish",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Drinking water",
+     "Reservoirs on the Alabama and Tombigbee rivers and their tributaries are used for drinking water",
+     "USGS"
+    ],
+    [
+     "Fish at risk",
+     "Ten fishes of the Alabama River system, seven found nowhere else, are at risk, and experts count at least 28 more as vulnerable",
+     "USGS"
+    ]
+   ],
+   "src": [
+    [
+     "USGS: Environmental setting and water-quality issues of the Mobile River Basin (2002)",
+     "https://www.usgs.gov/publications/environmental-setting-and-water-quality-issues-mobile-river-basin-alabama-georgia"
+    ],
+    [
+     "USGS: Mobile River Basin study",
+     "https://www.usgs.gov/node/41598"
+    ],
+    [
+     "USGS: Status and conservation of the fish fauna of the Alabama River system",
+     "https://www.usgs.gov/publications/status-and-conservation-fish-fauna-alabama-river-system"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: Alabama Ecological Services, species at risk",
+     "https://www.fws.gov/locations/alabama-ecological-services-field-office/alabama-threatened-and-endangered-species"
+    ]
+   ]
+  },
+  {
+   "id": "susquehanna-river",
+   "area": "ne",
+   "n": "Susquehanna River",
+   "where": "From Otsego Lake at Cooperstown, New York, across Pennsylvania to the Chesapeake Bay at Havre de Grace, Maryland",
+   "care": "Susquehanna River Basin Commission",
+   "facts": [
+    [
+     "Length",
+     "444 miles, the largest river lying entirely in the U.S. that flows to the Atlantic",
+     "Susquehanna River Basin Commission"
+    ],
+    [
+     "Basin",
+     "27,510 square miles, half of Pennsylvania plus parts of New York and Maryland, with more than 49,000 miles of streams",
+     "Susquehanna River Basin Commission"
+    ],
+    [
+     "Chesapeake Bay",
+     "Gives about half of the bay's fresh water",
+     "Susquehanna River Basin Commission"
+    ],
+    [
+     "Drinking water",
+     "Over 6.1 million people get their drinking water from the basin",
+     "National Park Service"
+    ],
+    [
+     "Health",
+     "Improving overall; fewer than 14% of its stream miles were impaired for aquatic life (2013)",
+     "Susquehanna River Basin Commission"
+    ]
+   ],
+   "src": [
+    [
+     "Susquehanna River Basin Commission: River basin facts",
+     "https://srbc.gov/our-work/fact-sheets/docs/river-basin-facts.pdf"
+    ],
+    [
+     "Susquehanna River Basin Commission: State of the Susquehanna 2013",
+     "https://www.srbc.gov/our-work/reports-library/technical-reports/state-of-susquehanna-2013/docs/state-of-susquehanna.pdf"
+    ],
+    [
+     "National Park Service: Paddle the Susquehanna",
+     "https://www.nps.gov/thingstodo/paddle-the-susquehanna.htm"
+    ]
+   ]
+  },
+  {
+   "id": "willamette-river",
+   "area": "nw",
+   "n": "Willamette River",
+   "where": "Northwestern Oregon, north through Eugene, Salem and Portland to the Columbia",
+   "care": "Oregon Department of Environmental Quality; USGS",
+   "facts": [
+    [
+     "Length",
+     "Main stem about 187 miles",
+     "Northwest Power and Conservation Council"
+    ],
+    [
+     "People",
+     "The basin is home to 70% of Oregon's people",
+     "USGS"
+    ],
+    [
+     "Drinking water",
+     "Its water is the drinking source for two million people, and waters farms across the valley",
+     "USGS"
+    ],
+    [
+     "Fish",
+     "Habitat for 34 native fish species",
+     "USGS"
+    ],
+    [
+     "Flow",
+     "For its land area, more water flows from it than from any other major river basin in the U.S.",
+     "Oregon DEQ"
+    ]
+   ],
+   "src": [
+    [
+     "USGS: Integrated Water Science Basins, Willamette River",
+     "https://www.usgs.gov/mission-areas/water-resources/science/integrated-water-science-basins-willamette-river"
+    ],
+    [
+     "Oregon DEQ: Willamette Basin",
+     "https://oregon.gov/deq/wq/tmdls/Pages/TMDLs-Willamette-Basin.aspx"
+    ],
+    [
+     "Northwest Power and Conservation Council: Willamette River",
+     "https://www.nwcouncil.org/reports/columbia-river-history/WillametteRiver"
+    ]
+   ]
+  },
+  {
+   "id": "san-joaquin-river",
+   "area": "sw",
+   "n": "San Joaquin River",
+   "where": "From the southern Sierra Nevada through the San Joaquin Valley to the Delta",
+   "care": "San Joaquin River Restoration Program (U.S. Bureau of Reclamation, U.S. Fish & Wildlife Service and partners)",
+   "pill": [
+    "Long dried up",
+    "y"
+   ],
+   "facts": [
+    [
+     "Length",
+     "About 366 miles",
+     "Water Education Foundation"
+    ],
+    [
+     "Running dry",
+     "After Friant Dam was built in the 1940s, about 60 miles of the riverbed went dry in most years",
+     "Central Valley Flood Protection Board"
+    ],
+    [
+     "Salmon",
+     "Spring-run Chinook salmon vanished from the restoration area for more than 60 years after water was diverted for farming",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Coming back",
+     "Restoration flows from Friant Dam began in 2009, and young hatchery salmon have been released each year since 2011, along 150 miles of river",
+     "U.S. Fish & Wildlife Service"
+    ]
+   ],
+   "notes": [
+    "It gives irrigation water to valley farms and drinking water to some valley cities."
+   ],
+   "src": [
+    [
+     "U.S. Fish & Wildlife Service: San Joaquin River Restoration Program",
+     "https://fws.gov/node/265844"
+    ],
+    [
+     "Central Valley Flood Protection Board: San Joaquin River Restoration Program update",
+     "https://cvfpb.ca.gov/news/central-valley-flood-protection-board-update-on-the-san-joaquin-river-restoration-program"
+    ],
+    [
+     "Water Education Foundation: San Joaquin River",
+     "https://watereducation.org/aquapedia/san-joaquin-river-and-san-joaquin-river-restoration-program"
+    ]
+   ]
+  },
+  {
+   "id": "merrimack-river",
+   "area": "ne",
+   "n": "Merrimack River",
+   "where": "From northern New Hampshire through Manchester, Nashua, Lowell and Lawrence to the Atlantic at Newburyport, Massachusetts",
+   "care": "U.S. EPA New England; state environmental agencies",
+   "facts": [
+    [
+     "Drinking water",
+     "The source of drinking water for about 600,000 people in New Hampshire and Massachusetts; five Massachusetts towns (Lowell, Methuen, Andover, Tewksbury and Lawrence) rely on it",
+     "U.S. EPA"
+    ],
+    [
+     "What goes into it",
+     "It also takes treated wastewater, stormwater and, in wet weather, combined sewer overflow",
+     "U.S. EPA"
+    ],
+    [
+     "Old sewers",
+     "Six sewer systems, all above drinking-water intakes, still have very old combined sewers that release untreated sewage when it rains hard; all six have agreed with EPA to end these overflows",
+     "U.S. EPA"
+    ]
+   ],
+   "safe": [
+    "After heavy rain, untreated sewage can reach the river. Check local notices before swimming, boating or fishing."
+   ],
+   "src": [
+    [
+     "U.S. EPA: Merrimack River research sampling project (2021)",
+     "https://www.epa.gov/system/files/documents/2021-08/epa-merrimack-river-research-sampling-project-summary-jul-2021.pdf"
+    ],
+    [
+     "U.S. EPA: Merrimack River environmental challenges",
+     "https://www.epa.gov/node/157507"
+    ],
+    [
+     "U.S. EPA (archived): Environmental challenges, Merrimack River",
+     "https://19january2025snapshot.epa.gov/merrimackriver/environmental-challenges-merrimack-river/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "klamath-river",
+   "area": "nw",
+   "n": "Klamath River",
+   "where": "From southern Oregon across northern California to the Pacific",
+   "care": "Klamath River Renewal Corporation; NOAA Fisheries; Tribal nations of the basin",
+   "pill": [
+    "Running free again",
+    "g"
+   ],
+   "facts": [
+    [
+     "Dams removed",
+     "Four hydroelectric dams (Iron Gate, Copco 1 and 2, and J.C. Boyle) were fully removed by 2 October 2024, the largest dam removal in U.S. history",
+     "State of California"
+    ],
+    [
+     "Salmon habitat",
+     "Salmon can again reach about 400 miles of habitat blocked for decades",
+     "NOAA Fisheries"
+    ],
+    [
+     "What it was",
+     "Once the third-largest salmon-producing river on the West Coast",
+     "State of California"
+    ],
+    [
+     "First returns",
+     "In October 2024 a fall-run Chinook salmon was seen in an Oregon tributary, the first to return there since 1916",
+     "Oregon Department of Fish and Wildlife (via VOA)"
+    ]
+   ],
+   "notes": [
+    "Restoring the 2,200 acres of land that lay under the reservoirs will take several more years."
+   ],
+   "src": [
+    [
+     "NOAA Fisheries: Final step in Klamath River dam removal (2024)",
+     "https://www.fisheries.noaa.gov/feature-story/final-step-klamath-river-dam-removal-opens-path-returning-salmon"
+    ],
+    [
+     "Office of the Governor of California: Klamath River dams fully removed (2024)",
+     "https://www.gov.ca.gov/2024/10/02/klamath-river-dams-fully-removed-ahead-of-schedule"
+    ],
+    [
+     "VOA: Klamath Undammed (2024)",
+     "https://projects.voanews.com/klamath-undammed/"
+    ]
+   ]
+  },
+  {
+   "id": "pecos-river",
+   "area": "sw",
+   "n": "Pecos River",
+   "where": "From northern New Mexico south through eastern New Mexico and west Texas to the Rio Grande",
+   "care": "USGS with the New Mexico Interstate Stream Commission and Texas water agencies",
+   "pill": [
+    "Salty",
+    "y"
+   ],
+   "facts": [
+    [
+     "Length",
+     "926 miles, the largest tributary of the Rio Grande",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Salt",
+     "Rising salinity is a major concern; it climbs between Acme and Artesia, New Mexico, and between Orla and Grandfalls, Texas",
+     "USGS"
+    ],
+    [
+     "How salty",
+     "In 1991–2000 salinity averaged about 3,500 mg per liter at Malaga, New Mexico, and more than 12,000 at Girvin, Texas",
+     "Texas Water Resources Institute"
+    ],
+    [
+     "Why",
+     "Brine seeping in at Malaga Bend and Bottomless Lakes, and much less flow since the late 1930s to dilute it",
+     "Texas Water Resources Institute"
+    ]
+   ],
+   "src": [
+    [
+     "U.S. Fish & Wildlife Service: Identifying areas of high salinity in the Pecos River basin",
+     "https://www.fws.gov/project/identifying-areas-high-salinity-pecos-river-basin"
+    ],
+    [
+     "USGS: Pecos River basin salinity assessment (2019)",
+     "https://www.usgs.gov/publications/pecos-river-basin-salinity-assessment-santa-rosa-lake-new-mexico-confluence-pecos"
+    ],
+    [
+     "Texas Water Resources Institute: Hydrology and salinity of the middle Pecos River",
+     "https://twdl-ir.tdl.org/items/ce3855ea-647b-4223-b6dd-55428e1e5433"
+    ]
+   ]
+  },
+  {
+   "id": "apalachicola-river",
+   "area": "se",
+   "n": "Apalachicola River",
+   "where": "From the Georgia line at Chattahoochee, Florida, south to Apalachicola Bay",
+   "care": "Florida Fish and Wildlife Conservation Commission; Northwest Florida Water Management District",
+   "facts": [
+    [
+     "Flow",
+     "Florida's largest river by flow; more than 80% of its water comes from the Chattahoochee and Flint rivers",
+     "Florida Fish and Wildlife Conservation Commission"
+    ],
+    [
+     "Basin",
+     "The Apalachicola–Chattahoochee–Flint basin covers about 20,000 square miles in three states and is home to more than 7 million people, including many in Atlanta",
+     "Florida Fish and Wildlife Conservation Commission"
+    ],
+    [
+     "Oysters",
+     "Oyster landings in the bay fell sharply after August 2012, during low river flows",
+     "NOAA"
+    ],
+    [
+     "Why",
+     "Studies of the collapse point to low river flow, many predators, too little shell for young oysters to settle on, and poor survival of young oysters",
+     "Florida Fish and Wildlife Conservation Commission"
+    ]
+   ],
+   "src": [
+    [
+     "Florida Fish and Wildlife Conservation Commission: Oyster Integrated Mapping and Monitoring Program, chapter 3",
+     "https://archive.myfwc.com/archive/Research/Habitat/Coastal-Wetlands/OIMMP/oimmp-ch03-v2.pdf"
+    ],
+    [
+     "NOAA: Apalachicola Bay oyster situation report (2013)",
+     "https://repository.library.noaa.gov/view/noaa/39884/noaa_39884_DS1.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "penobscot-river",
+   "area": "ne",
+   "n": "Penobscot River",
+   "where": "From Maine's North Woods to Penobscot Bay",
+   "care": "Penobscot River Restoration Trust partners; U.S. Fish & Wildlife Service",
+   "pill": [
+    "Reopened to sea-run fish",
+    "g"
+   ],
+   "facts": [
+    [
+     "Size",
+     "New England's second-largest river system; its basin covers 8,570 square miles",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Dams",
+     "More than 100 dams were built over two centuries, blocking salmon, shad, eels and alewives",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Reopened",
+     "Great Works Dam came out in 2012 and Veazie Dam in 2013, and a fish bypass was built around Howland Dam, reconnecting nearly 1,000 miles of habitat",
+     "U.S. Fish & Wildlife Service"
+    ],
+    [
+     "Fish coming back",
+     "In 2016 more than 1.7 million river herring passed above the removed dams, up from only several thousand before",
+     "U.S. Fish & Wildlife Service"
+    ]
+   ],
+   "notes": [
+    "It has the largest run of Atlantic salmon left in the United States (see the Fish Migration Atlas)."
+   ],
+   "src": [
+    [
+     "U.S. Fish & Wildlife Service: Penobscot River Restoration Project",
+     "https://fws.gov/sites/default/files/documents/news-attached-files/USFWSPenobscot.pdf"
+    ],
+    [
+     "U.S. Fish & Wildlife Service: Penobscot project reconnects river to the sea (2016)",
+     "https://www.fws.gov/press-release/2016-06/penobscot-river-restoration-project-celebrates-final-milestone-reconnects"
+    ],
+    [
+     "NOAA Fisheries: Penobscot River salmon run",
+     "https://www.fisheries.noaa.gov/feature-story/penobscot-river-salmon-run-highest-2011"
+    ]
+   ]
+  },
+  {
+   "id": "gila-river",
+   "area": "sw",
+   "n": "Gila River",
+   "where": "From the Gila Wilderness of New Mexico across Arizona toward the Colorado River at Yuma",
+   "care": "Shared by many users; the Lower Gila River Collaborative works on the stretch west of Phoenix",
+   "pill": [
+    "Mostly dry",
+    "y"
+   ],
+   "facts": [
+    [
+     "Basin",
+     "Nearly 60,000 square miles, about half of Arizona; almost every major river in the state flows to it",
+     "Environmental Defense Fund"
+    ],
+    [
+     "Running dry",
+     "At Ashurst-Hayden Dam the whole flow is taken for farm irrigation; below it the river is dry except in big storms",
+     "Environmental Defense Fund"
+    ],
+    [
+     "Through Phoenix",
+     "The channel is dry sand most of the year and reaches the Colorado only in floods",
+     "WorldAtlas"
+    ],
+    [
+     "Water again",
+     "West of Phoenix, treated wastewater returned to the Salt River flows into the Gila, where partners are restoring the river corridor",
+     "Audubon Southwest"
+    ]
+   ],
+   "src": [
+    [
+     "Environmental Defense Fund: Gila River fact sheet",
+     "https://www.edf.org/sites/default/files/GilaRiverFactSheet.pdf"
+    ],
+    [
+     "Audubon Southwest: The Gila River west of Phoenix",
+     "https://www.audubon.org/southwest/news/gila-river-west-of-phoenix"
+    ],
+    [
+     "WorldAtlas: American rivers that no longer reach the ocean",
+     "https://www.worldatlas.com/rivers/the-american-rivers-that-no-longer-reach-the-ocean.html"
+    ]
+   ]
+  },
+  {
+   "id": "yakima-river",
+   "area": "nw",
+   "n": "Yakima River",
+   "where": "From the Cascades through central Washington to the Columbia",
+   "care": "U.S. Bureau of Reclamation (five reservoirs); Washington Department of Ecology",
+   "pill": [
+    "Fourth year of drought",
+    "y"
+   ],
+   "facts": [
+    [
+     "Drought",
+     "2026 is the basin's fourth drought year in a row; the state declared a drought emergency on 8 April",
+     "Washington Department of Ecology"
+    ],
+    [
+     "Snow matters",
+     "Only 15% of the basin drains through a reservoir; it depends on snowpack for more than 60% of its demand",
+     "Washington Department of Ecology"
+    ],
+    [
+     "2025",
+     "The reservoirs ran out on 6 October 2025 and fell to 8% full, about a quarter of normal for that time",
+     "Washington Department of Ecology"
+    ],
+    [
+     "2026",
+     "Water has been shared out by priority since 21 May; on 1 August the reservoirs were 57% full",
+     "U.S. Bureau of Reclamation"
+    ]
+   ],
+   "notes": [
+    "Water use is cut back in times of shortage almost every year, even in years without drought."
+   ],
+   "src": [
+    [
+     "Washington Department of Ecology: Yakima Basin water supply update (May 2026)",
+     "https://ecology.wa.gov/blog/may-2026/yakima-basin-water-supply-update-fourth-year-of-drought"
+    ],
+    [
+     "Washington Department of Ecology: Yakima water",
+     "https://ecology.wa.gov/yakimawater"
+    ],
+    [
+     "Washington Department of Ecology: Yakima Basin restrictions expire (2025)",
+     "https://ecology.wa.gov/about-us/who-we-are/news/2025/water-restrictions-for-yakima-basin-expire-on-oct-31"
+    ],
+    [
+     "U.S. Bureau of Reclamation: August 2026 Yakima water supply forecast",
+     "https://www.usbr.gov/newsroom/news-release/5385"
+    ]
+   ]
+  },
+  {
+   "id": "pearl-river",
+   "area": "se",
+   "n": "Pearl River",
+   "where": "From Neshoba County, Mississippi, through Jackson to the Gulf, forming the lower Mississippi–Louisiana line",
+   "care": "Mississippi Department of Environmental Quality",
+   "facts": [
+    [
+     "Length",
+     "About 490 miles; basin 8,760 square miles",
+     "Tennessee Valley Authority source water assessment"
+    ],
+    [
+     "People",
+     "Nearly one million people live in the basin, more than a third of Mississippi",
+     "Mississippi DEQ"
+    ],
+    [
+     "Drinking water",
+     "The basin holds Ross Barnett Reservoir, Mississippi's largest surface source of drinking water; the Pearl is the only public drinking water source for Jackson's 150,000 people",
+     "Mississippi DEQ · American Rivers"
+    ],
+    [
+     "2022",
+     "When one of Jackson's two treatment plants failed, residents went without clean drinking water for months",
+     "American Rivers"
+    ]
+   ],
+   "src": [
+    [
+     "Mississippi DEQ: Pearl River Basin",
+     "https://www.mdeq.ms.gov/water/surface-water/watershed-management/basin-management-approach/basin-listing/pearl-river/"
+    ],
+    [
+     "Mississippi DEQ: Citizen's guide to the Pearl River Basin",
+     "https://www.mdeq.ms.gov/wp-content/uploads/2008/09/Pearl-River-Basin_Final_pr.pdf"
+    ],
+    [
+     "Mississippi DEQ / TVA: Jackson Fewel intake source water assessment (2004)",
+     "https://www.mdeq.ms.gov/wp-content/uploads/2017/06/FewelIntakeSWA.pdf"
+    ],
+    [
+     "American Rivers: Pearl River report (2023)",
+     "https://www.americanrivers.org/wp-content/uploads/2023/04/Pearl-River_AR_2023-Most-Endangered-Rivers-3.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "kennebec-river",
+   "area": "ne",
+   "n": "Kennebec River",
+   "where": "From Moosehead Lake country in Maine's North Woods south through Augusta to the Gulf of Maine",
+   "care": "Maine Department of Marine Resources; NOAA Fisheries",
+   "pill": [
+    "Reopened to sea-run fish",
+    "g"
+   ],
+   "facts": [
+    [
+     "Edwards Dam",
+     "Built in 1837 at Augusta and taken down on 1 July 1999, after the federal government ordered its removal",
+     "Trout Unlimited · NPR"
+    ],
+    [
+     "Habitat back",
+     "The removal reopened 17 miles of spawning and nursery habitat",
+     "Trout Unlimited"
+    ],
+    [
+     "Fish coming back",
+     "Within a year more than a million sea-run fish reached the Sebasticook River, a Kennebec tributary; later runs passed 5 million, the largest alewife run in the United States",
+     "NOAA Fisheries"
+    ],
+    [
+     "Still blocked",
+     "Salmon, shad, blueback herring and sea lamprey recovery on the main river has lagged, mainly for lack of upstream fish passage at the dams above Waterville",
+     "Maine Department of Marine Resources"
+    ]
+   ],
+   "src": [
+    [
+     "NOAA Fisheries: Finding the next Sebasticook",
+     "https://fisheries.noaa.gov/feature-story/finding-next-sebasticook"
+    ],
+    [
+     "Maine DMR: Kennebec River Diadromous Fish Restoration Project",
+     "https://www.maine.gov/dmr/fisheries/sea-run-fisheries/programs-and-projects/kennebec-river-restoration-project"
+    ],
+    [
+     "Maine DMR: Kennebec plan Amendment 12 (2022)",
+     "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/docs/Final Amendment_12_22.pdf"
+    ],
+    [
+     "Trout Unlimited: River flows free as Edwards Dam is removed (1999)",
+     "https://www.tu.org/?p=14775"
+    ],
+    [
+     "NPR: A river transformed after dams come down (2020)",
+     "https://www.npr.org/2020/06/21/880539021/one-of-the-best-nature-shows-a-river-transformed-after-dams-come-down"
+    ]
+   ]
+  },
+  {
+   "id": "salt-river",
+   "area": "sw",
+   "n": "Salt River",
+   "where": "From Arizona's White Mountains west to its meeting with the Verde River east of Phoenix",
+   "care": "Salt River Project; U.S. Bureau of Reclamation",
+   "pill": [
+    "Dammed for the city",
+    "y"
+   ],
+   "facts": [
+    [
+     "Reservoirs",
+     "Four storage reservoirs on the Salt form a chain of lakes almost 60 miles long",
+     "U.S. Bureau of Reclamation"
+    ],
+    [
+     "Where it comes from",
+     "Fed by winter snow above the Mogollon Rim; fires, monsoons and winter storms change how much water arrives and how clean it is",
+     "City of Phoenix"
+    ],
+    [
+     "Roosevelt Lake",
+     "Holds up to 1.6 million acre-feet and delivers more than half of the Valley's yearly water supply",
+     "Salt River Project"
+    ],
+    [
+     "People",
+     "The Salt and Verde reservoirs deliver water to about 2 million people in metro Phoenix",
+     "Yahoo News report"
+    ],
+    [
+     "In drought",
+     "When reservoirs fall over several dry years, more groundwater is pumped to make up the difference",
+     "Yahoo News report"
+    ]
+   ],
+   "src": [
+    [
+     "U.S. Bureau of Reclamation: Salt River Project",
+     "https://usbr.gov/projects/index.php?id=395"
+    ],
+    [
+     "City of Phoenix: Water resources",
+     "https://phoenix.gov/waterservices/resourcesconservation/water-efficiency"
+    ],
+    [
+     "Salt River Project: The Valley's water supply",
+     "https://blog.srpnet.com/?p=7867"
+    ],
+    [
+     "Yahoo News: SRP releases stored water",
+     "https://news.yahoo.com/srp-releasing-precious-stored-water-132521801.html"
+    ],
+    [
+     "Yahoo News: Dry winter leaves little snow to melt",
+     "https://www.yahoo.com/news/dry-winter-leaves-little-snow-130117739.html"
+    ]
+   ]
+  },
+  {
+   "id": "spokane-river",
+   "area": "nw",
+   "n": "Spokane River",
+   "where": "From Lake Coeur d'Alene, Idaho, west through Spokane to the Columbia at Lake Roosevelt",
+   "care": "Washington State Department of Health; Spokane Regional Health District",
+   "pill": [
+    "Fish advisory",
+    "y"
+   ],
+   "facts": [
+    [
+     "Fish",
+     "Spokane River fish carry PCBs and PBDEs (flame retardants), harmful if eaten in larger amounts than advised",
+     "Washington State Department of Health"
+    ],
+    [
+     "Advisory reach",
+     "The eating advisory runs from Long Lake Dam to the Idaho border; PCBs, PBDEs and lead were found",
+     "Spokane Riverkeeper"
+    ],
+    [
+     "Under the river",
+     "The river is tied to the Spokane Valley–Rathdrum Prairie Aquifer: it feeds the aquifer and takes back much of its water",
+     "Spokane Riverkeeper · Idaho DEQ"
+    ],
+    [
+     "Drinking water",
+     "That aquifer is the sole source of drinking water for more than 400,000 people in Spokane County, Washington, and Bonner and Kootenai counties, Idaho",
+     "U.S. Geological Survey"
+    ]
+   ],
+   "safe": [
+    "Before you eat Spokane River fish, read the Washington State Department of Health advisory for that stretch. It advises eating younger, smaller fish, cooking fish on a rack so the fat drips off, and not eating the head, guts, fat or skin.",
+    "Women who are or might become pregnant, nursing mothers and young children should pay special attention to the advisory."
+   ],
+   "src": [
+    [
+     "Washington State Department of Health: Spokane River fish advisory (2009)",
+     "https://www.doh.wa.gov/sites/default/files/legacy/Documents/Pubs/334-164.pdf"
+    ],
+    [
+     "Spokane Riverkeeper: Fish consumption advisory areas",
+     "https://www.spokaneriverkeeper.org/toxics/fish-advisories"
+    ],
+    [
+     "Spokane Riverkeeper: River–aquifer connection",
+     "https://spokaneriverkeeper.org/riveraquifer-connection"
+    ],
+    [
+     "Idaho DEQ: Rathdrum Prairie Aquifer",
+     "https://www.deq.idaho.gov/water-quality/groundwater/rathdrum-prairie-aquifer"
+    ],
+    [
+     "U.S. Geological Survey: SVRP aquifer map (SIM 2905)",
+     "https://pubs.water.usgs.gov/sim20052905/pdf/sim2905.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "st-johns-river",
+   "area": "se",
+   "n": "St. Johns River",
+   "where": "From sawgrass marshes in Indian River County north to the Atlantic at Mayport, Jacksonville",
+   "care": "St. Johns River Water Management District",
+   "pill": [
+    "Slow to flush",
+    "y"
+   ],
+   "facts": [
+    [
+     "Length",
+     "About 310 miles, Florida's longest river, flowing north",
+     "St. Johns River Water Management District"
+    ],
+    [
+     "Drop",
+     "It falls less than 30 feet in all, about one inch per mile, one of the laziest rivers in the world",
+     "St. Johns River Water Management District"
+    ],
+    [
+     "Tides",
+     "Tides reverse its flow twice a day, so the current has a hard time flushing pollutants out naturally",
+     "St. Johns River Water Management District"
+    ],
+    [
+     "Colour",
+     "Tannins from decaying plants give the water its tea colour",
+     "St. Johns River Water Management District"
+    ]
+   ],
+   "notes": [
+    "Along the way it widens into lakes Harney, Jesup, Monroe and George."
+   ],
+   "src": [
+    [
+     "St. Johns River Water Management District: The St. Johns River",
+     "https://www.sjrwmd.com/?p=8212"
+    ]
+   ]
+  }
+ ]
+}

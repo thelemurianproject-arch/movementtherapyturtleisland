@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native Plant Atlas · Movement Therapy Turtle Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: same Atlas family, field-guide plain
+   IDEA: a seasonal forager's almanac, by quarter of America and season
+   PICTURE: the season tabs and the bloom/gather strip
+   COLOUR and TYPE: Site brights on warm paper, Archivo Black + Inter
+   LAYOUT: one mobile column, cards, chips, same as the Nutrient Atlas */
+:root{--bg:#FFFBF2;--ink:#111;--pink:#FF5FB0;--yellow:#FFD400;--cyan:#00B8F0;--violet:#B9A0FF;--green:#7BD88F;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.45;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-direction:column;gap:22px}
+h1,h2,.disp{font-family:'Archivo Black',Inter,sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:1.05}
+h1{font-size:clamp(34px,10vw,52px);text-wrap:balance}h2{font-size:20px;margin-top:6px}
+p{margin:0}a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo,.back{height:44px;padding:0 14px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;font-family:'Archivo Black',Inter,sans-serif;font-size:13px;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.back{background:var(--white)}
+.card{border:3px solid var(--ink);border-radius:18px;background:var(--white);box-shadow:5px 5px 0 var(--ink);padding:18px}
+.hero{display:flex;flex-direction:column;gap:10px;padding:22px}
+.sci{font-style:italic;font-weight:600}
+.search{display:flex;align-items:center;gap:10px;height:60px;padding:0 18px;border:3px solid var(--ink);border-radius:30px;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.search input{flex:1;height:100%;border:0;outline:0;font:inherit;font-size:17px;background:transparent}
+.search:focus-within{outline:3px solid var(--cyan);outline-offset:2px}
+label.lab,.eyebrow{font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:22px;background:var(--white);font-weight:700;text-decoration:none;font-size:15px;cursor:pointer;font-family:inherit;color:inherit}
+.chip small{font-weight:500;margin-left:6px;opacity:.7}
+.chip.on{background:var(--ink);color:#fff}
+.chip.off{border-style:dashed;opacity:.6;cursor:default}
+.pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);border-radius:12px;background:var(--white);font-size:12px;font-weight:700;max-width:100%;overflow-wrap:anywhere}
+.y{background:var(--yellow)}.c{background:var(--cyan)}.p{background:var(--pink)}.v{background:var(--violet)}.g{background:var(--green)}
+.list{display:flex;flex-direction:column;gap:14px}
+.item{display:block;text-decoration:none}
+.item .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
+.item .nm{font-family:'Archivo Black',Inter,sans-serif;font-size:19px;text-transform:uppercase;line-height:1.1;overflow-wrap:anywhere}
+.item p{font-size:15px}
+ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:10px 12px;border-top:2px solid var(--ink);vertical-align:top}tr:first-child td{border-top:0}
+td:last-child{text-align:right;white-space:nowrap}
+.tbl{padding:0;overflow:hidden}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.grid a{text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.grid .disp{font-size:17px}
+.note{font-size:13px;border:2px dashed var(--ink);border-radius:14px;padding:12px 14px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:0 18px;border:3px solid var(--ink);border-radius:14px;background:var(--white);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}
+.sec{display:flex;flex-direction:column;gap:10px}
+.warn{background:#FFF1C2}
+.qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.q{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:76px;border:3px solid var(--ink);border-radius:14px;background:var(--white);text-decoration:none;text-align:center;padding:6px}
+.q b{font-family:'Archivo Black',Inter,sans-serif;font-size:22px;font-weight:400}
+.q span{font-size:12px;font-weight:600}
+.q.now{background:var(--yellow);box-shadow:4px 4px 0 var(--ink)}
+.q.on{background:var(--ink);color:#fff}
+.strip{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr));gap:4px;align-items:center;font-size:14px}
+.row i{height:26px;border:2px solid var(--ink);border-radius:8px;background:var(--white)}
+.row i.f{background:var(--green)}
+td:last-child{white-space:normal}
+.row .lbl{font-weight:700}.row small{display:block;font-weight:500;opacity:.75;font-size:12px}
+.hdr{font-size:12px;font-weight:700;text-align:center}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;border:3px solid var(--ink);border-radius:14px;background:var(--white);font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:inherit;padding:4px}
+.tab small{font-weight:500;font-size:12px;opacity:.75}
+.tab.now{background:var(--yellow)}.tab.on{background:var(--ink);color:#fff;box-shadow:4px 4px 0 var(--pink)}
+.tab:focus-visible,.chip:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.count{font-weight:700}
+.ph{margin:-22px -22px 4px;border-radius:15px 15px 0 0;overflow:hidden;background:#e9e4d8}
+.ph img{display:block;width:100%;height:clamp(220px,55vw,360px);object-fit:cover}
+.cred{font-size:12px;opacity:.75;margin-top:-4px}
+.item.has{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:start}
+.item.has .hd{flex-wrap:wrap;gap:6px}.item.has .nm{font-size:17px;overflow-wrap:normal;word-break:normal;hyphens:auto}
+.thumb{width:88px;height:88px;border-radius:12px;border:2px solid var(--ink);object-fit:cover;background:#e9e4d8}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.tab{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){.tab.on{transition:box-shadow .2s}}
+
+/* button spacing on narrow phones (2026-12-01): months in 4 columns, seasons in 3, words never touch the border */
+.mo{padding:0 4px;line-height:1.15}
+.tab{padding:6px 6px}
+@media(max-width:420px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chip{padding:6px 16px;max-width:100%;flex-wrap:wrap;row-gap:2px}.chip small{margin-inline-start:8px}
+a.card{overflow-wrap:anywhere}a.card *{min-width:0;overflow-wrap:anywhere;hyphens:auto}a.card .nm{max-width:100%;overflow-wrap:anywhere!important}
+</style>
+</head>
+<body>
+<script src="homebar.js"></script><script src="../train/save.js" defer></script><script src="../train/sitemenu.js" defer></script>
+<main id="app"><p>Loading the Atlas…</p></main>
+<script src="i18n.js"></script>
+<script src="cb.js"></script>
+<script>
+{
+const QS=[["se","Southeast",1],["ne","Northeast",1],["sw","Southwest",1],["nw","Northwest",1],["cb","Caribbean",0]];
+const RG={se:[["app","Appalachian Mountains"],["pied","Piedmont"],["acp","Atlantic Coastal Plain"],["gulf","Gulf Coast"],["delta","Lower Mississippi Valley"],["nfl","North Florida & Panhandle"],["cfl","Central Florida"],["sfl","South Florida & Keys"]],ne:[["nw","North Woods (ME, NH, VT, Adirondacks)"],["nec","New England Coast & Islands"],["sne","Southern New England"],["hud","Hudson Valley & Catskills"],["gl","Great Lakes Plain"],["app","Northern Appalachians & Alleghenies"],["mac","Mid-Atlantic Coastal Plain & Pine Barrens"],["pied","Northern Piedmont"]]};
+RG.sw=[["son","Sonoran Desert"],["chi","Chihuahuan Desert"],["moj","Mojave Desert"],["cp","Colorado Plateau & canyon country"],["sr","Southern Rockies"],["gb","Great Basin"],["sp","Southern Plains & Texas Hill Country"],["cal","California coast & chaparral"],["sn","Sierra Nevada"]];
+RG.nw=[["pc","Pacific coast & Coast Ranges"],["cas","Cascades"],["pug","Puget Sound & Willamette Valley"],["col","Columbia Plateau"],["nr","Northern Rockies"],["ngp","Northern Great Plains"],["snk","Snake River Plain & northern Great Basin"]];
+const NOTE={nw:"Timing runs later the higher you climb and the farther you are from the coast.",sw:"Desert plants follow the rains and the elevation, so timing shifts from year to year and from valley to mountain.",se:"Florida runs a few weeks earlier than the mountains.",ne:"The Mid-Atlantic coast runs a week or two earlier than the North Woods."};
+const qName=k=>QS.find(x=>x[0]===k)[1], Z=x=>{const z=x.z[S.q],t=TR[lang()],v=t&&t.plants&&t.plants[x.id]&&t.plants[x.id].z&&t.plants[x.id].z[S.q];if(!v)return z;const b=v.bl||[];return Object.assign({},z,{bl:[z.bl[0],b[0]||z.bl[1],b[1]||z.bl[2]],h:z.h.map((h,i)=>v.h&&v.h[i]&&v.h.length===z.h.length?[v.h[i][0]||h[0],h[1],v.h[i][1]||h[2]]:h)})};
+const SN=[["sp","Spring","Mar–May"],["su","Summer","Jun–Aug"],["fa","Fall","Sep–Nov"],["wi","Winter","Dec–Feb"]];
+const TYPES=[["Fruits & berries","p"],["Nuts","y"],["Greens & shoots","g"],["Roots & tubers","v"],["Teas & seasonings","c"],["Medicine plants","v"]];
+const mo=new Date().getMonth(), NOW=["wi","wi","sp","sp","sp","su","su","su","fa","fa","fa","wi"][mo];
+const S={q:"se",r:"",s:"",act:"both",use:"",type:"",text:""};
+let C=[],by={};
+const e=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const col=t=>(TYPES.find(k=>k[0]===t)||[0,"y"])[1];
+const sName=k=>SN.find(x=>x[0]===k)[1], rName=k=>(RG[S.q].find(x=>x[0]===k)||[0,k])[1];
+const app=document.getElementById("app");
+const top=(back,label)=>`<div class="top">${back?`<a class="back" href="${back}">&larr; ${e(label)}</a>`:``}<a class="logo" href="#home">Plants</a></div>`;
+const foot=`<p class="note">For education only. This is not medical advice. Never eat a wild plant unless you are certain what it is: check with a local expert or field guide. Ask a doctor or pharmacist before using any plant as medicine, especially if you take medicines, are pregnant or breastfeeding, or are giving it to a child.</p>`;
+const ul=a=>`<ul>${a.map(t=>`<li>${e(t)}</li>`).join("")}</ul>`;
+const sec=(h,a)=>a&&a.length?`<div class="sec"><h2>${h}</h2>${ul(a)}</div>`:"";
+const useP=x=>x.use.map(u=>`<span class="pill ${u==="food"?"g":"v"}">${u==="food"?"Food":"Medicine"}</span>`).join(" ");
+const blooms=(x,s)=>Z(x).bl[0].includes(s), gathers=(x,s)=>Z(x).h.filter(h=>h[1].includes(s));
+function match(x){
+  if(!Z(x)) return false;
+  if(S.r&&!Z(x).r.includes(S.r)) return false;
+  if(S.use&&!x.use.includes(S.use)) return false;
+  if(S.type&&x.type!==S.type) return false;
+  if(S.s){const b=blooms(x,S.s),g=gathers(x,S.s).length; if(S.act==="bloom"&&!b) return false; if(S.act==="gather"&&!g) return false; if(S.act==="both"&&!b&&!g) return false}
+  if(S.text){const n=norm(S.text); if(!norm([x.n,x.sci,x.type,Z(x).h.map(h=>h[0]).join(" ")].join(" ")).includes(n)) return false}
+  return true;
+}
+function card(x){
+  let extra="";
+  if(S.s){const b=blooms(x,S.s)&&S.act!=="gather", g=S.act!=="bloom"?gathers(x,S.s):[];
+    extra=(b?`<p><strong>Blooms:</strong> ${e(Z(x).bl[1])}. ${e(Z(x).bl[2])}</p>`:"")+g.map(h=>`<p><strong>Gather ${e(h[0].toLowerCase())}:</strong> ${e(h[2])}</p>`).join("");}
+  else extra=`<p>${e(x.intro)}</p>`;
+  return `<a class="card item ${x.img?"has":""}" href="#p-${x.id}">${x.img?`<img class="thumb" src="${e(x.img.src)}" alt="${e(x.n)}" loading="lazy">`:""}<div><div class="hd"><span class="nm">${e(x.n)}</span><span>${useP(x)}</span></div><p class="sci">${e(x.sci)}</p>${extra}</div></a>`;
+}
+const chip=(on,label,attr,cls="")=>`<button class="chip ${cls} ${on?"on":""}" ${attr}>${label}</button>`;
+function home(){
+  const regs=RG[S.q]||[];
+  app.innerHTML=top()+`<div class="sec"><h1>Native Plant Atlas</h1><p>Edible and medicinal plants native to North America: where they grow, when they bloom, when to gather them, and how to prepare them safely.</p></div>`
+  +`<div class="sec"><p class="eyebrow">Quarter of America</p><div class="chips">${QS.map(([k,l,live])=>live?chip(S.q===k,l,`data-q="${k}"`):`<span class="chip off">${l}<small>soon</small></span>`).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Region</p><div class="chips">${chip(!S.r,"All "+qName(S.q),'data-r=""')}${regs.map(([k,l])=>chip(S.r===k,`${e(l)}<small>${C.filter(x=>Z(x)&&Z(x).r.includes(k)).length}</small>`,`data-r="${k}"`)).join("")}</div></div>`
+  +`<div class="sec"><p class="eyebrow">Season</p><div class="tabs" role="tablist">${[["","All","Year"]].concat(SN).map(([k,l,m])=>`<button role="tab" aria-selected="${S.s===k}" class="tab ${S.s===k?"on":k===NOW?"now":""}" data-s="${k}">${l}<small>${k===NOW&&S.s!==k?"Now":m}</small></button>`).join("")}</div>`
+  +(S.s?`<div class="chips">${[["both","Blooming or ready"],["bloom","Blooming"],["gather","Ready to gather"]].map(([k,l])=>chip(S.act===k,l,`data-a="${k}"`)).join("")}</div>`:"")+`</div>`
+  +`<div class="sec"><label class="lab" for="q">Search</label><div class="search"><span aria-hidden="true">&#128269;</span><input id="q" type="search" autocomplete="off" placeholder="Try pawpaw, acorn, tea, roots" value="${e(S.text)}"></div></div>`
+  +`<div class="sec"><p class="eyebrow">Use and type</p><div class="chips">${chip(!S.use,"All uses",'data-u=""')}${chip(S.use==="food","Food",'data-u="food"',"g")}${chip(S.use==="medicine","Medicine",'data-u="medicine"',"v")}</div><div class="chips">${chip(!S.type,"All types",'data-t=""')}${TYPES.map(([t])=>chip(S.type===t,e(t),`data-t="${e(t)}"`)).join("")}</div></div>`
+  +`<div class="sec"><p class="count" id="cnt"></p><div class="list" id="list"></div></div>`+foot;
+  draw();
+  app.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{S.q=b.dataset.q;S.r="";home()});
+  app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{S.r=b.dataset.r;home()});
+  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{S.s=b.dataset.s;home()});
+  app.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{S.act=b.dataset.a;home()});
+  app.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{S.use=b.dataset.u;home()});
+  app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{S.type=b.dataset.t;home()});
+  const q=document.getElementById("q"); q.oninput=()=>{S.text=q.value.trim();draw()};
+}
+function draw(){
+  const L=C.filter(match), bits=[S.r?rName(S.r):qName(S.q),S.s?sName(S.s):""].filter(Boolean).join(", ");
+  document.getElementById("cnt").textContent=`${L.length} plant${L.length===1?"":"s"} · ${bits}`;
+  document.getElementById("list").innerHTML=L.map(card).join("")||`<p class="note">Nothing matches these filters yet. Try another season or region.</p>`;
+}
+function grow(x){const g=x.grow; if(!g) return "";
+  const row=(k,v)=>v?`<p style="margin-top:8px"><strong>${k}:</strong> ${e(v)}</p>`:"";
+  const root=x.type==="Roots & tubers";
+  return `<div class="sec"><h2>Grow and care</h2><div class="card">${row("Soil",g.soil)}${row("Light",g.light)}${row("Water",g.water)}${row("Hardiness zones",g.zones)}</div>`
+  +(g.plant.length?`<h3 style="margin-top:14px">Planting</h3>${ul(g.plant)}`:"")
+  +(g.prune.length?`<h3 style="margin-top:14px">Pruning</h3>${ul(g.prune)}`:"")
+  +(g.problems.length?`<h3 style="margin-top:14px">Problems to watch for</h3>${ul(g.problems)}`:"")
+  +(g.wildlife?`<h3 style="margin-top:14px">Wildlife</h3><p>${e(g.wildlife)}</p>`:"")
+  +`<div class="card p" style="margin-top:14px"><h3>Traditional timing</h3><p>Almanac tradition ("planting by the signs") says to plant ${root?"root crops while the moon is waning, from full moon to new moon":"crops that bear above ground while the moon is waxing, from new moon to full moon"}. Many families and some Indigenous traditions keep moon calendars for planting and gathering.</p><p style="font-size:13px;margin-top:6px">What studies show: an extension review of over 120 scientific references found no consistent lunar effect on plants. Season, soil and water make the measurable difference.</p></div>`
+  +`<p style="font-size:13px;margin-top:8px"><span>Sources:</span> ${e(g.src.join("; "))}</p></div>`;}
+function plant(id){
+  const x=by[id]; if(!x) return home();
+  if(!x.z[S.q]) S.q=Object.keys(x.z)[0];
+  const z=Z(x), qs=Object.keys(x.z);
+  const strip=`<div class="sec"><h2>Seasons</h2><div class="card strip"><div class="row"><span></span>${SN.map(s=>`<span class="hdr">${s[1]}</span>`).join("")}</div>`
+   +`<div class="row"><span class="lbl">Blooms<small>${e(z.bl[1])}</small></span>${SN.map(s=>{const on=z.bl[0].includes(s[0]);return `<i class="${on?"f":""}" style="${on?"background:var(--pink)":""}" aria-label="${s[1]} ${on?"yes":"no"}"></i>`}).join("")}</div>`
+   +z.h.map(h=>`<div class="row"><span class="lbl">${e(h[0])}<small>${e(h[2])}</small></span>${SN.map(s=>`<i class="${h[1].includes(s[0])?"f":""}" aria-label="${s[1]} ${h[1].includes(s[0])?"yes":"no"}"></i>`).join("")}</div>`).join("")
+   +`<p style="font-size:13px">Pink: in bloom. Green: ready to gather. ${NOTE[S.q]}</p></div></div>`;
+  const nut=!x.use.includes("food")?"":x.nut?`<div class="sec"><h2>Nutrients</h2><div class="chips" style="gap:6px"><span class="pill ${(x.nut._match||x.nut.match).startsWith("Same")?"g":"y"}">${e(x.nut.match)}</span></div>${x.nut.rows.length?`<p style="font-size:14px">${e(x.nut.per)}</p><div class="card tbl"><table>${x.nut.rows.map(n=>`<tr><td><strong>${e(n[0])}</strong></td><td>${e(n[1])}</td></tr>`).join("")}</table></div>`:""}${x.nut.note?`<p>${e(x.nut.note)}</p>`:""}<p style="font-size:13px"><span>Source:</span> ${e(x.nut.src)}</p></div>`:x.part?`<div class="sec"><h2>Nutrients</h2><div class="chips" style="gap:6px"><span class="pill ${(x.part._status||x.part.status).startsWith("Unverified")?"p":"y"}">${e(x.part.status)}</span></div><p class="note">${(x.part._status||x.part.status).startsWith("Unverified")?"No full nutrient profile has been published yet. The figures below could not be traced to a lab study, so treat them with caution.":"No full nutrient profile has been published yet. Here is what studies have measured."}</p><div class="list">${x.part.f.map(f=>`<div class="card"><p>${e(f[0])}</p><p style="font-size:13px;margin-top:6px"><span>Source:</span> ${e(f[1])}</p></div>`).join("")}</div></div>`:`<div class="sec"><h2>Nutrients</h2><p class="note"><strong>Data gap.</strong> ${e(x.gap||"")}</p></div>`;
+  const m=x.med;
+  app.innerHTML=top("#home","Atlas")
+  +`<div class="card hero ${col(x.type)}">${x.img?`<div class="ph"><img src="${e(x.img.src)}" alt="${e(x.n)}, ${e(x.sci)}"></div>`:""}<div class="chips" style="gap:6px">${useP(x)}<span class="pill">${e(x.type)}</span></div><h1 style="overflow-wrap:anywhere">${e(x.n)}</h1><p class="sci">${x._n&&x.n!==x._n?`<span style="font-style:normal">${e(x._n)} · </span>`:""}${e(x.sci)}</p><p>${e(x.intro)}</p></div>`
+  +(x.img?`<p class="cred">Photo: <a href="${e(x.img.link)}">${e(x.img.credit)}</a>, via Wikimedia Commons</p>`:"")
+  +(qs.length>1?`<div class="sec"><p class="eyebrow">Showing timing for</p><div class="chips">${qs.map(k=>`<button class="chip ${k===S.q?"on":""}" data-pq="${k}">${qName(k)}</button>`).join("")}</div></div>`:"")
+  +`<div class="card sec p"><h2>In bloom</h2><p><strong>${z.bl[0].length?z.bl[0].map(sName).join(", "):"No flowers"}</strong> · ${e(z.bl[1])}</p><p>${e(z.bl[2])}</p></div>`
+  +strip
+  +`<div class="sec"><h2>Where it grows in the ${qName(S.q)}</h2><div class="chips">${z.r.map(k=>`<span class="pill">${e(rName(k))}</span>`).join("")}</div><div class="card"><p><strong>Range:</strong> ${e(tz(x,S.q,"range"))}</p><p style="margin-top:8px"><strong>Habitat:</strong> ${e(tz(x,S.q,"hab"))}</p></div></div>`
+  +sec("How to prepare it",x.food)+nut+sec("Ancestral knowledge",x.anc)
+  +(m?sec("Traditional medicine",m.trad)+sec("Found in people",m.people)+sec("Found in the lab",m.lab):"")
+  +(x.care.length?`<div class="card warn sec"><h2>Take care</h2>${ul(x.care)}</div>`:"")
+  +(x.look.length?`<div class="card warn sec"><h2>Don't confuse it with</h2>${ul(x.look)}</div>`:"")
+  +sec("Harvest kindly",x.kind)+grow(x)
+  +(x.src?`<div class="sec"><h2>Sources</h2><ul class="srcs">${x.src.map(q=>`<li><a href="${e(q[1])}">${e(q[0])}</a></li>`).join("")}</ul><p style="font-size:13px">Checked ${e(x.chk||"")}.</p>${x.ver?`<p class="note" style="font-size:13px">${e(x.ver)}</p>`:""}</div>`:"")+foot;
+  app.querySelectorAll("[data-pq]").forEach(b=>b.onclick=()=>{S.q=b.dataset.pq;S.r="";plant(id)});
+}
+function route(){const h=location.hash.slice(1); if(h.startsWith("p-")) plant(h.slice(2)); else home(); window.scrollTo(0,0)}
+/* Rule 4 as amended 27 Nov 2026 (13B): all plant text may be shown in the reader's language from plant.<lang>.json, machine-translated and unreviewed, with a notice. */
+const DEEP=["med","grow","nut","part"];const deep=(en,t)=>{if(t==null)return en;if(typeof en==="string")return typeof t==="string"&&t?t:en;if(Array.isArray(en)){if(!Array.isArray(t)||t.length!==en.length)return en;return en.map((x,i)=>Array.isArray(x)?[(typeof t[i]==="string"&&t[i])||x[0]].concat(x.slice(1)):((typeof t[i]==="string"&&t[i])||x))}if(typeof en==="object"){const o={};for(const k in en)o[k]=deep(en[k],t[k]);return o}return en};const deepOverlay=a=>a.forEach(x=>DEEP.forEach(f=>{const en=x[f];if(!en||typeof en!=="object")return;Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t.plants&&t.plants[x.id]&&t.plants[x.id][f];if(!v)return en;const o=deep(en,v);if(f==="nut")Object.defineProperty(o,"_match",{value:en.match});if(f==="part")Object.defineProperty(o,"_status",{value:en.status});return o}})}));
+const TR={},TF={plants:["n","intro","food","care","look","kind","anc","gap","ver"]};
+const tz=(p,q,f)=>{const t=TR[lang()],v=t&&t.plants&&t.plants[p.id]&&t.plants[p.id].z&&t.plants[p.id].z[q]&&t.plants[p.id].z[q][f];return (typeof v==="string"&&v)||p.z[q][f]};
+const lang=()=>{let l="";try{l=localStorage.getItem("nfb-lang")||""}catch(_){}if(!["en","es","ht","fr","he"].includes(l)){l=(navigator.language||"en").slice(0,2).toLowerCase();if(l==="iw")l="he";if(!["es","ht","fr","he"].includes(l))l="en"}return l};
+const overlay=d=>{for(const g in TF)(d[g]||[]).forEach(x=>TF[g].forEach(f=>{const en=x[f];if(Array.isArray(en)&&en.length&&en.every(y=>Array.isArray(y))){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?en.map((r,i)=>[v[i][0]||r[0],v[i][1]||r[1]].concat(r.slice(2))):en}});return}if(Array.isArray(en)&&en.length&&en.every(y=>typeof y==="string")){Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return Array.isArray(v)&&v.length===en.length?v:en}});return}if(typeof en!=="string")return;Object.defineProperty(x,"_"+f,{value:en});Object.defineProperty(x,f,{enumerable:true,get(){const t=TR[lang()],v=t&&t[g]&&t[g][x.id]&&t[g][x.id][f];return v||en}})}))};
+Promise.all(["es","ht","fr","he"].map(l=>fetch(`plant.${l}.json`).then(r=>r.ok?r.json():null).then(d=>{if(d){TR[l]=d;if(d.notice)(window.NFB_TNOTE=window.NFB_TNOTE||{})[l]=d.notice}}).catch(()=>{}))).then(()=>fetch("plants.json")).then(r=>r.json()).then(a=>{C=a.sort((p,q)=>p.n.localeCompare(q.n));overlay({plants:C});deepOverlay(C);by=Object.fromEntries(C.map(x=>[x.id,x]));window.addEventListener("hashchange",route);route()}).catch(()=>{app.innerHTML='<p>The Atlas could not load. Please refresh the page.</p>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2578 @@
+{
+ "meta": {
+  "seasonsText": "En las islas no hay primavera, verano, otoño e invierno. Los meses más secos suelen ser de diciembre a marzo, las lluvias son más constantes de abril a noviembre y la temporada de huracanes va del 1 de junio al 30 de noviembre. En El Yunque llueve todo el año.",
+  "ancList": "Todavía no se ha añadido nada más allá de los nombres en uso. El conocimiento taíno y de otros pueblos caribeños vendrá solo de fuentes publicadas y con nombre, reconocidas al pueblo específico.",
+  "ancEntry": "Todavía no se ha añadido nada.",
+  "checked": "Revisado el 24 de noviembre de 2026.",
+  "warnNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "firstSet": "Primer grupo.",
+  "about": "Animales terrestres nativos de Puerto Rico y las Islas Vírgenes de EE. UU. Aquí no hay venados, osos ni ardillas nativos: los únicos mamíferos terrestres nativos son los murciélagos, y las estrellas son ranas, aves y reptiles que no viven en ningún otro lugar.",
+  "pilot": "Sesenta y siete entradas: cincuenta aves, siete lagartos, tres tortugas marinas, tres entradas de murciélagos, dos culebras, el coquí y el sapo concho. Luego vendrán calendarios mes a mes para cada animal y fotos. Ninguno de estos animales se caza para comer.",
+  "kindTitle": "Cómo ayudar",
+  "ancNote": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+  "foot": "Solo con fines educativos. Observe a los animales silvestres de lejos y nunca los toque ni los alimente. Nunca se muestran los nidos, dormideros ni madrigueras exactos de animales raros."
+ },
+ "entries": {
+  "common-coqui": {
+   "kind": "Rana",
+   "intro": "La ranita de árbol cuyo canto nocturno de dos notas es el sonido de Puerto Rico. «Soy de aquí, como el coquí.»",
+   "status": "Común en todo Puerto Rico. Algunas de sus especies hermanas son raras y viven en un solo lugar pequeño. Escúchelos y déjelos donde están.",
+   "facts": [
+    [
+     "Cuántas especies",
+     "En Puerto Rico viven 17 especies nativas de coquí; 13 en El Yunque, y 11 de esas no viven en ningún otro lugar del mundo"
+    ],
+    [
+     "Quién canta «co-quí»",
+     "Solo dos especies, el coquí común y el coquí de la montaña, hacen el famoso canto"
+    ],
+    [
+     "Cuándo",
+     "Los machos cantan desde el atardecer hasta el amanecer"
+    ],
+    [
+     "Un solo bosque",
+     "El coquí duende vive solo en el bosque nublado de El Yunque"
+    ]
+   ],
+   "kindly": [
+    "No lleve coquíes a otras islas o países; lejos de casa desplazan a la fauna local."
+   ]
+  },
+  "puerto-rican-parrot": {
+   "kind": "Ave",
+   "intro": "Iguaca es su nombre taíno. Una cotorra verde brillante que solo vive en Puerto Rico y una de las aves más raras del mundo.",
+   "status": "En peligro. En 2022 vivían unas 250 en libertad, en tres bosques, y unas 469 más en los aviarios de cría.",
+   "facts": [
+    [
+     "Dónde",
+     "El Yunque, el bosque de Río Abajo y el bosque de Maricao"
+    ],
+    [
+     "Huracán María, 2017",
+     "Se perdió toda la bandada silvestre de El Yunque y Río Abajo perdió el 40 por ciento de sus aves silvestres; ambas se han repoblado con aves liberadas"
+    ],
+    [
+     "Anidaje",
+     "Anida en huecos de árboles grandes y viejos, y los guardas cuidan cada nido activo durante la temporada de cría"
+    ],
+    [
+     "Meses de anidaje",
+     "Aún no añadidos de una fuente con nombre"
+    ]
+   ],
+   "kindly": [
+    "Si tiene la suerte de ver una, guarde silencio y mantenga la distancia, sobre todo cerca de un nido.",
+    "Proteger el bosque viejo con árboles huecos es lo que trae de vuelta a esta ave."
+   ],
+   "anc": [
+    "Iguaca es el nombre que los Taíno dieron a esta cotorra; imita el grito áspero del ave. El aviario de cría de Río Abajo lleva hoy el nombre Iguaca."
+   ]
+  },
+  "puerto-rican-boa": {
+   "kind": "Culebra",
+   "intro": "La culebra más grande de Puerto Rico, inofensiva para la gente, famosa por colgarse en la boca de las cuevas al atardecer y atrapar murciélagos en el aire.",
+   "status": "Solo vive en Puerto Rico y la investigación usada aquí la describe como en peligro. Déjela tranquila.",
+   "facts": [
+    [
+     "Tamaño y veneno",
+     "Mide de 1 a 2 metros y no tiene veneno"
+    ],
+    [
+     "La caza de murciélagos",
+     "Las boas toman su lugar en la boca de la cueva cerca de las 5:30 p.m. y atrapan la mayoría de los murciélagos entre las 7 p.m. y la medianoche"
+    ],
+    [
+     "Juntas en las cuevas",
+     "Suelen andar solas, pero decenas pueden reunirse en una cueva"
+    ],
+    [
+     "Después de los huracanes",
+     "Las tormentas arrancaron los bejucos de los que se cuelgan; al poner bejucos artificiales en una cueva llegaron unas tres culebras más cada noche"
+    ]
+   ],
+   "kindly": [
+    "Proteger una cueva de murciélagos y el bosque que la rodea también protege a las boas."
+   ],
+   "warn": [
+    "No es venenosa. No mate una serpiente grande por miedo; retroceda y déjela ir."
+   ]
+  },
+  "puerto-rican-crested-toad": {
+   "kind": "Sapo",
+   "intro": "El único sapo nativo de Puerto Rico, con la nariz respingada. Pasa los meses secos escondido en huecos de la caliza y sale a reproducirse solo después de grandes lluvias.",
+   "status": "En peligro. Su única población silvestre grande vive en el bosque seco de Guánica.",
+   "facts": [
+    [
+     "Cuándo se reproduce",
+     "En Guánica, solo después de lluvias de más de cuatro pulgadas que llenan las charcas de cría"
+    ],
+    [
+     "Puede esperar años",
+     "Pasaron dos años tras el huracán María antes de verse otra vez, después de la tormenta tropical Karen en 2019"
+    ],
+    [
+     "Machos en temporada",
+     "Los machos se ponen amarillos a los lados durante la cría"
+    ]
+   ],
+   "kindly": [
+    "El sapo común invasor se le parece y está en todas partes. Si no sabe cuál es, déjelo tranquilo.",
+    "Nunca drene ni rellene las charcas temporeras del bosque seco."
+   ]
+  },
+  "puerto-rico-bats": {
+   "kind": "Murciélagos",
+   "n": "Murciélagos de Puerto Rico",
+   "intro": "Los únicos mamíferos terrestres nativos que aún viven en Puerto Rico. Trece especies que comen insectos, frutas, néctar y hasta peces.",
+   "status": "Varias especies se juntan en unas pocas cuevas calientes en números enormes, así que dañar una cueva daña a muchísimos murciélagos.",
+   "facts": [
+    [
+     "Qué comen",
+     "Siete especies comen insectos, cuatro comen frutas, una toma néctar y una pesca"
+    ],
+    [
+     "Cuevas calientes",
+     "Algunas cuevas albergan decenas o cientos de miles de murciélagos de varias especies juntas"
+    ],
+    [
+     "Contarlos",
+     "Antes de un estudio de nueve cuevas calientes en 2023, solo se habían contado dos cuevas en la isla"
+    ],
+    [
+     "Una amenaza en la entrada",
+     "Los gatos sueltos atrapan murciélagos en la boca de las cuevas"
+    ]
+   ],
+   "kindly": [
+    "No entre a las cuevas de murciélagos; el calor y el aire dentro de las cuevas calientes también son duros para la gente.",
+    "Mantenga los gatos dentro de la casa, sobre todo cerca de cuevas."
+   ],
+   "warn": [
+    "Nunca toque un murciélago. Si uno lo muerde o lo araña, lave la herida y vea a un médico ese mismo día."
+   ],
+   "anc": [
+    "Los murciélagos tienen un lugar en la vida sagrada Taíno. Como todo asunto sagrado en estos atlas, aquí se nombra y no se describe."
+   ]
+  },
+  "virgin-islands-tree-boa": {
+   "kind": "Culebra",
+   "intro": "Una culebra delgada, inofensiva y nocturna que caza lagartijos dormidos en el bosque seco de la costa.",
+   "status": "En peligro. Solo se conocen cuatro poblaciones naturales pequeñas: el este de St. Thomas, Culebra y dos lugares pequeños en Puerto Rico.",
+   "cal": [
+    [
+     "Apareamiento",
+     "De febrero a mayo",
+     "Publicado para la especie"
+    ],
+    [
+     "Nacen las crías",
+     "Crías vivas en agosto y septiembre",
+     "Publicado para la especie"
+    ]
+   ],
+   "facts": [
+    [
+     "Tamaño",
+     "En St. Thomas suele medir de uno a dos pies y no es más ancha que un dedo; llega a 3 o 4 pies"
+    ],
+    [
+     "De día",
+     "Descansa bajo escombros, en nidos viejos de comején, huecos en las rocas y copas de árboles enredadas"
+    ],
+    [
+     "Por qué es rara",
+     "Bosque talado, gatos, ratas y gente que mata culebras"
+    ]
+   ],
+   "kindly": [
+    "Deje en pie parte del bosque seco y los árboles enredados cuando se desmonte un terreno."
+   ],
+   "warn": [
+    "No tiene veneno. Si encuentra una, déjela o llame a la Division of Fish and Wildlife; no la mate."
+   ]
+  },
+  "st-croix-ground-lizard": {
+   "kind": "Lagartijo",
+   "local": "Lagartijo terrestre de St. Croix",
+   "intro": "Un lagartijo pequeño y rayado que solo existe en las aguas de St. Croix, y que desapareció de la propia isla de St. Croix hace más de un siglo.",
+   "status": "En peligro. Solo sobrevive en cuatro islotes frente a St. Croix.",
+   "facts": [
+    [
+     "Qué pasó",
+     "Después de que se trajo la mangosta a St. Croix en 1884 y se desmontó la tierra para fincas, el lagartijo desapareció del 99.97 por ciento de su hogar"
+    ],
+    [
+     "De regreso a casa",
+     "En 2025 se restauró hábitat en St. Croix como paso para devolverlo a la isla grande"
+    ],
+    [
+     "Un ayudante",
+     "Al escarbar, afloja y airea la tierra"
+    ]
+   ],
+   "kindly": [
+    "En los islotes donde vive, quédese en los senderos y nunca lleve mascotas.",
+    "Las ratas destruyen la hojarasca donde vive; mantener los cayos sin ratas mantiene vivo al lagartijo."
+   ]
+  },
+  "puerto-rican-tody": {
+   "kind": "Ave",
+   "intro": "Un pajarito verde de garganta roja que se queda quieto con el pico hacia arriba, vigilando insectos. Solo vive en la isla grande de Puerto Rico.",
+   "status": "Común en los bosques de toda la isla.",
+   "cal": [
+    [
+     "Cavan túneles para anidar",
+     "Por lo general de febrero a mayo; cada pareja cava un túnel nuevo cada año",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "El nido",
+     "La pareja cava un túnel estrecho y doblado de 25 a 35 cm en un barranco de tierra, con el nido al final; tarda unas ocho semanas"
+    ],
+    [
+     "Dónde",
+     "Cualquier bosque con matorrales y bejucos, siempre que haya barrancos o cortes de tierra para cavar"
+    ],
+    [
+     "Compartir",
+     "Los coquíes suelen mudarse a los túneles abandonados del San Pedrito"
+    ]
+   ],
+   "kindly": [
+    "En primavera, no toque los barrancos de tierra con huequitos redondos; pueden ser nidos de San Pedrito."
+   ]
+  },
+  "puerto-rican-spindalis": {
+   "kind": "Ave",
+   "intro": "El macho es verde, con el cuello y el pecho anaranjados y la cabeza negra a rayas. Muchos la llaman el ave nacional de Puerto Rico.",
+   "status": "Común y extendida por toda la isla grande.",
+   "cal": [
+    [
+     "Cría",
+     "De enero a junio",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde",
+     "Por toda la isla grande, dondequiera que haya fruta madura; rara vez por encima de 1,000 m"
+    ],
+    [
+     "Siembra bosques",
+     "Viaja lejos buscando fruta madura y dispersa las semillas de las plantas del bosque"
+    ],
+    [
+     "No en las islas pequeñas",
+     "No hay registros en las islas de alrededor de Puerto Rico"
+    ]
+   ],
+   "kindly": [
+    "Los árboles y arbustos frutales nativos en el patio alimentan a la reina mora y la ayudan a regar el bosque."
+   ]
+  },
+  "elfin-woods-warbler": {
+   "kind": "Ave",
+   "n": "Reinita de bosque enano (elfin-woods warbler)",
+   "intro": "Una reinita pequeña, negra y blanca, de los bosques altos de Puerto Rico, descrita apenas en los años 70.",
+   "status": "Amenazada. Hoy vive solo en El Yunque y en el bosque de Maricao y sus alrededores; antes vivía en más lugares de la isla.",
+   "facts": [
+    [
+     "Cuántas",
+     "Unas 2,000 en el bosque de Maricao y unas 700 en El Yunque, según estimados por hábitat"
+    ],
+    [
+     "El Yunque",
+     "Se cree que allí ha disminuido; se encuentra entre unos 600 y 900 m y sigue dependiendo del bosque de palo colorado"
+    ],
+    [
+     "Maricao",
+     "La población de Maricao parece estable"
+    ],
+    [
+     "Fincas de café",
+     "El café bajo sombra, con árboles nativos de sombra, es buen hábitat para ella"
+    ]
+   ],
+   "kindly": [
+    "El café bajo sombra de las montañas del oeste de Puerto Rico ayuda a mantener en pie el bosque de esta ave."
+   ]
+  },
+  "puerto-rican-nightjar": {
+   "kind": "Ave",
+   "intro": "Un ave nocturna de los bosques secos del suroeste, camuflada como hojas secas, que caza polillas y escarabajos en la oscuridad.",
+   "status": "En peligro. Se creía extinto hasta que se encontró uno en el bosque de Guánica en 1961.",
+   "facts": [
+    [
+     "Dónde",
+     "Bosques secos del suroeste: Guánica, Susúa y las lomas de Guayanilla; se halló anidando por primera vez en el bosque de Maricao en 2005"
+    ],
+    [
+     "Qué pocos",
+     "En 1962 se estimaron menos de 100 parejas reproductoras"
+    ],
+    [
+     "Hogar",
+     "Sobre todo bosque seco de dosel cerrado sobre caliza, con mucha hojarasca"
+    ],
+    [
+     "Comida",
+     "Sale desde una percha a atrapar insectos grandes, sobre todo polillas y escarabajos"
+    ],
+    [
+     "Por qué es delicado",
+     "Se queda en un mismo lugar y anida en el suelo del bosque, así que depende del bosque seco maduro"
+    ]
+   ],
+   "kindly": [
+    "En el bosque seco, quédese en los senderos: el guabairo anida en el suelo, entre la hojarasca.",
+    "Mantener en pie el bosque seco maduro, en terrenos públicos y privados, es lo que más necesita esta ave."
+   ]
+  },
+  "yellow-shouldered-blackbird": {
+   "kind": "Ave",
+   "intro": "Un pájaro negro y brillante con una mancha amarilla en cada ala, que solo vive en Puerto Rico y en Mona y Monito.",
+   "status": "En peligro. En 2023 se estimaban unas 600 a 700 en todo Puerto Rico.",
+   "facts": [
+    [
+     "Dónde",
+     "El suroeste de Puerto Rico, Ceiba en el este, y las islas de Mona y Monito"
+    ],
+    [
+     "La amenaza principal",
+     "El tordo lustroso, que llegó a Puerto Rico para 1955, pone sus huevos en los nidos de la mariquita; para 1976 casi todos los nidos de mariquita en la isla grande tenían huevos de tordo"
+    ],
+    [
+     "Ladrones de nidos",
+     "Las ratas, las mangostas y los gatos, todos traídos por la gente, se comen sus huevos"
+    ],
+    [
+     "Ayuda",
+     "Se han colocado estructuras artificiales para anidar donde cría"
+    ],
+    [
+     "Dónde verla",
+     "Los refugios de vida silvestre de Cabo Rojo y Laguna Cartagena"
+    ]
+   ],
+   "kindly": [
+    "Mantenga los gatos dentro de la casa y no deje restos de comida en la costa, donde se juntan ratas y mangostas.",
+    "Observe de lejos y no toque las cajas ni estructuras de anidaje."
+   ]
+  },
+  "puerto-rican-woodpecker": {
+   "kind": "Ave",
+   "intro": "Negro por encima, con la garganta y el pecho rojos y la frente blanca. El único carpintero que vive todo el año en Puerto Rico.",
+   "status": "Común en bosques y arboledas de toda la isla grande; también en Vieques.",
+   "cal": [
+    [
+     "Cava huecos para anidar",
+     "Por lo general empieza en enero o febrero",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Come animales y frutas: insectos, arañas, gusanos, hasta coquíes, además de higos y otras frutas"
+    ],
+    [
+     "Dónde le va mejor",
+     "Más abundante en cafetales bajo sombra que en el bosque nativo, y más común en el bosque seco de Guánica que en El Yunque"
+    ],
+    [
+     "Nidos",
+     "Cava huecos a 3.5 a 6 m de altura en árboles y palmas vivos o muertos, a veces en postes"
+    ],
+    [
+     "Casa para otros",
+     "Otras aves se mudan a sus huecos viejos"
+    ],
+    [
+     "Antes en St. Croix",
+     "Antes vivía en St. Croix y las Islas Vírgenes, pero ya no se encuentra allí"
+    ]
+   ],
+   "kindly": [
+    "Donde sea seguro, deje en pie los árboles muertos y los troncos de palma; allí anidan los carpinteros y las aves que les siguen."
+   ]
+  },
+  "puerto-rican-broad-winged-hawk": {
+   "kind": "Ave",
+   "intro": "La forma más oscura del guaraguao de ala ancha, con la cola a bandas negras y blancas y el pecho rojizo; solo vive en los bosques de montaña de Puerto Rico.",
+   "status": "En peligro. En 1994 se estimaban unos 125 en toda la isla.",
+   "facts": [
+    [
+     "Dónde",
+     "Bosques de montaña de la Cordillera Central, la Sierra de Cayey y la Sierra de Luquillo, y el bosque húmedo del carso alrededor de Río Abajo"
+    ],
+    [
+     "Refugios",
+     "Básicamente tres bosques: Río Abajo, Carite y El Yunque; los números más altos en estudios recientes fueron en Río Abajo"
+    ],
+    [
+     "Tipos de bosque",
+     "Bosque enano, palma de sierra y tabonuco, cafetales bajo sombra y bosque secundario maduro"
+    ],
+    [
+     "Territorio",
+     "Los adultos rastreados por radio en Río Abajo usaron unas 213 hectáreas en promedio en un año"
+    ]
+   ],
+   "kindly": [
+    "Mantenga en pie el bosque maduro de montaña y aléjese de cualquier guaraguao que vuele en círculos y grite sobre usted; puede estar cuidando un nido."
+   ]
+  },
+  "puerto-rican-lizard-cuckoo": {
+   "kind": "Ave",
+   "intro": "Un pájaro bobo de cola larga, gris y canela, con un anillo rojo alrededor del ojo, que se arrastra entre bejucos cazando lagartijos. Se oye más de lo que se ve.",
+   "status": "Se encuentra por toda la isla, más a menudo por debajo de 900 m.",
+   "facts": [
+    [
+     "Comida",
+     "Los lagartijos, sobre todo anolis, son quizás tres cuartas partes de su dieta; también come arañas e insectos grandes"
+    ],
+    [
+     "Pájaro de lluvia",
+     "Le dicen pájaro de lluvia o pájaro de agua por la creencia de que su canto anuncia lluvia"
+    ],
+    [
+     "Hábitat",
+     "Matorrales, bosques y cafetales bajo sombra, incluso el bosque seco de Guánica"
+    ],
+    [
+     "Nido",
+     "Una plataforma suelta de palitos en un árbol o arbusto, con dos o tres huevos; casi no se sabe cuándo cría"
+    ]
+   ],
+   "kindly": [
+    "Los bejucos, los matorrales y los lagartijos son todo su mundo; deje algo de maleza enredada cuando desmonte un terreno."
+   ]
+  },
+  "bananaquit": {
+   "kind": "Ave",
+   "intro": "Un pajarito oscuro con el pecho amarillo brillante y una raya blanca sobre el ojo, que liba néctar en todos los jardines. El ave oficial de las Islas Vírgenes de EE. UU.",
+   "status": "Común en todas las Antillas.",
+   "facts": [
+    [
+     "Ave del territorio",
+     "Nombrada ave oficial de las Islas Vírgenes de EE. UU. en 1970"
+    ],
+    [
+     "Por qué la escogieron",
+     "Por estar en todas partes, por su carácter amistoso y por su vieja relación con la economía del azúcar: antes entraban por cientos a las centrales a comerse el azúcar"
+    ],
+    [
+     "Dónde",
+     "Arbustos, bordes de bosque, áreas abiertas y jardines"
+    ],
+    [
+     "Formas de cada isla",
+     "Puerto Rico y las Islas Vírgenes tienen cada uno su propia forma con nombre de la especie"
+    ]
+   ],
+   "kindly": [
+    "Los arbustos nativos con flores alimentan a la reinita mejor que el azúcar; las azucareras y comederos la atraen, pero no son buena comida."
+   ]
+  },
+  "bridled-quail-dove": {
+   "kind": "Ave",
+   "intro": "Una paloma tímida que camina por el suelo del bosque oscuro y maduro, con una raya blanca bajo el ojo; se oye más su arrullo grave que se ve.",
+   "status": "Poco común en St. John y desaparecida de algunas islas. En Puerto Rico está clasificada como la mayor prioridad de conservación del territorio.",
+   "facts": [
+    [
+     "Hábitat",
+     "Bosque de montaña con sotobosque denso y mucha hojarasca"
+    ],
+    [
+     "St. John",
+     "Asociada al bosque maduro en los conteos del Parque Nacional de las Islas Vírgenes"
+    ],
+    [
+     "Nido",
+     "Una plataforma de ramitas en bejucos, arbustos o árboles, con uno o dos huevos"
+    ],
+    [
+     "Nativa",
+     "Registrada como nativa y presente en el Parque Nacional de las Islas Vírgenes"
+    ]
+   ],
+   "kindly": [
+    "Come en el suelo del bosque: lleve a los perros con correa y deje a los gatos en casa en los senderos."
+   ]
+  },
+  "green-throated-carib": {
+   "kind": "Ave",
+   "intro": "El más grande de los dos zumbadores residentes de las Islas Vírgenes, con la garganta verde y un destello azul en el pecho.",
+   "status": "Común en St. John y las Islas Vírgenes; también se encuentra en Puerto Rico y las Antillas Menores.",
+   "facts": [
+    [
+     "Polinizador",
+     "Un polinizador importante de las plantas con flores"
+    ],
+    [
+     "Su primo pequeño",
+     "El colibrí crestado de las Antillas (Antillean crested hummingbird) es el más pequeño de las Islas Vírgenes y uno de los pocos con cresta"
+    ]
+   ],
+   "kindly": [
+    "Siembre arbustos y árboles nativos con flores; los zumbadores llevan el polen de flor en flor al alimentarse."
+   ]
+  },
+  "puerto-rican-owl": {
+   "kind": "Ave",
+   "n": "Múcaro común",
+   "intro": "Un búho pequeño, marrón o rojizo, de patas desnudas, escondido de día entre hojas tupidas y trinando suave de noche. El único búho nativo de árbol de Puerto Rico.",
+   "status": "Común y extendido en la isla grande; se cree que sus números están bajando. Antes vivía en Vieques, Culebra y las Islas Vírgenes, donde no se ha encontrado en años de búsqueda.",
+   "cal": [
+    [
+     "Anidaje",
+     "De abril a junio, en huecos naturales de árboles, por lo general uno o dos huevos",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde",
+     "Bosques, costas y pueblos de toda la isla; necesita árboles de madera dura con huecos para anidar y hojas tupidas para esconderse de día"
+    ],
+    [
+     "Comida",
+     "Sobre todo insectos grandes como cucarachas y saltamontes"
+    ],
+    [
+     "Tendencia",
+     "Se cree que la población está bajando; no se sabe cuántos hay"
+    ],
+    [
+     "La forma de las Islas Vírgenes",
+     "Una forma de las Islas Vírgenes, que allí llamaban cuckoo bird, ya no se encuentra"
+    ]
+   ],
+   "kindly": [
+    "Deje en pie los árboles viejos con huecos; los múcaros no tienen otro lugar donde anidar."
+   ],
+   "anc": [
+    "Múcaro viene de la palabra Taíno múcuru, traducida como \"águila de la noche\"."
+   ]
+  },
+  "puerto-rican-sharp-shinned-hawk": {
+   "kind": "Ave",
+   "intro": "Un halcón pequeño y rápido de los montes más altos de Puerto Rico que caza aves pequeñas entre los árboles.",
+   "status": "En peligro, y cerca de desaparecer. El huracán María en 2017 redujo mucho sus números; criar pichones a mano es parte del esfuerzo para salvarlo.",
+   "facts": [
+    [
+     "Dónde",
+     "Bosque de montaña maduro y secundario viejo, y cafetales bajo sombra"
+    ],
+    [
+     "Bosques de montaña",
+     "Se han encontrado aves criando en los bosques de Maricao, Toro Negro, Guilarte y Carite, y en El Yunque"
+    ],
+    [
+     "Qué mata a los pichones",
+     "Las larvas de la mosca del gusano (bot fly) se meten en los pichones y pueden matarlos"
+    ],
+    [
+     "Cría a mano",
+     "En el primer año de cría en cautiverio se criaron y liberaron seis jóvenes, mientras las parejas silvestres criaron dos"
+    ],
+    [
+     "Comida",
+     "Aves pequeñas, desde el tamaño de una llorosa hasta zumbadores"
+    ]
+   ],
+   "kindly": [
+    "Aléjese de cualquier halcón que grite fuerte cerca de usted en la montaña; molestar el nido cuesta pichones."
+   ]
+  },
+  "puerto-rican-bullfinch": {
+   "kind": "Ave",
+   "intro": "Un pájaro negro y robusto con anaranjado sobre los ojos, en la garganta y bajo la cola, que vive en el bosque tupido.",
+   "status": "Común en el bosque denso de todo Puerto Rico, menos en la punta este de la isla.",
+   "cal": [
+    [
+     "Cría",
+     "Se cree que sobre todo de marzo a junio",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Semillas, frutas, insectos y arañas"
+    ],
+    [
+     "Nido",
+     "Una bola de material vegetal con la puerta de lado; por lo general tres huevos verde claro"
+    ],
+    [
+     "Tamaño",
+     "De 17 a 19 cm"
+    ]
+   ],
+   "kindly": [
+    "Necesita bosque tupido; mantener conectados los pedazos de bosque le deja moverse entre ellos."
+   ]
+  },
+  "puerto-rican-vireo": {
+   "kind": "Ave",
+   "intro": "Un pajarito cantor de cabeza gris y vientre amarillo, que lleva el nombre de su canto: «bien-te-veo».",
+   "status": "Disminuyó sin parar en el bosque de Guánica de 1973 a 1996, y quizás en otros lugares.",
+   "facts": [
+    [
+     "El canto",
+     "Lo canta en varias versiones todo el día, más a menudo temprano en la mañana"
+    ],
+    [
+     "Por qué disminuyó",
+     "Los ladrones de nidos y el tordo lustroso, que pone sus huevos en los nidos del bien-te-veo"
+    ],
+    [
+     "No es el bienteveo grande",
+     "No tiene relación con el bienteveo grande (great kiskadee), que en otros países también se llama bienteveo"
+    ]
+   ],
+   "kindly": [
+    "Mantenga los gatos dentro de la casa; los ladrones de nidos son parte de por qué esta ave pierde terreno."
+   ]
+  },
+  "puerto-rican-emerald": {
+   "kind": "Ave",
+   "intro": "El zumbador pequeño y verde propio de Puerto Rico, más común en el oeste de la isla.",
+   "status": "El zumbador pequeño usual en la mayor parte de Puerto Rico.",
+   "cal": [
+    [
+     "Cría",
+     "En cualquier época, pero sobre todo de febrero a mayo, antes de las lluvias fuertes",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde no está",
+     "En la costa noreste, Culebra y Vieques lo reemplaza el zumbadorcito crestado"
+    ],
+    [
+     "Cómo come",
+     "Toma néctar de muchas plantas y árboles con flores, sobre todo en la parte baja y media del bosque"
+    ]
+   ],
+   "kindly": [
+    "Los arbustos y árboles nativos con flores alimentan a los zumbadores todo el año."
+   ]
+  },
+  "mona-iguana": {
+   "kind": "Lagarto",
+   "intro": "Una iguana de roca gris, pesada y con cuernos, de hasta unos 1.2 m, que solo vive en la Isla de Mona. El lagarto terrestre nativo más grande de Puerto Rico.",
+   "status": "En peligro. Se estiman de 4,000 a 5,000; muy pocas crías llegan a adultas.",
+   "cal": [
+    [
+     "Apareamiento",
+     "Junio",
+     "Isla de Mona"
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Sobre todo plantas: frutas (en especial tuna), hojas y flores, con algunas orugas"
+    ],
+    [
+     "La caminata para anidar",
+     "Las hembras viajan de 0.3 a 12.8 km para buscar dónde anidar; ponen los huevos cerca de un mes después del apareamiento"
+    ],
+    [
+     "Qué la amenaza",
+     "Gatos, ratas, cabras y cerdos traídos por la gente; los cerdos escarban las áreas de anidaje y pueden comerse todos los huevos. Las inundaciones también afectan los nidos"
+    ],
+    [
+     "Jardinera de Mona",
+     "Como el herbívoro más grande de la isla, riega semillas por toda Mona"
+    ],
+    [
+     "Ayuda a las crías",
+     "Se han criado iguanas jóvenes en un lugar seguro y luego se han soltado"
+    ]
+   ],
+   "kindly": [
+    "En Mona, mantenga la comida sellada y nunca lleve mascotas: las ratas, los gatos y los cerdos son lo que mantiene rara a esta iguana.",
+    "Observe de lejos; no les dé comida a las iguanas."
+   ]
+  },
+  "puerto-rican-giant-anole": {
+   "kind": "Lagarto",
+   "intro": "Un lagarto verde y grande de los árboles que solo vive en Puerto Rico, por lo general en lo alto.",
+   "status": "Solo vive en Puerto Rico; común en el bosque de Toro Negro.",
+   "facts": [
+    [
+     "Nombres",
+     "Lagarto verde o lagarto chipojo en español; giant anole o Cuvier's anole en inglés"
+    ],
+    [
+     "Dónde verlo",
+     "Común en el Bosque Estatal de Toro Negro"
+    ],
+    [
+     "Comida",
+     "Come insectos como escarabajos"
+    ]
+   ],
+   "kindly": [
+    "Los árboles grandes y viejos son su casa; déjelos en pie."
+   ]
+  },
+  "crested-anole": {
+   "kind": "Lagarto",
+   "intro": "El lagartijo marrón que mueve la cabeza y abre el abanico de la garganta en cada pared y tronco.",
+   "status": "Muy común en Puerto Rico y las Islas Vírgenes.",
+   "facts": [
+    [
+     "Dónde",
+     "Casi todos los hábitats, desde campos abiertos hasta el bosque lluvioso, menos algunos bosques enanos altos"
+    ],
+    [
+     "Área nativa",
+     "Puerto Rico con Vieques y Culebra, y las Islas Vírgenes, incluidas St. John y St. Thomas"
+    ],
+    [
+     "En los pueblos",
+     "Usa paredes, verjas y edificios más que otros lagartijos de pueblo"
+    ],
+    [
+     "Huevos",
+     "Las hembras ponen uno o dos huevos bajo troncos y piedras cada dos semanas, menos en los meses frescos y secos"
+    ]
+   ],
+   "kindly": [
+    "Los lagartijos se comen los insectos del patio; evite el insecticida cuando pueda."
+   ]
+  },
+  "greater-bulldog-bat": {
+   "kind": "Murciélago",
+   "intro": "Un murciélago grande que de noche roza charcas, ríos y el mar y engancha peces con sus enormes patas de garras.",
+   "status": "Común en las Antillas; probablemente desaparecido de la Isla de Mona, donde se conoce por fósiles.",
+   "facts": [
+    [
+     "Equipo de pesca",
+     "Patas traseras muy largas y pies muy grandes con garras como ganchos"
+    ],
+    [
+     "Una dieta sorprendente",
+     "En cuevas del noroeste de Puerto Rico (Amador en Camuy; Ventana y Matos en Arecibo) también come otros murciélagos, además de peces e insectos"
+    ],
+    [
+     "Dónde duerme",
+     "Cuevas, grietas en las rocas y árboles huecos; se han visto grupos de cientos"
+    ],
+    [
+     "Islas Vírgenes",
+     "Registrado en St. Thomas y St. John"
+    ]
+   ],
+   "kindly": [
+    "Mantenga apagadas las luces sobre charcas y costas de noche cuando pueda; el murciélago pescador caza en la oscuridad."
+   ],
+   "warn": [
+    "Nunca toque un murciélago. Si uno lo muerde o lo araña, lave la herida y vea a un médico ese mismo día."
+   ]
+  },
+  "virgin-islands-bats": {
+   "kind": "Murciélagos",
+   "n": "Murciélagos de las Islas Vírgenes",
+   "local": "Bats · Murciélagos",
+   "intro": "Los únicos mamíferos terrestres nativos de las Islas Vírgenes: tres que comen frutas, uno que come insectos y uno pescador.",
+   "status": "Poco estudiados. El murciélago de cueva antillano es el que más preocupa a los biólogos del territorio porque hay pocas cuevas; el murciélago rojo de higos no se ha visto en St. John desde 2016.",
+   "facts": [
+    [
+     "Cinco clases",
+     "Tres murciélagos de frutas, uno de insectos y uno pescador"
+    ],
+    [
+     "Murciélagos de cueva",
+     "Duermen en cuevas y grietas de roca y están entre los más ruidosos; un chillido agudo al atardecer probablemente son ellos"
+    ],
+    [
+     "Pocas cuevas",
+     "St. John tiene pocas cuevas; los murciélagos duermen mayormente en otros lugares, muchos en la costa sur"
+    ],
+    [
+     "Edificios viejos",
+     "La colonia más grande conocida de St. Croix vive en una antigua fábrica de ron; otra colonia de St. Croix vive en una vieja torre de pozo que se conserva para ellos"
+    ],
+    [
+     "Después de los huracanes",
+     "Algunas cuevas se vaciaron tras las tormentas de 2017 y luego se volvieron a llenar"
+    ]
+   ],
+   "kindly": [
+    "Si hay murciélagos en su techo, pregunte a la División de Pesca y Vida Silvestre cómo sacarlos sin hacerles daño, fuera de la época en que nacen las crías.",
+    "Deje en pie las ruinas y torres viejas donde viven murciélagos."
+   ],
+   "warn": [
+    "Nunca toque un murciélago. Si uno lo muerde o lo araña, lave la herida y vea a un médico ese mismo día."
+   ]
+  },
+  "puerto-rican-flycatcher": {
+   "intro": "Un papamoscas sencillo, pardo oliva, con copete oscuro y pecho gris, que canta desde las copas del bosque seco, los manglares y los cafetales.",
+   "status": "Común en Puerto Rico; poco común en St. John y raro en St. Thomas. Se cree que sus números bajan, aunque no hay conteo.",
+   "cal": [
+    [
+     "Cría",
+     "De febrero a julio",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Tamaño",
+     "De 16 a 18 cm"
+    ],
+    [
+     "Dónde",
+     "Bosque seco y de pinos, manglares, cafetales y matorral seco, del nivel del mar a 800 m; en todo Puerto Rico, Vieques y Culebra"
+    ],
+    [
+     "Comida",
+     "Sobre todo insectos, frutas y semillas, a veces caracoles y lagartijas, en lo alto de los árboles"
+    ],
+    [
+     "Nido",
+     "En huecos de árboles o cajas de anidar, forrado con plantas suaves, pelo y plumas; de tres a seis huevos crema con manchas gris violeta"
+    ],
+    [
+     "Mensajero",
+     "En la tradición puertorriqueña se dice que el juí trae noticias, buenas o malas"
+    ]
+   ],
+   "kindly": [
+    "Anida en huecos de árboles y en cajas; deje en pie los árboles viejos con huecos, o ponga una caja."
+   ],
+   "kind": "Ave"
+  },
+  "puerto-rican-tanager": {
+   "intro": "Un ave de montaña pardo oliva con la garganta blanca y una mancha blanca en cada ala. Su nombre, llorosa, quiere decir «la que llora».",
+   "status": "Solo vive en Puerto Rico y está calificada como vulnerable (UICN). La tala del bosque la ha dividido en pedazos: antes vivía en toda la Cordillera Central y ahora se limita a reservas forestales y picos altos.",
+   "cal": [
+    [
+     "Cría",
+     "De enero a fines de julio; algunas crían en otras épocas",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Tamaño",
+     "De 18 a 20 cm"
+    ],
+    [
+     "Dónde",
+     "Bosque de montaña de 300 a 1,350 m, maduro o en recuperación; sobre todo el este y el oeste de la Cordillera Central, El Yunque y el bosque de Maricao"
+    ],
+    [
+     "Comida",
+     "Arañas, insectos, ciempiés y caracoles, frutas (sobre todo Cecropia y Clusia) y coquíes"
+    ],
+    [
+     "Líder de bandada",
+     "A menudo es el centro de bandadas mixtas de aves que comen juntas, sobre todo en invierno"
+    ],
+    [
+     "Nido",
+     "Una copa de 2 a 10 m de altura, con dos o tres huevos blancos manchados de pardo rojizo"
+    ],
+    [
+     "Quién la caza",
+     "Dormir en grupo la hace presa fácil del múcaro y del falcón de sierra"
+    ]
+   ],
+   "kindly": [
+    "Necesita bosque de montaña sin cortes; conectar los pedazos de bosque es lo que le deja volver a extenderse."
+   ],
+   "kind": "Ave"
+  },
+  "puerto-rican-oriole": {
+   "intro": "Una calandria negra con amarillo en el hombro y la parte baja del vientre, que teje un nido colgante bajo una hoja de palma.",
+   "status": "Solo vive en Puerto Rico. Calificada como de preocupación menor (UICN), pero el tordo lustroso pone sus huevos en los nidos de calandria, sobre todo en la costa.",
+   "cal": [
+    [
+     "Cría",
+     "Sobre todo de febrero a julio",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde",
+     "Bosque tropical, manglares y plantaciones; la fuente no nombra regiones específicas"
+    ],
+    [
+     "Comida",
+     "Frutas, insectos, lagartijas, nueces y granos, que busca en la vegetación tupida"
+    ],
+    [
+     "Nido",
+     "Una canasta tejida de fibras de palma, colgada bajo una hoja de palma; unos tres huevos blancos con tono azulado y pintas"
+    ],
+    [
+     "Las jóvenes",
+     "Las jóvenes son leonadas con la rabadilla oliva; el negro y el amarillo llegan con la edad"
+    ]
+   ],
+   "kindly": [
+    "Las palmas son sus árboles de anidar; deje las palmas en pie donde viven calandrias."
+   ],
+   "kind": "Ave"
+  },
+  "green-mango": {
+   "intro": "Un zumbador grande verde esmeralda con la cola negro azulada, que solo vive en la isla grande de Puerto Rico, sobre todo en las montañas.",
+   "status": "Común en las montañas, y le va bien en los cafetales; raro en la costa. Tamaño y tendencia de la población desconocidos.",
+   "cal": [
+    [
+     "Anidaje",
+     "De octubre a mayo",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Tamaño",
+     "De 11 a 14 cm, unos 7 g"
+    ],
+    [
+     "Dónde",
+     "Bosques y plantaciones de las montañas del centro y el oeste, más común entre 800 y 1,200 m; sube y baja las montañas según florecen los árboles"
+    ],
+    [
+     "Comida",
+     "Néctar de muchos árboles, arbustos y bejucos, más insectos que caza en el aire y arañas; los machos defienden los árboles en flor"
+    ],
+    [
+     "Nido",
+     "Una copa suave cubierta de líquenes en una rama vertical, por lo general a 8 m o más; dos huevos"
+    ],
+    [
+     "Cómo distinguir los zumbadores",
+     "La cola del zumbador verde es azul; la del zumbador dorado es violeta"
+    ]
+   ],
+   "kindly": [
+    "El café de sombra y los árboles nativos en flor de las montañas alimentan a este zumbador."
+   ],
+   "kind": "Ave"
+  },
+  "puerto-rican-mango": {
+   "intro": "El zumbador grande verde bronce de los jardines y bordes de bosque de tierras bajas. Antes se unía con un ave de La Española como «mango antillano»; reconocido como especie propia en 2022.",
+   "status": "Por lo general común en la costa. Calificado como de preocupación menor (UICN), pero se cree que va en descenso, y ya no está en Vieques ni en algunas islas pequeñas.",
+   "facts": [
+    [
+     "Tamaño",
+     "De 11 a 12 cm"
+    ],
+    [
+     "Dónde",
+     "Puerto Rico, Culebra y las Islas Vírgenes, casi siempre por debajo de 250 m; jardines y bordes de bosque"
+    ],
+    [
+     "Nombres",
+     "Zumbador dorado o colibrí dorado"
+    ],
+    [
+     "Comida",
+     "Néctar de muchas flores, más insectos que caza en el aire y arañas de hojas y cortezas"
+    ],
+    [
+     "Nido",
+     "Una copa de fibra vegetal y seda de araña cubierta de líquenes y corteza; dos huevos. En Puerto Rico se han hallado nidos hasta en cables eléctricos, antenas y verjas"
+    ],
+    [
+     "Cuándo anida",
+     "No se ha estudiado; se cree que anida en cualquier época del año, quizás dos veces al año en Puerto Rico"
+    ]
+   ],
+   "kindly": [
+    "Los arbustos nativos en flor de un patio alimentan al zumbador dorado; evite el insecticida para que también pueda cazar insectos."
+   ],
+   "kind": "Ave"
+  },
+  "adelaides-warbler": {
+   "intro": "Una reinita pequeña gris y amarilla, con una línea amarilla sobre el ojo y una media luna blanca debajo, que canta en los bosques secos del sur.",
+   "status": "Solo vive en la isla grande de Puerto Rico y en Vieques. Calificada como de preocupación menor (UICN).",
+   "facts": [
+    [
+     "Tamaño",
+     "Unos 12 cm y 7 g"
+    ],
+    [
+     "Dónde",
+     "Sobre todo los bosques secos del sur, como Guánica; algunos avistamientos en bosque húmedo del norte y en la Cordillera Central"
+    ],
+    [
+     "Comida",
+     "Sobre todo insectos que recoge en la parte media y alta del bosque; a veces arañas y coquíes pequeños. Suele andar en bandadas mixtas"
+    ],
+    [
+     "Nido",
+     "De 1 a 7 m de altura; de dos a cuatro huevos blancos con pintas pardas"
+    ],
+    [
+     "Cuándo anida",
+     "Aún no añadido de una fuente nombrada"
+    ]
+   ],
+   "kindly": [
+    "Mantener en pie el bosque seco del sur mantiene a esta reinita; quédese en los senderos en Guánica."
+   ],
+   "kind": "Ave"
+  },
+  "puerto-rican-euphonia": {
+   "intro": "Una joya diminuta: el macho tiene el gorro azul cielo, la cabeza violeta oscura y el vientre amarillo brillante. Vive casi solo de frutos de muérdago.",
+   "status": "Solo vive en Puerto Rico; nombrado la decimonovena ave endémica de la isla en 2023, al separarse del jilguero antillano. Calificado como de preocupación menor (UICN) y se cree estable, pero el desparrame urbano y la fragmentación del bosque le quitan su hogar.",
+   "cal": [
+    [
+     "Cría",
+     "Todo el año, sobre todo de marzo a junio",
+     "Puerto Rico"
+    ]
+   ],
+   "facts": [
+    [
+     "Tamaño",
+     "De 10 a 12 cm"
+    ],
+    [
+     "Dónde",
+     "Interior y bordes del bosque, del nivel del mar a unos 1,300 m, donde abunda el muérdago; común en El Yunque"
+    ],
+    [
+     "Áreas importantes para las aves",
+     "Incluido en El Yunque, Carite, la Cordillera Central, Maricao y Susúa, el carso del norte y del sur, Caño Tiburones, Humacao, Bahía de Jobos y Laguna Cartagena, entre otras"
+    ],
+    [
+     "Comida",
+     "Sobre todo frutos de muérdago, más otras frutas pequeñas e insectos diminutos, en lo alto de los árboles"
+    ],
+    [
+     "Nido",
+     "Una bola con puerta lateral, de líquenes, musgo, corteza y telaraña, escondida en musgo o plantas aéreas de 3 a 20 m de altura; de dos a cuatro huevos"
+    ],
+    [
+     "Qué le hace daño",
+     "El desparrame urbano y el bosque fragmentado"
+    ]
+   ],
+   "kindly": [
+    "El muérdago en un árbol es su comida; déjelo donde comen los jilgueros."
+   ],
+   "kind": "Ave"
+  },
+  "american-kestrel": {
+   "intro": "El halcón más pequeño de Norteamérica, que se cierne sobre las lomas de matorral para lanzarse sobre lagartijas. En las Islas Vírgenes se le llama por su chillido.",
+   "status": "Residente común todo el año; las aves de las Islas Vírgenes no migran.",
+   "cal": [
+    [
+     "Cría",
+     "De febrero a mayo",
+     "St. Croix (registro antiguo)"
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Insectos, roedores pequeños y lagartijas"
+    ],
+    [
+     "Cazador de lagartijas",
+     "En las Islas Vírgenes come a menudo anolis, empezando por la cabeza; los machos llevan lagartijas a sus parejas como regalo de cortejo"
+    ],
+    [
+     "Forma de las islas",
+     "Una de tres formas caribeñas; esta vive en Puerto Rico, las Islas Vírgenes y las Antillas Menores hasta Granada"
+    ],
+    [
+     "Nido",
+     "En huecos de árboles"
+    ]
+   ],
+   "kindly": [
+    "Anida en huecos de árboles; deje en pie los árboles viejos con huecos."
+   ],
+   "kind": "Ave"
+  },
+  "zenaida-dove": {
+   "intro": "Una paloma parda con brillo morado en el cuello y manchas blancas en las alas plegadas, que está casi en todas partes, patios incluidos.",
+   "status": "Residente permanente común de las Islas Vírgenes.",
+   "cal": [
+    [
+     "Cría",
+     "De mayo a agosto",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "No es la tórtola plañidera",
+     "La tórtola plañidera no vive aquí; la paloma zenaida es la de las islas"
+    ],
+    [
+     "A lo largo del año",
+     "Sus números suben en primavera antes de anidar y bajan cuando vuelan los pichones"
+    ],
+    [
+     "En los cayos",
+     "Los nidos suelen ser más densos en los cayos pequeños que en las islas grandes; los cangrejos de tierra eran los principales ladrones de nidos en cayos frente a St. Thomas"
+    ]
+   ],
+   "kindly": [
+    "Los gatos cazan palomas que comen en el suelo; mantenga los gatos dentro de la casa."
+   ],
+   "kind": "Ave"
+  },
+  "scaly-naped-pigeon": {
+   "intro": "Una paloma grande gris azulada con el cuello rojo morado y un anillo alrededor del ojo. Su canto suena como «who-are-you?»",
+   "status": "Residente permanente en todo el Caribe; común en St. John.",
+   "facts": [
+    [
+     "Canto",
+     "Suena como «who-are-you?» («¿quién eres?»)"
+    ],
+    [
+     "En los cayos",
+     "Se estudió su anidaje en cuatro cayos frente a St. Croix, donde había ratas en dos"
+    ]
+   ],
+   "kindly": [
+    "Mantener las ratas fuera de los cayos pequeños protege los nidos de palomas."
+   ],
+   "kind": "Ave"
+  },
+  "common-ground-dove": {
+   "intro": "Una palomita diminuta, parda arenosa, con manchas oscuras en las alas y pico rosado rojizo, que camina por senderos y patios.",
+   "status": "Común en St. John. La forma de aquí vive solo en Puerto Rico y las Islas Vírgenes.",
+   "facts": [
+    [
+     "Aspecto",
+     "Los machos tienen un tinte rosado en la cabeza y el pecho y la corona azulada; ambos sexos tienen el pico rosado rojizo con la punta oscura"
+    ],
+    [
+     "Forma propia",
+     "Una subespecie que solo vive en Puerto Rico y las Islas Vírgenes"
+    ]
+   ],
+   "kindly": [
+    "Come en el suelo; mantenga los gatos dentro de la casa."
+   ],
+   "kind": "Ave"
+  },
+  "pearly-eyed-thrasher": {
+   "intro": "Un primo atrevido del sinsonte, pardo y de ojos claros, que canta toda la noche cuando hay luna llena.",
+   "status": "Vive en Puerto Rico, las Islas Vírgenes y algunas de las Antillas Menores.",
+   "facts": [
+    [
+     "Atrevido",
+     "Amenaza a otros animales que se acercan a su nido, incluido el personal del parque"
+    ],
+    [
+     "Cantor nocturno",
+     "Muy vocal; canta toda la noche en luna llena"
+    ],
+    [
+     "Nombre",
+     "En St. John lo llaman thrusie"
+    ]
+   ],
+   "kindly": [
+    "Deles espacio a los thrusies que anidan; ellos le avisarán si se acerca demasiado."
+   ],
+   "kind": "Ave"
+  },
+  "brown-pelican": {
+   "intro": "La gran ave marina parda de casi todas las playas, que se lanza con el pico abierto sobre los cardúmenes de peces pequeños.",
+   "status": "La mayoría de sus poblaciones se han recuperado, pero las parejas que anidan en las Islas Vírgenes de EE. UU. bajaron de unas 300 a 350 en 2000 a 105 en 2018.",
+   "facts": [
+    [
+     "Cómo come",
+     "Golpea el agua con el pico abierto, recoge agua y peces, escurre el agua y se traga los peces"
+    ],
+    [
+     "Parejas que anidan",
+     "Islas Vírgenes de EE. UU.: 300 a 350 (2000), 158 (2016), 147 (2017), 105 (2018)"
+    ],
+    [
+     "Cayos de anidaje",
+     "Entre las aves que anidan en los Cayos del Noroeste frente a St. Thomas"
+    ],
+    [
+     "Nido",
+     "De uno a tres huevos en un nido de palitos en árboles o plantas bajas; puede anidar en cualquier mes"
+    ]
+   ],
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "kind": "Ave",
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "brown-booby": {
+   "intro": "Un ave marina esbelta, casi toda parda, que vuela bajo sobre las olas o aprovecha el aire detrás de los botes, y luego se zambulle por un solo pez.",
+   "status": "En descenso. Las parejas que anidan en las Islas Vírgenes de EE. UU. bajaron de 670 en 2000 a 160 en 2018.",
+   "facts": [
+    [
+     "El piquero más común",
+     "El piquero más común de las Islas Vírgenes"
+    ],
+    [
+     "Parejas que anidan",
+     "Islas Vírgenes de EE. UU.: 670 (2000), 242 (2013), 109 (2016), 173 (2017), 160 (2018)"
+    ],
+    [
+     "Sus primos",
+     "El piquero enmascarado está por desaparecer (17 parejas en 2018) y el piquero patirrojo ya no anida aquí"
+    ],
+    [
+     "Cayos de anidaje",
+     "Los Cayos del Noroeste frente a St. Thomas; en Cockroach Cay hay que limpiar a mano la juncia que cubre el área de anidaje"
+    ],
+    [
+     "Comida",
+     "Peces y calamares"
+    ]
+   ],
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "kind": "Ave",
+   "cal": [
+    [
+     "Anidaje",
+     "Sobre todo otoño e invierno",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "magnificent-frigatebird": {
+   "intro": "Un ave marina grande con cola de tijera, que aprovecha el aire caliente para planear alto sobre las islas.",
+   "status": "Se ve planeando a lo largo de las costas; las fuentes usadas aquí no dan cuántas parejas anidan en las Islas Vírgenes de EE. UU.",
+   "facts": [
+    [
+     "No flota",
+     "No tiene la impermeabilidad de otras aves marinas, así que no puede posarse en el agua"
+    ],
+    [
+     "Comida",
+     "Atrapa comida de la superficie con su pico ganchudo o se la roba a otras aves"
+    ],
+    [
+     "El nombre",
+     "Man-of-war bird (ave de guerra), por su costumbre pirata de robar a otras aves"
+    ],
+    [
+     "Vuelo",
+     "Recorre grandes distancias aprovechando el aire caliente bajo los cúmulos"
+    ],
+    [
+     "Cayos de anidaje",
+     "Un huevo en un nido de palitos sobre arbustos, en Congo, Whistling y Dutchcap Cay, Mary's Point en St. John y Buck Island frente a St. Croix; colonias menores en Hans Lollick, Inner Brass y Thatch Cay"
+    ],
+    [
+     "Hilo de pesca",
+     "A menudo queda enganchado al agarrar pescado que botan los pescadores"
+    ]
+   ],
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "kind": "Ave",
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "red-billed-tropicbird": {
+   "intro": "Un ave de mar abierto que solo viene a tierra a anidar en cayos remotos; sus largas plumas de la cola se alzan tiesas en el nido.",
+   "status": "Sus cayos en el Parque Nacional de las Islas Vírgenes tuvieron colonias prósperas; hay ratas, que comen huevos y pichones, en la mayoría de las islitas del parque.",
+   "cal": [
+    [
+     "Pico de anidaje",
+     "De diciembre a marzo; algunas parejas anidan casi cualquier mes",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "La colonia mayor",
+     "Cockroach Cay, frente a St. Thomas, tiene la mayor colonia de anidaje de las Islas Vírgenes"
+    ],
+    [
+     "Cuándo anida",
+     "Sobre todo de diciembre a marzo, pero una pareja puede anidar casi en cualquier momento, según la temperatura del mar y los peces"
+    ],
+    [
+     "Ratas",
+     "Hay ratas negras en la mayoría de las islitas del parque nacional"
+    ],
+    [
+     "Ayuda en marcha",
+     "Se trabaja para restaurar los cayos de anidaje del parque nacional"
+    ],
+    [
+     "Nido",
+     "Un huevo pardo morado en una grieta de roca o bajo plantas tupidas, en Cockroach, Dutchcap, Kalkun, Inner Brass, Hans Lollick, Congo, Mingo, Grass, Carval Rock y otros cayos pequeños"
+    ]
+   ],
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones.",
+    "Nunca lleve comida ni nada que pueda traer ratas a un cayo pequeño."
+   ],
+   "kind": "Ave",
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "roseate-tern": {
+   "intro": "Un ave marina de verano que llega de Sudamérica y Centroamérica para anidar en cayos rocosos pequeños.",
+   "status": "En descenso. Las parejas que anidan en las Islas Vírgenes de EE. UU. bajaron de 1,143 en 2016 a 472 en 2019.",
+   "cal": [
+    [
+     "Temporada de anidaje en los cayos",
+     "De abril a mediados de noviembre, cuando los cayos se dejan a las aves",
+     "Islas Vírgenes de EE. UU."
+    ],
+    [
+     "Cría",
+     "De mayo a julio",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Parejas que anidan",
+     "Islas Vírgenes de EE. UU.: 1,143 (2016), 750 (2017), 836 (2018), 472 (2019)"
+    ],
+    [
+     "Dónde anida",
+     "Cayos rocosos pequeños con poca vegetación"
+    ],
+    [
+     "Ratas",
+     "Las ratas han causado la pérdida total de nidos en colonias pequeñas"
+    ],
+    [
+     "Otras gaviotas de verano",
+     "La gaviota real y la gaviota piquiaguda también anidan aquí, y ambas han bajado"
+    ],
+    [
+     "Nombres locales",
+     "Pilinki bird y bonito bird"
+    ],
+    [
+     "Cayos de anidaje",
+     "Shark, Kalkun, Flanagan, Leduck, Saba, Flat, Pelican, Rata y Two Brothers"
+    ]
+   ],
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "kind": "Ave",
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "audubons-shearwater": {
+   "intro": "Un ave marina pequeña, parda oscura por encima y blanca por debajo, que vive mar adentro y solo visita sus nidos escondidos de noche.",
+   "status": "Sus nidos son difíciles de encontrar, así que no se sabe cuántas hay. Las molestias pueden hacer que colonias enteras se vayan.",
+   "cal": [
+    [
+     "Anidaje",
+     "De diciembre a junio, de noche",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Cayos de anidaje",
+     "Saba, Frenchcap, Flat, Cockroach y otros cayos"
+    ],
+    [
+     "Pichones",
+     "Parecen motitas grises de algodón"
+    ],
+    [
+     "En el mar",
+     "Los adultos se quedan mar adentro cuando no están en el nido"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "masked-booby": {
+   "intro": "Un piquero blanco con las plumas de vuelo y la cola oscuras y el pico amarillo, que anida en solo dos cayos.",
+   "status": "A punto de desaparecer. Las parejas que anidan en las Islas Vírgenes de EE. UU. bajaron de 105 en 2000 a 17 en 2018.",
+   "cal": [
+    [
+     "Anidaje",
+     "Sobre todo invierno y primavera",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Única colonia",
+     "Cockroach Cay y Sula Cay, frente a St. Thomas, son los únicos lugares de anidaje del piquero enmascarado en las Islas Vírgenes"
+    ],
+    [
+     "Parejas que anidan",
+     "105 (2000), 19 (2013), 14 (2016), 17 (2017), 17 (2018)"
+    ],
+    [
+     "Aspecto",
+     "Machos y hembras se ven iguales"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "white-tailed-tropicbird": {
+   "intro": "Un ave marina blanca con plumas de cola larguísimas, rayas negras en las alas y pico amarillo anaranjado, que anida en grietas de acantilados.",
+   "status": "Anida en pocos acantilados y cayos; las fuentes usadas aquí no dan cuántas parejas hay.",
+   "cal": [
+    [
+     "Anidaje",
+     "Sobre todo de marzo a agosto",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde anida",
+     "Grietas en acantilados solitarios y cayos remotos: sobre todo Water Island, Congo y Hans Lollick, y unas pocas parejas en acantilados del sur de St. Croix"
+    ],
+    [
+     "Comida",
+     "Calamares y peces"
+    ],
+    [
+     "Cortejo",
+     "Las parejas se cortejan con exhibiciones en el aire"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "royal-tern": {
+   "intro": "Una gaviota grande y blanca con pico anaranjado y cola corta ahorquillada, que anida en colonias apretadas junto a la gaviota piquiaguda.",
+   "status": "En descenso. Unas 116 a 124 parejas anidaron en las Islas Vírgenes de EE. UU. de 2016 a 2018; ya no anida en las Islas Vírgenes Británicas.",
+   "cal": [
+    [
+     "Anidaje",
+     "De abril a julio",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Cayos de anidaje",
+     "Dog, Turtledove y Pelican, a veces Flat Cay y Little Hans Lollick"
+    ],
+    [
+     "Huevo",
+     "Un huevo grande y moteado sobre hierba baja o arena"
+    ],
+    [
+     "Pichones",
+     "Los pichones se juntan en grupos, como una guardería"
+    ],
+    [
+     "Parejas que anidan",
+     "124 (2016), 116 (2017), 118 (2018)"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "sandwich-tern": {
+   "intro": "Una gaviota pálida con patas negras, pico negro con punta amarilla y una cresta negra despeinada cuando anida.",
+   "status": "En descenso moderado. Las parejas que anidan en las Islas Vírgenes de EE. UU. fueron 455 en 2016 y 342 en 2018.",
+   "facts": [
+    [
+     "Cayos de anidaje",
+     "Colonias densas en Dog, Turtledove y Pelican, a veces Flat Cay y Little Hans Lollick"
+    ],
+    [
+     "Huevo",
+     "Un huevo moteado"
+    ],
+    [
+     "Pichones",
+     "Los pichones se juntan en grupos apretados"
+    ],
+    [
+     "Parejas que anidan",
+     "455 (2016), 299 (2017), 342 (2018)"
+    ],
+    [
+     "Cuándo anida",
+     "Las fuentes usadas aquí no lo dicen"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "laughing-gull": {
+   "intro": "La única gaviota que anida en las Islas Vírgenes: cabeza oscura, alas grises y pico rojo oscuro en temporada de anidaje. Llega en primavera y se va en otoño.",
+   "status": "Residente de verano que anida en muchos cayos; las fuentes usadas aquí no dan cuántas parejas hay.",
+   "cal": [
+    [
+     "Aquí",
+     "De abril a septiembre",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Cayos de anidaje",
+     "Colonias grandes en Saba, Turtledove, Flat, Dog, Flanagan, Little Hans Lollick y Buck Island (St. Thomas), y otras pequeñas en muchos cayos"
+    ],
+    [
+     "Comida",
+     "Come en la superficie del agua, a menudo junto a los pelícanos"
+    ],
+    [
+     "Pide comida",
+     "También le pide comida a la gente, lo que no le hace bien"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones.",
+    "No alimente a las gaviotas; la comida de la gente les hace daño."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "sooty-tern": {
+   "intro": "Una gaviota de gorro negro con una V blanca en la frente, que anida en playas y salinas de St. Croix. Allí la llaman booby bird, aunque no es un piquero.",
+   "status": "Anida en algunos lugares de St. Croix; las fuentes usadas aquí no dan cuántas parejas hay.",
+   "cal": [
+    [
+     "Anidaje",
+     "De abril a julio",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde anida",
+     "Ruth Cay, Buck Island (St. Croix) y más de 14 sitios en St. Croix misma: playas, salinas y a veces tierra, gravilla y terrenos industriales"
+    ],
+    [
+     "Nombre",
+     "Allí la llaman booby bird; muchos pescadores confunden gaviotas, cervantes y piqueros"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones.",
+    "Las playas y salinas de St. Croix pueden tener nidos de gaviotas de abril a julio; rodee a las aves que anidan."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "brown-noddy": {
+   "intro": "Una gaviota parda oscura con gorro blanco plateado, que pone su huevo al borde de acantilados y bajo rocas.",
+   "status": "Anida en varios cayos; las fuentes usadas aquí no dan cuántas parejas hay.",
+   "cal": [
+    [
+     "Anidaje",
+     "De mayo a agosto",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Cayos de anidaje",
+     "Sobre todo Saba, Turtledove, Flat, Frenchcap, Kalkun, Cricket y Carval Rock"
+    ],
+    [
+     "Huevo",
+     "Un huevo poco moteado al borde de un acantilado o bajo rocas"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "bridled-tern": {
+   "intro": "Una gaviota parda oscura por encima y blanca por debajo, con la cola ahorquillada bordeada de blanco, que cuida un solo huevo escondido bajo plantas o rocas.",
+   "status": "Anida en pocos cayos; las fuentes usadas aquí no dan cuántas parejas hay.",
+   "cal": [
+    [
+     "Anidaje",
+     "De abril a agosto",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Cayos de anidaje",
+     "Saba, Turtledove, Flat y Frenchcap"
+    ],
+    [
+     "Huevo",
+     "Un huevo en el suelo bajo las plantas"
+    ]
+   ],
+   "kind": "Ave",
+   "kindly": [
+    "El DPNR pide a la gente no desembarcar en los cayos del territorio de abril a mediados de noviembre, mientras anidan las aves marinas. Las aves que huyen asustadas de sus nidos pueden aplastar huevos y pichones."
+   ],
+   "warn": [
+    "Si engancha un ave marina, no corte el sedal. Baje la velocidad o pare el bote y acerque el ave con suavidad. Sostenga su cuerpo y nunca le cierre el pico, o podría asfixiarse. Empuje la punta del anzuelo a través de la piel, córtela, saque el anzuelo hacia atrás y quite todo el sedal. Proteja sus ojos: las aves marinas son fuertes y tienen el pico afilado. Lleve un ave herida a un veterinario o llame a la Division of Fish and Wildlife: 340-775-6762 (St. Thomas) o 340-772-1955 (St. Croix)."
+   ]
+  },
+  "smooth-billed-ani": {
+   "intro": "Un cuclillo todo negro con cola larga y un gran pico como de cotorra, que planea de arbusto en arbusto en bandadas ruidosas.",
+   "status": "Se ve en el Parque Nacional de las Islas Vírgenes; las fuentes usadas aquí no dan números.",
+   "facts": [
+    [
+     "Bandadas",
+     "A menudo en bandadas de 5 a 12 aves que planean una tras otra"
+    ],
+    [
+     "Canto",
+     "Un «wei-ik» fuerte y chillón"
+    ],
+    [
+     "Familia",
+     "Pertenece a la familia de los cuclillos"
+    ]
+   ],
+   "kindly": [
+    "Deje los bordes de matorral donde comen las bandadas."
+   ],
+   "kind": "Ave"
+  },
+  "lesser-antillean-bullfinch": {
+   "intro": "Un pinzón pequeño y negro con barbilla y garganta rojas y un toque de rojo delante de los ojos.",
+   "status": "Común en todas las Antillas Menores y las Islas Vírgenes.",
+   "facts": [
+    [
+     "Aspecto",
+     "Pequeño y negro, con barbilla y garganta rojizas"
+    ],
+    [
+     "Distribución",
+     "Las Antillas Menores y las Islas Vírgenes"
+    ]
+   ],
+   "kindly": [
+    "Los arbustos nativos con semillas y frutas alimentan al comeñame; mantenga los gatos dentro de la casa."
+   ],
+   "kind": "Ave"
+  },
+  "antillean-crested-hummingbird": {
+   "intro": "El zumbador más pequeño de las Islas Vírgenes, y uno de los pocos colibríes del mundo con cresta.",
+   "status": "Vive en las Antillas Menores, las Islas Vírgenes y Puerto Rico.",
+   "facts": [
+    [
+     "Cresta",
+     "Los machos tienen cresta; la de la hembra es mucho más pequeña"
+    ],
+    [
+     "El más pequeño",
+     "El más pequeño de los zumbadores de las Islas Vírgenes"
+    ],
+    [
+     "En Puerto Rico",
+     "Ocupa el lugar del zumbadorcito de Puerto Rico en la costa noreste, Culebra y Vieques"
+    ]
+   ],
+   "kindly": [
+    "Siembre arbustos nativos con flores; los zumbadores llevan el polen de flor en flor."
+   ],
+   "kind": "Ave"
+  },
+  "mangrove-cuckoo": {
+   "intro": "Un cuclillo esquivo con una mancha negra en la oreja, vientre ante y cola larga, que se oye más de lo que se ve.",
+   "status": "Vive en el Parque Nacional de las Islas Vírgenes; las fuentes usadas aquí no dan números.",
+   "facts": [
+    [
+     "Dónde",
+     "A pesar de su nombre, es más común en el bosque seco que en los manglares"
+    ],
+    [
+     "Comida",
+     "Insectos palo, saltahojas y orugas, que encuentra con su vista aguda"
+    ],
+    [
+     "Canto",
+     "Un «gah-gah-gah» grueso y gutural"
+    ],
+    [
+     "En Puerto Rico",
+     "Le llaman pájaro bobo menor; bastante común pero difícil de ver, y anida en la isla"
+    ]
+   ],
+   "kindly": [
+    "Mantener en pie el bosque seco mantiene a este cuclillo."
+   ],
+   "kind": "Ave"
+  },
+  "gray-kingbird": {
+   "intro": "Un papamoscas gris con un antifaz oscuro, que canta «pipiri pipiri» desde las copas de los árboles.",
+   "status": "Está en árboles y arbustos por todo St. John; una de las aves más vistas en St. Croix y Buck Island.",
+   "facts": [
+    [
+     "Aspecto",
+     "Gris por encima, blancuzco por debajo, alas y cola parduscas, una raya amarilla escondida en la corona y un antifaz oscuro"
+    ],
+    [
+     "Comida",
+     "Un cazador de insectos muy activo"
+    ],
+    [
+     "Canto",
+     "Un «pipiri pipiri» largo y rodado"
+    ],
+    [
+     "En Puerto Rico",
+     "Le llaman pitirre; una de las aves más comunes de Puerto Rico, y un dicho popular reza «cada guaraguao tiene su pitirre»"
+    ]
+   ],
+   "kindly": [
+    "Evite el insecticida; el pitirre caza insectos al vuelo todo el día."
+   ],
+   "kind": "Ave"
+  },
+  "yellow-warbler": {
+   "intro": "Un pajarito cantor amarillo, y la única reinita que vive en St. John todo el año.",
+   "status": "Residente permanente en St. John.",
+   "facts": [
+    [
+     "Todo el año",
+     "La única reinita que vive en St. John todo el año"
+    ],
+    [
+     "Gran distribución",
+     "Una de las reinitas más extendidas"
+    ],
+    [
+     "St. Croix",
+     "Se ve en el Refugio Nacional de Vida Silvestre de Sandy Point"
+    ]
+   ],
+   "kindly": [
+    "Deje en pie los árboles y arbustos nativos donde canta la reinita amarilla."
+   ],
+   "kind": "Ave"
+  },
+  "least-tern": {
+   "intro": "Una gaviotita pálida que anida directamente en playas abiertas de arena, con huevos fáciles de pisar.",
+   "status": "Calificada como amenazada en su área. En playas abiertas, las molestias de la gente pueden hacer que los adultos abandonen huevos o pichones.",
+   "cal": [
+    [
+     "Anidaje",
+     "De mayo a agosto",
+     "Buck Island y St. Croix"
+    ]
+   ],
+   "facts": [
+    [
+     "Dónde anida",
+     "Playas abiertas de arena, como Buck Island y Sandy Point"
+    ],
+    [
+     "Por qué importan las molestias",
+     "Los huevos y pichones solos se recalientan al sol y los cazan los depredadores"
+    ]
+   ],
+   "kindly": [
+    "De mayo a agosto, rodee las colonias en la arena abierta; si los adultos vuelan en círculos y chillan encima de usted, está demasiado cerca."
+   ],
+   "kind": "Ave"
+  },
+  "st-croix-anole": {
+   "intro": "Una lagartija de árbol, de color canela a oliva, con abanico de garganta amarillo anaranjado, que solo vive en St. Croix y sus cayos.",
+   "status": "Solo vive en St. Croix, Buck Island, Protestant Cay y Green Cay.",
+   "facts": [
+    [
+     "Dónde",
+     "St. Croix y los cayos Buck Island, Protestant Cay y Green Cay"
+    ],
+    [
+     "Buck Island",
+     "Buck Island es un hábitat muy importante para ella"
+    ],
+    [
+     "Tamaño",
+     "Machos de unos 67 mm y hembras de unos 49 mm del hocico a la cloaca"
+    ],
+    [
+     "Una amenaza nueva",
+     "El lagartijo de suelo de Puerto Rico, llegado a St. Croix con mercancía, se come sus huevos"
+    ]
+   ],
+   "kindly": [
+    "Revise las plantas y la mercancía de otras islas por si traen lagartijas escondidas antes de que lleguen a St. Croix."
+   ],
+   "kind": "Lagarto"
+  },
+  "cotton-ginner": {
+   "intro": "Un geco enano de una pulgada que vive en la hojarasca del bosque, y uno de los animales terrestres más abundantes del mundo.",
+   "status": "Nativo de las Islas Vírgenes y Culebra; común en la hojarasca.",
+   "facts": [
+    [
+     "Abundante",
+     "Se midieron 21,367 por acre, el vertebrado terrestre más denso registrado"
+    ],
+    [
+     "Dónde",
+     "La hojarasca del suelo del bosque; descrito por primera vez en St. Croix en 1859"
+    ],
+    [
+     "Nombres",
+     "Cotton ginner; algunos lo llaman wood slave"
+    ],
+    [
+     "Nativo",
+     "Una lagartija nativa; muchos otros gecos llegaron aquí en barcos de vela"
+    ]
+   ],
+   "kindly": [
+    "Deje la hojarasca bajo los árboles; ahí viven los gecos enanos."
+   ],
+   "kind": "Lagarto"
+  },
+  "puerto-rican-ground-lizard": {
+   "intro": "Un lagartijo grande y rápido de cuerpo como de culebra, que cruza patios y senderos. En las Islas Vírgenes a menudo le dicen skink, aunque no lo es.",
+   "status": "Nativo de Puerto Rico, el norte de las Islas Vírgenes de EE. UU. y las Islas Vírgenes Británicas. En St. Croix es un recién llegado que daña a las lagartijas nativas.",
+   "facts": [
+    [
+     "Aspecto",
+     "Más grande y pesado que las lagartijas, con cuerpo como de culebra"
+    ],
+    [
+     "Comida",
+     "Come animales pequeños e insectos"
+    ],
+    [
+     "En St. Croix",
+     "Hallado allí por primera vez en 2006, llegado con mercancía; come gecos enanos y huevos de la lagartija de St. Croix y puede competir con el lagartijo de suelo de St. Croix"
+    ]
+   ],
+   "kindly": [
+    "No lleve lagartijas de una isla a otra, ni siquiera sin querer en plantas o carga."
+   ],
+   "kind": "Lagarto"
+  },
+  "leatherback-sea-turtle": {
+   "intro": "La tortuga marina más grande: sin caparazón duro, solo piel negra como cuero con siete crestas, de hasta 6 pies y 2,000 libras.",
+   "status": "En peligro. Sandy Point, en St. Croix, es la principal playa de anidaje del tinglar en el norte del Caribe; allí han anidado de 18 a 55 hembras por año.",
+   "cal": [
+    [
+     "Pico de anidaje",
+     "De mayo a julio",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Sobre todo aguavivas y otros animales de cuerpo blando"
+    ],
+    [
+     "Nido",
+     "A media playa en arena ancha y de poca pendiente; de 60 a 110 huevos por nido, de 4 a 11 nidos por temporada"
+    ],
+    [
+     "Salvar nidos",
+     "Mover los nidos de la arena que se erosiona ha bajado las pérdidas en Sandy Point a menos del 5 por ciento al año"
+    ],
+    [
+     "Marca",
+     "Cada una tiene su propia mancha rosada en la frente"
+    ]
+   ],
+   "kind": "Tortuga marina",
+   "kindly": [
+    "Dé espacio y silencio a las tortugas que anidan y a las crías. Una hembra molestada al llegar a la playa puede volver al mar sin poner.",
+    "Sandy Point, en St. Croix, se cierra a los visitantes del 1 de abril al 1 de septiembre para proteger a las tortugas que anidan."
+   ]
+  },
+  "hawksbill-sea-turtle": {
+   "intro": "Una tortuga de arrecife con pico de halcón y placas solapadas pardas, doradas y caoba, que anida en el bosque costero sobre la arena.",
+   "status": "En peligro. Buck Island y las playas del este de St. Croix tienen dos grupos remanentes de 20 a 40 hembras que anidan por temporada; menos anidan en St. John y St. Thomas.",
+   "cal": [
+    [
+     "Pico de anidaje",
+     "De julio a noviembre",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Raspa esponjas y otros animales de los arrecifes"
+    ],
+    [
+     "Nido",
+     "En el bosque costero detrás de la berma; de 120 a 160 huevos por nido, de 1 a 5 nidos por temporada"
+    ],
+    [
+     "Regreso",
+     "Las hembras vuelven a anidar cada 2 a 4 años"
+    ],
+    [
+     "Tamaño",
+     "Hasta 3 pies y 200 libras"
+    ]
+   ],
+   "kind": "Tortuga marina",
+   "kindly": [
+    "Dé espacio y silencio a las tortugas que anidan y a las crías. Una hembra molestada al llegar a la playa puede volver al mar sin poner.",
+    "Las carey anidan en los arbustos sobre la playa; no desmonte el bosque costero."
+   ]
+  },
+  "green-sea-turtle": {
+   "intro": "Una tortuga en forma de corazón que de adulta pasta yerba marina; la tortuga más común en aguas de las Islas Vírgenes.",
+   "status": "Amenazada. Las Islas Vírgenes importan sobre todo como lugar donde comen las tortugas verdes jóvenes; St. Croix es la única isla con anidaje constante.",
+   "cal": [
+    [
+     "Pico de anidaje",
+     "De agosto a octubre",
+     "Islas Vírgenes de EE. UU."
+    ]
+   ],
+   "facts": [
+    [
+     "Comida",
+     "Las jóvenes comen huevos de peces y animales pequeños; las adultas comen sobre todo yerba marina"
+    ],
+    [
+     "Nido",
+     "A media playa en arena; de 100 a 140 huevos por nido, de 2 a 6 nidos por temporada"
+    ],
+    [
+     "St. John",
+     "El saqueo de nidos y la recogida de huevos acabaron con el anidaje en St. John por años; el primer nido documentado allí en tiempos recientes se halló en 2017"
+    ],
+    [
+     "St. Croix",
+     "Unos 100 nidos al año en St. Croix (1980 a 1990); de 8 a 10 al año en Buck Island"
+    ]
+   ],
+   "kind": "Tortuga marina",
+   "kindly": [
+    "Dé espacio y silencio a las tortugas que anidan y a las crías. Una hembra molestada al llegar a la playa puede volver al mar sin poner."
+   ]
+  },
+  "rare-coquis": {
+   "n": "Coquíes raros de Puerto Rico",
+   "intro": "La mayoría de los coquíes de Puerto Rico viven en áreas diminutas. Algunos están entre las ranas más raras del mundo.",
+   "status": "El coquí llanero vive en un solo humedal, el guajón en unas pocas lomas del sureste, y el coquí dorado no se ve desde 1981.",
+   "facts": [
+    [
+     "Coquí llanero",
+     "El coquí más pequeño, del ancho de una moneda de diez centavos; solo vive en el humedal de agua dulce de Sabana Seca, en Toa Baja"
+    ],
+    [
+     "Huevos del llanero",
+     "Pone solo de uno a cinco huevos en la base de las hojas de la lengua de vaca; las ranitas nacen unas tres semanas después"
+    ],
+    [
+     "Coquí guajón",
+     "Vive en cuevas y grietas de roca (guajonales) del sureste, de San Lorenzo y Juncos a Maunabo y Patillas"
+    ],
+    [
+     "Padres guajón",
+     "Los machos cuidan los huevos, los mantienen húmedos y los protegen; su canto es grave y melodioso, casi como un eco"
+    ],
+    [
+     "Coquí dorado",
+     "Dorado oliva; vivía en bromelias en lo alto de la Sierra de Cayey y era el único coquí conocido que paría crías vivas; visto por última vez en 1981"
+    ],
+    [
+     "Coquíes de montaña",
+     "Trece especies de coquí viven en El Yunque; el huracán María devastó el 53 por ciento de su bosque en 2017"
+    ],
+    [
+     "Amenazas",
+     "Pérdida de hábitat, especies invasoras, el calentamiento y el hongo quitridio"
+    ]
+   ],
+   "kindly": [
+    "No drene, rellene ni bote basura en los humedales.",
+    "Deje las bromelias, las rocas y las grietas como las encontró.",
+    "Obsérvelo, fotografíelo y déjelo seguir su día; no lo atrape ni lo tenga de mascota."
+   ],
+   "kind": "Rana"
+  },
+  "barred-anole": {
+   "n": "Lagartijo manchado",
+   "intro": "Un lagartijo gris pequeño de los árboles, con manchas claras en forma de reloj de arena por la espalda; común desde el tronco hasta la copa.",
+   "status": "Común y extendido en Puerto Rico y las Islas Vírgenes, menos en St. Croix.",
+   "facts": [
+    [
+     "Nombres",
+     "Lagartijo manchado en español; barred, spotted o saddled anole en inglés"
+    ],
+    [
+     "Tamaño",
+     "Los machos miden unos 4 a 4.4 cm del hocico a la cloaca"
+    ],
+    [
+     "Dónde",
+     "Troncos y copas; en El Yunque vive de 10 a 20 m de altura; desde el nivel del mar hasta unos 945 m"
+    ],
+    [
+     "Islas",
+     "Puerto Rico, Vieques, Culebra, St. Thomas, St. John, Water Island y muchos cayos, pero no St. Croix"
+    ],
+    [
+     "Comida",
+     "Sobre todo hormigas, y también escarabajos, moscas, caracoles y arañas"
+    ]
+   ],
+   "kindly": [
+    "Los árboles grandes y los bordes del bosque son su casa; déjelos en pie."
+   ],
+   "kind": "Lagarto"
+  },
+  "grass-anole": {
+   "n": "Lagartijo de yerba",
+   "intro": "Un lagartijo delgado, pardo amarillento, de la yerba y los arbustos; los machos muestran un abanico morado y carmesí en la garganta.",
+   "status": "Uno de los lagartijos más comunes de Puerto Rico.",
+   "facts": [
+    [
+     "Nombres",
+     "Puerto Rican anole, bush anole o snake anole en inglés"
+    ],
+    [
+     "Tamaño",
+     "Unos 3.5 a 4.3 cm del hocico a la cloaca"
+    ],
+    [
+     "Dónde",
+     "Arbustos y yerba"
+    ],
+    [
+     "Islas",
+     "Puerto Rico, Vieques, Culebra y las Islas Vírgenes menos St. Croix"
+    ]
+   ],
+   "kindly": [
+    "Deje sin cortar un poco de yerba alta y arbustos; ahí vive."
+   ],
+   "kind": "Lagarto"
+  },
+  "emerald-anole": {
+   "n": "Lagartijo esmeralda",
+   "intro": "Un lagartijo de árbol verde esmeralda de los bosques húmedos de montaña de Puerto Rico, con un abanico amarillo en la garganta.",
+   "status": "Solo vive en Puerto Rico, en las montañas de Luquillo y la Cordillera Central.",
+   "facts": [
+    [
+     "Aspecto",
+     "Verde brillante; se pone pardo oscuro cuando se agita; ambos sexos tienen abanico amarillo"
+    ],
+    [
+     "Tamaño",
+     "Machos hasta unos 7 cm del hocico a la cloaca; hembras unos 4.5 cm"
+    ],
+    [
+     "Dónde",
+     "Bosques húmedos, en árboles, rocas y bambú, y fincas de café cerca del bosque, incluido El Yunque"
+    ],
+    [
+     "Comida",
+     "Sobre todo insectos pequeños; también se le ha visto tomar néctar de flores"
+    ],
+    [
+     "Huevos",
+     "Las hembras crían sobre todo de abril a septiembre y esconden sus huevos"
+    ]
+   ],
+   "kindly": [
+    "Los árboles grandes y los bordes del bosque son su casa; déjelos en pie."
+   ],
+   "kind": "Lagarto"
+  },
+  "yellow-chinned-anole": {
+   "n": "Lagartijo de barba amarilla",
+   "intro": "Un lagartijo pardo de ojos azules del suelo sombreado y los troncos bajos del bosque lluvioso de Luquillo.",
+   "status": "Solo vive en Puerto Rico, en el interior del bosque lluvioso de la Sierra de Luquillo.",
+   "facts": [
+    [
+     "Aspecto",
+     "Pardo o pardo oliva con manchas, ojos azules y abanico pardo amarillento; los machos tienen cresta en la cola"
+    ],
+    [
+     "Tamaño",
+     "Machos de 6.8 cm de promedio del hocico a la cloaca; hembras 4.5 cm"
+    ],
+    [
+     "Dónde",
+     "Bosque lluvioso de montaña sombreado, de 244 a 1,158 m; casi nunca sube más de 5 m en el tronco"
+    ],
+    [
+     "Comida",
+     "Insectos y otros animalitos, hasta otros lagartijos y ranitas"
+    ],
+    [
+     "De noche",
+     "Vuelve cada noche a la misma hoja a dormir"
+    ]
+   ],
+   "kindly": [
+    "Los árboles grandes y los bordes del bosque son su casa; déjelos en pie."
+   ],
+   "kind": "Lagarto"
+  },
+  "krugs-anole": {
+   "n": "Lagartijo de Krug",
+   "intro": "Un lagartijo delgado del bosque con la cola más del doble de largo que el cuerpo.",
+   "status": "Solo vive en Puerto Rico, desde el nivel del mar hasta 1,200 m.",
+   "facts": [
+    [
+     "Nombres",
+     "Krug's anole, olive bush anole u orange dewlap anole en inglés"
+    ],
+    [
+     "Tamaño",
+     "Unos 17 cm de largo con la cola"
+    ],
+    [
+     "Dónde",
+     "Bosque, desde el nivel del mar hasta 1,200 m"
+    ],
+    [
+     "Comida",
+     "Invertebrados pequeños"
+    ]
+   ],
+   "kindly": [
+    "Los árboles grandes y los bordes del bosque son su casa; déjelos en pie."
+   ],
+   "kind": "Lagarto"
+  },
+  "twig-anole": {
+   "n": "Lagartijo enano",
+   "intro": "El lagartijo más pequeño de Puerto Rico, gris jaspeado, que se esconde en ramitas y bejucos de la copa.",
+   "status": "Solo vive en Puerto Rico, sobre todo en la Cordillera Central, de la Sierra de Cayey a Maricao.",
+   "facts": [
+    [
+     "Tamaño",
+     "3.4 a 4.2 cm del hocico a la cloaca; el lagartijo más pequeño de Puerto Rico"
+    ],
+    [
+     "Dónde",
+     "Ramitas y bejucos cerca de claros de la copa, de unos 65 a 1,326 m"
+    ],
+    [
+     "Comida",
+     "Insectos pequeños, y néctar de botones de flor"
+    ],
+    [
+     "Dormir",
+     "Duerme en ramitas finas con la cola enrollada; las parejas a menudo duermen juntas"
+    ],
+    [
+     "Descrito",
+     "Nombrado por Williams y Rivero en 1965"
+    ]
+   ],
+   "kindly": [
+    "Los árboles grandes y los bordes del bosque son su casa; déjelos en pie."
+   ],
+   "kind": "Lagarto"
+  },
+  "cooks-anole": {
+   "n": "Lagartijo de Cook",
+   "intro": "Un lagartijo pálido de las tierras bajas de la costa seca del suroeste de Puerto Rico.",
+   "status": "En peligro; solo vive en el suroeste de Puerto Rico, incluida la isla Caja de Muertos.",
+   "facts": [
+    [
+     "Estado",
+     "En peligro en la Lista Roja de la UICN (2021)"
+    ],
+    [
+     "Dónde",
+     "Bosque del nivel del mar a 100 m en el suroeste, incluida Caja de Muertos"
+    ],
+    [
+     "Tamaño",
+     "Machos de unos 7 cm del hocico a la cloaca; hembras de unos 6 cm"
+    ],
+    [
+     "Nombre",
+     "Lleva el nombre del botánico Melville Thurston Cook"
+    ]
+   ],
+   "kindly": [
+    "Mantenga en pie el bosque seco de la costa; no vive en ningún otro sitio.",
+    "Obsérvelo, fotografíelo y déjelo seguir su día; no lo atrape ni lo tenga de mascota."
+   ],
+   "kind": "Lagarto"
+  },
+  "puerto-rican-racer": {
+   "n": "Culebra corredora",
+   "intro": "Una culebra parda y delgada que caza lagartijos de día. Si la molestan, abre una capucha estrecha, como una cobra pequeña.",
+   "status": "Preocupación menor; vive en Puerto Rico y las Islas Vírgenes.",
+   "facts": [
+    [
+     "Nombres",
+     "Culebra corredora en español; Puerto Rican racer en inglés"
+    ],
+    [
+     "El nombre",
+     "Su género, Borikenophis, viene de Borikén, el nombre taíno de Puerto Rico"
+    ],
+    [
+     "Tamaño y aspecto",
+     "Hasta unos 3 pies; parda, con cada escama bordeada más oscuro"
+    ],
+    [
+     "Dónde",
+     "Bosques como Toro Negro y El Yunque"
+    ],
+    [
+     "Comida",
+     "Caza de día y puede vivir solo de lagartijos"
+    ]
+   ],
+   "kindly": [
+    "Obsérvelo, fotografíelo y déjelo seguir su día; no lo atrape ni lo tenga de mascota."
+   ],
+   "kind": "Culebra",
+   "warn": [
+    "Su mordida es levemente venenosa: puede causar hinchazón y un entumecimiento fuerte que dura hasta un mes, aunque no se informan muertes. No la levante ni la acorrale; retroceda y déjela irse."
+   ]
+  },
+  "mona-reptiles": {
+   "n": "Reptiles de Mona",
+   "intro": "La Isla de Mona, entre Puerto Rico y La Española, tiene sus propias culebras y lagartijos junto a la iguana de Mona.",
+   "status": "Varios no viven en ningún otro sitio. La culebra corredora de Mona está casi amenazada.",
+   "facts": [
+    [
+     "Corredora de Mona",
+     "Solo vive en Mona; casi amenazada"
+    ],
+    [
+     "Lagartijo de Mona",
+     "Vive en Mona; preocupación menor"
+    ],
+    [
+     "Siguana de Mona",
+     "Un lagartijo de suelo que solo vive en Mona"
+    ],
+    [
+     "Boa de Mona",
+     "Vive en Mona y Cayo Diablo; las boas constrictoras invasoras pueden comérsela"
+    ],
+    [
+     "Coquí de Mona",
+     "Mona tiene además su propio coquí, Eleutherodactylus monensis"
+    ]
+   ],
+   "kindly": [
+    "En Mona, deje los animales donde los encuentre y no se lleve nada.",
+    "Nunca suelte culebras ni lagartijos de mascota; las boas invasoras ya amenazan a las nativas."
+   ],
+   "kind": "Reptiles"
+  },
+  "worm-lizards": {
+   "n": "Culebra de dos cabezas",
+   "intro": "Un excavador sin patas, rosado pardo, que parece una lombriz grande. Es un lagarto, no una culebra.",
+   "status": "Extendida en las montañas centrales de Puerto Rico; también en Vieques, Culebra y las Islas Vírgenes.",
+   "facts": [
+    [
+     "Nombre",
+     "Culebra de dos cabezas, porque la cabeza y la cola se parecen"
+    ],
+    [
+     "Tamaño",
+     "Hasta unos 25 cm"
+    ],
+    [
+     "Aspecto",
+     "Anillada como una lombriz, con 214 a 237 anillos y ojos diminutos"
+    ],
+    [
+     "Dónde",
+     "Bajo troncos, piedras y tocones, en la tierra y en nidos de comején y hormigas, hasta unos 670 m"
+    ],
+    [
+     "Parientes",
+     "Puerto Rico tiene otra culebra de dos cabezas grande, Amphisbaena bakeri"
+    ]
+   ],
+   "kindly": [
+    "Es inofensiva; si saca una al cavar, vuelva a taparla con tierra."
+   ],
+   "kind": "Lagarto"
+  },
+  "plain-pigeon": {
+   "n": "Paloma sabanera",
+   "intro": "Una paloma grande gris azulada con un tono vino, ojos claros y un borde blanco en el ala; vive en las lomas del centro-este de Puerto Rico.",
+   "status": "En peligro desde 1970. Los expertos calculan que solo quedan de 55 a 200 en estado silvestre.",
+   "facts": [
+    [
+     "Nombre",
+     "Paloma sabanera"
+    ],
+    [
+     "Amenazas",
+     "Pérdida de hábitat y caza"
+    ],
+    [
+     "Rescatada del borde",
+     "Se creía casi extinta en los años 30; en 1963 se hallaron 52 aves en Cidra"
+    ],
+    [
+     "Dónde",
+     "Sobre todo en Cidra y en Comerío, Caguas, Cayey, Aibonito y San Lorenzo"
+    ],
+    [
+     "Cuántas",
+     "Los expertos calculan de 55 a 200 aves silvestres"
+    ],
+    [
+     "Aspecto",
+     "38 a 41 cm; gris azulada clara con tono vino, borde blanco en el ala y ojo amarillo claro"
+    ]
+   ],
+   "kindly": [
+    "Deje en pie los árboles altos y los parchos de bosque en las lomas de Cidra y Cayey.",
+    "No cace palomas en su área; la caza es una de las amenazas de esta especie."
+   ],
+   "kind": "Ave"
+  },
+  "west-indian-whistling-duck": {
+   "n": "Chiriría caribeña",
+   "intro": "Un pato grande, oscuro y de patas largas que silba su propio nombre. Duerme en los manglares de día y come de noche.",
+   "status": "Casi amenazada. Conteos recientes indican que en Puerto Rico hay más de las que se creía.",
+   "facts": [
+    [
+     "Nombre",
+     "Chiriría; su silbido suena como el nombre"
+    ],
+    [
+     "Dónde en Puerto Rico",
+     "Humedales como la reserva de Humacao, la Laguna Cartagena y la Laguna Kiani en Vieques"
+    ],
+    [
+     "Turno de noche",
+     "Duermen de día en los manglares de Boquerón y vuelan a comer de noche a la Laguna Cartagena; allí los conteos promediaron unos 132"
+    ],
+    [
+     "Comida",
+     "Plantas, incluido el fruto de la palma real"
+    ],
+    [
+     "Amenazas",
+     "La caza, el saqueo de huevos y la pérdida de humedales y manglares"
+    ]
+   ],
+   "kindly": [
+    "Mantenga en pie los manglares y las orillas de los humedales.",
+    "Deje tranquilos a los patos y sus huevos."
+   ],
+   "kind": "Ave"
+  },
+  "white-cheeked-pintail": {
+   "n": "Ánade gargantilla",
+   "intro": "Un pato pardo de mejillas blancas brillantes y pico con base roja, que se alimenta en charcas saladas y lagunas de mangle.",
+   "status": "Preocupación menor; vive en las salinas de Vieques y en las charcas saladas de las Islas Vírgenes.",
+   "facts": [
+    [
+     "Dónde",
+     "En las salinas de Vieques"
+    ],
+    [
+     "Islas Vírgenes",
+     "Una de las aves de las charcas saladas de las Islas Vírgenes"
+    ],
+    [
+     "Hábitat",
+     "Lagos salobres, estuarios y manglares, y también charcas de agua dulce"
+    ],
+    [
+     "Comida",
+     "Plantas acuáticas, semillas, algas y animalitos del agua"
+    ],
+    [
+     "Nido",
+     "En el suelo, bajo las plantas, cerca del agua"
+    ]
+   ],
+   "kindly": [
+    "Mantenga a los perros lejos de las orillas de las charcas, donde los patos anidan en el suelo."
+   ],
+   "kind": "Ave"
+  },
+  "red-legged-thrush": {
+   "n": "Zorzal de patas coloradas",
+   "intro": "Un zorzal gris pizarra con patas, pico y anillo del ojo de un rojo anaranjado brillante.",
+   "status": "Reconocido como especie propia en 2025; vive en La Española, Puerto Rico y Dominica.",
+   "facts": [
+    [
+     "Nombre",
+     "Zorzal de patas coloradas en Puerto Rico"
+    ],
+    [
+     "Especie propia",
+     "Separado del zorzal de patas rojas en 2025"
+    ],
+    [
+     "Área",
+     "La Española, Puerto Rico y Dominica"
+    ],
+    [
+     "Comida",
+     "Sobre todo frutas; cerca de un tercio son insectos, y a veces un caracol, una rana o un lagartijo"
+    ],
+    [
+     "Dónde",
+     "Bosques secos y húmedos, de las tierras bajas a la montaña, y hasta terrenos muy talados"
+    ]
+   ],
+   "kindly": [
+    "Siembre árboles frutales nativos; los zorzales esparcen sus semillas."
+   ],
+   "kind": "Ave"
+  },
+  "black-necked-stilt": {
+   "n": "Cigüeñuela cuellinegra",
+   "intro": "Un ave playera blanca y negra sobre patas rosadas muy largas, que vadea en charcas saladas y humedales llanos.",
+   "status": "Preocupación menor; vive en todas las Antillas.",
+   "facts": [
+    [
+     "Tamaño",
+     "35 a 39 cm, con patas largas rosadas y un pico negro y fino"
+    ],
+    [
+     "Dónde",
+     "Charcas saladas, estuarios y humedales salobres llanos"
+    ],
+    [
+     "Comida",
+     "Camarones y otros animalitos del agua, peces pequeños y renacuajos"
+    ],
+    [
+     "Nidos",
+     "En colonias sueltas sobre fangales; los vecinos defienden juntos la colonia, y los pichones nadan a las dos horas de nacer"
+    ],
+    [
+     "Aquí",
+     "En la lista de aves de Puerto Rico y vista en charcas saladas de las Islas Vírgenes"
+    ]
+   ],
+   "kindly": [
+    "Lleve a los perros con correa en las orillas de las charcas."
+   ],
+   "kind": "Ave",
+   "warn": [
+    "Si los zancos dan vueltas y gritan fuerte sobre usted, está cerca de sus nidos o pichones; retroceda con cuidado y mire dónde pisa."
+   ]
+  },
+  "caribbean-elaenia": {
+   "n": "Elenia caribeña",
+   "intro": "Un mosquero oliváceo sencillo con cresta tupida, que come insectos y frutas en matorrales, jardines y manglares.",
+   "status": "Preocupación menor; común en la mayoría de los hábitats bajos.",
+   "facts": [
+    [
+     "Aquí",
+     "La subespecie riisii vive en Puerto Rico, sus islas cercanas y las Islas Vírgenes"
+    ],
+    [
+     "Tamaño",
+     "14 a 18 cm"
+    ],
+    [
+     "Canto",
+     "Un «jui-up, wit-churr» repetido"
+    ],
+    [
+     "Comida",
+     "Insectos y frutas, que toma posado o revoloteando"
+    ],
+    [
+     "Dónde",
+     "Bordes de bosque, bosque seco, matorrales, parques, jardines y manglares de la costa"
+    ]
+   ],
+   "kindly": [
+    "Siembre arbustos frutales nativos y evite el insecticida."
+   ],
+   "kind": "Ave"
+  },
+  "antillean-nighthawk": {
+   "n": "Querequequé",
+   "intro": "Un ave de alas largas del atardecer que grita «pikadik» en lo alto mientras caza insectos sobre terreno abierto.",
+   "status": "Cría a sus pichones en las islas y luego se va; no se sabe dónde pasa el invierno.",
+   "facts": [
+    [
+     "Nombre",
+     "Querequequé en Puerto Rico, un nombre de origen taíno que imita su canto"
+    ],
+    [
+     "Canto",
+     "Un «pikadik» corto, casi siempre en lo alto"
+    ],
+    [
+     "Sin nido",
+     "Pone dos huevos en el suelo pelado, o a veces en techos de gravilla; los pichones vuelan a unos 20 días"
+    ],
+    [
+     "Dónde",
+     "Terreno abierto: terrenos desmontados, aeropuertos, cañaverales y pastos"
+    ],
+    [
+     "Invierno",
+     "Se va después de criar; no se sabe adónde"
+    ]
+   ],
+   "kindly": [
+    "Camine con cuidado por los campos abiertos; los huevos están en el mismo suelo."
+   ],
+   "kind": "Ave"
+  }
+ }
+}

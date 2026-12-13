@@ -1,0 +1,211 @@
+/* Train the breath (founder request 2026-12-09).
+   A list of breathing exercises. Tapping one opens a full-screen glowing orb that grows on the in-breath, stays full on a
+   hold, and shrinks on the out-breath, timed to that exercise. Pause, resume and end at any time.
+   The orb's size is driven by CSS transitions whose length equals each phase, so it moves smoothly at any frame rate;
+   the clock is checked against real time so the count stays right even if the phone is slow. */
+(function () {
+  "use strict";
+  var IN = "in", HOLD = "hold", OUT = "out", REST = "rest";
+  // phase: [kind, seconds, words shown, orb size at the end of the phase (0.42 small … 1 full)]
+  var EX = [
+    { id: "belly", name: "Belly breathing", level: "Start here", for: "Settling in",
+      about: "Slow, easy breaths low into the belly. A good first practice and a good way to begin any session.",
+      steps: ["Sit or lie down. One hand on your chest, one on your belly.", "Breathe in through your nose so the belly hand rises more than the chest hand.", "Breathe out slowly and let the belly fall."],
+      phases: [[IN, 4, "Breathe in, belly rises", 1], [OUT, 4, "Breathe out, belly falls", 0.42]], mins: [2, 3, 5], def: 3 },
+    { id: "box", name: "Box breathing", level: "Easy", for: "Calm focus",
+      about: "Four equal sides: in, hold, out, hold. Steady and simple to follow.",
+      steps: ["Breathe in for 4.", "Hold, full, for 4.", "Breathe out for 4.", "Hold, empty, for 4."],
+      phases: [[IN, 4, "Breathe in", 1], [HOLD, 4, "Hold", 1], [OUT, 4, "Breathe out", 0.42], [REST, 4, "Hold", 0.42]], mins: [2, 4, 6], def: 4 },
+    { id: "long-exhale", name: "Long exhale", level: "Easy", for: "Winding down",
+      about: "Breathing out longer than you breathe in. Many people use it to slow down after training or before sleep.",
+      steps: ["Breathe in through your nose for 4.", "Breathe out slowly, through the nose or soft lips, for 6."],
+      phases: [[IN, 4, "Breathe in", 1], [OUT, 6, "Breathe out slowly", 0.42]], mins: [3, 5, 10], def: 5 },
+    { id: "coherent", name: "Even breathing", level: "Easy", for: "Steady and balanced",
+      about: "Long, even breaths: about five and a half in, five and a half out. Smooth, with no pauses.",
+      steps: ["Breathe in gently for about 5½.", "Breathe out gently for about 5½.", "Keep it smooth and quiet, no straining."],
+      phases: [[IN, 5.5, "Breathe in", 1], [OUT, 5.5, "Breathe out", 0.42]], mins: [3, 5, 10], def: 5 },
+    { id: "sigh", name: "Double inhale, long exhale", level: "Easy", for: "Letting go of tension",
+      about: "Two breaths in through the nose, the second a short top-up, then one long breath out through the mouth.",
+      steps: ["Breathe in through your nose.", "Take a short second sip of air on top.", "Let it all out slowly through your mouth."],
+      phases: [[IN, 2, "Breathe in", 0.86], [IN, 1, "Sip in a little more", 1], [OUT, 6, "Long breath out", 0.42]], mins: [1, 2, 3], def: 2 },
+    { id: "478", name: "4-7-8 breathing", level: "Practice first", for: "Before sleep",
+      about: "In for 4, hold for 7, out for 8. Start with 4 rounds. The long hold can feel like a lot at first.",
+      steps: ["Breathe in quietly through your nose for 4.", "Hold for 7.", "Breathe out through your mouth for 8, with a soft whoosh."],
+      phases: [[IN, 4, "Breathe in", 1], [HOLD, 7, "Hold", 1], [OUT, 8, "Breathe out, whoosh", 0.42]], rounds: [4, 8], def: 4,
+      caution: "If the hold feels hard, make every count shorter and keep the same rhythm." },
+    { id: "nostril", name: "Alternate nostril breathing", level: "Easy", for: "Centering",
+      about: "Breathing through one nostril at a time, switching sides each breath.",
+      steps: ["Use your right thumb to close the right nostril, and your ring finger to close the left.", "Breathe in on one side, close it, breathe out the other side.", "Then breathe in on that same side, and switch."],
+      phases: [[IN, 4, "In through the left", 1], [OUT, 4, "Out through the right", 0.42], [IN, 4, "In through the right", 1], [OUT, 4, "Out through the left", 0.42]], mins: [3, 5], def: 3 }
+  ];
+  var SAFETY = "Breathe through your nose when you can. If you feel dizzy, tingly or short of breath, stop and breathe normally. Never practice breath holds in or near water, or while driving. If you are pregnant or have a heart, lung or blood-pressure condition, keep breaths gentle and skip the holds.";
+
+  var e = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]; }); };
+  var fmt = function (s) { return s === 5.5 ? "5½" : String(s); };
+  var word = { in: "In", hold: "Hold", out: "Out", rest: "Hold" };
+  function pattern(x) {
+    var seen = [], out = [];
+    x.phases.forEach(function (p, i) {
+      if (x.id === "sigh" && i === 1) { out[0] = "In 2 + 1"; return; }
+      if (x.id === "nostril" && i > 1) return;
+      out.push(word[p[0]] + " " + fmt(p[1]));
+    });
+    return out;
+  }
+  function cycleSecs(x) { return x.phases.reduce(function (n, p) { return n + p[1]; }, 0); }
+
+  function render(v) {
+    v.innerHTML = '<h1>Train the breath</h1><p class="lead">Pick a breathing practice. A glowing orb will grow as you breathe in, rest full on a hold, and shrink as you breathe out. Follow it.</p>' +
+      '<ul class="brlist">' + EX.map(function (x) {
+        return '<li><button type="button" class="card brcard" data-breath="' + x.id + '">' +
+          '<span class="brorb" aria-hidden="true"></span><span class="brtxt"><span class="brk">' + e(x.for) + " · " + e(x.level) + '</span><b>' + e(x.name) + "</b>" +
+          '<span class="brpat">' + pattern(x).map(function (p) { return "<span>" + e(p) + "</span>"; }).join("") + "</span>" +
+          '<span class="brabout">' + e(x.about) + "</span></span></button></li>";
+      }).join("") + "</ul>" +
+      '<p class="note">' + e(SAFETY) + "</p>";
+  }
+
+  // ---------- the orb session ----------
+  var S = null;   // { x, total, endAt, i, phaseEnd, paused, left, timer, round, rounds }
+  var lock = null;
+  function wake(on) {
+    try {
+      if (on && navigator.wakeLock) navigator.wakeLock.request("screen").then(function (l) { lock = l; }).catch(function () {});
+      else if (!on && lock) { lock.release(); lock = null; }
+    } catch (err) {}
+  }
+  function el(id) { return document.getElementById(id); }
+
+  function open(id) {
+    var x = EX.filter(function (k) { return k.id === id; })[0]; if (!x) return;
+    var ov = el("brov");
+    if (!ov) { ov = document.createElement("div"); ov.id = "brov"; document.body.appendChild(ov); }
+    ov.className = "brov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "brname");
+    var opts = x.rounds ? x.rounds.map(function (n) { return [n, n + " rounds"]; }) : x.mins.map(function (n) { return [n, n + " min"]; });
+    ov.innerHTML = '<div class="brtop"><div><b id="brname">' + e(x.name) + '</b><span id="brinfo">' + pattern(x).map(e).join(" · ") + '</span></div><button type="button" class="brx" id="brend" aria-label="Close">✕</button></div>' +
+      '<div class="brstage"><div class="brglow" id="brglow"><div class="brcore"></div></div><div class="brsay" id="brsay" aria-live="polite">Get comfortable</div><div class="brcount" id="brcount" aria-hidden="true"></div></div>' +
+      '<div class="brbottom" id="brbottom">' +
+        '<div class="brsteps"><ol>' + x.steps.map(function (s) { return "<li>" + e(s) + "</li>"; }).join("") + "</ol>" + (x.caution ? '<p class="brcaution">' + e(x.caution) + "</p>" : "") + "</div>" +
+        '<div class="brlen" role="group" aria-label="How long">' + opts.map(function (o) { return '<button type="button" class="chip' + (o[0] === x.def ? " on" : "") + '" data-len="' + o[0] + '" aria-pressed="' + (o[0] === x.def) + '">' + e(o[1]) + "</button>"; }).join("") + "</div>" +
+        '<button type="button" class="go brgo" id="brgo">Start</button></div>';
+    S = { x: x, len: x.def, running: false, paused: false };
+    document.body.classList.add("brlock");
+    setSize(0.42, 0);
+    ov.hidden = false;
+    var g = el("brgo"); if (g) g.focus();
+  }
+
+  function setSize(scale, secs) {
+    var g = el("brglow"); if (!g) return;
+    g.style.transition = secs ? "transform " + secs + "s cubic-bezier(.45,0,.55,1), filter " + secs + "s ease" : "none";
+    g.style.transform = "scale(" + scale + ")";
+    g.style.filter = "brightness(" + (0.75 + 0.35 * (scale - 0.42) / 0.58) + ")";
+  }
+  function freeze() {
+    var g = el("brglow"); if (!g) return;
+    var m = getComputedStyle(g).transform, k = 0.42;
+    if (m && m !== "none") { var v = m.match(/matrix\(([^,]+)/); if (v) k = parseFloat(v[1]); }
+    g.style.transition = "none"; g.style.transform = "scale(" + k + ")";
+  }
+
+  function start() {
+    var x = S.x;
+    S.rounds = x.rounds ? S.len : Math.max(1, Math.round(S.len * 60 / cycleSecs(x)));
+    S.round = 1; S.i = -1; S.running = true; S.paused = false;
+    var b = el("brbottom");
+    b.innerHTML = '<div class="brprog" id="brprog"></div><div class="btns brctl"><button type="button" class="go" id="brpause">Pause</button><button type="button" class="ghost" id="brstop">End</button></div>';
+    wake(true);
+    // a short lead-in so they can settle before the first breath
+    say("Get ready", ""); setSize(0.42, 0);
+    var t0 = 3;
+    el("brcount").textContent = t0;
+    S.lead = setInterval(function () {
+      if (S.paused) return;
+      t0--; el("brcount").textContent = t0 > 0 ? t0 : "";
+      if (t0 <= 0) { clearInterval(S.lead); S.lead = null; next(); }
+    }, 1000);
+    prog();
+  }
+  function say(t, n) { var s = el("brsay"); if (s && s.textContent !== t) s.textContent = t; var c = el("brcount"); if (c) c.textContent = n; }
+  function prog() {
+    var p = el("brprog"); if (!p || !S) return;
+    p.textContent = "Round " + Math.min(S.round, S.rounds) + " of " + S.rounds;
+  }
+  function next() {
+    var x = S.x;
+    S.i++;
+    if (S.i >= x.phases.length) { S.i = 0; S.round++; prog(); if (S.round > S.rounds) { finish(); return; } }
+    var ph = x.phases[S.i];
+    S.phaseLen = ph[1] * 1000; S.phaseEnd = performance.now() + S.phaseLen;
+    setSize(ph[3], ph[1]);
+    say(ph[2], Math.ceil(ph[1]));
+    if (navigator.vibrate) try { navigator.vibrate(ph[0] === IN ? 20 : ph[0] === OUT ? [10, 40, 10] : 0); } catch (err) {}
+    tick();
+  }
+  function tick() {
+    clearTimeout(S.timer);
+    if (S.paused || !S.running) return;
+    var left = S.phaseEnd - performance.now();
+    if (left <= 0) { next(); return; }
+    var c = el("brcount"); if (c) c.textContent = Math.ceil(left / 1000);
+    S.timer = setTimeout(tick, Math.min(250, left));
+  }
+  function pause() {
+    if (!S || !S.running) return;
+    var b = el("brpause");
+    if (!S.paused) {
+      S.paused = true; clearTimeout(S.timer);
+      S.left = S.phaseEnd ? S.phaseEnd - performance.now() : 0;
+      freeze(); say("Paused", ""); if (b) b.textContent = "Resume"; wake(false);
+    } else {
+      S.paused = false; if (b) b.textContent = "Pause"; wake(true);
+      if (S.lead) { say("Get ready", ""); return; }
+      var ph = S.x.phases[S.i];
+      S.phaseEnd = performance.now() + S.left;
+      setSize(ph[3], Math.max(0.05, S.left / 1000));
+      say(ph[2], Math.ceil(S.left / 1000)); tick();
+    }
+  }
+  function finish() {
+    S.running = false; clearTimeout(S.timer); wake(false);
+    setSize(0.6, 3);
+    say("Well done", "");
+    var mins = Math.round(S.rounds * cycleSecs(S.x) / 60);
+    el("brbottom").innerHTML = '<p class="brdone">' + e(S.rounds) + " rounds" + (mins ? " · about " + mins + " min" : "") + '. Breathe normally for a moment before you get up.</p><div class="btns brctl"><button type="button" class="go" id="bragain">Again</button><button type="button" class="ghost" id="brstop">Done</button></div>';
+    var a = el("bragain"); if (a) a.focus();
+  }
+  function close() {
+    if (S) { clearTimeout(S.timer); if (S.lead) clearInterval(S.lead); }
+    S = null; wake(false);
+    var ov = el("brov"); if (ov) { ov.hidden = true; ov.innerHTML = ""; }
+    document.body.classList.remove("brlock");
+  }
+
+  document.addEventListener("click", function (ev) {
+    var t = ev.target.closest ? ev.target.closest("button") : null; if (!t) return;
+    if (t.dataset.breath) { open(t.dataset.breath); return; }
+    if (!S) return;
+    if (t.dataset.len) {
+      S.len = Number(t.dataset.len);
+      document.querySelectorAll("#brov [data-len]").forEach(function (b) { var on = b === t; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+      return;
+    }
+    if (t.id === "brgo") { start(); return; }
+    if (t.id === "brpause") { pause(); return; }
+    if (t.id === "bragain") { var id = S.x.id, len = S.len; open(id); S.len = len; start(); return; }
+    if (t.id === "brend" || t.id === "brstop") {
+      if (S.running && !S.paused && t.id === "brstop" && t.textContent === "End") { t.textContent = "End now?"; setTimeout(function () { if (t.isConnected && t.textContent === "End now?") t.textContent = "End"; }, 3000); return; }
+      close(); return;
+    }
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (!S) return;
+    if (ev.key === "Escape") close();
+    if (ev.key === " " && S.running && ev.target.tagName !== "BUTTON") { ev.preventDefault(); pause(); }
+  });
+  // Leaving the page or the app pauses the session instead of letting it run unseen.
+  document.addEventListener("visibilitychange", function () { if (document.hidden && S && S.running && !S.paused) pause(); });
+  window.addEventListener("hashchange", function () { if (S) close(); });
+
+  window.NFFBBreath = { render: render, list: EX, open: open };
+})();

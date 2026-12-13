@@ -1,0 +1,1360 @@
+{
+ "notice": "Traducción automática: esta página, incluidos sus avisos de seguridad, fue traducida por máquina y aún no ha sido revisada por una persona con dominio del idioma. Si algo no queda claro, consulte la página en inglés. Algunos detalles siguen en inglés.",
+ "ranges": {
+  "great-smoky-mountains": {
+   "n": "Grandes Montañas Humeantes (Great Smoky Mountains)",
+   "region": "Montes Apalaches",
+   "safe": [
+    "El clima en las cumbres altas puede volverse frío, húmedo y ventoso muy rápido, incluso en verano. Lleve capas de ropa e impermeable.",
+    "En todo el parque viven osos negros. Mantenga la distancia y nunca les dé de comer (vea el Atlas de Animales Terrestres).",
+    "Consulte los avisos del parque y los cierres de carreteras antes de ir."
+   ],
+   "facts": [
+    [
+     "Punto más alto",
+     "Kuwohi (antes Clingmans Dome), 6,643 pies. Kuwohi es su nombre Cherokee."
+    ],
+    [
+     "Rango de altitud",
+     "De unos 875 pies en la boca de Abrams Creek a 6,643 pies; dieciséis picos superan los 6,000 pies"
+    ],
+    [
+     "La cresta",
+     "Una cadena continua de picos por encima de 5,000 pies a lo largo de más de 36 millas"
+    ],
+    [
+     "Vida según la altitud",
+     "Los bosques cambian con la altura y terminan en bosque de píceas y abetos en los picos más altos. Se la llama la Capital Mundial de las Salamandras por sus cerca de 30 especies de salamandras"
+    ],
+    [
+     "Agua de las alturas",
+     "Kuwohi desagua por completo hacia el río Tennessee"
+    ]
+   ],
+   "care": "National Park Service (Great Smoky Mountains National Park)"
+  },
+  "cumberland-plateau": {
+   "n": "Meseta de Cumberland",
+   "region": "Montes Apalaches",
+   "safe": [
+    "Los senderos de la escarpa pasan junto a altos acantilados y cascadas. Quédese en el sendero y mantenga a los niños cerca.",
+    "En el bosque pueden abrirse dolinas y entradas de cuevas. Manténgase lejos de los bordes."
+   ],
+   "facts": [
+    [
+     "Dónde",
+     "El extremo sur de la meseta de los Apalaches, desde el este de Kentucky a través de Tennessee hasta el norte de Alabama y el noroeste de Georgia"
+    ],
+    [
+     "Altura",
+     "La meseta de South Cumberland tiene en promedio unos 1,800 pies"
+    ],
+    [
+     "Terreno hueco",
+     "Las cuevas de Tennessee son más numerosas a lo largo del borde oeste de la meseta, donde la caliza queda al descubierto en la escarpa"
+    ],
+    [
+     "Vida subterránea",
+     "La meseta sur es un punto de gran riqueza de animales que viven solo en cuevas"
+    ]
+   ],
+   "care": "Mixto: parques estatales y áreas naturales, bosques nacionales, tierras privadas"
+  },
+  "mount-mitchell": {
+   "n": "Monte Mitchell",
+   "region": "Montes Apalaches",
+   "safe": [
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable.",
+    "El parque cierra a menudo y por largos periodos en invierno, y antes del mal tiempo fuerte. Revise su página antes de subir en coche.",
+    "La cumbre suele estar varios grados más fría que el pueblo de Burnsville, abajo."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "6,684 pies, el punto más alto al este del río Misisipi"
+    ],
+    [
+     "Bosque de la cumbre",
+     "Bosque de abeto de Fraser"
+    ],
+    [
+     "Un primero",
+     "El parque fue el comienzo del sistema de parques estatales de Carolina del Norte"
+    ],
+    [
+     "Cómo llegar",
+     "Por la Blue Ridge Parkway, que cierra tramos cuando hay hielo"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da el nombre de su sierra ni el año en que empezó el parque"
+    ]
+   ],
+   "care": "NC State Parks (Mount Mitchell State Park)"
+  },
+  "cheaha-mountain": {
+   "n": "Montaña Cheaha",
+   "region": "Montes Apalaches (estribaciones)",
+   "safe": [
+    "Pulpit Rock es un acantilado. Manténgase lejos del borde y mantenga a los niños cerca.",
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "2,407 pies sobre el nivel del mar, el punto más alto de Alabama"
+    ],
+    [
+     "Dónde",
+     "Condados de Clay y Cleburne, en las estribaciones de los montes Apalaches, rodeado por el Talladega National Forest"
+    ],
+    [
+     "Roca",
+     "La cuarcita forma el acantilado de Pulpit Rock"
+    ],
+    [
+     "El parque",
+     "Abierto al público en 1933"
+    ]
+   ],
+   "care": "Cheaha State Park, dentro del Talladega National Forest",
+   "anc": [
+    [
+     "El nombre de la montaña viene del nombre creek 'chaha', que significa 'lugar alto'.",
+     "Encyclopedia of Alabama"
+    ]
+   ]
+  },
+  "stone-mountain": {
+   "n": "Stone Mountain",
+   "region": "Piedmont",
+   "safe": [
+    "El granito desnudo resbala cuando está mojado. No suba a las pendientes empinadas con lluvia.",
+    "Los pequeños bolsillos de suelo sobre la roca guardan plantas raras. Camine sobre la roca desnuda, no sobre las plantas."
+   ],
+   "facts": [
+    [
+     "Qué es",
+     "Un domo de granito de 650 pies de altura, considerado la mayor masa de granito expuesta de la Tierra"
+    ],
+    [
+     "Dónde",
+     "Condado de DeKalb, Georgia, a unas diez millas al noreste del centro de Atlanta"
+    ],
+    [
+     "Una flor propia",
+     "La margarita amarilla de Stone Mountain crece en los suelos delgados sobre su granito. Solo se da de forma natural a unas 60 millas de la montaña y se identificó por primera vez en 1846"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no trata la edad de la roca ni cómo se formó el domo"
+    ]
+   ],
+   "care": "Nuestra fuente no lo indica"
+  },
+  "brasstown-bald": {
+   "n": "Brasstown Bald",
+   "region": "Montes Apalaches (Blue Ridge)",
+   "safe": [
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "4,784 pies sobre el nivel del mar, el punto más alto de Georgia"
+    ],
+    [
+     "La vista",
+     "En días despejados, desde la cumbre se ven cuatro estados: Georgia, Tennessee, Carolina del Norte y Carolina del Sur"
+    ],
+    [
+     "Dónde",
+     "En las montañas Blue Ridge, en el límite entre los condados de Towns y Union, al sur de Hiawassee"
+    ]
+   ],
+   "anc": [
+    [
+     "El nombre cherokee de la montaña es Enotah.",
+     "Wikipedia"
+    ],
+    [
+     "El nombre Brasstown viene de la palabra cherokee Itse'yi, 'lugar verde nuevo'.",
+     "Georgia historical marker at the summit, as transcribed on Waymarking"
+    ]
+   ],
+   "care": "U.S. Forest Service (Chattahoochee-Oconee National Forests)"
+  },
+  "mount-washington": {
+   "n": "Monte Washington",
+   "region": "Bosques del Norte (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "El clima aquí es imprevisible y ha matado a mucha gente: más de 161 personas habían muerto en esta sierra hasta 2019. Consulte el pronóstico de la cumbre, lleve ropa de invierno incluso en verano y dé la vuelta pronto.",
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable, y dé la vuelta si el tiempo cambia."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "6,288 pies (1,917 m), el pico más alto del Noreste, en la Presidential Range de New Hampshire"
+    ],
+    [
+     "Viento",
+     "El 12 de abril de 1934 la cumbre registró un viento de 231 mph, récord mundial hasta 1996. Hay ráfagas con fuerza de huracán unos 110 días al año"
+    ],
+    [
+     "La subida",
+     "A pie, en el Cog Railway o por la Mount Washington Auto Road"
+    ]
+   ],
+   "care": "Mount Washington State Park en la cumbre; White Mountain National Forest alrededor",
+   "anc": [
+    [
+     "El nombre abenaki de la montaña es Agiochook. Su significado toca lo sagrado, por eso aquí se nombra y no se explica.",
+     "Wikipedia"
+    ]
+   ]
+  },
+  "katahdin": {
+   "n": "Katahdin",
+   "region": "Bosques del Norte (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "Knife Edge es una cresta estrecha. No empiece a cruzarla con mal tiempo.",
+    "Quédese en el sendero por encima del límite del bosque: la tundra alpina es frágil.",
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable, y dé la vuelta si el tiempo cambia."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "5,269 pies (1,606 m), la montaña más alta de Maine"
+    ],
+    [
+     "La roca",
+     "Una masa empinada de granito, dejada al descubierto por la erosión"
+    ],
+    [
+     "El final del sendero",
+     "Su cumbre es el extremo norte del Appalachian Trail"
+    ],
+    [
+     "Knife Edge",
+     "La ruta más conocida sigue una cresta estrecha tallada por glaciares entre Pamola Peak y Baxter Peak"
+    ],
+    [
+     "Vida alpina",
+     "Una frágil tundra alpina cubre la cumbre. La mariposa Katahdin Arctic vive solo aquí y está en peligro"
+    ]
+   ],
+   "anc": [
+    [
+     "Los penobscot nombraron la montaña. Katahdin significa 'Gran Montaña'.",
+     "Wikipedia"
+    ]
+   ],
+   "care": "Baxter State Park"
+  },
+  "mount-marcy": {
+   "n": "Monte Marcy",
+   "region": "Bosques del Norte (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "Quédese en el sendero marcado y en la roca desnuda por encima del límite del bosque; las plantas alpinas se aplastan con facilidad.",
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable, y dé la vuelta si el tiempo cambia."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "5,343 pies (1,629 m), el punto más alto de Nueva York y de las montañas Adirondack"
+    ],
+    [
+     "Agua",
+     "Lake Tear of the Clouds, en su ladera, suele nombrarse como la fuente más alta del río Hudson"
+    ],
+    [
+     "Por encima de los árboles",
+     "Entre las rocas por encima del límite del bosque crecen plantas alpinas, y los Summit Stewards ayudan a los caminantes a no salirse del sendero marcado"
+    ],
+    [
+     "Frío",
+     "El frío y el viento de la cumbre frenan el crecimiento de los árboles. El mínimo histórico es de −36 °F"
+    ]
+   ],
+   "care": "High Peaks Wilderness Area, Adirondack Park"
+  },
+  "mount-mansfield": {
+   "n": "Monte Mansfield",
+   "region": "Bosques del Norte (ME, NH, VT, Adirondacks)",
+   "safe": [
+    "En la cresta, camine solo por el sendero y la roca desnuda. La tundra aquí es rara.",
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable, y dé la vuelta si el tiempo cambia."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "Unos 4,393 pies (1,339 m), el punto más alto de Vermont y de las Green Mountains"
+    ],
+    [
+     "Dónde",
+     "Noroeste de Vermont, en los condados de Chittenden y Lamoille"
+    ],
+    [
+     "Tundra de la Edad de Hielo",
+     "Uno de tres lugares de Vermont donde sobrevive verdadera tundra alpina desde las glaciaciones; quedan unos 200 acres en la cumbre"
+    ],
+    [
+     "El sendero",
+     "El Long Trail sigue la cresta principal. Una carretera de peaje de 4.5 millas también sube hasta 'The Nose'"
+    ]
+   ],
+   "care": "Mount Mansfield State Forest"
+  },
+  "slide-mountain": {
+   "n": "Montaña Slide (Catskills)",
+   "region": "Valle del Hudson y Catskills",
+   "safe": [
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable, y dé la vuelta si el tiempo cambia."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "Unos 4,180 pies (1,270 m) en los mapas, el pico más alto de los Catskills; su altura exacta nunca se ha medido oficialmente"
+    ],
+    [
+     "Dónde",
+     "Shandaken, condado de Ulster, Nueva York, en la mayor área silvestre de los Catskills (47,500 acres)"
+    ],
+    [
+     "Bosque de la cumbre",
+     "El abeto balsámico domina el bosque alto"
+    ],
+    [
+     "Un ave hallada aquí por primera vez",
+     "El zorzal de Bicknell se identificó por primera vez en su cumbre"
+    ],
+    [
+     "Agua",
+     "Los dos ramales altos del río Neversink nacen en sus laderas"
+    ]
+   ],
+   "care": "Slide Mountain Wilderness Area"
+  },
+  "cadillac-mountain": {
+   "n": "Montaña Cadillac",
+   "region": "Costa e islas de Nueva Inglaterra",
+   "safe": [
+    "El granito desnudo es resbaladizo cuando está mojado.",
+    "El viento, la lluvia, la niebla y el frío pueden llegar de repente, incluso en verano.",
+    "Quédese en los caminos marcados y fuera de las zonas acordonadas para que las plantas de la cumbre vuelvan a crecer."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "1,530 pies (466 m), descrito por el parque como el punto más alto de la costa este de EE. UU."
+    ],
+    [
+     "Primera luz",
+     "Del 7 de octubre al 6 de marzo es el primer lugar del país en ver salir el sol"
+    ],
+    [
+     "Subir en coche",
+     "Se necesita una reserva para vehículo de mediados de mayo a mediados de octubre, hecha con antelación en Recreation.gov"
+    ],
+    [
+     "Plantas de la cumbre",
+     "Las zonas acordonadas de la cima se están restaurando"
+    ]
+   ],
+   "care": "National Park Service (Acadia National Park)"
+  },
+  "grand-canyon": {
+   "n": "Gran Cañón",
+   "region": "Meseta del Colorado y región de cañones",
+   "safe": [
+    "No intente bajar del borde al río y volver en un solo día, sobre todo de mayo a septiembre. El viaje de ida y vuelta es de unas 28 millas y baja casi 6,000 pies.",
+    "En verano, camine antes de las 10 a.m. y después de las 4 p.m., y descanse a la sombra durante las horas de calor. El calor enferma o mata cada año a caminantes sin preparación, y el rescate puede tardar con calor extremo.",
+    "Quédese en el sendero. La costra viva del suelo junto a él tarda décadas en recuperarse de una sola pisada.",
+    "Lleve más agua de la que cree necesitar.",
+    "Manténgase bien lejos del borde."
+   ],
+   "facts": [
+    [
+     "Tamaño",
+     "277 millas de largo, hasta 18 millas de ancho y, en promedio, 4,000 pies de profundidad; 6,000 pies en su punto más hondo"
+    ],
+    [
+     "El río",
+     "Tallado por el río Colorado"
+    ],
+    [
+     "Vida según la altitud",
+     "Cinco zonas de vida del borde al río, desde el desierto del Bajo Sonora hasta el bosque hudsoniano"
+    ],
+    [
+     "Cuánta vida hay aquí",
+     "Más de 1,500 tipos de plantas, 355 aves, 89 mamíferos, 47 reptiles, 9 anfibios y 17 peces"
+    ],
+    [
+     "Suelo vivo",
+     "El suelo oscuro y costroso está vivo y es frágil: el parque dice que una sola pisada puede hacerlo retroceder décadas"
+    ],
+    [
+     "Edad de las rocas",
+     "Las más antiguas, en el desfiladero interior, tienen cerca de 2 mil millones de años"
+    ],
+    [
+     "Edad del cañón",
+     "El río Colorado empezó a tallarlo hace 5 a 6 millones de años"
+    ],
+    [
+     "La caída del río",
+     "El río baja unos 2,000 pies en sus 277 millas por el cañón"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan las altitudes del borde"
+    ]
+   ],
+   "care": "National Park Service (Grand Canyon National Park)"
+  },
+  "guadalupe-mountains": {
+   "n": "Montañas de Guadalupe",
+   "region": "Desierto de Chihuahua",
+   "safe": [
+    "Aquí los vientos son muy fuertes. Consulte el pronóstico antes de ir a los senderos altos.",
+    "Lleve más agua de la que cree necesitar, y en verano no camine en las horas de calor.",
+    "El sendero de Guadalupe Peak sube 3,000 pies y es exigente; la cumbre puede estar llena los fines de semana."
+   ],
+   "facts": [
+    [
+     "Un arrecife antiguo",
+     "Las montañas son un arrecife fósil de unos 265 millones de años, construido por esponjas, algas y otros seres marinos a lo largo de 400 millas de una costa antigua"
+    ],
+    [
+     "Del desierto al bosque",
+     "Abajo, el desierto de Chihuahua; bosques de robles y arces junto a los arroyos; y pino ponderosa y abeto de Douglas en las cimas"
+    ],
+    [
+     "Cuánta vida hay aquí",
+     "Más de 1,000 tipos de plantas, 60 mamíferos, 289 aves y 55 reptiles"
+    ],
+    [
+     "Viento",
+     "Vientos poderosos dan forma a este paisaje"
+    ],
+    [
+     "Punto más alto de Texas",
+     "Guadalupe Peak, 8,751 pies sobre el nivel del mar"
+    ],
+    [
+     "El arrecife",
+     "Parte del Capitan Reef, un arrecife fósil en forma de U, de 400 millas y en su mayor parte enterrado, bajo el oeste de Texas y el sureste de Nuevo México; unas 12 millas quedan a la vista en el parque"
+    ]
+   ],
+   "care": "National Park Service (Guadalupe Mountains National Park)"
+  },
+  "great-basin-ranges": {
+   "n": "Parque Nacional Great Basin (sierra Snake)",
+   "region": "Gran Cuenca",
+   "safe": [
+    "Por encima de 10,000 pies el aire es escaso. Suba despacio, beba agua y baje si se siente mal o mareado."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "El parque y la región que lo rodea van de 5,000 a 13,000 pies"
+    ],
+    [
+     "Árboles viejos",
+     "Aquí crecen antiguos pinos de conos erizados (bristlecone)"
+    ],
+    [
+     "Hielo",
+     "El parque tiene un único glaciar"
+    ],
+    [
+     "Animales",
+     "73 mamíferos, 238 aves, 18 reptiles y 8 peces en el parque y los valles vecinos, entre ellos pumas y cascanueces de Clark"
+    ],
+    [
+     "Wheeler Peak",
+     "13,063 pies, el segundo pico más alto de Nevada; el sendero a la cumbre empieza cerca de los 10,000 pies"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no describen la edad de los pinos bristlecone"
+    ]
+   ],
+   "care": "National Park Service (Great Basin National Park)"
+  },
+  "southern-sierra-nevada": {
+   "n": "Sur de la Sierra Nevada (Sequoia y Kings Canyon)",
+   "region": "Sierra Nevada",
+   "safe": [
+    "Aquí viven osos negros. Guarde toda la comida como indica el parque y nunca dé de comer a un oso.",
+    "El tiempo en la alta montaña cambia rápido. Lleve capas de ropa e impermeable."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "Los parques abarcan más de 13,000 pies, desde las estribaciones de la Sierra hasta los picos altos"
+    ],
+    [
+     "Secuoyas gigantes",
+     "Hogar de las secuoyas gigantes, cuyas arboledas dependen del fuego"
+    ],
+    [
+     "Cuevas",
+     "Más de 200 cuevas, con minerales raros, fósiles de la Edad de Hielo y animales que no se hallan en ningún otro lugar"
+    ],
+    [
+     "Animales",
+     "Casi 300 tipos de animales nativos, entre ellos osos negros y ardillas listadas alpinas"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da la altura de Mount Whitney ni la profundidad de los cañones"
+    ]
+   ],
+   "care": "National Park Service (Sequoia & Kings Canyon National Parks)"
+  },
+  "rocky-mountain-front-range": {
+   "n": "Parque Nacional de las Montañas Rocosas (Front Range)",
+   "region": "Rocosas del sur",
+   "safe": [
+    "Cada año los rayos hieren y a veces matan a personas aquí. Salga temprano, consulte el pronóstico y, si ve rayos u oye truenos, baje de cumbres, crestas y praderas abiertas y aléjese de árboles solitarios.",
+    "El mal de altura afecta a muchos visitantes. Conozca las señales (dolor de cabeza, náuseas, mareo); el único remedio es bajar a menor altitud.",
+    "Quédese en el sendero: salirse de él mata plantas, algunas de décadas o siglos de edad. Manténgase bien lejos de los wapitíes."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "Aquí la vida llega hasta los 14,000 pies sobre el nivel del mar"
+    ],
+    [
+     "Vida según la altitud",
+     "Abajo, praderas húmedas y orillas de arroyos; más arriba, bosque de hoja perenne y lagos de montaña; y en lo alto, tundra alpina"
+    ],
+    [
+     "Animales",
+     "Wapitíes, y abundante vida silvestre en los valles bajos"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da la altura de Longs Peak, la Divisoria Continental ni cuánta parte del parque es tundra"
+    ]
+   ],
+   "care": "National Park Service (Rocky Mountain National Park)"
+  },
+  "mount-rainier": {
+   "n": "Monte Rainier",
+   "region": "Cordillera de las Cascadas",
+   "safe": [
+    "El tiempo en la montaña cambia rápido. Lleve capas de ropa e impermeable, y dé la vuelta si empeora.",
+    "Quédese en los caminos de las praderas de flores."
+   ],
+   "facts": [
+    [
+     "Altura",
+     "14,410 pies, el volcán más alto de las Cascadas y el pico con más glaciares de los 48 estados contiguos"
+    ],
+    [
+     "Un volcán",
+     "Mount Rainier es un volcán, vigilado junto con el U.S. Geological Survey"
+    ],
+    [
+     "Hielo",
+     "Enormes glaciares bajan desde su cumbre"
+    ],
+    [
+     "Vida según la altitud",
+     "El clima y la altura cambian tanto en sus laderas que alberga muchos hábitats, con praderas de flores silvestres en la zona subalpina"
+    ],
+    [
+     "Presiones",
+     "El parque dice que el uso por la gente es lo que más afecta a su tierra; también nombra el fuego, las especies recién llegadas y un clima cambiante que podría afectar a sus glaciares y su agua"
+    ],
+    [
+     "Glaciares",
+     "28 glaciares principales, además de muchos parches de nieve y hielo sin nombre"
+    ],
+    [
+     "El glaciar más grande",
+     "Emmons Glacier, 4.3 millas cuadradas"
+    ],
+    [
+     "Hielo y nieve",
+     "Unas 30 millas cuadradas en total"
+    ],
+    [
+     "Crecidas desde el hielo",
+     "Los glaciares de aquí pueden soltar descargas repentinas de agua, y estas, la lluvia fuerte o un arroyo que cambia de curso pueden enviar flujos de escombros valle abajo"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan los ríos que nacen aquí"
+    ]
+   ],
+   "care": "National Park Service (Mount Rainier National Park)"
+  },
+  "mount-st-helens": {
+   "n": "Monte St. Helens",
+   "region": "Cordillera de las Cascadas",
+   "safe": [
+    "Este es un volcán activo. Consulte el estado del volcán en el USGS antes de ir.",
+    "El tiempo en la montaña cambia rápido. Lleve capas de ropa e impermeable, y dé la vuelta si empeora."
+   ],
+   "facts": [
+    [
+     "El más activo",
+     "El volcán más activo de las Cascadas, y el que más probablemente entrará en erupción en el futuro entre los volcanes de los 48 estados contiguos"
+    ],
+    [
+     "18 de mayo de 1980",
+     "El volcán perdió unos 1,300 pies de altura y se estima que 3.4 mil millones de yardas cúbicas de roca, y dejó un cráter en forma de herradura abierto hacia el norte"
+    ],
+    [
+     "Altura",
+     "9,677 pies antes de 1980; unos 8,330 pies en una medición de 2009"
+    ],
+    [
+     "La nube de ceniza",
+     "Subió unos 80,000 pies en menos de 15 minutos"
+    ],
+    [
+     "Desde entonces",
+     "Pequeñas erupciones de 1980 a 1986 formaron un domo de lava en el cráter; volvió a entrar en erupción de 2004 a 2008"
+    ]
+   ],
+   "care": "U.S. Forest Service (Mount St. Helens National Volcanic Monument); vigilado por el USGS Cascades Volcano Observatory"
+  },
+  "mount-hood": {
+   "n": "Monte Hood",
+   "region": "Cordillera de las Cascadas",
+   "safe": [
+    "Este es un volcán activo. Consulte el estado del volcán en el USGS antes de ir.",
+    "Las cumbres altas son más frías, húmedas y ventosas que los valles, en toda estación. Lleve capas de ropa e impermeable."
+   ],
+   "facts": [
+    [
+     "El más alto de Oregón",
+     "El pico más alto de Oregón y un volcán activo de las Cascadas; el USGS da su altura como 11,240 pies"
+    ],
+    [
+     "Hielo",
+     "Los glaciares y los campos de nieve permanentes cubren unas 5 millas cuadradas y guardan más de 300 millones de metros cúbicos de hielo y nieve"
+    ],
+    [
+     "Riesgo",
+     "Un volcán activo cerca de poblaciones en crecimiento, áreas de recreo y carreteras principales, por lo que supone un riesgo mayor"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan sus últimas erupciones ni el número de glaciares"
+    ]
+   ],
+   "care": "U.S. Forest Service (Mount Hood National Forest); vigilado por el USGS Cascades Volcano Observatory"
+  },
+  "olympic-mountains": {
+   "n": "Montañas Olympic",
+   "region": "Costa del Pacífico y cordilleras costeras",
+   "safe": [
+    "La marea creciente puede cubrir las rutas de playa. Consulte las horas de marea y planifique las caminatas costeras según ellas.",
+    "Cruzar arroyos y ríos es arriesgado. Cruce solo donde pueda hacerlo con seguridad, o dé la vuelta.",
+    "Andar sobre nieve tiene sus propios peligros; apréndalos antes de salir.",
+    "El tiempo aquí varía muchísimo según la estación y el lugar. Lleve capas de ropa e impermeable, y dé la vuelta si empeora.",
+    "En una emergencia, llame al 911."
+   ],
+   "facts": [
+    [
+     "Tres mundos",
+     "922,651 acres con montañas coronadas de glaciares, una costa salvaje del Pacífico y selva templada lluviosa de bosque viejo"
+    ],
+    [
+     "Por qué tanta variedad",
+     "La península está aislada, y la altura, la temperatura y la lluvia cambian bruscamente a lo largo de ella"
+    ],
+    [
+     "Vida",
+     "Cientos de tipos de animales y más de 1,100 tipos de plantas"
+    ],
+    [
+     "Fuego",
+     "Aquí los incendios ocurren de forma natural, a pesar de la lluvia abundante"
+    ],
+    [
+     "Pico más alto",
+     "Mount Olympus, 7,980 pies"
+    ],
+    [
+     "Glaciares",
+     "266 glaciares en 1982; 184 en 2009"
+    ],
+    [
+     "Hielo perdido",
+     "La superficie de glaciares bajó un 34% entre finales de los años 1970 y 2009. El Anderson Glacier casi había desaparecido en 2015, y el Lillian Glacier desapareció entre 1905 y 2010"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan cifras de lluvia ni un recuento de glaciares posterior a 2009"
+    ]
+   ],
+   "care": "National Park Service (Olympic National Park)"
+  },
+  "north-cascades": {
+   "n": "Cascadas del Norte (North Cascades)",
+   "region": "Cordillera de las Cascadas",
+   "safe": [
+    "Este es territorio de osos. Mantenga la distancia y guarde la comida como indica el parque.",
+    "Las condiciones en la montaña pueden cambiar rápido, incluso en una excursión de un día. Lleve los diez elementos esenciales, mapa y brújula, y calzado adecuado, y quédese en el sendero.",
+    "Aquí los teléfonos a menudo no tienen señal. Diga a alguien adónde va y cuándo espera volver.",
+    "Las zonas quemadas pueden ser peligrosas incluso años después de un incendio forestal.",
+    "Hay robos en vehículos en los inicios de sendero a lo largo de la State Route 20. Llévese sus objetos de valor."
+   ],
+   "facts": [
+    [
+     "Terreno empinado",
+     "Más de 9,000 pies desde el fondo de los valles hasta los picos, con glaciares en las alturas"
+    ],
+    [
+     "Lado húmedo, lado seco",
+     "Selva templada lluviosa en el húmedo lado oeste y tierra seca de pino ponderosa al este"
+    ],
+    [
+     "Plantas",
+     "Más de 1,600 tipos hallados hasta ahora"
+    ],
+    [
+     "Animales",
+     "Entre ellos ciervos y osos negros; este es territorio de osos"
+    ],
+    [
+     "Glaciares",
+     "Más de 300, la mayor cantidad de hielo de cualquier lugar de Estados Unidos fuera de Alaska"
+    ],
+    [
+     "Hielo perdido",
+     "La mayoría de sus glaciares se han reducido mucho en los últimos cien años; el parque dice que el salmón y otra vida acuática pueden pasar apuros a medida que el hielo desaparece"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan cifras de cuánto hielo se ha perdido"
+    ]
+   ],
+   "care": "National Park Service (North Cascades National Park)"
+  },
+  "glacier-national-park": {
+   "n": "Parque Nacional Glacier (Rocosas del norte)",
+   "region": "Rocosas del norte",
+   "safe": [
+    "Este es territorio de osos grizzly y osos negros. Nunca camine solo ni de noche, y guarde la comida y la basura como indica el parque.",
+    "Lleve el aerosol contra osos donde pueda alcanzarlo al instante, no dentro de la mochila, y sepa usarlo. Solo funciona a corta distancia, de unos 10 a 30 pies, y el viento, el frío, la lluvia y los años pueden debilitarlo. No sustituye a las demás precauciones.",
+    "Los lagos y arroyos están extremadamente fríos incluso en verano.",
+    "El tiempo en la montaña cambia rápido. Lleve capas de ropa e impermeable, y dé la vuelta si empeora."
+   ],
+   "facts": [
+    [
+     "Hielo que se derrite",
+     "El parque tenía más de 100 glaciares cuando fue creado en 1910. El parque dice que hoy todos se están derritiendo"
+    ],
+    [
+     "Donde se separan las aguas",
+     "Está en la cabecera de aguas que corren hacia el Pacífico, el Atlántico y la bahía de Hudson"
+    ],
+    [
+     "Animales",
+     "Borregos cimarrones, pumas, águilas y osos"
+    ],
+    [
+     "Fuego",
+     "El fuego es parte del ciclo natural del parque"
+    ],
+    [
+     "Glaciares hoy",
+     "Unos 150 glaciares a principios de los años 1900; en 2015, 26 glaciares con nombre seguían siendo lo bastante grandes (25 acres) para contar como glaciares"
+    ],
+    [
+     "Osos",
+     "En el parque viven osos grizzly y osos negros; se estiman 300 grizzlies"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan el tamaño del parque ni el número de especies"
+    ]
+   ],
+   "care": "National Park Service (Glacier National Park)"
+  },
+  "yellowstone": {
+   "n": "Yellowstone",
+   "region": "Rocosas del norte",
+   "safe": [
+    "Quédese en las pasarelas en las zonas de aguas termales. No toque el agua ni su escorrentía, y nunca nade ni se bañe en una fuente termal: una costra fina puede ocultar agua hirviente.",
+    "Si se siente mal en una zona termal, salga de inmediato.",
+    "Manténgase a 100 yardas de osos, lobos y pumas, y a 25 yardas de bisontes y wapitíes. Nunca se acerque a ellos ni les dé de comer.",
+    "Lleve aerosol contra osos, sepa usarlo y camine en grupos de tres o más.",
+    "No beba agua sin tratar, y esté atento al mal de altura.",
+    "En las carreteras es donde más gente se lastima aquí: conduzca despacio y nunca se detenga en la calzada."
+   ],
+   "facts": [
+    [
+     "Géiseres",
+     "El parque se creó sobre todo para proteger formaciones de agua caliente que incluyen cerca de la mitad de los géiseres activos del mundo"
+    ],
+    [
+     "Un volcán",
+     "Un volcán es una de las fuerzas que dieron forma a esta tierra"
+    ],
+    [
+     "Animales",
+     "67 tipos de mamíferos, 285 aves, 16 peces, 5 anfibios y 6 reptiles; entre ellos bisontes, wapitíes y picas"
+    ],
+    [
+     "Suelo caliente",
+     "En las zonas de aguas termales, una costra fina puede ocultar agua hirviente"
+    ],
+    [
+     "Espacio para los animales",
+     "El parque pide 100 yardas de distancia de osos, lobos y pumas, y 25 yardas de bisontes y wapitíes"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan las altitudes ni la caldera"
+    ]
+   ],
+   "care": "National Park Service (Yellowstone National Park)"
+  },
+  "crater-lake": {
+   "n": "Crater Lake (monte Mazama)",
+   "region": "Cordillera de las Cascadas",
+   "safe": [
+    "El tiempo en la montaña cambia rápido. Lleve capas de ropa e impermeable, y dé la vuelta si empeora.",
+    "Manténgase bien lejos del borde."
+   ],
+   "facts": [
+    [
+     "El lago más profundo",
+     "Unos 1,943 pies de profundidad, el lago más profundo de Estados Unidos"
+    ],
+    [
+     "Cómo se formó",
+     "Hace unos 7,700 años una enorme erupción vació Mount Mazama y su centro se hundió, dejando una gran cuenca"
+    ],
+    [
+     "La cuenca",
+     "De 5 a 6 millas de ancho"
+    ],
+    [
+     "Su agua",
+     "Solo lo llenan la lluvia y el deshielo; lo que entra se iguala con lo que se evapora y se filtra"
+    ],
+    [
+     "Punto más alto del borde",
+     "Hillman Peak, 8,151 pies"
+    ],
+    [
+     "Wizard Island",
+     "Un volcán dentro de la cuenca que empezó a crecer antes de que el lago se llenara"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da las plantas, los animales, las nevadas ni las indicaciones de seguridad del parque"
+    ]
+   ],
+   "care": "National Park Service (Crater Lake National Park)"
+  }
+ },
+ "caves": {
+  "russell-cave": {
+   "n": "Cueva Russell",
+   "where": "Monumento Nacional Russell Cave, cerca de Bridgeport, condado de Jackson, Alabama",
+   "formed": "Hace unos 9,000 a 12,000 años, el techo de una caverna se derrumbó bajo una ladera, abrió un sumidero y dejó la cueva al descubierto.",
+   "status": "Cerrada",
+   "statusNote": "El abrigo rocoso en la boca de la cueva está abierto a los visitantes. La cueva que sigue está cerrada para protegerla al menos desde 2002 (el parque dijo en 2012 que llevaba cerrada más de diez años).",
+   "wns": "Confirmado en el parque (condado de Jackson, Alabama), 2012",
+   "found": [
+    [
+     "Murciélagos",
+     "En el sistema de cuevas viven murciélagos, y el parque los vigila. El síndrome de la nariz blanca se confirmó en los murciélagos del parque en 2012."
+    ],
+    [
+     "Tamaño",
+     "Unos 10 km (6 millas) de galerías"
+    ],
+    [
+     "Agua",
+     "Un arroyo atraviesa la cueva; el parque también tiene dolinas y afloramientos de arenisca"
+    ],
+    [
+     "Historia humana",
+     "Uno de los registros más completos de la vida humana en el Sureste, que abarca miles de años. Entre los hallazgos que muestra el parque hay señales del uso del atlatl (lanzadardos)"
+    ],
+    [
+     "Aves",
+     "Los visitantes del sendero del parque han registrado unas 115 especies de aves"
+    ],
+    [
+     "Un refugio para la gente",
+     "La gente se refugió aquí durante unos 12,000 años, desde cerca de 10,000 a. C. hasta 1650 d. C.; guarda uno de los registros más completos de los primeros pueblos del Sureste. Los visitantes no pueden entrar en la cueva"
+    ],
+    [
+     "Cómo se abrió",
+     "Hace unos 9,000 a 12,000 años el techo de una caverna se hundió en una dolina y dejó la cueva al descubierto"
+    ]
+   ],
+   "care": "National Park Service"
+  },
+  "cathedral-caverns": {
+   "n": "Cavernas Cathedral",
+   "where": "Parque Estatal Cathedral Caverns, cerca de Grant, condado de Marshall, Alabama",
+   "formed": "Una cueva de caliza en el karst TAG; se abrió por primera vez a los visitantes en la década de 1950 con el nombre de Bats Cave y se convirtió en parque estatal en 2000.",
+   "status": "Abierta a visitas",
+   "statusNote": "Visitas guiadas todo el año; reserve con Alabama State Parks.",
+   "wns": "El hongo se ha encontrado aquí. Un investigador que estudia los murciélagos de Alabama dijo en 2017 que los murciélagos tricolores de la cueva, antes tan numerosos como en la mayor colonia del estado, casi habían desaparecido",
+   "found": [
+    [
+     "Murciélagos",
+     "En la cueva viven murciélagos tricolores (antes llamados pipistrelos orientales) y murciélagos morenos grandes"
+    ],
+    [
+     "Goliath",
+     "Una de las estalagmitas más grandes del mundo: 45 pies de alto y 243 pies de contorno"
+    ],
+    [
+     "La entrada",
+     "Unos 126 pies de ancho y 25 pies de alto, entre las más anchas de cualquier cueva turística"
+    ],
+    [
+     "Otras formaciones",
+     "Un bosque de estalagmitas, una estalagmita de 35 pies de solo unas 3 pulgadas de grosor, una pared de colada de 135 pies y una \"cascada congelada\""
+    ],
+    [
+     "Agua",
+     "Un arroyo subterráneo conocido como el Mystery River"
+    ],
+    [
+     "Historia humana",
+     "Los arqueólogos excavaron la zona de la entrada en 1988"
+    ],
+    [
+     "Temperatura",
+     "Unos 60 °F todo el año"
+    ]
+   ],
+   "care": "Alabama State Parks"
+  },
+  "ruby-falls": {
+   "n": "Ruby Falls",
+   "where": "Dentro de Lookout Mountain, Chattanooga, Tennessee",
+   "formed": "La cueva Ruby Falls no tenía entrada natural. Se encontró en 1928, mientras unos trabajadores perforaban un pozo de ascensor hacia la cueva Lookout Mountain, más antigua, que está debajo.",
+   "status": "Abierta a visitas",
+   "statusNote": "Visitas guiadas a cargo del operador; vea su página para horarios y entradas.",
+   "wns": "Aún no añadido: nuestras fuentes no dan el estado de esta cueva",
+   "found": [
+    [
+     "La cascada",
+     "Una cascada subterránea que el operador describe como la más alta y profunda abierta al público en Estados Unidos. Las alturas publicadas no coinciden (85 a 145 pies), así que aquí no se da ninguna cifra"
+    ],
+    [
+     "Formaciones",
+     "Estalactitas, estalagmitas, columnas, cortinas y coladas"
+    ],
+    [
+     "Murciélagos",
+     "Aún no se ha hallado ningún registro publicado"
+    ],
+    [
+     "Historia humana",
+     "Nombrada por Leo Lambert en honor a su esposa, Ruby; abierta a los visitantes en 1930"
+    ]
+   ],
+   "care": "Cueva turística de propiedad privada"
+  },
+  "florida-caverns": {
+   "n": "Cavernas de Florida",
+   "where": "Parque Estatal Florida Caverns, Marianna, Florida",
+   "formed": "Nuestra fuente no describe cómo se formaron las cavernas.",
+   "status": "Abierta a visitas",
+   "statusNote": "Visitas guiadas los siete días de la semana, de 9 a.m. a 4 p.m., hora del Centro. Las entradas se venden en persona el mismo día, por orden de llegada, y unas pocas en línea; las visitas pueden agotarse, así que llegue temprano. Algunas fechas de 2026 y 2027 están cerradas por mantenimiento.",
+   "wns": "No se ha hallado en Florida hasta ahora: la agencia estatal de vida silvestre no lo había encontrado en las cuevas de Florida hasta 2015, y un estudio de 2023 sobre los murciélagos cavernícolas de Florida dice que el hongo sigue sin detectarse, lo que hace del estado un posible refugio para el murciélago tricolor",
+   "found": [
+    [
+     "Formaciones",
+     "Estalactitas, estalagmitas, columnas, coladas y cortinas"
+    ],
+    [
+     "Una rareza",
+     "El único parque estatal de Florida donde los visitantes pueden hacer una visita guiada por un gran sistema de cuevas"
+    ],
+    [
+     "Hecho a mano",
+     "En los años 1930, trabajadores del Civilian Conservation Corps ampliaron las galerías a mano y construyeron el centro de visitantes"
+    ],
+    [
+     "Vida de la cueva",
+     "Nuestra fuente no describe los murciélagos ni otros animales de la cueva; falta añadirlos"
+    ]
+   ],
+   "land": "Norte de Florida y Panhandle",
+   "care": "Florida State Parks (Florida Department of Environmental Protection)"
+  },
+  "mammoth-cave": {
+   "n": "Cueva Mammoth",
+   "where": "Parque Nacional Mammoth Cave, Kentucky",
+   "formed": "Se formó en capas de caliza, en terreno kárstico a lo largo del río Green.",
+   "status": "Abierta a visitas",
+   "statusNote": "Un parque nacional. Vea la página del parque para visitas y condiciones actuales.",
+   "wns": "El síndrome de la nariz blanca, una enfermedad por hongos que mata murciélagos en América del Norte, está en la cueva. Algunas especies de murciélagos han perdido más del 90%. Todos los que salen de una visita limpian su calzado en una alfombra de bioseguridad para no llevar las esporas a otras cuevas",
+   "found": [
+    [
+     "Tamaño",
+     "La cueva más larga conocida del mundo: 426 millas cartografiadas hasta ahora"
+    ],
+    [
+     "Peces sin ojos",
+     "En las partes más profundas y oscuras de la cueva viven peces sin ojos"
+    ],
+    [
+     "Camarón de cueva de Kentucky",
+     "Aquí vive un camarón de cueva"
+    ],
+    [
+     "Murciélagos",
+     "Pequeños murciélagos pardos descansan en la cueva"
+    ],
+    [
+     "El parque",
+     "Creado en 1941; casi 53,000 acres"
+    ],
+    [
+     "Profundidad",
+     "Desde 412 pies sobre el nivel del mar en Echo River hasta 810 pies en lo alto del Elevator Shaft"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da un recuento de las especies de la cueva"
+    ]
+   ],
+   "land": "Karst de Kentucky",
+   "care": "National Park Service"
+  },
+  "howe-caverns": {
+   "n": "Cavernas Howe",
+   "where": "Howes Cave, Nueva York",
+   "formed": "Nuestra fuente no describe cómo se formó la cueva.",
+   "status": "Abierta a visitas",
+   "statusNote": "De gestión privada, con visita guiada. Las entradas se reservan en línea; llegue de 15 a 30 minutos antes. Algunas visitas solo se hacen en julio y agosto.",
+   "wns": "El síndrome de la nariz blanca se documentó por primera vez en América del Norte en el condado de Schoharie, Nueva York, donde está Howe Caverns, en 2006, y la cueva figura en los primeros registros de la enfermedad. La agencia de vida silvestre de Nueva York dice que desde entonces ha matado a más del 90 por ciento de los murciélagos en los sitios de hibernación del estado. Aprecie a los murciélagos desde lejos",
+   "found": [
+    [
+     "Profundidad",
+     "Unos 156 pies bajo tierra"
+    ],
+    [
+     "Temperatura",
+     "52 °F constantes todo el año"
+    ],
+    [
+     "La visita",
+     "Una caminata de 1.25 millas y un paseo en barca por un lago subterráneo"
+    ],
+    [
+     "Lugares con nombre",
+     "El River Styx, Balancing Rock, Titan's Temple, el Pipe Organ y el Lake of Venus, entre otros"
+    ],
+    [
+     "Vida de la cueva",
+     "Nuestra fuente no describe los murciélagos ni otros animales de la cueva; falta añadirlos"
+    ]
+   ],
+   "care": "Howe Caverns (privado)",
+   "land": "Hudson Valley y Catskills"
+  },
+  "carlsbad-caverns": {
+   "n": "Cavernas de Carlsbad",
+   "where": "Parque Nacional Carlsbad Caverns, Carlsbad, Nuevo México",
+   "formed": "Agua rica en sulfuro de hidrógeno subió por grietas en la caliza Capitan. Donde se encontró con agua de lluvia formó ácido sulfúrico, que disolvió la roca, hace entre cuatro y seis millones de años.",
+   "status": "Abierta a visitas",
+   "statusNote": "Un parque nacional. Vea la página del parque para visitas, entradas y condiciones actuales. Al llegar se hacen unas preguntas a los visitantes para mantener el síndrome de la nariz blanca fuera de la cueva.",
+   "wns": "En mayo de 2024 se halló el hongo que causa el síndrome de la nariz blanca en murciélagos miotis de las cuevas en Carlsbad Cavern y cerca de Rattlesnake Springs. El parque no dice que los murciélagos estén enfermos. Sus murciélagos de cola libre brasileños no hibernan y no se espera que sufran igual. El parque ahora limpia el equipo de espeleología antes y después de entrar, y el calzado de los visitantes. La enfermedad no daña a las personas",
+   "found": [
+    [
+     "Murciélagos",
+     "En el parque viven 17 tipos de murciélagos. La colonia principal de la caverna es de murciélagos de cola libre brasileños: unos 400,000 en el verano de 2005, y unos 793,000 de paso en la primavera y el otoño de ese año"
+    ],
+    [
+     "Otros murciélagos",
+     "También usan la caverna los miotis de las cuevas y los miotis de flecos"
+    ],
+    [
+     "Vuelo del atardecer",
+     "Cientos de miles de murciélagos de cola libre brasileños viven en la caverna de abril a octubre y salen en masa cada atardecer para alimentarse. A finales de octubre o principios de noviembre vuelan a México para pasar el invierno"
+    ],
+    [
+     "Lechuguilla Cave",
+     "La cueva más larga del parque, de más de 140 millas"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da el número de cuevas, el tamaño de la Big Room ni la temperatura de la cueva"
+    ]
+   ],
+   "land": "Desierto de Chihuahua",
+   "care": "National Park Service"
+  },
+  "kartchner-caverns": {
+   "n": "Cavernas Kartchner",
+   "where": "Parque Estatal Kartchner Caverns, a unas 9 millas al sur de Benson, Arizona",
+   "formed": "Nuestra fuente no describe cómo se formó la cueva.",
+   "status": "Abierta a visitas",
+   "statusNote": "Visitas guiadas; las entradas para la cueva pueden reservarse en línea.",
+   "wns": "El hongo prefiere cuevas más frías que Kartchner, pero en 2018 se demostró que murciélagos miotis de las cuevas como estos pueden contraer la enfermedad. El parque cuenta su colonia cada semana de abril a octubre para vigilar su salud",
+   "found": [
+    [
+     "Formaciones",
+     "Una gran columna llamada Kubla Khan en la Throne Room, y finas formaciones de 'pajitas de refresco'"
+    ],
+    [
+     "Cómo se descubrió",
+     "Gary Tenen y Randy Tufts la encontraron en noviembre de 1974 mientras buscaban una cueva que nadie hubiera hallado. Se lo contaron a los dueños del terreno, James y Lois Kartchner, en febrero de 1978"
+    ],
+    [
+     "Vida de la cueva",
+     "Nuestra fuente no describe sus murciélagos ni los meses en que la guardería de murciélagos está cerrada a las visitas; falta añadirlo"
+    ],
+    [
+     "Guardería de murciélagos",
+     "Más de 1,000 hembras de miotis de las cuevas llegan hacia finales de abril y cada una pare una cría a finales de junio o principios de julio; la colonia ha usado estas cuevas durante unos 45,000 años. La Big Room se cierra de mediados de abril a mediados de octubre para no molestar a las madres"
+    ]
+   ],
+   "land": "Sur de Arizona",
+   "care": "Arizona State Parks"
+  },
+  "oregon-caves": {
+   "n": "Cuevas de Oregón",
+   "where": "Monumento y Reserva Nacional Oregon Caves, Cave Junction, Oregón",
+   "formed": "El agua talló las cuevas en mármol macizo.",
+   "status": "Abierta a visitas",
+   "statusNote": "Un monumento nacional. Vea la página del parque para visitas y condiciones actuales.",
+   "wns": "El parque analiza a sus murciélagos para detectar la enfermedad; nuestras fuentes no dan un resultado actual",
+   "found": [
+    [
+     "Murciélagos",
+     "En las cuevas viven murciélagos, y el parque los analiza para detectar el síndrome de la nariz blanca"
+    ],
+    [
+     "En la superficie",
+     "Un bosque viejo rodea las cuevas; las ardillas listadas de Siskiyou son comunes a lo largo de los senderos"
+    ],
+    [
+     "Vida de la cueva",
+     "Aquí se refugian ocho tipos de murciélagos; los murciélagos orejudos de Townsend son los más comunes en invierno. Muchos animales de la cueva no viven en ningún otro lugar, entre ellos un insecto griloblátido (Grylloblatta siskiyouensis)"
+    ],
+    [
+     "River Styx",
+     "Un tramo de Cave Creek dentro de la cueva, la primera parte subterránea del Wild and Scenic River System del país"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan los fósiles ni los detalles de las visitas"
+    ]
+   ],
+   "land": "Costa del Pacífico y Coast Ranges",
+   "care": "National Park Service"
+  },
+  "lava-beds-caves": {
+   "n": "Cuevas de tubos de lava de Lava Beds",
+   "where": "Monumento Nacional Lava Beds, cerca de Tulelake, California",
+   "formed": "El volcán Medicine Lake ha estado activo durante unos 500,000 años; sus erupciones suaves cubrieron sus laderas de lava de basalto, que contiene muchas cuevas de tubos de lava.",
+   "status": "Abierta a visitas",
+   "statusNote": "Un monumento nacional con muchas cuevas abiertas a los visitantes. Si ha estado en cuevas o minas al este de las Rocosas, en Canadá, Europa o China, lea la guía del parque sobre el síndrome de la nariz blanca antes de entrar.",
+   "wns": "El parque pide a los visitantes que han estado en otras cuevas que sigan sus indicaciones para no traer el hongo",
+   "found": [
+    [
+     "Murciélagos",
+     "El murciélago canoso está entre los murciélagos registrados aquí"
+    ],
+    [
+     "El volcán",
+     "Medicine Lake Volcano, activo desde hace unos 500,000 años"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da el número de cuevas ni las colonias de murciélagos"
+    ]
+   ],
+   "land": "Cascadas del Sur (norte de California)",
+   "care": "National Park Service"
+  },
+  "linville-caverns": {
+   "n": "Cavernas Linville",
+   "where": "Cerca de Linville Falls, condado de McDowell, Carolina del Norte, sobre la U.S. 221",
+   "formed": "Una cueva de caliza activa dentro de Humpback Mountain, con un arroyo que la atraviesa.",
+   "status": "Abierta a visitas",
+   "statusNote": "Una cueva turística de propiedad privada con visitas guiadas. Vea su propia página para los horarios.",
+   "wns": "Aún no añadido: nuestras fuentes no dan el estado de esta cueva",
+   "found": [
+    [
+     "La única cueva turística de Carolina del Norte",
+     "El estado tiene unas 900 cuevas naturales; Linville Caverns se abrió al público el 1 de julio de 1939"
+    ],
+    [
+     "Cómo se descubrió",
+     "Pescadores locales la encontraron en 1822"
+    ],
+    [
+     "Murciélagos",
+     "Pipistrelos orientales y pequeños murciélagos pardos"
+    ],
+    [
+     "Truchas",
+     "En su arroyo subterráneo nadan truchas"
+    ]
+   ],
+   "care": "De propiedad privada",
+   "land": "Blue Ridge Mountains"
+  },
+  "lehman-caves": {
+   "n": "Cuevas Lehman",
+   "where": "Parque Nacional Great Basin, cerca de Baker, Nevada",
+   "formed": "Se formó enteramente en mármol, no en caliza, según halló el geólogo del parque. Agua ácida, probablemente sulfúrica y carbónica a la vez, ahuecó la roca.",
+   "status": "Abierta a visitas",
+   "statusNote": "Solo se ve en visitas guiadas por guardaparques. Vea la página del parque para visitas y condiciones actuales.",
+   "wns": "Es obligatorio pasar una revisión en el Lehman Caves Visitor Center. Deje fuera todo lo que haya estado en otra cueva y camine sobre la alfombra de limpieza antes de entrar",
+   "found": [
+    [
+     "Escudos",
+     "En un inventario de 2020 se contaron más de 500 escudos de cueva, un tipo raro de formación de dos placas planas; algunos miden hasta 10 pies de ancho"
+    ],
+    [
+     "Lenta en sanar",
+     "Las pajitas que crecen sobre formaciones rotas entre 1885 y 1922 miden en su mayoría menos de una pulgada, cerca de un siglo después"
+    ],
+    [
+     "Vida de la cueva",
+     "Hogar de criaturas que no se hallan en ningún otro lugar, como el pseudoescorpión de cueva de la Gran Cuenca y el milpiés de la Snake Range, y de una colonia de cría de murciélagos orejudos occidentales"
+    ]
+   ],
+   "land": "Great Basin (Snake Range)",
+   "care": "National Park Service"
+  },
+  "ape-cave": {
+   "n": "Cueva Ape",
+   "where": "Monumento Volcánico Nacional Mount St. Helens, a unas 9 millas al este de Cougar, Washington",
+   "formed": "Un tubo de lava: hace casi 2,000 años, lava de basalto muy fluida bajó por el lado sur del monte St. Helens; arriba se endureció una costra mientras la lava seguía moviéndose por debajo, y cuando se vació quedó el tubo hueco.",
+   "status": "Cerrada en invierno",
+   "statusNote": "El Servicio Forestal dice que reabre en mayo de 2027, con entradas por horario desde mediados de mayo hasta el 31 de octubre. Lleve dos luces por persona (la luz del teléfono no alumbra lo suficiente), ropa de abrigo incluso en verano y calzado firme. La cueva inferior mide unos tres cuartos de milla y es bastante fácil. La cueva superior mide unas 1.5 millas, con una pared de roca de ocho pies que hay que escalar, montones de rocas que trepar y una caminata de vuelta de 1.5 millas por la superficie. No se admiten mascotas.",
+   "wns": "Aún no añadido: el Servicio Forestal enlaza a una guía sobre el síndrome de la nariz blanca, pero nuestras fuentes no dan el estado de esta cueva",
+   "found": [
+    [
+     "Longitud",
+     "Unas 2.5 millas, el tercer tubo de lava más largo de América del Norte"
+    ],
+    [
+     "Dentro",
+     "42°F (5.6°C) todo el año, y oscuridad total"
+    ],
+    [
+     "Vida de la cueva",
+     "El limo de cueva de las paredes es la base de la cadena alimentaria de las diminutas criaturas que viven allí. Por favor, no toque las paredes ni el techo"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan las especies de murciélagos ni otros animales de cueva con nombre"
+    ]
+   ],
+   "land": "Cascadas",
+   "care": "U.S. Forest Service (Gifford Pinchot National Forest)"
+  },
+  "lost-river-boulder-caves": {
+   "n": "Lost River Gorge y Boulder Caves",
+   "where": "Lost River Reservation, Kinsman Notch, Woodstock, Nuevo Hampshire",
+   "formed": "El agua furiosa del deshielo de los glaciares de la Edad de Hielo dio forma a las cuevas de rocas, las pulió y talló enormes marmitas arqueadas en el granito.",
+   "status": "Abierta a visitas",
+   "statusNote": "Abierta de mayo a octubre; las entradas las vende el operador de la atracción. No es una cueva de caliza: son espacios entre enormes bloques de granito en un desfiladero estrecho, a los que se llega por escaleras y escalas.",
+   "wns": "Aún no añadido: nuestras fuentes no dan el estado de esta cueva",
+   "found": [
+    [
+     "El río",
+     "El arroyo que drena el extremo sur de Kinsman Notch desaparece bajo la superficie entre los bloques de roca, y de ahí el nombre de Lost River"
+    ],
+    [
+     "Resguardada",
+     "Comprado en 1912 para salvarlo de la tala, la primera reserva forestal de la Forest Society; 157 acres"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan la vida de la cueva, los murciélagos ni consejos de seguridad"
+    ]
+   ],
+   "care": "Society for the Protection of New Hampshire Forests (propietaria); White Mountains Attractions Association (operadora)",
+   "land": "North Woods (ME, NH, VT, Adirondacks)"
+  },
+  "timpanogos-cave": {
+   "n": "Cueva Timpanogos",
+   "where": "Monumento Nacional Timpanogos Cave, American Fork Canyon, Utah",
+   "formed": "Tres cuevas de caliza, Hansen Cave, Middle Cave y Timpanogos Cave, en lo alto de la pared de un cañón bajo el monte Timpanogos.",
+   "status": "De temporada",
+   "statusNote": "Suele abrir de mayo a octubre y puede cerrar por el tiempo y el estado del sendero (Visit Utah). La única entrada es un sendero pavimentado y exigente de 1.5 millas que sube 1,092 pies hasta 6,730 pies; la caminata y la visita duran unas 3.5 horas. El sendero puede ser muy caluroso en verano y cruza laderas con peligro de caída de rocas. Quédese en el sendero y nunca lance piedras. En una emergencia llame al 911.",
+   "wns": "Para mantener la enfermedad fuera, el monumento pide a los visitantes que no traigan calzado, ropa ni equipo (tampoco cámaras) que hayan estado alguna vez en cualquier cueva o mina",
+   "found": [
+    [
+     "Formaciones",
+     "Helictitas de un blanco brillante en la Chimes Chamber, antoditas y el Great Heart of Timpanogos, una formación gigante de estalactitas unidas por cortinas"
+    ],
+    [
+     "Resguardada",
+     "Declarado monumento nacional el 14 de octubre de 1922, catorce meses después de que la cueva fuera redescubierta; 250 acres"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestras fuentes no dan los murciélagos ni otra vida de la cueva"
+    ]
+   ],
+   "land": "Wasatch Range (norte de Utah)",
+   "care": "National Park Service"
+  },
+  "lewis-and-clark-caverns": {
+   "n": "Cavernas Lewis and Clark",
+   "where": "Parque Estatal Lewis and Clark Caverns, Whitehall, Montana",
+   "formed": "Una cueva de caliza. Nuestra fuente no indica cómo ni cuándo se formó.",
+   "status": "De temporada",
+   "statusNote": "Hay visitas de mayo a septiembre, y visitas a la luz de las velas en diciembre; reserve con antelación y llegue 30 minutos antes. La visita Classic es de dificultad moderada: dos horas y dos millas, una subida de 300 pies, más de 100 escalones de subida y más de 500 de bajada. La visita Paradise es fácil: unas 1.5 horas y una milla, casi toda llana. Las cavernas están mojadas y resbaladizas. En invierno las carreteras pueden tener hielo; lleve capas de ropa y calzado impermeable con buen agarre.",
+   "wns": "Para proteger a los murciélagos: si ha estado en cualquier cueva o mina en los últimos cinco años, no lleve la misma ropa, calzado o accesorios a la visita. Si no puede evitarlo, pida al personal una toallita desinfectante ese día (Montana State Parks). La página no dice si aquí se ha hallado el síndrome de la nariz blanca.",
+   "found": [
+    [
+     "Formaciones",
+     "Descrita por el parque como una de las cavernas de caliza más ricamente decoradas de América del Norte"
+    ],
+    [
+     "El parque",
+     "El primer parque estatal de Montana, 3,015 acres"
+    ],
+    [
+     "Aún no añadido",
+     "Nuestra fuente no da la temperatura interior, las especies de murciélagos ni la edad de la cueva"
+    ]
+   ],
+   "land": "Rocosas del Norte",
+   "care": "Montana Fish, Wildlife & Parks (Montana State Parks)"
+  }
+ },
+ "karst": {
+  "tag-karst": {
+   "n": "Karst TAG (Tennessee–Alabama–Georgia)",
+   "facts": [
+    [
+     "Cuevas conocidas",
+     "Más de 14,000: unas 9,200 en Tennessee, 4,800 en Alabama y 600 en Georgia"
+    ],
+    [
+     "Vida de las cuevas",
+     "El noreste de Alabama se considera el lugar más importante de América del Norte para los animales de cueva"
+    ],
+    [
+     "Un redescubrimiento",
+     "El cangrejo de río de Shelta Cave, que se temía extinto y no se veía desde 1988, fue avistado de nuevo en 2022"
+    ],
+    [
+     "Cómo se forma",
+     "El agua de lluvia, ligeramente ácida, disuelve la caliza y talla cuevas, dolinas y arroyos que desaparecen"
+    ]
+   ]
+  }
+ }
+}

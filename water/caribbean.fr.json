@@ -1,0 +1,744 @@
+{
+ "meta": {
+  "seasonsText": "Les îles n'ont ni printemps, ni été, ni automne, ni hiver. Les mois les plus secs vont en général de décembre à mars, les pluies sont plus régulières d'avril à novembre et la saison des ouragans va du 1er juin au 30 novembre. À El Yunque, il pleut toute l'année.",
+  "ancList": "Rien n'a encore été ajouté au-delà des noms en usage. Les savoirs taïnos et des autres peuples caribéens viendront uniquement de sources publiées et nommées, attribuées au peuple concerné.",
+  "ancEntry": "Rien n'a encore été ajouté.",
+  "checked": "Vérifié le 24 novembre 2026.",
+  "warnNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "ancNote": "Traduction automatique : cette page, y compris ses consignes de sécurité, a été traduite par machine et n'a pas encore été relue par une personne maîtrisant la langue. En cas de doute, consultez la page en anglais. Certains détails restent en anglais.",
+  "firstSet": "Première série.",
+  "contentNote": "Seuls les textes d'introduction sont traduits ; les faits détaillés sont encore en anglais.",
+  "about": "L'eau en surface et sous terre à Porto Rico et aux Îles Vierges des États-Unis : aquifères calcaires, réservoirs de montagne et îles qui vivent de la pluie recueillie sur les toits.",
+  "pilot": "Sept fiches, dont les citernes des maisons et les étangs salés. Viendront ensuite les rivières, les réservoirs, les réseaux d'eau potable par commune et les sites en cours de dépollution.",
+  "kindTitle": "Comment aider",
+  "foot": "Pour apprendre, pas pour analyser. Cet atlas ne dit jamais que l'eau est sûre à boire ou pour se baigner. Renseignez-vous auprès de votre service des eaux, du service de santé ou d'un laboratoire certifié. L'absence d'alerte ici ne veut pas dire absence de problème.",
+  "anc": [
+   "Le mot hurricane vient, par l'espagnol huracán, de la langue Taíno."
+  ]
+ },
+ "entries": {
+  "pr-water": {
+   "intro": "La plupart des Portoricains boivent de l'eau stockée dans des réservoirs de montagne. Deux grands aquifères, un sous chaque côte, fournissent une bonne partie du reste.",
+   "kind": "Approvisionnement en eau",
+   "pill": "Surtout des réservoirs",
+   "facts": [
+    [
+     "D'où vient l'eau",
+     "La plupart des habitants sont alimentés par des réservoirs d'eau de surface"
+    ],
+    [
+     "Les principaux aquifères",
+     "Le système aquifère calcaire de la côte nord et l'aquifère de la plaine alluviale de la côte sud sont les plus étendus et les plus utilisés"
+    ],
+    [
+     "Le suivi",
+     "L'USGS gère environ 929 stations d'eau en temps réel en Floride, à Porto Rico et aux Îles Vierges des États-Unis"
+    ]
+   ],
+   "warn": [
+    "Après un ouragan ou une inondation, suivez les avis de votre service des eaux et du service de santé avant de boire l'eau du robinet ou du puits.",
+    "Ne buvez pas d'eau de rivière ou de source non traitée, aussi claire qu'elle paraisse."
+   ],
+   "n": "L'eau de Puerto Rico en un coup d'œil"
+  },
+  "north-coast-limestone-aquifer": {
+   "intro": "De l'eau qui circule dans les grottes et les conduits du karst du nord de Porto Rico. La même ouverture qui la rend riche en eau laisse les pollutions voyager loin.",
+   "kind": "Aquifère",
+   "pill": "Solvants détectés",
+   "facts": [
+    [
+     "Ce qu'il fournit",
+     "L'eau souterraine du karst a fourni 8 pour cent de la production d'eau de Porto Rico en 2005"
+    ],
+    [
+     "Ce qu'on y a trouvé",
+     "Des solvants industriels (composés chlorés comme le TCE et le PCE) ont été détectés sur 471 des 615 sites échantillonnés (76 pour cent) entre 1982 et 2013"
+    ],
+    [
+     "Au-dessus du seuil sanitaire",
+     "319 des 615 sites (52 pour cent) ont eu au moins une mesure au-dessus du seuil sanitaire de l'eau potable sur cette période"
+    ],
+    [
+     "Où",
+     "Deux zones ressortent, près du site de dépollution d'Upjohn et des puits publics de Vega Alta ; les niveaux baissent"
+    ],
+    [
+     "Pourquoi cela dure",
+     "Le karst stocke la pollution et la relâche lentement pendant longtemps"
+    ],
+    [
+     "Dans l'eau du robinet et des puits",
+     "Une étude plus récente a trouvé des mélanges de nitrates, de phtalates et de solvants dans des échantillons d'eau souterraine et d'eau du robinet de la région"
+    ]
+   ],
+   "warn": [
+    "Si vous utilisez un puits privé dans le karst du nord, faites-le analyser par un laboratoire certifié ; personne d'autre ne le fait pour vous.",
+    "Si vous êtes enceinte ou avez un bébé à la maison, demandez à votre service des eaux son dernier rapport sur la qualité de l'eau."
+   ],
+   "n": "Système aquifère calcaire de la côte nord"
+  },
+  "south-coast-aquifer": {
+   "intro": "Du sable et du gravier sous la plaine sèche du sud, pompés pour les fermes et les villes.",
+   "kind": "Aquifère",
+   "pill": "Sous pression",
+   "facts": [
+    [
+     "Niveaux abaissés",
+     "Une étude de 55 puits en 2014 a trouvé une cuvette de niveaux d'eau abaissés près de Santa Isabel, et une plus petite et plus profonde à l'ouest"
+    ],
+    [
+     "La part des villes",
+     "Il fournissait environ la moitié de l'eau publique de la côte sud"
+    ],
+    [
+     "Niveaux actuels",
+     "L'USGS publie la profondeur de l'eau des puits d'observation de la côte sud"
+    ]
+   ],
+   "warn": [
+    "Près de la côte, un pompage intense peut attirer l'eau salée dans les puits. Si l'eau du puits devient salée, arrêtez de la boire et faites-la analyser."
+   ],
+   "n": "Aquifère de la côte sud"
+  },
+  "vi-water": {
+   "intro": "Les Îles Vierges n'ont presque pas de rivières. On y vit de la pluie recueillie des toits dans des citernes, d'eau de mer dessalée et d'un peu d'eau souterraine.",
+   "kind": "Approvisionnement en eau",
+   "pill": "Toujours rare",
+   "facts": [
+    [
+     "Trois sources",
+     "La pluie recueillie, l'eau souterraine et le dessalement couvrent ensemble les besoins des îles"
+    ],
+    [
+     "La part de l'eau souterraine",
+     "Les puits fournissaient 18 pour cent de l'eau utilisée"
+    ],
+    [
+     "Saint-John",
+     "L'eau a toujours manqué à Saint-John"
+    ],
+    [
+     "Qualité",
+     "Une grande partie de l'eau souterraine est trop salée ou trop chargée en minéraux pour répondre aux normes sanitaires de l'eau potable sans traitement"
+    ]
+   ],
+   "warn": [
+    "L'eau de citerne est la pluie de votre toit. Demandez au Department of Health des îles Vierges comment garder une citerne propre et comment traiter l'eau avant de la boire.",
+    "Après une tempête, vérifiez la citerne pour les embruns, les débris et les animaux morts avant d'utiliser l'eau."
+   ],
+   "n": "L'eau dans les îles Vierges",
+   "local": "Citernes, puits et la mer"
+  },
+  "kingshill-aquifer": {
+   "intro": "Un calcaire tendre sous le centre et le sud-ouest de Sainte-Croix, et le seul aquifère d'une taille réelle aux Îles Vierges des États-Unis.",
+   "kind": "Aquifère",
+   "pill": "Petit et saumâtre",
+   "facts": [
+    [
+     "Ce qu'il donne",
+     "De petites quantités d'eau de qualité médiocre, mais une grande part de l'eau publique et industrielle de Sainte-Croix"
+    ],
+    [
+     "Réserve saumâtre",
+     "Avec le dessalement, son eau saumâtre est devenue une source possible (estimée à 35 milliards de gallons récupérables)"
+    ]
+   ],
+   "warn": [
+    "Ne buvez pas l'eau de puits à St. Croix sans la traiter ni l'analyser."
+   ],
+   "n": "Aquifère de Kingshill"
+  },
+  "vi-cisterns": {
+   "intro": "La plupart des maisons des Îles Vierges boivent la pluie recueillie sur le toit et stockée dans une citerne sous la maison ou à côté. Cette eau n'est pas traitée, sauf si vous la traitez.",
+   "status": "Environ 90 pour cent des foyers dépendent des citernes. Dans une étude de 400 foyers en 2019, environ quatre citernes sur cinq contenaient E. coli.",
+   "facts": [
+    [
+     "Combien de foyers",
+     "Environ 90 pour cent des maisons des Îles Vierges des États-Unis dépendent de citernes d'eau de pluie comme principale source d'eau"
+    ],
+    [
+     "Ce qu'a trouvé l'étude de 2019",
+     "Environ 80 pour cent des citernes, et 58 pour cent des échantillons du robinet de cuisine alimenté par citerne, étaient positifs à E. coli"
+    ],
+    [
+     "Germes trouvés",
+     "Dans 47 foyers analysés de plus près : Cryptosporidium dans 36 pour cent, Salmonella dans 32, Naegleria dans 30, contamination par eaux usées ou fosse septique dans 9 et Leptospira dans 6"
+    ],
+    [
+     "La boire telle quelle",
+     "Des études antérieures du Département de la santé ont trouvé qu'environ 18 pour cent des foyers boivent l'eau de citerne sans la traiter"
+    ],
+    [
+     "Après les tempêtes",
+     "Inondations et ouragans peuvent entraîner germes ou produits chimiques dans les citernes"
+    ]
+   ],
+   "kindly": [
+    "Gardez propres les gouttières, le filtre d'entrée et le dispositif de premières eaux ; enlevez les débris tous les 7 jours ou dès que vous en voyez.",
+    "Avant une tempête, remplissez la citerne et fermez-la aux eaux de tempête.",
+    "Pour de l'aide, appelez le DPNR au 340-773-1082."
+   ],
+   "kind": "Approvisionnement en eau",
+   "pill": "Traiter avant de boire",
+   "warn": [
+    "N'utilisez pas l'eau de citerne non traitée pour boire, laver les fruits et légumes, vous brosser les dents, vous rincer le nez, laver des plaies ouvertes ou vous baigner. Traitez-la ou utilisez de l'eau en bouteille.",
+    "Pour traiter de petites quantités : faites bouillir une minute, ou ajoutez 8 gouttes (1/8 de cuillère à café) d'eau de Javel ménagère ordinaire par gallon d'eau claire (16 gouttes si elle est trouble), mélangez et attendez 30 minutes. Traitez un gallon ou moins à la fois.",
+    "Les filtres ordinaires à sédiments, de réfrigérateur, de robinet et de carafe n'éliminent pas ces germes. Un système UV bien entretenu fonctionne ; un système de chloration tue la plupart des germes, mais pas Cryptosporidium.",
+    "Après un ouragan ou une inondation, l'eau peut ne pas être sûre même si elle paraît claire ; nettoyez et désinfectez la citerne avant de la réutiliser."
+   ],
+   "n": "Citernes domestiques",
+   "local": "Citernes"
+  },
+  "vi-salt-ponds": {
+   "intro": "Des étangs peu profonds derrière la plage, séparés de la baie par une levée de débris de récif et de sable de tempête, bordés de mangroves. Ils retiennent la boue qui descend des collines avant qu'elle n'atteigne le récif.",
+   "status": "Beaucoup sont menacés par les constructions, les remblais et l'érosion des chantiers en amont.",
+   "facts": [
+    [
+     "Leur formation",
+     "Une baie est peu à peu fermée par une levée de débris de récif ; le sable des tempêtes s'y accumule et la mangrove la recouvre. L'étang ne communique plus avec la mer que par infiltration souterraine"
+    ],
+    [
+     "Ce que contient l'eau",
+     "Les étangs de Saint-John sont surtout de l'eau de mer évaporée ; ceux des Îles Vierges britanniques étaient pour la plupart plus salés que la mer (plus de 50 pour mille) et variaient fortement avec la pluie et la sécheresse"
+    ],
+    [
+     "Gardiens du récif",
+     "Ils retiennent sédiments, nitrates et phosphates avant qu'ils n'atteignent la mer, protégeant les récifs coralliens"
+    ],
+    [
+     "La vie",
+     "Mangroves, mouches des saumures, escargots, crabes, mulets, chauves-souris et oiseaux comme les chevaliers, échasses d'Amérique, pluviers de Wilson et canards des Bahamas"
+    ],
+    [
+     "Tampons contre les tempêtes",
+     "Étangs et mangroves atténuent la houle des ouragans"
+    ],
+    [
+     "Constructions",
+     "À Saint-John, les baies et récifs sous des pentes construites ont reçu plus de sédiments que ceux sous des pentes non construites"
+    ]
+   ],
+   "kindly": [
+    "Ne remblayez pas, ne drainez pas et ne jetez rien dans un étang salé.",
+    "Quand vous construisez en hauteur, empêchez la terre de descendre ; la boue comble les étangs et étouffe les récifs.",
+    "Observez les oiseaux depuis le bord ; échasses et pluviers nichent sur la rive."
+   ],
+   "kind": "Étang salé",
+   "pill": "Plus salé que la mer",
+   "n": "Étangs salés",
+   "local": "Étangs salés"
+  },
+  "pr-san-juan-reservoirs": {
+   "n": "Les réservoirs de San Juan",
+   "intro": "Deux lacs de barrage dans les collines au sud de San Juan, qui donnent l'eau des foyers de l'agglomération.",
+   "status": "Les deux servent à l'usage domestique de l'agglomération. La boue qui descend des collines réduit sans cesse ce qu'ils peuvent contenir.",
+   "facts": [
+    [
+     "Lago Loíza (Carraízo)",
+     "Construit en 1953 par l'Autorité des aqueducs et égouts à Trujillo Alto ; il dessert l'agglomération"
+    ],
+    [
+     "Lago La Plata",
+     "Construit en 1974 à Comerío ; environ 7 milles de long et jusqu'à 100 pieds de profondeur ; il dessert aussi l'agglomération"
+    ],
+    [
+     "D'où vient l'eau du Lago Loíza",
+     "Le Río Grande de Loíza et le Río Gurabo apportent environ 89 % de l'eau entrante"
+    ],
+    [
+     "La boue prend la place",
+     "En 1994, le Lago Loíza contenait 53 % de ce qu'il contenait en 1953 ; il perd environ 1,1 % par an"
+    ],
+    [
+     "Dragué",
+     "Il a été dragué en 1997 ; une étude de 2004 a trouvé plus de place qu'en 1994"
+    ],
+    [
+     "Sur toute l'île",
+     "Quatorze réservoirs étudiés par l'USGS ont perdu de 12 à 81 % de leur capacité d'origine"
+    ]
+   ],
+   "kindly": [
+    "Gardez la terre sur les collines : couvrez le sol nu et replantez après un défrichage, pour que moins de boue arrive aux rivières et aux réservoirs.",
+    "Économisez l'eau en saison sèche, quand les réservoirs baissent."
+   ],
+   "kind": "Réservoir",
+   "pill": "Se remplit de vase"
+  },
+  "pr-supply-reservoirs": {
+   "n": "Les autres grands réservoirs de Porto Rico",
+   "intro": "Les autres grands lacs d'eau potable de l'île, des collines du nord-ouest à la côte sud.",
+   "status": "L'USGS cite huit grands réservoirs d'eau potable, qui fournissent près de 45 % de l'eau publique. La boue les remplit.",
+   "facts": [
+    [
+     "Ce qu'ils fournissent",
+     "Près de 45 % de l'eau publique vient des huit grands réservoirs"
+    ],
+    [
+     "Guajataca",
+     "Construit de 1919 à 1928 à Isabela ; il dessert presque tout le nord-ouest et un réseau d'irrigation"
+    ],
+    [
+     "Caonillas et Dos Bocas",
+     "Caonillas (1948, Utuado) produit de l'électricité, puis son eau rejoint le Lago Dos Bocas"
+    ],
+    [
+     "Toa Vaca",
+     "Achevé en 1972 à Villalba ; environ 4 milles de long et jusqu'à 150 pieds de profondeur"
+    ],
+    [
+     "Cerrillos",
+     "À Ponce, commencé en 1983 par le Corps des ingénieurs de l'armée américaine pour l'eau domestique et la lutte contre les crues"
+    ],
+    [
+     "Cidra",
+     "Environ 3 milles de long ; il dessert la population de l'agglomération"
+    ],
+    [
+     "Se remplit plus vite que prévu",
+     "Le Lago Dos Bocas, comme le Lago Loíza, se remplit de sédiments plus vite que prévu à sa construction"
+    ],
+    [
+     "Ouragans",
+     "Les ouragans Hortense et Georges ont fortement réduit la capacité de Caonillas et de Dos Bocas"
+    ]
+   ],
+   "kindly": [
+    "Gardez la terre sur les collines : couvrez le sol nu et replantez après un défrichage, pour que moins de boue arrive aux rivières et aux réservoirs.",
+    "Économisez l'eau en saison sèche, quand les réservoirs baissent."
+   ],
+   "kind": "Réservoir",
+   "pill": "Se remplit de vase"
+  },
+  "rio-de-la-plata": {
+   "intro": "La plus longue rivière de Porto Rico. Elle naît dans la Sierra de Cayey et coule vers le nord jusqu'à la mer à Dorado.",
+   "status": "Elle remplit le Lago Carite et le Lago La Plata en chemin. Les villes riveraines, surtout Comerío, sont inondées par les fortes pluies.",
+   "facts": [
+    [
+     "La plus longue",
+     "La plus longue rivière de Porto Rico ; elle traverse notamment Cayey, Comerío, Naranjito, Toa Alta, Toa Baja et Dorado"
+    ],
+    [
+     "Sa source",
+     "Sur le versant ouest du mont Santa, dans la Sierra de Cayey"
+    ],
+    [
+     "Réservoirs",
+     "Son cours supérieur alimente le Lago Carite ; plus bas, elle forme le Lago La Plata"
+    ],
+    [
+     "Crues",
+     "Une tempête a déversé 17,5 pouces de pluie sur Comerío, presque tout en 24 heures environ, avec crues et glissements de terrain le long de la rivière"
+    ],
+    [
+     "Vieux pont",
+     "Le pont Arenas à Cayey, un pont d'acier de 1894, est toujours en service"
+    ]
+   ],
+   "kindly": [
+    "Laissez arbres et broussailles sur les berges ; leurs racines tiennent la terre.",
+    "Ne jetez pas de déchets dans les rivières, ruisseaux ou fossés ; ils finissent dans les réservoirs et la mer."
+   ],
+   "kind": "Rivière",
+   "pill": "Crues rapides",
+   "warn": [
+    "Ici, les rivières montent vite et sans prévenir quand il pleut dans les montagnes, même sous un ciel dégagé. Sortez de l'eau au premier signe d'eau qui monte, devient boueuse ou charrie des débris, et ne traversez jamais une route ou un gué inondés.",
+    "L'eau des rivières et ruisseaux peut transmettre la leptospirose, un germe propagé par l'urine des animaux ; le risque est le plus élevé après de fortes pluies et des inondations. Couvrez les coupures, n'avalez pas l'eau de rivière et ne mettez pas la tête sous l'eau, et voyez un médecin en cas de fièvre, de douleurs ou d'yeux rouges ensuite."
+   ]
+  },
+  "rio-grande-de-loiza": {
+   "intro": "La rivière au plus fort débit de Porto Rico. Elle naît dans la Sierra de Cayey au-dessus de San Lorenzo et rejoint la mer à Loíza.",
+   "status": "Elle remplit le Lago Loíza, principal réservoir de la région de San Juan, et déborde à Caguas lors des fortes pluies.",
+   "facts": [
+    [
+     "Le plus fort débit",
+     "La rivière au plus grand volume d'eau de Porto Rico"
+    ],
+    [
+     "Le plus grand bassin",
+     "Son bassin, d'environ 751 km², est le plus grand de l'île"
+    ],
+    [
+     "Son cours",
+     "Environ 64 km à travers San Lorenzo, Caguas, Gurabo, Trujillo Alto, Carolina, Canóvanas et Loíza"
+    ],
+    [
+     "L'eau de San Juan",
+     "Avec le Río Gurabo, elle apporte environ 89 % de l'eau qui entre dans le Lago Loíza"
+    ],
+    [
+     "Cartes des crues",
+     "L'USGS a cartographié les crues sur 2,7 milles de la rivière à Caguas"
+    ]
+   ],
+   "kindly": [
+    "Laissez arbres et broussailles sur les berges ; leurs racines tiennent la terre.",
+    "Ne jetez pas de déchets dans les rivières, ruisseaux ou fossés ; ils finissent dans les réservoirs et la mer."
+   ],
+   "kind": "Rivière",
+   "pill": "Le plus fort débit",
+   "warn": [
+    "Ici, les rivières montent vite et sans prévenir quand il pleut dans les montagnes, même sous un ciel dégagé. Sortez de l'eau au premier signe d'eau qui monte, devient boueuse ou charrie des débris, et ne traversez jamais une route ou un gué inondés.",
+    "L'eau des rivières et ruisseaux peut transmettre la leptospirose, un germe propagé par l'urine des animaux ; le risque est le plus élevé après de fortes pluies et des inondations. Couvrez les coupures, n'avalez pas l'eau de rivière et ne mettez pas la tête sous l'eau, et voyez un médecin en cas de fièvre, de douleurs ou d'yeux rouges ensuite."
+   ]
+  },
+  "rio-grande-de-arecibo": {
+   "intro": "Une rivière des montagnes du centre qui creuse une gorge profonde dans le karst du nord pour atteindre la mer à Arecibo.",
+   "status": "Les barrages de Caonillas et de Dos Bocas retiennent son eau. Les cetí remontent toujours de la mer par son embouchure.",
+   "facts": [
+    [
+     "Taille",
+     "Deuxième par le débit après la Loíza, et quatrième plus longue de Porto Rico"
+    ],
+    [
+     "La gorge",
+     "Elle traverse une gorge d'environ 200 m de profondeur et de 800 à 1 200 m de large"
+    ],
+    [
+     "Barrages",
+     "Le barrage et le réservoir de Dos Bocas (1943) sont reliés au réservoir de Caonillas, plus grand, en amont"
+    ],
+    [
+     "Montée des cetí",
+     "Une montée de jeunes poissons à son embouchure a été estimée entre 7,3 et 9,4 millions"
+    ]
+   ],
+   "kindly": [
+    "Laissez arbres et broussailles sur les berges ; leurs racines tiennent la terre.",
+    "Ne jetez pas de déchets dans les rivières, ruisseaux ou fossés ; ils finissent dans les réservoirs et la mer."
+   ],
+   "kind": "Rivière",
+   "pill": "Barré en amont",
+   "warn": [
+    "Ici, les rivières montent vite et sans prévenir quand il pleut dans les montagnes, même sous un ciel dégagé. Sortez de l'eau au premier signe d'eau qui monte, devient boueuse ou charrie des débris, et ne traversez jamais une route ou un gué inondés.",
+    "L'eau des rivières et ruisseaux peut transmettre la leptospirose, un germe propagé par l'urine des animaux ; le risque est le plus élevé après de fortes pluies et des inondations. Couvrez les coupures, n'avalez pas l'eau de rivière et ne mettez pas la tête sous l'eau, et voyez un médecin en cas de fièvre, de douleurs ou d'yeux rouges ensuite."
+   ]
+  },
+  "rio-grande-de-anasco": {
+   "intro": "Une rivière de l'ouest qui naît dans la Cordillera Central, à l'ouest d'Adjuntas, et rejoint le passage de la Mona au nord de Mayagüez.",
+   "status": "Son eau est souvent en dessous des normes de qualité, et la plaine côtière est inondée lors des grosses tempêtes.",
+   "facts": [
+    [
+     "Son cours",
+     "Environ 40 milles (64 km) vers l'ouest jusqu'au passage de la Mona, à 4 milles au nord de Mayagüez"
+    ],
+    [
+     "Villes",
+     "Elle traverse Las Marías, San Sebastián, Añasco et Mayagüez"
+    ],
+    [
+     "Son bassin",
+     "Elle draine environ 468 km², surtout des fermes, des pâturages et des forêts"
+    ],
+    [
+     "Qualité de l'eau",
+     "Une étude universitaire indique que la rivière ne respecte pas les normes de qualité de l'eau"
+    ],
+    [
+     "Nom taïno",
+     "Les Taïnos l'appelaient Río Guaorabo"
+    ]
+   ],
+   "kindly": [
+    "Laissez arbres et broussailles sur les berges ; leurs racines tiennent la terre.",
+    "Ne jetez pas de déchets dans les rivières, ruisseaux ou fossés ; ils finissent dans les réservoirs et la mer."
+   ],
+   "kind": "Rivière",
+   "pill": "Crues rapides",
+   "warn": [
+    "Ici, les rivières montent vite et sans prévenir quand il pleut dans les montagnes, même sous un ciel dégagé. Sortez de l'eau au premier signe d'eau qui monte, devient boueuse ou charrie des débris, et ne traversez jamais une route ou un gué inondés.",
+    "L'eau des rivières et ruisseaux peut transmettre la leptospirose, un germe propagé par l'urine des animaux ; le risque est le plus élevé après de fortes pluies et des inondations. Couvrez les coupures, n'avalez pas l'eau de rivière et ne mettez pas la tête sous l'eau, et voyez un médecin en cas de fièvre, de douleurs ou d'yeux rouges ensuite."
+   ]
+  },
+  "laguna-tortuguero": {
+   "intro": "Une lagune peu profonde derrière les dunes de la côte nord, entre Vega Baja et Manatí ; c'est la plus grande lagune naturelle d'eau douce de l'île.",
+   "status": "Réserve naturelle depuis 1979. Une étude de l'USGS publiée en 2006 a trouvé que son eau respectait les normes de qualité de Porto Rico.",
+   "facts": [
+    [
+     "Taille",
+     "Environ 220 hectares et 1,2 m de profondeur moyenne ; d'un peu saumâtre à douce"
+    ],
+    [
+     "Rare",
+     "L'une des deux seules lagunes naturelles d'eau douce de Porto Rico"
+    ],
+    [
+     "Volume",
+     "Environ 708 millions de gallons"
+    ],
+    [
+     "Réserve",
+     "Créée en 1979 par le programme de la zone côtière de Porto Rico"
+    ],
+    [
+     "Usagers",
+     "La pêche de loisir est l'une des activités principales"
+    ]
+   ],
+   "kindly": [
+    "Remportez vos déchets.",
+    "Pêchez pour la table, et prenez seulement ce qu'il vous faut."
+   ],
+   "kind": "Lagune",
+   "pill": "Lagune d'eau douce"
+  },
+  "cano-tiburones": {
+   "intro": "Un immense marais de la côte nord, entre le Río Grande de Arecibo et le Río Grande de Manatí, alimenté par le karst.",
+   "status": "Une partie est réserve naturelle. Après l'ouragan María, il a reçu l'eau de crue des deux rivières et a atténué les inondations des villes côtières voisines.",
+   "facts": [
+    [
+     "Taille",
+     "Environ 7 000 cuerdas ; l'une des plus grandes zones humides estuariennes de Porto Rico"
+    ],
+    [
+     "Eau douce",
+     "Il abrite la plus grande zone humide d'eau douce de Porto Rico"
+    ],
+    [
+     "Réserve",
+     "3 805 cuerdas sont devenues réserve naturelle le 16 octobre 1998"
+    ],
+    [
+     "Après María",
+     "Il a reçu une grande partie de l'eau des rivières Manatí et Arecibo, atténuant les crues dans des villes comme Barceloneta"
+    ],
+    [
+     "Nouveaux venus",
+     "Des caïmans à lunettes et des pythons réticulés introduits y vivent désormais"
+    ]
+   ],
+   "kindly": [
+    "Observez les oiseaux depuis les sentiers et la berge ; n'entrez pas dans le marais à pied ni en véhicule.",
+    "Ne jetez pas de déchets dans les rivières, ruisseaux ou fossés ; ils finissent dans les réservoirs et la mer."
+   ],
+   "kind": "Zone humide",
+   "pill": "Amortit les crues",
+   "warn": [
+    "Des caïmans vivent dans ces eaux. Gardez enfants et animaux de compagnie loin du bord, et ne les nourrissez pas et ne vous en approchez pas."
+   ]
+  },
+  "vega-alta-wells": {
+   "n": "Puits publics de Vega Alta",
+   "intro": "Le champ de puits qui alimente Vega Alta. En 1983, tous ses puits contenaient des solvants industriels.",
+   "status": "Sur la liste nationale de dépollution de l'EPA depuis 1984. L'eau souterraine est pompée et traitée pendant la dépollution.",
+   "facts": [
+    [
+     "Ce qu'on a trouvé",
+     "En 1983, les cinq puits desservant 28 500 personnes contenaient des solvants chlorés ; le puits Ponderosa a été fermé en janvier"
+    ],
+    [
+     "Le champ de puits",
+     "Environ 15 puits actifs et 6 inactifs sur 50 acres, fournissant environ 11 millions de gallons par jour"
+    ],
+    [
+     "Traitement",
+     "Environ 20 millions de gallons sont traités chaque mois"
+    ],
+    [
+     "Toujours suivi",
+     "L'EPA a lancé son cinquième bilan quinquennal du site en octobre 2018"
+    ]
+   ],
+   "kind": "Site en dépollution",
+   "pill": "Eau traitée",
+   "warn": [
+    "Si vous utilisez un puits privé près de Vega Alta, faites-le analyser avant d'en boire."
+   ]
+  },
+  "barceloneta-landfill": {
+   "n": "Décharge de Barceloneta",
+   "intro": "Une décharge fermée à Florida Afuera, Barceloneta, où des déchets dangereux ont fini dans des dolines du karst.",
+   "status": "Des déchets ont été retirés, la décharge a été recouverte et l'eau souterraine est toujours surveillée, car les maisons voisines boivent l'eau publique des puits.",
+   "facts": [
+    [
+     "Ce qu'il y a",
+     "Environ 300 tonnes de déchets dangereux dans trois dolines sans revêtement"
+    ],
+    [
+     "D'où ils viennent",
+     "Elle recevait des ordures municipales et des déchets industriels et pharmaceutiques, qui ont pollué le sol et l'eau souterraine"
+    ],
+    [
+     "Dépollution",
+     "Retrait de déchets, surveillance de l'eau souterraine et couverture ; sur la liste nationale de l'EPA depuis 1983"
+    ],
+    [
+     "Voisins",
+     "Les maisons voisines reçoivent une eau publique tirée de puits"
+    ],
+    [
+     "Usage futur",
+     "L'EPA a étudié un projet solaire de 4,1 mégawatts sur le site"
+    ]
+   ],
+   "kind": "Site en dépollution",
+   "pill": "Recouvert"
+  },
+  "cabo-rojo-groundwater": {
+   "n": "Eau souterraine de Cabo Rojo",
+   "intro": "Des solvants de pressings et d'une imprimerie ont atteint des puits publics à Cabo Rojo.",
+   "status": "L'EPA indique que l'eau de puits distribuée aux foyers respecte aujourd'hui les normes d'eau potable. Les travaux sur les sources sont en cours.",
+   "facts": [
+    [
+     "Ce qu'on a trouvé",
+     "Des analyses de 2002 à 2006 ont trouvé les solvants PCE et TCE dans des puits publics, surtout le puits Ana María"
+    ],
+    [
+     "Qui il dessert",
+     "Les six puits du réseau Cabo Rojo Urbano desservaient environ 48 500 personnes"
+    ],
+    [
+     "Sources probables",
+     "Des solvants ont été trouvés dans deux pressings et une imprimerie"
+    ],
+    [
+     "Plan de dépollution",
+     "Adopté en 2019 ; les travaux de terrain à l'ancien pressing et à l'imprimerie ont commencé en 2023"
+    ],
+    [
+     "Bilan de santé",
+     "L'ATSDR a signalé de faibles niveaux de ces produits dans des puits municipaux (2012)"
+    ]
+   ],
+   "kind": "Site en dépollution",
+   "pill": "En dépollution"
+  },
+  "vega-baja-waste-site": {
+   "n": "Ancienne décharge de Vega Baja",
+   "intro": "Des maisons se trouvent sur et autour d'une ancienne décharge du quartier Río Abajo, à Vega Baja. Le plomb dans le sol est la principale inquiétude.",
+   "status": "En 2025, l'EPA a analysé 41 propriétés et en a trouvé 8 où il faut retirer le plomb ; ces travaux sont prévus.",
+   "facts": [
+    [
+     "Sur la liste",
+     "Ajoutée à la liste nationale définitive de l'EPA en 1999"
+    ],
+    [
+     "Travaux précédents",
+     "La terre à plus de 450 ppm de plomb de 25 propriétés et de monticules d'ordures a été déplacée vers une zone non résidentielle"
+    ],
+    [
+     "Seuil plus strict",
+     "En janvier 2024, l'EPA a abaissé son seuil de dépistage du plomb à 200 ppm"
+    ],
+    [
+     "Analyses 2025",
+     "41 propriétés analysées ; 8 à dépolluer"
+    ]
+   ],
+   "kind": "Site en dépollution",
+   "pill": "Plomb dans le sol",
+   "warn": [
+    "Le plomb dans le sol nuit surtout aux jeunes enfants. Empêchez les enfants de jouer dans la terre nue, lavez souvent les mains et les jouets, et laissez les chaussures à la porte."
+   ]
+  },
+  "vieques-navy-range": {
+   "n": "Ancien champ de tir de la Marine à Vieques",
+   "intro": "Pendant des décennies, la Marine américaine a utilisé l'est et l'ouest de Vieques, surtout pour des bombardements et des exercices de tir.",
+   "status": "Les anciennes zones de la Marine sont sur la liste nationale de dépollution de l'EPA. Une grande partie des terres est aujourd'hui un refuge faunique, et des munitions non explosées subsistent.",
+   "facts": [
+    [
+     "Ce que c'était",
+     "Depuis la Seconde Guerre mondiale, des parties de Vieques ont été utilisées par la Marine américaine"
+    ],
+    [
+     "Munitions",
+     "Les munitions explosées et non explosées sont nombreuses dans les zones de tir et les eaux voisines"
+    ],
+    [
+     "Produits chimiques",
+     "Peuvent inclure mercure, plomb, perchlorate, TNT, napalm et uranium appauvri"
+    ],
+    [
+     "Eaux",
+     "Les eaux de l'est de Vieques, les mouillages au nord et les eaux près du quai Mosquito sont préoccupantes"
+    ],
+    [
+     "Habitants et faune",
+     "Environ 9 300 personnes vivent à Vieques ; une grande partie des terres touchées est un refuge abritant au moins 25 espèces menacées"
+    ],
+    [
+     "Culebra",
+     "Les anciennes zones d'entraînement de Culebra ont été traitées à part"
+    ]
+   ],
+   "kind": "Site en dépollution",
+   "pill": "Munitions non explosées",
+   "warn": [
+    "Des munitions non explosées restent sur terre et dans l'eau. N'entrez pas dans les zones clôturées et signalées, et ne touchez, ne déplacez ni ne gardez jamais d'objets métalliques ; laissez-les où ils sont et prévenez les autorités locales."
+   ]
+  },
+  "pr-tap-water": {
+   "n": "L'eau du robinet à Porto Rico",
+   "intro": "La plupart des foyers de Porto Rico reçoivent l'eau du robinet de l'Autorité des aqueducs et égouts (AAA).",
+   "status": "Des rapports ont relevé de nombreux problèmes d'analyse et de traitement. Suivez les avis d'ébullition, surtout après les tempêtes.",
+   "facts": [
+    [
+     "Limites sanitaires",
+     "En 2015, 69,4 % des habitants recevaient l'eau de réseaux dépassant les limites sanitaires fédérales pour des contaminants comme les solvants, les bactéries coliformes et les sous-produits de désinfection"
+    ],
+    [
+     "Analyses",
+     "La plupart des problèmes venaient d'analyses non faites ou de résultats non communiqués"
+    ],
+    [
+     "Plomb",
+     "Avant l'ouragan María, 97,2 % des habitants étaient desservis par des réseaux en défaut au regard de la règle fédérale sur le plomb"
+    ],
+    [
+     "Après María",
+     "Plus d'un tiers des stations d'épuration étaient à l'arrêt, et des eaux usées brutes ont atteint des eaux servant à boire et à se laver"
+    ],
+    [
+     "Usines de traitement",
+     "L'AAA exploite 114 usines de traitement d'eau potable"
+    ]
+   ],
+   "kindly": [
+    "Signalez les fuites et les tuyaux cassés à l'AAA."
+   ],
+   "kind": "Approvisionnement en eau",
+   "pill": "Suivez les avis",
+   "warn": [
+    "Pendant un avis d'ébullition, après un ouragan ou quand le service revient après une coupure, faites bouillir l'eau du robinet une minute ou utilisez de l'eau en bouteille pour boire, cuisiner et vous brosser les dents."
+   ]
+  },
+  "vi-desalination": {
+   "n": "Eau dessalée des îles Vierges",
+   "local": "Eau de la WAPA",
+   "intro": "L'eau publique du robinet à St. Thomas et à St. Croix est de l'eau de mer rendue douce par osmose inverse.",
+   "status": "Seven Seas Water exploite les usines pour la WAPA sous contrats à long terme. Beaucoup de foyers comptent plutôt sur leur propre citerne.",
+   "facts": [
+    [
+     "Qui la reçoit",
+     "Environ 7 100 abonnements d'eau WAPA à St. Croix et 6 900 à St. Thomas et St. John"
+    ],
+    [
+     "Combien",
+     "L'usine de St. Croix peut produire 3,7 millions de gallons par jour (pointe d'environ 2,7) ; celle de St. Thomas 3,3 millions (pointe d'environ 2,9)"
+    ],
+    [
+     "De la mer",
+     "100 gallons d'eau de mer donnent environ 40 gallons d'eau potable ; le reste retourne en mer sous forme de saumure"
+    ],
+    [
+     "Depuis 2013",
+     "L'usine d'osmose inverse de St. Croix a remplacé le dessalement thermique utilisé pendant 30 ans"
+    ],
+    [
+     "Sargasses",
+     "Les sargasses peuvent boucher les grilles de prise d'eau et colmater crépines et filtres"
+    ],
+    [
+     "Distribution",
+     "L'eau arrive par canalisations et par bornes-fontaines"
+    ]
+   ],
+   "kindly": [
+    "Économisez l'eau quand la WAPA le demande ; les usines tournent près de la demande maximale.",
+    "Voir Citernes domestiques pour traiter l'eau de pluie chez soi."
+   ],
+   "kind": "Approvisionnement en eau",
+   "pill": "Faite d'eau de mer"
+  }
+ }
+}
