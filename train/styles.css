@@ -530,3 +530,17 @@ body.brlock{overflow:hidden}
 [dir=rtl] .fdmenuwrap .nav{right:auto;left:0}
 .top[hidden]{display:none}
 @media (max-width:374px){.fdmenuwrap select{max-width:112px;font-size:14px!important;padding-inline-start:10px!important}.fdmenuwrap .menubtn{width:40px;height:40px}.fdmark b{font-size:13px}.fdmark span{font-size:10px}}
+/* orb: pulse before each change, sound button */
+.brbeat{display:flex;align-items:center;justify-content:center}
+.brbeat.beat{animation:brbeat .55s ease-in-out 2}
+@keyframes brbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.brbeat.beat{animation:none}.brbeat.beat .brhalo{animation:brhalobeat .55s ease-in-out 2}}
+.brtopbtns{display:flex;gap:10px;flex:none}
+.brsnd svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.brsnd[aria-pressed=false]{opacity:.7}
+.brglow{position:relative;box-shadow:none!important}
+.brbeat{position:relative}
+.brhalo{position:absolute;inset:-48%;border-radius:50%;pointer-events:none;opacity:.08;transform:scale(.42);
+  background:radial-gradient(circle,rgba(47,214,255,.62) 0,rgba(47,214,255,.38) 28%,rgba(120,90,255,.22) 46%,rgba(120,90,255,.07) 60%,transparent 70%)}
+.brbeat.beat .brhalo{animation:brhalobeat .55s ease-in-out 2}
+@keyframes brhalobeat{0%,100%{filter:brightness(1)}50%{filter:brightness(1.45)}}
