@@ -1,6 +1,6 @@
 /* Offline cache for the app's own files. Network first, so updates show as soon as there's signal;
    the cached copy is used when there isn't. Sign-in and saved data always go to the database directly. */
-const VERSION = "mtti-2026-12-14a-site";
+const VERSION = "mtti-2026-12-15a-site";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "admin.js", "community.js", "breath.js", "sitemenu.js", "builder.js", "progress.js", "config.js", "program.json", "homebar.js",
   "vendor/supabase.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", (ev) => { ev.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
