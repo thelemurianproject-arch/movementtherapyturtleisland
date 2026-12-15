@@ -544,3 +544,7 @@ body.brlock{overflow:hidden}
   background:radial-gradient(circle,rgba(47,214,255,.62) 0,rgba(47,214,255,.38) 28%,rgba(120,90,255,.22) 46%,rgba(120,90,255,.07) 60%,transparent 70%)}
 .brbeat.beat .brhalo{animation:brhalobeat .55s ease-in-out 2}
 @keyframes brhalobeat{0%,100%{filter:brightness(1)}50%{filter:brightness(1.45)}}
+/* count: a soft light inside the orb, not dark ink (founder 2026-12-15) */
+.brcore{background:radial-gradient(circle,rgba(255,255,255,.32) 0,rgba(255,255,255,.12) 55%,transparent 72%)}
+.brcount{color:rgba(240,252,255,.78);opacity:1;mix-blend-mode:screen;
+  text-shadow:0 0 6px rgba(255,255,255,.75),0 0 18px rgba(191,244,255,.7),0 0 38px rgba(47,214,255,.55)}
