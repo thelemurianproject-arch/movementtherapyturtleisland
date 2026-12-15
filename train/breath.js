@@ -82,7 +82,7 @@
     if (!ov) { ov = document.createElement("div"); ov.id = "brov"; document.body.appendChild(ov); }
     ov.className = "brov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "brname");
     var opts = x.rounds ? x.rounds.map(function (n) { return [n, n + " rounds"]; }) : x.mins.map(function (n) { return [n, n + " min"]; });
-    ov.innerHTML = '<div class="brtop"><div><b id="brname">' + e(x.name) + '</b><span id="brinfo">' + pattern(x).map(e).join(" · ") + '</span></div><div class="brtopbtns"><button type="button" class="brx brsnd" id="brsnd" aria-pressed="' + (snd.on ? "true" : "false") + '" aria-label="Sound">' + sndIcon() + '</button><button type="button" class="brx" id="brend" aria-label="Close">✕</button></div></div>' +
+    ov.innerHTML = '<div class="brtop"><div><b id="brname">' + e(x.name) + '</b><span id="brinfo">' + pattern(x).map(e).join(" · ") + '</span></div><div class="brtopbtns">' + (vibe.can ? '<button type="button" class="brx brsnd" id="brvibe" aria-pressed="' + (vibe.on ? "true" : "false") + '" aria-label="Vibration">' + vibeIcon() + "</button>" : "") + '<button type="button" class="brx brsnd" id="brsnd" aria-pressed="' + (snd.on ? "true" : "false") + '" aria-label="Sound">' + sndIcon() + '</button><button type="button" class="brx" id="brend" aria-label="Close">✕</button></div></div>' +
       '<div class="brstage"><div class="brbeat" id="brbeat"><div class="brhalo" id="brhalo"></div><div class="brglow" id="brglow"><div class="brcore"></div></div></div><div class="brsay" id="brsay" aria-live="polite">Get comfortable</div><div class="brcount" id="brcount" aria-hidden="true"></div></div>' +
       '<div class="brbottom" id="brbottom">' +
         '<div class="brsteps"><ol>' + x.steps.map(function (s) { return "<li>" + e(s) + "</li>"; }).join("") + "</ol>" + (x.caution ? '<p class="brcaution">' + e(x.caution) + "</p>" : "") + "</div>" +
@@ -90,7 +90,9 @@
         '<button type="button" class="go brgo" id="brgo">Start</button></div>';
     S = { x: x, len: x.def, running: false, paused: false };
     try { snd.on = localStorage.getItem("nffb-breath-sound") !== "off"; } catch (err) {}
+    try { vibe.on = localStorage.getItem("nffb-breath-vibe") !== "off"; } catch (err) {}
     if (snd.ctx && snd.out) snd.out.gain.value = snd.on ? VOL : 0;
+    var vb = el("brvibe"); if (vb) { vb.setAttribute("aria-pressed", vibe.on ? "true" : "false"); vb.innerHTML = vibeIcon(); }
     var sb = el("brsnd"); if (sb) { sb.setAttribute("aria-pressed", snd.on ? "true" : "false"); sb.innerHTML = sndIcon(); }
     document.body.classList.add("brlock");
     setSize(0.42, 0);
@@ -123,6 +125,31 @@
   }
   // A soft pulse in the last second of a breath, so the change doesn't come as a surprise.
   function beat(on) { var b = el("brbeat"); if (!b) return; if (!on) { b.classList.remove("beat"); return; } if (!b.classList.contains("beat")) { b.classList.remove("beat"); void b.offsetWidth; b.classList.add("beat"); } }
+
+  /* ---------- vibration before each change (Android phones; iPhones don't let websites vibrate) ----------
+     It plays in the last moment of a breath and tells, by its rhythm, what comes next:
+     breathing in: quickening taps · breathing out: slow, long, fading waves · hold: one still touch. */
+  var vibe = { can: typeof navigator !== "undefined" && "vibrate" in navigator, on: (function () { try { return localStorage.getItem("nffb-breath-vibe") !== "off"; } catch (e) { return true; } })() };
+  var RHYTHM = { in: [22, 110, 28, 80, 40], out: [70, 170, 55, 210, 35], hold: [30], rest: [30] };
+  function upcoming() {
+    if (!S) return null;
+    var x = S.x, i = S.i + 1;
+    if (i >= x.phases.length) { if (S.round >= S.rounds) return null; i = 0; }
+    var k = x.phases[i][0];
+    return k === x.phases[S.i][0] ? null : k;   // the second sip in carries on the same breath: no cue
+  }
+  // the cue is set for the exact moment, 1.2 s before the change
+  function cueAt(ms) { clearTimeout(S.cueT); if (ms < 0) ms = 0; S.cueT = setTimeout(function () { if (S && S.running && !S.paused && !S.buzzed) { S.buzzed = true; buzzFor(upcoming()); } }, ms); }
+  function buzzFor(kind) { if (!kind || !vibe.can || !vibe.on) return; try { navigator.vibrate(RHYTHM[kind]); } catch (err) {} }
+  function vibeIcon() {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="4" width="8" height="16" rx="2"/>' + (vibe.on ? '<path d="M4.5 9v6M19.5 9v6M2 10.5v3M22 10.5v3"/>' : '<path d="M4 4l16 16"/>') + "</svg>";
+  }
+  function setVibe(on) {
+    vibe.on = on; try { localStorage.setItem("nffb-breath-vibe", on ? "on" : "off"); } catch (e) {}
+    var b = el("brvibe"); if (b) { b.setAttribute("aria-pressed", on ? "true" : "false"); b.innerHTML = vibeIcon(); }
+    if (on) try { navigator.vibrate(30); } catch (err) {}
+    else try { navigator.vibrate(0); } catch (err) {}
+  }
 
   /* ---------- sound: a singing-bowl gong at each change, soft ocean waves underneath ----------
      Made in the browser with Web Audio (no sound files to download). On/off is remembered on this phone.
@@ -216,7 +243,7 @@
     gong(prev === ph[0]);   // a softer strike when the breath carries on the same way (the second sip in)
     setSize(ph[3], ph[1]);
     say(ph[2], Math.ceil(ph[1]));
-    if (navigator.vibrate) try { navigator.vibrate(ph[0] === IN ? 20 : ph[0] === OUT ? [10, 40, 10] : 0); } catch (err) {}
+    S.buzzed = false; cueAt(S.phaseLen - 1200);
     tick();
   }
   function tick() {
@@ -234,18 +261,19 @@
     if (!S.paused) {
       S.paused = true; clearTimeout(S.timer);
       S.left = S.phaseEnd ? S.phaseEnd - performance.now() : 0;
+      clearTimeout(S.cueT); try { if (vibe.can) navigator.vibrate(0); } catch (err) {}
       freeze(); say("Paused", ""); if (b) b.textContent = "Resume"; wake(false); seaOff();
     } else {
       S.paused = false; if (b) b.textContent = "Pause"; wake(true); if (snd.on) seaOn();
       if (S.lead) { say("Get ready", ""); return; }
       var ph = S.x.phases[S.i];
-      S.phaseEnd = performance.now() + S.left;
+      S.phaseEnd = performance.now() + S.left; if (!S.buzzed) cueAt(S.left - 1200);
       setSize(ph[3], Math.max(0.05, S.left / 1000));
       say(ph[2], Math.ceil(S.left / 1000)); tick();
     }
   }
   function finish() {
-    S.running = false; clearTimeout(S.timer); wake(false); beat(false); seaOff(); gong(false);
+    S.running = false; clearTimeout(S.timer); clearTimeout(S.cueT); wake(false); beat(false); seaOff(); gong(false);
     setSize(0.6, 3);
     say("Well done", "");
     var mins = Math.round(S.rounds * cycleSecs(S.x) / 60);
@@ -253,7 +281,7 @@
     var a = el("bragain"); if (a) a.focus();
   }
   function close() {
-    if (S) { clearTimeout(S.timer); if (S.lead) clearInterval(S.lead); }
+    if (S) { clearTimeout(S.timer); clearTimeout(S.cueT); if (S.lead) clearInterval(S.lead); }
     S = null; wake(false); seaOff(true);
     var ov = el("brov"); if (ov) { ov.hidden = true; ov.innerHTML = ""; }
     document.body.classList.remove("brlock");
@@ -269,6 +297,7 @@
       return;
     }
     if (t.id === "brsnd") { setSound(!snd.on); return; }
+    if (t.id === "brvibe") { setVibe(!vibe.on); return; }
     if (t.id === "brgo") { start(); return; }
     if (t.id === "brpause") { pause(); return; }
     if (t.id === "bragain") { var id = S.x.id, len = S.len; open(id); S.len = len; start(); return; }
