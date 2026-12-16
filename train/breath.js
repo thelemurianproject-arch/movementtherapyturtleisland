@@ -223,10 +223,17 @@
     el("brcount").textContent = t0;
     S.lead = setInterval(function () {
       if (S.paused) return;
-      t0--; el("brcount").textContent = t0 > 0 ? t0 : "";
-      if (t0 <= 0) { clearInterval(S.lead); S.lead = null; next(); }
-    }, 1000);
+      t0--;
+      if (t0 < 0) { clearInterval(S.lead); S.lead = null; next(); return; }
+      el("brcount").textContent = t0;   // 3, 2, 1, 0 over the same 3 seconds — the 0 is the moment before the first breath
+    }, 750);
     prog();
+  }
+  // Every count runs down to 0: a 4-count breath shows 4, 3, 2, 1, 0, each for an equal share of the breath,
+  // so the 0 is the moment to get ready to switch.
+  function countFor(left) {
+    var n = Math.max(1, Math.round(S.phaseLen / 1000)), step = S.phaseLen / (n + 1);
+    return Math.max(0, Math.min(n, Math.ceil(left / step) - 1));
   }
   function say(t, n) { var s = el("brsay"); if (s && s.textContent !== t) s.textContent = t; var c = el("brcount"); if (c) c.textContent = n; }
   function prog() {
@@ -242,7 +249,7 @@
     beat(false);
     gong(prev === ph[0]);   // a softer strike when the breath carries on the same way (the second sip in)
     setSize(ph[3], ph[1]);
-    say(ph[2], Math.ceil(ph[1]));
+    say(ph[2], countFor(S.phaseLen));
     S.buzzed = false; cueAt(S.phaseLen - 1200);
     tick();
   }
@@ -251,7 +258,7 @@
     if (S.paused || !S.running) return;
     var left = S.phaseEnd - performance.now();
     if (left <= 0) { next(); return; }
-    var c = el("brcount"); if (c) c.textContent = Math.ceil(left / 1000);
+    var c = el("brcount"); if (c) c.textContent = countFor(left);
     if (left <= 1100 && S.phaseLen >= 2000) beat(true);
     S.timer = setTimeout(tick, Math.min(250, left));
   }
@@ -269,7 +276,7 @@
       var ph = S.x.phases[S.i];
       S.phaseEnd = performance.now() + S.left; if (!S.buzzed) cueAt(S.left - 1200);
       setSize(ph[3], Math.max(0.05, S.left / 1000));
-      say(ph[2], Math.ceil(S.left / 1000)); tick();
+      say(ph[2], countFor(S.left)); tick();
     }
   }
   function finish() {
