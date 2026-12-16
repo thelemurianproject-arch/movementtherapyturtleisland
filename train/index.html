@@ -33,13 +33,19 @@
   <div id="flash" role="status" aria-live="polite"></div>
   <section id="view-today" class="intro">
     <div class="intro">
-      <h1 data-txt="title">Build your workout</h1>
+      <h1 data-txt="title">Today's workout</h1>
     </div>
-    <div class="intro"><span class="lab" id="lvl-l" data-txt="level_label">Level</span><div class="chips seg" id="levels" role="group" aria-labelledby="lvl-l"></div></div>
-    <div class="intro"><span class="lab" id="eq-l" data-txt="equipment_label">What do you have today?</span><div id="eqs" role="group" aria-labelledby="eq-l"></div></div>
-    <div class="intro"><span class="lab" id="dy-l" data-txt="day_label">Day</span><div class="days" id="days" role="group" aria-labelledby="dy-l"></div></div>
+    <!-- Ready workout (founder 2026-12-16): the workout is made for them; settings are one line, asked once. -->
+    <button type="button" class="sumline" id="tweak" aria-expanded="false" aria-controls="setup" hidden></button>
+    <div class="setup" id="setup">
+      <p class="setupintro" id="setupintro">Three quick questions and your workout is ready. We'll remember your answers.</p>
+      <div class="intro"><span class="lab" id="lvl-l" data-txt="level_label">Level</span><div class="chips seg" id="levels" role="group" aria-labelledby="lvl-l"></div></div>
+      <div class="intro"><span class="lab" id="eq-l" data-txt="equipment_label">What do you have today?</span><div id="eqs" role="group" aria-labelledby="eq-l"></div></div>
+      <div class="intro" id="dayrow"><span class="lab" id="dy-l" data-txt="day_label">Day</span><div class="days" id="days" role="group" aria-labelledby="dy-l"></div><p class="meta daynote">The program follows the days of the week, so today is picked for you.</p></div>
+    </div>
     <div class="intro"><span class="lab" id="tm-l" data-txt="time_label">How much time do you have?</span><div class="chips seg" id="times" role="group" aria-labelledby="tm-l"></div></div>
-    <div id="menu" class="intro"></div>
+    <button class="go readybtn" type="button" id="ready" hidden>Show my workout</button>
+    <div id="menu" class="intro" hidden></div>
     <section id="built" class="intro" aria-live="polite"></section>
     <div id="actionbar"></div>
   </section>

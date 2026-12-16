@@ -27,7 +27,7 @@
     const a = document.createElement("a"); a.href = "/nutrient/#c-M04"; a.className = "saltlink"; a.textContent = m[0];
     el.textContent = ""; el.append(t.slice(0, m.index), a, t.slice(m.index + m[0].length));
   }
-  let S = { level: "Beginner", day: 1, minutes: 30, eq: [], picks: {}, built: false };
+  let S = { level: "Beginner", day: 1, minutes: 30, eq: [], picks: {}, built: false, setup: false, dayOn: "" };
   try { const s = JSON.parse(localStorage.getItem("nffb-builder") || "null"); if (s && LEVELS.includes(s.level)) S = Object.assign(S, s); } catch (_) {}
   const save = () => { try { localStorage.setItem("nffb-builder", JSON.stringify(S)); } catch (_) {} };
 
@@ -82,25 +82,32 @@
   function renderDays() { $("days").innerHTML = M.days.map((s, i) => `<button class="dy" type="button" data-d="${i + 1}" aria-pressed="${i + 1 === S.day}" aria-label="Day ${i + 1}, ${e(s)}"><b>${i + 1}</b><small>${e(s)}</small></button>`).join(""); }
   function renderTimes() { $("times").innerHTML = TIMES.map((t) => `<button class="chip" type="button" data-t="${t}" aria-pressed="${t === S.minutes}">${t} min</button>`).join(""); }
 
-  function renderMenu() {
-    const p = picks(), plan = B.plan(S.minutes);
-    let h = `<div class="head"><h2>Day ${S.day} · ${e(M.days[S.day - 1])}${M.light[S.day - 1] ? " · lighter day" : ""}</h2>
-      <div class="sub">${S.minutes} minutes · ${e(S.level)} · 3 rounds, ${B.RANGES[S.level].join("–")} reps</div>
-      <div class="btns"><button class="ghost" type="button" id="auto">${e(T_("pick_for_me", "Pick for me"))}</button><button class="ghost" type="button" id="unpick">${e(T_("clear_picks", "Clear picks"))}</button></div></div>`;
+  // Ready workout (founder 2026-12-16): no picking. Whatever is missing is filled with a sensible mix;
+  // what the person swapped in stays.
+  function ensurePicks() {
+    const p = picks(); if (B.complete(p, S.minutes)) return p;
+    const sp = B.smartPicks({ menus: FM(), day: S.day, minutes: S.minutes, level: S.level, eq: S.eq, lib: LIB });
     const fm = FM();
     for (const c of B.COURSES) {
-      const n = plan[c][0], mins = plan[c][1], got = (p[c] || []).length, list = menuFor(c, fm);
-      const gone = fm.hidden.filter((x) => x.course === c);
-      h += `<div class="blk ${COLOR[c]}" id="course-${c}"><div class="bh"><span class="tag">${e(B.LABEL[c])}</span><span class="count${got >= n ? " full" : ""}" aria-live="polite">${got} of ${n} picked${got >= n ? " ✓" : ""}</span></div>
-        <p class="how">Pick ${plural(n, PICK_WORD[c])} · ${mins} min</p><div class="chips">${list.map((it) => {
-          const on = p[c].includes(it.name);
-          return `<span class="pw"><button class="chip pick" type="button" data-c="${c}" data-n="${e(it.name)}" aria-pressed="${on}">${e(it.name)}</button><button class="info" type="button" data-ic="${c}" data-in="${e(it.name)}" aria-label="Details and video: ${e(it.name)}">i</button></span>`;
-        }).join("")}</div>${list.length < n ? `<p class="how err">Only ${list.length} available with your equipment. Add equipment above to fill this course.</p>` : ""}${gone.length ? `<button class="hidbtn" type="button" data-hid="${c}">${gone.length} more with equipment</button>` : ""}</div>`;
+      const n = B.need(S.minutes, c); let cur = (p[c] || []).slice(0, n);
+      for (const x of [...(sp[c] || []), ...menuFor(c, fm).map((y) => y.name)]) { if (cur.length >= n) break; if (!cur.includes(x)) cur.push(x); }
+      p[c] = cur;
     }
-    const done = B.complete(p, S.minutes);
-    const need = B.COURSES.reduce((s, c) => s + plan[c][0], 0), have = B.COURSES.reduce((s, c) => s + Math.min((p[c] || []).length, plan[c][0]), 0);
-    const next = B.COURSES.find((c) => (p[c] || []).length < plan[c][0]);
-    $("menu").innerHTML = h;
+    save(); return p;
+  }
+  let openSet = false;   // the settings panel, opened from the one-line summary
+  function renderMenu() {
+    const box = $("menu"); if (box) box.innerHTML = "";
+    const setup = $("setup"), tw = $("tweak"), first = !S.setup;
+    if (!setup || !tw || !M) return;
+    setup.hidden = !(first || openSet);
+    $("setupintro").hidden = !first;
+    const rd = $("ready"); rd.textContent = first ? "Show my workout" : "Done"; rd.hidden = !(first || openSet);
+    $("dayrow").hidden = first;   // the first time, today is simply used
+    tw.hidden = first;
+    tw.setAttribute("aria-expanded", String(openSet));
+    const gear = S.eq.length ? S.eq.map((k) => tileLabel(k, eqName(k))).join(", ") : "No equipment";
+    tw.innerHTML = `<span class="slt">${e(S.level)} · ${e(gear)}</span><span class="slc">${openSet ? "Close" : "Change"}</span>`;
     renderBar();
   }
 
@@ -119,23 +126,19 @@
   // once built it becomes the day's workout, its length and "Start workout" (founder 2026-12-01).
   function renderBar() {
     const box = $("actionbar"); if (!box) return;
-    const p = picks(), plan = B.plan(S.minutes), done = B.complete(p, S.minutes);
-    if (S.built && done && W) {
-      box.innerHTML = `<div class="pickbar ready startbar" id="pickbar"><div class="pbm"><span class="pbd">Day ${S.day} · ${e(M.days[S.day - 1])}</span><span class="pbt">${S.minutes}-minute workout · ${e(S.level)}</span></div>
-        <div class="pbs"><button class="go" type="button" id="start">${e(T_("start", "Start workout"))}</button><button class="pbchange" type="button" id="change">Change workout</button></div></div>`;
-      return;
-    }
-    const need = B.COURSES.reduce((s, c) => s + plan[c][0], 0), have = B.COURSES.reduce((s, c) => s + Math.min((p[c] || []).length, plan[c][0]), 0);
-    const next = B.COURSES.find((c) => (p[c] || []).length < plan[c][0]);
-    box.innerHTML = `<div class="pickbar${done ? " ready" : ""}" id="pickbar"><div class="pbm"><span class="meter"><i style="width:${Math.round((have / need) * 100)}%"></i></span><span class="pbt">${done ? "All picked — ready" : `${have} of ${need} picked`}</span>${next ? `<button class="pbj" type="button" data-jump="${next}">Next: ${e(B.LABEL[next].split(" ")[0].toLowerCase())} →</button>` : ""}</div>
-      <button class="go" type="button" id="build" ${done ? "" : "disabled aria-disabled=\"true\""}>${e(T_("build", "Build my workout"))}</button></div>`;
+    if (!S.setup || !W || openSet) { box.innerHTML = ""; return; }   // out of the way while settings are open
+    box.innerHTML = `<div class="pickbar ready startbar" id="pickbar"><div class="pbm"><span class="pbd">${S.day === todayDay() ? "Today" : "Day " + S.day} · ${e(M.days[S.day - 1])}</span><span class="pbt">${S.minutes}-minute workout · ${e(S.level)}</span></div>
+        <div class="pbs"><button class="go" type="button" id="start">${e(T_("start", "Start workout"))}</button></div></div>`;
   }
   function renderBuilt() {
     const box = $("built");
-    if (!S.built || !B.complete(picks(), S.minutes)) { box.innerHTML = ""; W = null; renderBar(); return; }
+    if (!S.setup) { box.innerHTML = ""; W = null; renderBar(); return; }
+    ensurePicks();
+    if (!B.complete(picks(), S.minutes)) { box.innerHTML = `<div class="card"><p>There aren't enough moves for this day with your equipment. Tap <b>Change</b> above and add what you have.</p></div>`; W = null; renderBar(); return; }
     W = B.build({ menus: FM(), day: S.day, minutes: S.minutes, level: S.level, picks: picks() });
-    let h = `<div class="head" id="built-head"><h2>Your ${S.minutes}-minute workout</h2><div class="sub">${e(M.days[S.day - 1])} · ${e(S.level)}</div>
-</div>`;
+    const isToday = S.day === todayDay();
+    let h = `<div class="head" id="built-head"><span class="hk">${isToday ? "Today" : "Day " + S.day} · ${S.minutes} min</span><h2>${e(M.days[S.day - 1])}${M.light[S.day - 1] ? ` <span class="hlight">lighter day</span>` : ""}</h2>
+<div class="sub">Tap any move to see how it's done or swap it.</div><div class="btns"><button class="ghost sm" type="button" id="auto">${e(T_("pick_for_me", "Shuffle moves"))}</button></div></div>`;
     for (const s of W.sections) {
       h += `<div class="blk ${COLOR[s.course]}"><div class="bh"><span class="tag">${e(s.label)}</span><span class="count">${s.minutes} min</span></div>`;
       if (s.course === "strength") h += `<p class="how">Circuit: do each exercise once, then the next. ${s.rounds} rounds, about ${s.slot}s per station.</p>`;
@@ -143,7 +146,7 @@
         const sw = swap(it.name), use = sw && sw[0] !== "bw" ? sw[1] : "";
         const dose = s.course === "strength" ? (it.timed ? `${s.rounds} rounds × ${it.reps}` : `${s.rounds} rounds × ${it.reps} reps`) : mmss(it.seconds);
         const tap = it.name === "Gather" ? "" : ` data-ic="${s.course}" data-in="${e(it.name)}"`;
-        return `<button class="ex exb" type="button"${tap}${tap ? ` aria-label="Details and video: ${e(it.version || it.name)}"` : ""}><span class="nm">${e(use || it.version || it.name)}</span><span class="dose">${e(dose)}</span>${tap ? `<span class="info" aria-hidden="true">i</span>` : ""}</button>`;
+        return `<button class="ex exb" type="button"${tap}${tap ? ` aria-label="Details and video: ${e(it.version || it.name)}"` : ""}><span class="nm">${e(use || it.version || it.name)}</span><span class="dose">${e(dose)}</span>${tap ? `<span class="info" aria-hidden="true">›</span>` : ""}</button>`;
       }).join("");
       h += `</div>`;
     }
@@ -172,8 +175,14 @@
     ].join("");
     $("info-body").innerHTML = `<h2 id="info-title">${e(name)}</h2>${lines}
       <div class="vid">${id ? `<iframe src="https://www.youtube-nocookie.com/embed/${e(id)}?rel=0&playsinline=1&modestbranding=1" title="${e(name)} video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>` : `<p class="novid">Video coming soon</p>`}</div>
-      ${fromWorkout ? "" : `<div class="btns"><button class="go" type="button" data-ipick="${e(c)}" data-iname="${e(name)}">${on ? "Unpick" : "Pick this"}</button></div>`}`;
+      ${fromWorkout ? swapHtml(c, name) : `<div class="btns"><button class="go" type="button" data-ipick="${e(c)}" data-iname="${e(name)}">${on ? "Unpick" : "Pick this"}</button></div>`}`;
     showDialog();
+  }
+  // Up to 4 other moves from the same part of the workout, to swap in with one tap.
+  function swapHtml(c, name) {
+    const p = picks(), alts = menuFor(c).filter((x) => !(p[c] || []).includes(x.name)).slice(0, 4);
+    if (!alts.length) return "";
+    return `<div class="swap"><p class="swl">Swap for</p>${alts.map((x) => `<button class="swb" type="button" data-swc="${e(c)}" data-swfrom="${e(name)}" data-swto="${e(x.name)}">${e(c === "strength" ? verOf(c, x) : x.name)}</button>`).join("")}</div>`;
   }
   function openHidden(c) {
     const gone = FM().hidden.filter((x) => x.course === c);
@@ -184,7 +193,7 @@
   function showDialog() { const d = $("info"); if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute("open", ""); }
   function closeInfo() { const d = $("info"); $("info-body").innerHTML = ""; if (d.close) d.close(); else d.removeAttribute("open"); }
 
-  function renderToday() { renderLevels(); renderEq(); renderDays(); renderTimes(); renderMenu(); renderBuilt(); }
+  function renderToday() { renderLevels(); renderEq(); renderDays(); renderTimes(); renderBuilt(); renderMenu(); }
 
   /* ---------- accounts ---------- */
   function renderAccount() {
@@ -949,8 +958,19 @@
     }
     if (t.dataset.l) { S.level = t.dataset.l; save(); keepScroll(renderToday); return; }
     if (t.dataset.eq) { const k = t.dataset.eq; S.eq = S.eq.includes(k) ? S.eq.filter((x) => x !== k) : [...S.eq, k]; save(); keepScroll(renderToday); return; }
-    if (t.dataset.d) { S.day = +t.dataset.d; S.built = false; save(); keepScroll(renderToday); return; }
-    if (t.dataset.t) { S.minutes = +t.dataset.t; S.built = false; save(); keepScroll(renderToday); return; }
+    if (t.dataset.d) { S.day = +t.dataset.d; S.dayOn = new Date().toDateString(); save(); keepScroll(renderToday); return; }
+    if (t.dataset.t) { S.minutes = +t.dataset.t; save(); keepScroll(renderToday); return; }
+    if (t.dataset.swto) {
+      const c = t.dataset.swc, p = picks(), i = (p[c] || []).indexOf(t.dataset.swfrom);
+      if (i >= 0 && !p[c].includes(t.dataset.swto)) { p[c] = p[c].slice(); p[c][i] = t.dataset.swto; save(); }
+      closeInfo(); keepScroll(() => { renderBuilt(); renderMenu(); }); flash(`Swapped in ${t.dataset.swto}.`); return;
+    }
+    if (t.id === "tweak") { openSet = !openSet; renderMenu(); if (openSet) $("setup").scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    if (t.id === "ready") {
+      const first = !S.setup; S.setup = true; S.built = true; openSet = false; save(); renderToday();
+      if (first) track("build", B.COURSES.flatMap((c) => picks()[c] || []));
+      const hd = $("built-head"); if (hd) hd.scrollIntoView({ behavior: "smooth", block: "start" }); return;
+    }
     if (t.dataset.c) {
       const c = t.dataset.c, n = t.dataset.n, p = picks(), need = B.need(S.minutes, c);
       if (p[c].includes(n)) p[c] = p[c].filter((x) => x !== n);
@@ -993,7 +1013,7 @@
       if (profile && LEVELS.includes(profile.level)) S.level = profile.level;
       if (profile && Array.isArray(profile.equipment) && profile.equipment.length) S.eq = profile.equipment.slice();
       if (!B.complete(picks(), S.minutes)) S.picks[pkey()] = B.smartPicks({ menus: FM(), day: S.day, minutes: S.minutes, level: S.level, eq: S.eq, lib: LIB });
-      S.built = true; save(); location.hash = "#today";
+      S.built = true; S.setup = true; save(); location.hash = "#today";
       setTimeout(() => { const hd = $("built-head"); if (hd) hd.scrollIntoView({ block: "start" }); }, 60); return;
     }
     if (t.id === "auto") {
@@ -1001,9 +1021,8 @@
       const before = JSON.stringify(picks());
       let next = null;
       for (let i = 0; i < 6; i++) { next = B.smartPicks({ menus: FM(), day: S.day, minutes: S.minutes, level: S.level, eq: S.eq, lib: LIB }); if (JSON.stringify(next) !== before) break; }
-      S.picks[pkey()] = next; S.built = false; save(); keepScroll(() => { renderMenu(); renderBuilt(); }); return;
+      S.picks[pkey()] = next; save(); keepScroll(() => { renderBuilt(); renderMenu(); }); flash("Fresh set of moves."); return;
     }
-    if (t.id === "unpick") { delete S.picks[pkey()]; S.built = false; save(); keepScroll(() => { renderMenu(); renderBuilt(); }); return; }
     if (t.id === "psave") {
       const p = pendingSession(); if (!p) { pendingAlert(); return; }
       t.disabled = true; const res = await savePayload(p);
@@ -1014,8 +1033,6 @@
       if (!pendingDrop) { pendingDrop = true; pendingAlert(); setTimeout(() => { pendingDrop = false; pendingAlert(); }, 3000); return; }
       setPending(null); pendingDrop = false; pendingAlert(); flash("Discarded."); return;
     }
-    if (t.id === "change") { S.built = false; save(); renderBuilt(); const m = $("menu"); if (m) m.scrollIntoView({ behavior: "smooth", block: "start" }); const b = $("build"); if (b) b.focus({ preventScroll: true }); return; }
-    if (t.id === "build") { if (!B.complete(picks(), S.minutes)) return; S.built = true; save(); renderBuilt(); track("build", B.COURSES.flatMap((c) => picks()[c] || [])); const hd = $("built-head"); if (hd) hd.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
     if (t.id === "start" && W) {
       const versions = {}, eq = {}; for (const s of W.sections) for (const it of s.items) versions[it.name] = it.version || it.name;
       const use = {}; for (const x of workoutExercises()) { eq[x.name] = x.eqKey; use[x.name] = x.equipment; }
@@ -1166,6 +1183,8 @@
     await loadConfig();
     if (!Array.isArray(S.eq)) S.eq = [];
     if (!(S.day >= 1 && S.day <= 7)) S.day = 1;
+    if (S.dayOn !== new Date().toDateString()) S.day = todayDay();   // the program moves to today on its own
+    if (S.built && !S.setup) S.setup = true;   // people who built one before skip the questions
     if (!TIMES.includes(S.minutes)) S.minutes = 30;
     if (!S.picks || typeof S.picks !== "object") S.picks = {};
     const { data } = await sb.auth.getSession();

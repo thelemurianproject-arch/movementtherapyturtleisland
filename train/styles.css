@@ -548,3 +548,22 @@ body.brlock{overflow:hidden}
 .brcore{background:radial-gradient(circle,rgba(255,255,255,.32) 0,rgba(255,255,255,.12) 55%,transparent 72%)}
 .brcount{color:rgba(240,252,255,.78);opacity:1;mix-blend-mode:screen;
   text-shadow:0 0 6px rgba(255,255,255,.75),0 0 18px rgba(191,244,255,.7),0 0 38px rgba(47,214,255,.55)}
+
+/* Ready workout (2026-12-16) */
+.sumline{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:12px 14px;border:3px solid var(--ink);border-radius:16px;background:var(--card);color:inherit;font:inherit;text-align:left;cursor:pointer}
+.sumline .slt{font-weight:700;min-width:0;overflow-wrap:anywhere}
+.sumline .slc{flex:none;color:var(--cyan);font-weight:700;font-size:14px;text-decoration:underline}
+.sumline[hidden],.setup[hidden],.setupintro[hidden]{display:none}
+.setup{display:flex;flex-direction:column;gap:16px;padding:16px;border:3px solid var(--ink);border-radius:18px;background:var(--card2)}
+.setupintro{margin:0;font-weight:700;color:var(--ink)!important}
+.readybtn{align-self:stretch;min-height:56px;font-size:18px}.readybtn[hidden],#dayrow[hidden]{display:none}
+.daynote{margin:0;font-size:13px}
+#built-head .hk{font:800 13px/1.2 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan)}
+#built-head h2{margin:0}
+#built-head .hlight{font:600 13px Inter,sans-serif;color:var(--mute);text-transform:none}
+.exb .info{font-size:20px;line-height:1}
+.swap{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.swl{margin:0;font:800 13px/1.2 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.swb{min-height:46px;padding:10px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--card);color:inherit;font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.swb:focus-visible,.sumline:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+@media(max-width:400px){.setup{padding:14px 12px}.setup #levels{display:flex;flex-wrap:wrap;gap:8px}.setup #levels .chip{flex:1 1 auto;padding:0 14px;font-size:15px}}
